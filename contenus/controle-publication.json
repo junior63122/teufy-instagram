@@ -562,7 +562,7 @@
   },
   {
    "jour": "2026-12-26",
-   "le": "2026-12-26T19:12:01.194Z",
+   "le": "2026-12-26T20:05:22.910Z",
    "passages": [
     "02:30",
     "09:12",
@@ -576,7 +576,8 @@
     "16:07",
     "17:11",
     "18:11",
-    "19:12"
+    "19:12",
+    "20:05"
    ],
    "ok": [
     "pret-2026-12-26-reel-samedi-suite : en ligne et conforme (https://www.instagram.com/reel/Dha9v5BAhKJ/)",
@@ -589,8 +590,7 @@
    "problemes": [],
    "facebook": [
     "Facebook pret-2026-12-26-reel-samedi-suite|2026-12-26 : relais désactivé (désactivé (config facebook.actif))"
-   ],
-   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+   ]
   }
  ]
 }
