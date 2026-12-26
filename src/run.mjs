@@ -474,6 +474,9 @@ if (cible === 'site') {
   // 08/12/2026 (panel tour 5) : hors de notre zone, une soirée de la recherche web sans aucun lien précis (seulement la page lieu
   // d'un club d'Aix, textes inventés) n'est pas vérifiable : pas montrée ; affiches de programme mises de côté.
   { const { pourJeunes, verifierFiche, sourceVerifiable, affichesNonSpecifiques } = await import('./qualite-soirees.mjs'); const { filtrerAgenda } = await import('./filtre-agenda.mjs'); for (const r of [france, occitanie]) r.evenements = affichesNonSpecifiques(filtrerAgenda((r.evenements || []).filter(pourJeunes)).soirees.map(verifierFiche).filter(sourceVerifiable)); }
+  // Contrôle terrain du 26/12/2026 (« Soirées Nouvel An à Nîmes », source sans rapport, démentie) : les soirées démenties
+  // (contenus/soirees-retirees.json) sont aussi retirées des rubriques France et Occitanie, pas seulement de la Côte.
+  { const { estRetiree } = await import('./coherence.mjs'); for (const r of [france, occitanie]) r.evenements = (r.evenements || []).filter((e) => !estRetiree(e)); }
   await construireSite({ events: evCote, eventsFrance: france.evenements || [], eventsOccitanie: occitanie.evenements || [], hist, config, now: NOW, ig: igSite, api: igSite ? { businessDiscovery, compteMedia } : {} });
   await writeFile(marque, signature + '\n');
   process.exit(0);

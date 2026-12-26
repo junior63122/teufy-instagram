@@ -456,7 +456,8 @@ export function assainir(e) {
 // l'organisateur, affiché « techno, house, trance » par la recherche web) : saisie de l'équipe > billetterie ou organisateur >
 // recherche web. À la fusion, les styles d'une source moins fiable ne s'ajoutent jamais à ceux d'une source plus fiable ; des
 // styles qui ne viennent que de la recherche web sont marqués `styles_web` (moins fiables : à confirmer avant d'en faire une page de style).
-export const rangStyles = (x) => (!Array.isArray(x?.tags) || !x.tags.length ? 0 : x.manuel ? 3 : x.source && x.source !== 'web' ? 2 : x.styles_web === false ? 2 : 1);
+// Contrôle terrain du 26/12/2026 : des étiquettes marquées `styles_web` restent de la recherche web, même reprises par une billetterie (dedupe).
+export const rangStyles = (x) => (!Array.isArray(x?.tags) || !x.tags.length ? 0 : x.manuel ? 3 : x.styles_web === true ? 1 : x.source && x.source !== 'web' ? 2 : x.styles_web === false ? 2 : 1);
 export function fusionner(liste) {
   const out = [];
   const marquer = (x) => { const r = x._rang_styles ?? rangStyles(x); delete x._rang_styles; if (r === 1) x.styles_web = true; else if (r === 2 && x.source === 'web' && !x.manuel) x.styles_web = false; else delete x.styles_web; return x; };

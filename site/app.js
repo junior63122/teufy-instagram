@@ -2793,7 +2793,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     blocAutres.append(Object.assign(mk('h2'), { textContent: (AUTRES_IDEES[langueCourte()] || AUTRES_IDEES.fr).replace(/\s*[:：]\s*$/, '') }), Object.assign(mk('div'), { className: 'grille' }));
     liste.append(blocAutres);
     for (const c of autres) { const m = document.createComment('autre'); c.replaceWith(m); placesAutres.set(c, m); blocAutres.lastChild.append(c); }
-    if (!etat.q) qsa('.nb-res').forEach((p) => { p.textContent = nb(vis.length - autres.length); }); // B-05
+    if (!etat.q) qsa('.nb-res').forEach((p) => { p.dataset.base = p.textContent = nb(vis.length - autres.length); });
   }
   // Tri : par date (groupé par jour, comme la page), ou en une seule liste par prix ou par soirées les plus attendues.
   const places = new Map();

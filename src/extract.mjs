@@ -332,8 +332,14 @@ export function dedupe(events) {
     // billetterie était perdu et la soirée sortait de l'agenda, « seule source : un agrégateur ») : la billetterie passe devant l'agrégateur.
     if (agregateur(prev) && !agregateur(e)) { const p0 = { ...prev }; for (const f of Object.keys(p0)) delete prev[f]; Object.assign(prev, e); for (const f of Object.keys(p0)) if (!prev[f] && p0[f]) prev[f] = p0[f]; if (p0.tags?.length) prev.tags = [...new Set([...(e.tags || []), ...p0.tags])]; if (p0.source !== e.source && !prev.sources) prev.sources = [e.source, p0.source]; continue; }
     // On fusionne en gardant les champs renseignés.
-    for (const f of Object.keys(e)) if (!prev[f] && e[f]) prev[f] = e[f];
-    if (e.tags?.length) prev.tags = [...new Set([...(prev.tags || []), ...e.tags])];
+    // Contrôle terrain du 26/12/2026 (Nouvel An du High Club : la billetterie Xceed ne donne aucun style ; les étiquettes écrites par
+    // la recherche web, « techno, afro… », passaient pour celles de la billetterie et la soirée sortait dans le filtre Techno) : des
+    // étiquettes de la recherche web ne s'ajoutent jamais à celles d'une billetterie, et gardent leur marque `styles_web` sinon.
+    const web = (x) => x.styles_web === true || (x.source === 'web' && !x.manuel && x.styles_web !== false), wp = web(prev), we = web(e);
+    for (const f of Object.keys(e)) if (!prev[f] && e[f] && f !== 'styles_web') prev[f] = e[f];
+    if (e.tags?.length && wp === we) prev.tags = [...new Set([...(prev.tags || []), ...e.tags])];
+    else if (e.tags?.length && !we) { prev.tags = [...e.tags]; if (prev.source === 'web') prev.styles_web = false; else delete prev.styles_web; }
+    else if (e.tags?.length && !prev.tags?.length) { prev.tags = [...e.tags]; prev.styles_web = true; }
     if (prev.source !== e.source && !prev.sources) prev.sources = [prev.source, e.source];
   }
   return [...map.values()];

@@ -56,7 +56,11 @@ test('B-04 : sur la carte, « Autre style annoncé » ne répète pas le genre d
 
 test('B-05 : le compteur d\'un filtre Styles ne compte pas les « Autres idées »', () => {
   const r = app.slice(app.indexOf('  function rangerAutres() {'), app.indexOf('  // Tri : par date'));
-  assert.match(r, /if \(!etat\.q\) qsa\('\.nb-res'\)\.forEach\(\(p\) => \{ p\.textContent = nb\(vis\.length - autres\.length\); \}\);/);
+  // Contrôle terrain du 26/12/2026 (B-26-01) : « /?q=techno » ouvert directement affichait « 2 soirées » (Autres idées comprises), la même
+  // recherche tapée « 1 soirée » : majNbRes repart de dataset.base, que rangerAutres doit donc mettre à jour aussi.
+  assert.match(r, /if \(!etat\.q\) qsa\('\.nb-res'\)\.forEach\(\(p\) => \{ p\.dataset\.base = p\.textContent = nb\(vis\.length - autres\.length\); \}\);/);
+  const m = app.slice(app.indexOf('  function majNbRes()'), app.indexOf('  function majNbRes()') + 400);
+  assert.match(m, /const b = p\.dataset\.base \?\? p\.textContent/, 'majNbRes relit dataset.base');
 });
 
 test('B-06 : « Concert » sur la vignette dans les 6 langues (lu sur la soirée française, pas sur la traduction)', () => {

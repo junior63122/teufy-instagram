@@ -192,6 +192,10 @@ for (const [f, rub] of [['evenements-france.json', 'france'], ['evenements-occit
     lieu: (h.match(/"location":\{"@type":"Place","name":"([^"]+)"/) || [])[1] || '', autresDates: [...(h.match(/class="autres-dates"[\s\S]*?<\/p>/) || [''])[0].matchAll(/data-jour="(\d{4}-\d{2}-\d{2})"/g)].map((m) => m[1]) }));
   for (const [a, b] of memeAffichePresDeDates(fiches.map((x) => ({ ...x, jour: x.debut ? new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(Date.parse(x.debut) - 5 * 3600e3)) : '' }))))
     alerte(`soiree/${b.id}/`, `même tête d'affiche au même lieu que soiree/${a.id}/ à quelques jours d'écart, sans série : une des deux dates est peut-être fausse (vérifier la source officielle, démentir dans contenus/soirees-retirees.json)`);
+  // e) Contrôle terrain du 26/12/2026 : lien de la source sans aucun mot commun avec la soirée (Nîmes ← « fete-de-la-musique-ales »).
+  const { sourceSansRapport } = await import('../src/qualite-soirees.mjs');
+  for (const [id, h] of parId) { if (!/class="fiche carte-donnees"/.test(h)) continue; const u = ((h.match(/Infos relevées sur <a href="([^"]+)"/) || [])[1] || '').replace(/&amp;/g, '&');
+    if (u && sourceSansRapport({ nom: ((h.match(/<h1>([^<]*)<\/h1>/) || [])[1] || '').replace(/&#39;/g, "'"), lieu: (h.match(/class="fc-ou">([^<]*)/) || [])[1] || '', url: u })) alerte(`soiree/${id}/`, `source sans rapport apparent avec la soirée (${u}) : page générale ou autre événement, à relire sur la source officielle`); }
 }
 
 // --- 2 bis. Contrôle terrain du 12/12/2026 ------------------------------------------------------------------------

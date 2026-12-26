@@ -81,6 +81,32 @@
       "lieu": "Twiga Monte-Carlo",
       "raison": "date incohérente : « New Year’s Eve 2026 » placé le 01/01/2027 à 23 h 59 (heure bouche-trou), et le lien Xceed mène à une autre soirée (Good Mornings, SEASEACLUB, Barcelone, 03/08/2025). La même soirée (Twiga, 31/12, 23 h, DJ Francis Key) reste sur sa fiche Xceed « NEW YEAR’S EVE 2026 AT TWIGA MONTE CARLO ». Relevé au contrôle du 22/12/2026 (Claude).",
       "le": "2026-12-22"
+    },
+    {
+      "url": "https://30.agendaculturel.fr/festival/fete-de-la-musique-ales.html",
+      "nom": "Soirées Nouvel An à Nîmes",
+      "date": "2026-12-31",
+      "lieu": "Hôtel de Ville, Nîmes",
+      "raison": "Source sans rapport (page « Fête de la musique » d’Alès, illisible pour les robots) ; evous.fr (17/12/2026) : « Aucun feu d’artifice de la Saint-Sylvestre ni rassemblement municipal à minuit annoncé à Nîmes à ce jour » ; aucun concert à l’Hôtel de Ville annoncé. À remettre si la Ville de Nîmes l’annonce.",
+      "signale_par": "contrôle terrain du 26/12/2026 (testeur vérité, agent simulé)",
+      "le": "2026-12-26"
+    },
+    {
+      "url": "https://oazis.app/it/evento/queer-up",
+      "nom": "Rêvéél (Nouvel An) – Bilel Tachini EN Live Exclusive AU Next Club",
+      "date": "2026-12-31",
+      "lieu": "Next Club, Strasbourg",
+      "raison": "Source sans rapport (oazis.app « queer-up », protégée contre les robots). Strasbourg.eu : le Nouvel An 2027 du NEXT Club (31/12, 22h30-5h) est avec DJ DOOG, sans Bilel Tachini ; Bilel Tachini y jouait le 25/12. Artiste et heure fausses.",
+      "signale_par": "contrôle terrain du 26/12/2026 (testeur vérité, agent simulé)",
+      "le": "2026-12-26"
+    },
+    {
+      "nom": "Ninho – Quattro Tour",
+      "date": "2027-01-20",
+      "lieu": "Nantes (salle non précisée)",
+      "raison": "Date fausse : la source est une liste générale (eventim, rap à Nantes). Le Quattro Tour s’ouvre le 20/01/2027 à Amnéville ; Nantes est au Zénith de Nantes Métropole les 24 et 25/02/2027 (Songkick, liste Fnac Spectacles). Pas de nouvelle fiche créée sans page officielle lue.",
+      "signale_par": "contrôle terrain du 26/12/2026 (parcours clients simulés + testeur vérité)",
+      "le": "2026-12-26"
     }
   ]
 }

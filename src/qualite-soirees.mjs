@@ -105,7 +105,10 @@ const mots = (s) => new Set(sansAccent(s).split(/[^a-z0-9]+/).filter((w) => w.le
 const lieuCle = (e) => sansAccent(e.venue || e.lieu || '').replace(/[^a-z0-9]+/g, ' ').trim();
 // 26/12/2026 (carrousel du 25/12 : « Live Music » des Folies d'Edmonde deux fois, l'agenda Beehive donnant l'adresse comme lieu) :
 // même numéro et même rue (adresse, ou lieu qui est une adresse) = même lieu.
-const rueCle = (x) => (sansAccent(x || '').replace(/[^a-z0-9]+/g, ' ').match(/\b\d+ (?:bis |ter )?(?:rue|avenue|av|boulevard|bd|quai|place|chemin|route|cours|allee|impasse|promenade) [a-z ]+?(?= \d{5}\b| [a-z]+ nice\b|$)/) || [''])[0].replace(/ (vieux|nice|cannes|monaco|antibes|toulon)$/, '').trim();
+// Contrôle terrain du 26/12/2026 (Nouvel An du High Club deux fois : « 45 Prom. des Anglais » chez Xceed, « 45 Promenade des Anglais »
+// chez Beehive) : les abréviations de voie après un numéro sont écrites en entier avant la comparaison.
+const VOIES = { prom: 'promenade', av: 'avenue', ave: 'avenue', bd: 'boulevard', bld: 'boulevard', blvd: 'boulevard', pl: 'place', ch: 'chemin', chem: 'chemin', rte: 'route', imp: 'impasse', all: 'allee', crs: 'cours' };
+const rueCle = (x) => (sansAccent(x || '').replace(/[^a-z0-9]+/g, ' ').replace(/\b(\d+(?: bis| ter)?) ([a-z]+)\b/g, (m, n, v) => (VOIES[v] ? `${n} ${VOIES[v]}` : m)).match(/\b\d+ (?:bis |ter )?(?:rue|avenue|av|boulevard|bd|quai|place|chemin|route|cours|allee|impasse|promenade) [a-z ]+?(?= \d{5}\b| [a-z]+ nice\b|$)/) || [''])[0].replace(/ (vieux|nice|cannes|monaco|antibes|toulon)$/, '').trim();
 const ruesDe = (e) => new Set([rueCle(e.address), rueCle(e.venue || e.lieu)].filter(Boolean));
 const memeLieu = (a, b) => { const x = lieuCle(a), y = lieuCle(b); if (x && y && (x === y || x.startsWith(y) || y.startsWith(x))) return true; const r = ruesDe(b); return [...ruesDe(a)].some((k) => r.has(k)); };
 const nuit = (e) => { const t = Date.parse(e.start); return t ? new Date(t - 6 * 3600e3).toISOString().slice(0, 10) : ''; };
@@ -865,3 +868,17 @@ export const estConcertAssis = (e = {}) => {
   if (NUIT_CLUB.test(`${nom} ${styles}`)) return false;
   return CONCERT_MOTS.test(`${nom} ${desc.slice(0, 400)}`) || SALLE_SPECTACLE.test(lieu);
 };
+
+/** Contrôle terrain du 26/12/2026 (« Soirées Nouvel An à Nîmes » sourcée par une page « fete-de-la-musique-ales », un Nouvel An
+ *  à Strasbourg par « evento/queer-up ») : le dernier segment du lien de la source n'a aucun mot en commun avec le nom, le lieu ou
+ *  la ville de la soirée. Alerte à relire (controle-donnees), jamais une suppression automatique. */
+const MOTS_LIEN_VIDES = new Set(['event', 'events', 'evento', 'eventi', 'evenement', 'evenements', 'billet', 'billets', 'ticket', 'tickets', 'billetterie', 'concert', 'concerts', 'festival', 'festivals', 'soiree', 'soirees', 'party', 'details', 'detail', 'index', 'html', 'page', 'agenda', 'sortir', 'fiche', 'reservation', 'book', 'booking', 'shop', 'venue', 'venues', 'lieu', 'week', 'edition', 'night', 'nuit', 'live', 'club', 'with', 'avec', 'pour', 'dans', 'presente', 'presents', 'janvier', 'fevrier', 'mars', 'avril', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre', 'january', 'february', 'march', 'april', 'june', 'july', 'august', 'september', 'october', 'november', 'december', 'whats']);
+export function sourceSansRapport({ nom = '', lieu = '', ville = '', url = '' } = {}) {
+  let seg = ''; try { const u = new URL(url); if (/instagram\.com|facebook\.com|fb\.me|tiktok\.com/i.test(u.hostname)) return false; seg = decodeURIComponent(u.pathname.split('/').filter(Boolean).pop() || ''); } catch { return false; }
+  if (seg.split('-').length < 2) return false; // identifiant (« DhLcZV9lEak », « 252036 ») : rien à comparer
+  const mot = (s) => sansAccent(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 4 && !/^\d+$/.test(w) && !MOTS_LIEN_VIDES.has(w));
+  const lien = mot(seg.replace(/\.[a-z]{2,5}$/, ''));
+  if (!lien.length) return false;
+  const ref = sansAccent(`${nom} ${lieu} ${ville}`).replace(/[^a-z0-9]+/g, '');
+  return !lien.some((w) => ref.includes(w) || ref.includes(w.slice(0, 5)));
+}

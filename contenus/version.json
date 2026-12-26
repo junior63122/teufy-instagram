@@ -2,6 +2,15 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.12.10",
+   "date": "2026-12-26",
+   "titre": "Agenda revérifié",
+   "public": [
+    "Des soirées en double ou mal annoncées ont été corrigées, et le nombre de soirées affiché après une recherche par style est le même, quelle que soit la façon de chercher."
+   ],
+   "notes": "Contrôle terrain du 26/12/2026 (testeurs simulés, pas de vraies personnes) : Nouvel An du High Club en double (« 45 Prom. » / « 45 Promenade », rueCle écrit les abréviations de voie en entier) ; étiquettes de style de la recherche web reprises par une billetterie (dedupe garde styles_web, rangStyles le respecte) : High Club classé techno sans source ; « Soirées Nouvel An à Nîmes », « Rêvéél – Bilel Tachini » (Next Club) et « Ninho – Quattro Tour » Nantes du 20/01 démentis (soirees-retirees.json, désormais appliqué aussi aux rubriques France et Occitanie) ; « Monaco Bar » retiré de l’annuaire (aucune source) ; compteur après « /?q=techno » (rangerAutres met aussi dataset.base) ; alerte controle-donnees « source sans rapport ». Tests : tests/terrain-2026-12-26.test.mjs, terrain-2412-agenda (B-05 renforcé)."
+  },
+  {
    "numero": "2.12.09",
    "date": "2026-12-26",
    "titre": "Gestes plus doux",
