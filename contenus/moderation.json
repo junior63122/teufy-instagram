@@ -9,11 +9,12 @@
    "texte": "Vend une place",
    "recu_le": "2026-12-22T20:17:55+0000",
    "post": "pret-2026-12-20-bal-feerique-noel",
-   "traite_le": "2026-12-25T22:07:56.527Z",
-   "statut": "a_reessayer",
-   "categorie": "question",
-   "raison": "IA indisponible : réponse reportée au passage suivant",
-   "tentatives": 2
+   "traite_le": "2026-12-26T02:30:11.124Z",
+   "statut": "masque",
+   "categorie": "spam",
+   "raison": "classé par l'IA",
+   "tentatives": 2,
+   "masque_le": "2026-12-26T02:30:11.124Z"
   },
   "instagram:18137334376802167": {
    "reseau": "instagram",
@@ -38,15 +39,28 @@
    "traite_le": "2026-12-25T21:56:24.181Z",
    "statut": "sans_reponse",
    "categorie": "autre"
+  },
+  "instagram:aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDUxMzU1OTkyMDQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1ODkwODkzMDY4Nzk5NTA4NjozMzE3MTgwNDQyMzUzNzY5OTYzNTE3ODc1MTUyMTcxODI3MgZDZD": {
+   "reseau": "instagram",
+   "type": "message",
+   "id": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDUxMzU1OTkyMDQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1ODkwODkzMDY4Nzk5NTA4NjozMzE3MTgwNDQyMzUzNzY5OTYzNTE3ODc1MTUyMTcxODI3MgZDZD",
+   "auteur": "junior_joyant",
+   "texte": "Ça va ?",
+   "recu_le": "2026-12-26T01:05:21+0000",
+   "expediteur": "1433416648481422",
+   "conversation": "aWdfZAG06MTpJR01lc3NhZA2VUaHJlYWQ6MTc4NDE0NTEzNTU5OTIwNDA6MzQwMjgyMzY2ODQxNzEwMzAxMjQ0MjU4OTA4OTMwNjg3OTk1MDg2",
+   "traite_le": "2026-12-26T02:30:11.124Z",
+   "statut": "sans_reponse",
+   "categorie": "autre"
   }
  },
  "directeur": [],
- "dernier_passage": "2026-12-25T22:07:56.527Z",
+ "dernier_passage": "2026-12-26T02:30:11.124Z",
  "bilan": {
-  "lus": 3,
-  "nouveaux": 1,
+  "lus": 4,
+  "nouveaux": 2,
   "repondu": 0,
-  "masque": 0,
+  "masque": 1,
   "au_directeur": 0,
   "comite": 0,
   "corrige": 0,
