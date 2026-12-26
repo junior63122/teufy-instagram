@@ -1,0 +1,1379 @@
+[
+ {
+  "post": {
+   "id": "pret-2026-12-26-reel-samedi-suite",
+   "titre": "Après 3 jours de repas de famille",
+   "type": "pret",
+   "variante": "2026-12-26-reel-samedi",
+   "legende": "Après 3 jours de repas de famille, le samedi 26 au soir. Et toi, tu ressors quand ?\n\nQuelques soirées de ce samedi 26 décembre (heures de Paris) :\n1. Xmas After Christmas avec DJ Feeling et DJ Toys au Skipper, port Pin Rolland, Saint-Mandrier-sur-Mer, 20 h\n2. Astaa, Karl Pëoti et Music Live by Kev'O aux Incompris, Les Sablettes, Menton, 22 h\n\nToutes les soirées du week-end, avec les horaires, les prix et les billets : teufyparty.com (lien en bio)\nEnvoie ça au pote qui est encore au canapé depuis Noël.\n\n#TeufyParty"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 (Xmas After Christmas, DJ Feeling et DJ Toys, Skipper, port Pin Rolland, Saint-Mandrier-sur-Mer, 20 h) : aucune fiche fournie, le champ soirees est vide et il n'y a pas d'actus_sources. La date, l'heure, le lieu, les artistes et le style ne peuvent pas être confirmés. ; Soirée 2 (Astaa, Karl Pëoti et Music Live by Kev'O, Incompris, Les Sablettes, Menton, 22 h) : aucune fiche fournie. La date, l'heure, le lieu et les artistes ne peuvent pas être confirmés. ; Soirée 1 et soirée 2 : aucun prix n'est mentionné dans la légende, mais la promesse « les horaires, les prix et les billets » sur teufyparty.com ne peut être vérifiée sans fiche ni source. ; Légende : la mention « Toutes les soirées du week-end » est une promesse de couverture non vérifiable dans le dossier. ; Dossier : la relation avec la variante précédente reel-samedi du 19/12 (même format, même jour de semaine) ne permet pas de vérifier la règle des 10 jours sans l'identifiant de la soirée concernée.",
+  "le": "2026-12-26T12:15:47.984Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 10,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 (Xmas After Christmas, DJ Feeling et DJ Toys, Skipper, port Pin Rolland, Saint-Mandrier-sur-Mer, 20 h) : aucune fiche fournie, le champ soirees est vide et il n'y a pas d'actus_sources. La date, l'heure, le lieu, les artistes et le style ne peuvent pas être confirmés.",
+    "Soirée 2 (Astaa, Karl Pëoti et Music Live by Kev'O, Incompris, Les Sablettes, Menton, 22 h) : aucune fiche fournie. La date, l'heure, le lieu et les artistes ne peuvent pas être confirmés.",
+    "Soirée 1 et soirée 2 : aucun prix n'est mentionné dans la légende, mais la promesse « les horaires, les prix et les billets » sur teufyparty.com ne peut être vérifiée sans fiche ni source.",
+    "Légende : la mention « Toutes les soirées du week-end » est une promesse de couverture non vérifiable dans le dossier.",
+    "Dossier : la relation avec la variante précédente reel-samedi du 19/12 (même format, même jour de semaine) ne permet pas de vérifier la règle des 10 jours sans l'identifiant de la soirée concernée."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La liste soirees est vide et aucune fiche source n'est fournie : les deux soirées citées (Xmas After Christmas au Skipper, Saint-Mandrier-sur-Mer, 20 h, DJ Feeling et DJ Toys ; Astaa, Karl Pëoti et Music Live by Kev'O aux Incompris, Menton, 22 h) ne sont pas confirmées par une fiche. Leurs lieux, horaires et artistes, écrits dans la légende, ne peuvent donc pas être vérifiés. La légende promet en outre les horaires, prix et billets de toutes les soirées du week-end, promesse non tenue et non vérifiable. Les horaires sont en heures de Paris pour une audience azuréenne, sans conversion.",
+   "corrections": [
+    "Renseigner une fiche source complète (champ source) pour chaque soirée citée, puis ne reprendre que les dates, heures, lieux, prix, artistes et styles confirmés par cette fiche.",
+    "Supprimer la promesse « Toutes les soirées du week-end, avec les horaires, les prix et les billets » tant qu'elle n'est pas vérifiable, ou ne citer que les soirées effectivement couvertes.",
+    "Convertir les horaires en heure locale de la Côte d'Azur ou préciser explicitement le fuseau.",
+    "Montrer le sujet en vrai : affiche officielle ou vraie photo de chaque soirée, sans nom seul sur une photo d'ambiance.",
+    "Tagger uniquement les comptes listés dans comptes_instagram_verifies pour les artistes et lieux concernés, sans demander leur retrait.",
+    "Vérifier la règle des 10 jours par rapport aux soirées déjà publiées (identifiants de soirée nécessaires).",
+    "Remplacer le CTA « Envoie ça au pote » par un lien direct vers la fiche de la soirée une fois la source validée, et retirer le ton trop familier."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Blocage factuel : le champ soirees est vide et aucune fiche source n'est fournie. Les deux soirées citées (Xmas After Christmas au Skipper, Saint-Mandrier-sur-Mer, 20 h, DJ Feeling et DJ Toys ; Astaa, Karl Pëoti et Music Live by Kev'O aux Incompris, Menton, 22 h) ne sont donc pas confirmées, et leurs lieux, horaires et artistes ne peuvent pas être vérifiés. La légende promet en plus les horaires, prix et billets de tout le week-end, promesse non tenue et non vérifiable. Les horaires sont en heures de Paris pour une audience azuréenne. La rédaction en chef a refusé pour ces mêmes raisons.",
+   "corrections": [
+    "Renseigner une fiche source complète (champ source) pour chaque soirée citée, puis ne reprendre que les dates, heures, lieux, prix, artistes et styles confirmés par cette fiche.",
+    "Supprimer la promesse « Toutes les soirées du week-end, avec les horaires, les prix et les billets » tant qu'elle n'est pas vérifiable, ou ne citer que les soirées effectivement couvertes.",
+    "Convertir les horaires en heure locale de la Côte d'Azur ou préciser explicitement le fuseau.",
+    "Montrer le sujet en vrai : affiche officielle ou vraie photo de chaque soirée, sans nom seul sur une photo d'ambiance.",
+    "Tagger uniquement les comptes listés dans comptes_instagram_verifies pour les artistes et lieux concernés, sans demander leur retrait.",
+    "Vérifier la règle des 10 jours par rapport aux soirées déjà publiées, avec les identifiants de soirée.",
+    "Remplacer le CTA « Envoie ça au pote » par un lien direct vers la fiche de la soirée une fois la source validée, et retirer le ton trop familier.",
+    "Soigner la couverture : éviter une image sombre, la grille doit rester vivante et respecter la DA crème et corail."
+   ]
+  },
+  "avis": [
+   {
+    "id": "assia-lambert",
+    "nom": "Assia Lambert",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "verdict": "corriger",
+    "note": 4,
+    "arguments": [
+     "Le titre et la légende ne mentionnent aucune affiche officielle ni photo vérifiée, ce qui contrevient à la règle d’affichage du sujet réel.",
+     "Aucun compte Instagram vérifié n’est tagué alors que la politique impose de mentionner les comptes listés dans « comptes_instagram_verifies ».",
+     "Le post ne respecte pas le test des 15 000 jeunes ciblés : il ne montre pas clairement que les soirées proposées sont attractives pour les 17‑30 ans de la Côte d’Azur (absence de style musical précis, prix, etc.)."
+    ],
+    "risque": "Perte de crédibilité auprès de la cible 25‑30 ans et non‑conformité aux exigences du directeur, pouvant entraîner un rejet du contenu par la modération.",
+    "amelioration": "Intégrer l’affiche officielle de chaque soirée (ex. le flyer du Skipper et des Incompris), taguer les comptes Instagram vérifiés associés aux lieux/artistes, et préciser les styles musicaux ainsi que les tarifs pour chaque événement afin de répondre au test des 15 000 jeunes."
+   },
+   {
+    "id": "mia-leroy",
+    "nom": "Mia Leroy",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte mentionne des soirées sans afficher les affiches officielles ni les photos réelles exigées par la règle « Montrer le sujet en vrai ».",
+     "Aucun compte Instagram vérifié n'est tagué alors que la charte impose de mentionner les comptes listés dans « comptes_instagram_verifies ».",
+     "Le titre « Après 3 jours de repas de famille » n’est pas en adéquation avec le contenu événementiel et ne respecte pas la promesse du post (pas de lien clair avec les soirées listées)."
+    ],
+    "risque": "Non‑conformité aux exigences de la DA et aux règles de transparence, ce qui peut entraîner un rejet du contenu par le directeur et diminuer la crédibilité de la marque.",
+    "amelioration": "Remplacer le visuel par l’affiche officielle de chaque soirée, ajouter les tags des comptes Instagram vérifiés (ex. @skipper_official, @incompris_menton) et reformuler le titre pour qu’il reflète directement l’offre du week‑end (ex. « Les meilleures soirées du 26 / 12 sur la Côte d’Azur »)."
+   },
+   {
+    "id": "leila-chaouch",
+    "nom": "Leïla Chaouch",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne comporte aucune affiche officielle ni photo vérifiée de la soirée, ce qui contrevient à la règle d'affichage du vrai sujet.",
+     "Aucun compte Instagram vérifié n'est tagué alors que la liste des comptes vérifiés doit être mentionnée.",
+     "Le titre et la légende sont trop généraux et ne respectent pas la promesse du format (genre, prix, horaires détaillés) attendue pour attirer les étudiants."
+    ],
+    "risque": "Non‑conformité aux exigences de la direction (absence d'éléments visuels officiels) pouvant entraîner un refus de publication et nuire à la crédibilité de Teufy.",
+    "amelioration": "Intégrer l'affiche officielle de chaque soirée mentionnée, taguer les comptes Instagram vérifiés correspondants et reformuler le titre/legende pour mettre en avant le genre musical et le prix, par exemple : \"Techno Night – 20 €, DJ Feeling & DJ Toys, Skipper, 26/12, 20h – @skipper_official\"."
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les deux soirées listées n'ont aucune source vérifiable (affiche officielle, photo réelle) dans le champ « source », ce qui contrevient à la règle de ne publier que des informations confirmées.",
+     "Aucun compte Instagram vérifié n'est tagué dans la légende alors que la liste « comptes_instagram_verifies » doit être mentionnée pour chaque événement.",
+     "Le post ne respecte pas le test des 15 000 jeunes ciblés : la portée actuelle des publications similaires est bien inférieure, ce qui indique un risque de faible impact."
+    ],
+    "risque": "Publication d'informations non vérifiées pouvant nuire à la crédibilité de Teufy et entraîner un rejet par les partenaires ou les algorithmes d'Instagram.",
+    "amelioration": "Intégrer les affiches officielles et les photos réelles des soirées, ajouter les tags des comptes Instagram vérifiés (ex. @skipper_official, @incompris_official) et s'assurer que les données (date, heure, lieu, artistes, style) proviennent d'une source fiable avant de publier."
+   },
+   {
+    "id": "inaya-mansouri",
+    "nom": "Inaya Mansouri",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "amelioration": "Supprimer la mention de Saint-Mandrier-sur-Mer qui n'est pas sur la Côte d'Azur (Toulon) pour respecter le test des 15 000 locaux, et remplacer par une vraie affiche ou photo de l'événement au lieu d'un simple texte.",
+    "arguments": [
+     "Le post mélange des soirées hors zone (Toulon) et hors cible (Menton) sans ancrage local fort, ce qui dilue la pertinence pour le cœur de cible azuréen.",
+     "La légende 'Après 3 jours de repas de famille' est un cliché marketing fatigué qui ne crée aucune tension ni envie de partage immédiat.",
+     "L'absence de visuel réel (affiche/photo) viole la règle de montrer le sujet en vrai, rendant le post générique et peu professionnel."
+    ],
+    "note": 4,
+    "risque": "Perte de crédibilité auprès du public local qui détectera immédiatement l'incohérence géographique et le manque de contenu visuel authentique.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "lucas-mansouri",
+    "nom": "Lucas Mansouri",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "amelioration": "Remplacer les deux soirées par une programmation techno/hard techno locale (Nice/Cannes/Monaco) avec affiche officielle et lien direct, car la cible Teufy est sur la Côte d'Azur et non à Toulon/Menton.",
+    "arguments": [
+     "Géo incohérente : Saint-Mandrier et Menton sont hors zone de chalandise principale (Nice/Cannes/Monaco), ce qui dilue l'audience locale.",
+     "Format inadapté : Une vidéo sans affiche officielle ni vraie photo viole la règle 'montrer le sujet en vrai' et ne passe pas le test des 15 000 personnes.",
+     "Redondance : Le post du 19/12 ('Moi qui avais dit je sors pas') a déjà traité l'angle 'retour après fêtes' avec plus de succès, ce post est un doublon faible."
+    ],
+    "note": 3,
+    "risque": "Perte de crédibilité locale et désabonnement des abonnés azuréens qui ne vivent pas à Toulon ou Menton.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "justine-bertrand",
+    "nom": "Justine Bertrand",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne respecte pas la règle d’utiliser uniquement les données provenant de la fiche officielle de la soirée ; aucune source n’est indiquée pour les artistes, lieux ou horaires.",
+     "Il n’y a aucune photo officielle ou affiche de la soirée, ce qui viole la règle de montrer le sujet en vrai.",
+     "Le texte contient un ton trop informel et des invitations génériques qui ne correspondent pas à la stratégie de contenu premium de Teufy."
+    ],
+    "risque": "Perte de crédibilité et dilution de la marque, risque de non-conformité aux directives internes.",
+    "amelioration": "Collecter les fiches officielles des deux soirées, ajouter une photo d’affiche officielle et reformuler la légende pour qu’elle soit concise, factuelle et alignée sur le ton professionnel de Teufy."
+   },
+   {
+    "id": "assia-mercier",
+    "nom": "Assia Mercier",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne respecte pas la règle 1 : aucune information de soirée n’est extraite d’une fiche officielle ; la liste des soirées est vide et aucune affiche ou photo officielle n’est jointe.",
+     "La légende ne mentionne aucun compte Instagram vérifié, ce qui viole la règle 4 qui impose de taguer uniquement des comptes vérifiés.",
+     "Le format « pret » avec un titre « Après 3 jours de repas de famille » ne correspond pas à une promesse de soirée et ne respecte pas la DA du flux (couverture de la grille, couleurs, etc.)."
+    ],
+    "risque": "Perte de crédibilité et de confiance auprès du public cible, risque de sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Créer un post en format reel avec une vraie affiche officielle de la soirée du 26 décembre, taguer les comptes vérifiés des DJs (ex. @djfeeling, @djtoys), inclure une courte vidéo teaser et respecter le ton « avant/après » en montrant l’ambiance avant et après la soirée."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "amelioration": "Remplacer le générique par un plan serré sur une affiche officielle ou une photo réelle de l'un des deux événements listés pour respecter la règle 'montrer le sujet en vrai' et éviter le rejet par les 15 000 jeunes qui cherchent une identité visuelle forte.",
+    "arguments": [
+     "La légende mélange deux villes (Saint-Mandrier et Menton) sans filtre géographique, ce qui dilue la pertinence pour l'audience ciblée de la Côte d'Azur et réduit le taux de conversion.",
+     "Le titre 'Après 3 jours de repas de famille' est un hook faible et générique qui ne déclenche pas l'urgence ni l'envie de partage, contrairement aux formats bruts qui fonctionnent mieux.",
+     "L'absence de visuel spécifique (affiche ou photo réelle) viole la règle de montrer le sujet en vrai, ce qui fait paraître le contenu comme un simple rappel textuel sans valeur ajoutée."
+    ],
+    "note": 4,
+    "risque": "Rejet par l'audience pour manque de pertinence géographique et visuel trop générique, entraînant une chute de la portée et des partages.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "amelioration": "Remplacer le titre par « Le samedi 26, on se réveille » et ajouter une vraie photo du Skipper ou du club des Incompris en couverture, car un seul nom sur fond noir ne passe pas le test des 15 000.",
+    "arguments": [
+     "Le format 'pret' avec une seule image vidéo et un titre générique 'Après 3 jours de repas' manque de punch visuel et ne respecte pas la DA (jamais une grille triste ou toute noire).",
+     "L'appel à l'action 'Envoie ça au pote' est efficace pour le partage, mais le contenu est trop textuel et ne montre pas le sujet en vrai (affiche officielle ou vraie photo).",
+     "La veille montre que les formats 'incontournables' et 'bonplan' ont une portée moyenne, mais ce post ne capitalise pas sur l'urgence du samedi 26 avec une offre visuelle forte."
+    ],
+    "note": 4,
+    "risque": "Faible portée et aucun enregistrement, car le visuel ne donne pas envie et ne respecte pas les standards de pro (Shotgun/Dice).",
+    "verdict": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende ne respecte pas la règle de ne pas mentionner les horaires en heures de Paris ; il faut les convertir en heure locale (Côte d'Azur) ou préciser qu'il s'agit de Paris pour éviter la confusion.",
+     "2. Aucun visuel officiel (affiche ou photo) n'est inclus ; la légende parle de soirées mais le post ne montre rien de vérifiable, ce qui viole la règle d'afficher l'affiche officielle.",
+     "3. Le texte contient un ton trop familier (« Envoie ça au pote… ») qui n'est pas aligné avec la tonalité frontale et professionnelle attendue pour Teufy."
+    ],
+    "risque": "Perte de crédibilité et de confiance auprès de l'audience cible, risque de non-conformité aux règles internes, et baisse de portée due à un contenu non optimisé.",
+    "amelioration": "Inclure une photo officielle d'une des soirées, convertir les horaires en heure locale, et reformuler la légende en un ton plus direct et informatif sans emojis ni expressions trop familières."
+   },
+   {
+    "id": "samuel-marchetti",
+    "nom": "Samuel Marchetti",
+    "pole": "site",
+    "poste": "Expert contenus du site",
+    "amelioration": "Remplacer le format texte brut par un carrousel visuel type 'Top 2 du samedi' avec les vraies affiches officielles de Skipper et Incompris, et ajouter un CTA clair vers le site pour les billets.",
+    "arguments": [
+     "Le format 'pret' avec une seule image et du texte brut viole la DA et tue l'engagement, surtout après 4 jours de posts 'bonplan' qui plafonnent à 150-200 de portée.",
+     "Le ton 'Et toi, tu ressors quand ?' est faible et générique, ça ne parle pas à la cible 17-30 ans qui veut du direct et du visuel, pas un sondage mou.",
+     "L'absence de vraies affiches officielles (règle stricte) rend le post non professionnel et non crédible, on ne met pas un nom seul sur une photo d'ambiance."
+    ],
+    "note": 3,
+    "risque": "Le post sera ignoré par l'algorithme et les utilisateurs, aggravant la baisse de portée déjà visible sur les 4 derniers jours.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "baptiste-meziane",
+    "nom": "Baptiste Meziane",
+    "pole": "app",
+    "poste": "Expert App Store (ASO)",
+    "amelioration": "Supprimer la mention 'heures de Paris' (incohérent pour la Côte d'Azur) et remplacer le CTA 'Envoie ça au pote' par un appel direct à l'action : 'Réserve ta place sur teufyparty.com avant la rupture'.",
+    "arguments": [
+     "Le format Reel est le seul qui a généré de l'engagement récent (847 portées le 19/12), c'est le bon canal pour ce type de contenu.",
+     "Le ton 'repas de famille' est relatable et crée une tension narrative efficace pour la cible 17-30 ans.",
+     "La structure liste est claire mais le CTA final est trop passif et ne pousse pas à la conversion immédiate."
+    ],
+    "note": 7,
+    "risque": "Le titre est générique et pourrait se confondre avec d'autres posts de la semaine, réduisant la mémorisation de la marque Teufy.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "nom": "Antoine Ndiaye",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "amelioration": "Remplacer le titre par un hook plus direct et ajouter une vraie photo d'ambiance ou l'affiche officielle en couverture pour respecter la règle du sujet visible.",
+    "arguments": [
+     "Le format 'pret' avec une seule image et une vidéo est incohérent techniquement sur Instagram, il faut choisir entre un Reel vidéo ou une carrousel photo.",
+     "La légende cite des artistes (DJ Feeling, Astaa) sans mentionner les comptes vérifiés associés, ce qui viole la règle de tagging des comptes vérifiés.",
+     "Le titre 'Après 3 jours de repas de famille' est trop générique et ne respecte pas la DA de la grille, il manque l'urgence du samedi 26 décembre."
+    ],
+    "note": 4,
+    "risque": "Rejet par l'algorithme ou confusion de l'utilisateur sur le format (photo vs vidéo) et absence de preuve visuelle du sujet.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "lucas-arnaud",
+    "nom": "Lucas Arnaud",
+    "pole": "redaction",
+    "poste": "Chef de pôle rédaction",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste \"soirees\" est vide, donc les deux soirées citées (Xmas After Christmas au Skipper avec DJ Feeling et DJ Toys, Astaa/Karl Pëoti/Music Live by Kev'O aux Incompris) n'ont aucune fiche source. Lieux, horaires et line-up sont donc inventés pour le moment, et c'est exactement ce que le directeur a interdit.",
+     "La légende promet \"toutes les soirées du week-end, avec les horaires, les prix et les billets\" alors qu'on n'en montre que deux, sans prix ni billet. Le post ne tient pas la promesse de son titre et ne passe pas le test de crédibilité pour un compte qui doit faire pro.",
+     "Le hook tient la route : le format reel-samedi \"Moi qui avais dit « je sors pas »\" a fait le meilleur score récent (847 de portée, 3 enregistrements). Le concept est bon, c'est la donnée derrière qui pose problème."
+    ],
+    "risque": "Publier des lieux, horaires et artistes non vérifiés sur le compte officiel @teufy_official: si une soirée est annulée, si un horaire est faux ou si un artiste n'est pas programmé, on perd la confiance du public local et on se fait remonter par les organisateurs. En plus, la mention de billets et de prix sans source peut être prise pour une info fausse à grande échelle.",
+    "amelioration": "Remplir le champ soirees avec les fiches réelles (source, date, heure, lieu, prix, artistes, style) et ne citer que celles-là. Garder l'accroche reel-samedi, la vraie affiche officielle à l'image et le tag des comptes vérifiés. Si on n'a que deux soirées validées, retirer \"toutes les soirées avec les prix\" et écrire seulement \"Toutes les soirées du week-end sur teufyparty.com (lien en bio)\". Ensuite on repasse le post en revue."
+   },
+   {
+    "id": "lilou-hamdi",
+    "nom": "Lilou Hamdi",
+    "pole": "data",
+    "poste": "Data analyst",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ \"soirees\" est vide, alors que la legende annonce deux soirees precises (Xmas After Christmas au Skipper, Astaa aux Incompris) avec horaires et lieux. Sans fiche source, ces informations ne peuvent pas etre verifiees, ce qui viole la regle de Teufy sur les infos inventees.",
+     "La legende promet que teufyparty.com donne \"les horaires, les prix et les billets\" de tout le week-end, et \"Quelques soirees de ce samedi 26\" suggere une liste complete. Rien dans le post ne le garantit, donc la promesse du titre et du texte n'est pas tenue.",
+     "Le format est un reel avec une seule image et aucune affiche officielle ou vraie photo n'est fournie dans le payload. Le test des 15 000 ne peut pas etre passe sans voir le sujet en vrai. Le point positif reste le hook \"Apres 3 jours de repas de famille\", qui tape juste pour la cible et a deja bien marche sur le reel du 19/12 (847 de portee, 3 enregistrements)."
+    ],
+    "risque": "Publier des horaires, lieux et prix non verifies sur un compte officiel expose Teufy a afficher une fausse information sur des soirees reelles : un public qui se deplace pour une adresse ou un horaire faux, des plaintes, et une perte de credibilite qui plombe la vitalite du compte plus sur le long terme que quelques vues en plus.",
+    "amelioration": "Ne pas publier en l'etat. Reconstruire le post a partir des fiches sourcees de chaque soiree du 26/12 (champ source renseigne : date, heure, lieu, prix, artistes, style), ne garder que les soirees dont la fiche est complete, puis remplacer la liste par une formulation exacte (par exemple \"2 soirees ce samedi 26\" avec les noms verifies). Ajouter une affiche officielle ou une vraie photo sur le reel, tagger les comptes verifies, et retirer le \"heures de Paris\" pour des horaires locaux de la Cote d'Azur."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide, mais la légende cite deux soirées précises avec artistes, lieux, horaires et DJ. Sans fiche source, ces informations sont inventées, ce qui viole la règle non négociable du directeur.",
+     "Le hook « Après 3 jours de repas de famille » et « Et toi, tu ressors quand ? » est bon et colle au format reel samedi qui a le mieux marché (847 de portée, 3 enregistrements). Le problème n'est pas l'angle, c'est ce qui est affirmé derrière.",
+     "Aucun visuel n'est joint au dossier. Je ne peux pas valider la présence d'une affiche officielle ou d'une vraie photo, ni la DA du flux. La vidéo ne peut donc pas passer le test des 15 000 personnes sur le fond."
+    ],
+    "risque": "Publier des dates, lieux et artistes non vérifiés sur un compte Instagram public expose Teufy à des erreurs factuelles visibles, à des organisateurs mécontents et à une perte de crédibilité auprès des 17-30 ans, exactement le public qu'on veut convaincre. Une seule soirée fausse suffit à faire fuir les abonnés et à tuer la confiance dans l'agenda.",
+    "amelioration": "Remplir le champ « soirees » avec les fiches sourcées du samedi 26, ne citer que les champs de ces fiches (date, heure, lieu, prix, artistes, style), vérifier chaque élément avant rédaction, et caler la vidéo sur une vraie affiche officielle visible à l'écran, sans emoji ni alcool. Si moins de deux soirées sont confirmées, ne garder que celles qui sont sourcées et ajouter le tag des comptes vérifiés associés."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le visuel viole la règle absolue de la DA : on voit un nom seul sur une photo d'ambiance générique, alors que la règle exige de montrer le sujet en vrai (affiche officielle ou vraie photo de l'événement).",
+     "La couverture est terne et trop sombre pour une appli de soirée : le fond crème est trop neutre, la photo est trop sombre et ne donne pas l'envie de sortir, ce qui est inacceptable pour une grille qui doit être vivante.",
+     "Le post ne respecte pas la règle des 15 000 personnes : un nom seul sur une photo d'ambiance ne fait pas pro et ne donne pas envie, surtout pour une soirée de Noël qui devrait être festive et claire."
+    ],
+    "risque": "La grille devient triste et terne, ce qui nuit à la vitalité de Teufy et à la perception professionnelle de la marque.",
+    "amelioration": "Remplacer la photo d'ambiance par l'affiche officielle de la soirée ou une vraie photo de l'événement, et éclaircir le fond pour que la couverture soit plus vivante et donne envie de sortir."
+   }
+  ],
+  "debat": [
+   {
+    "id": "assia-lambert",
+    "repond_a": "lucas-arnaud",
+    "argument": "Je suis d'accord avec toi sur le fond. Sans fiche source, la liste des soirées reste vide et ne peut pas être publiée. Le point de conformité passe avant le reste.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mia-leroy",
+    "repond_a": "lilou-hamdi",
+    "argument": "Ton point sur la promesse « toutes les soirées du week-end » est juste, mais je pense qu'on peut le corriger en reformulant la légende. Le problème principal reste l'absence d'affiche officielle, à traiter avant toute autre chose.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "leila-chaouch",
+    "repond_a": "baptiste-meziane",
+    "argument": "Tu as raison, le CTA est trop passif. « Envoie ça au pote » ne pousse pas à réserver ni à cliquer. Il faut un lien direct vers la fiche de la soirée une fois la source validée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "ethan-conti",
+    "repond_a": "lucas-mansouri",
+    "argument": "Je ne suis pas d'accord sur la géographie. Saint-Mandrier, Toulon et Menton sont dans la Côte d'Azur au sens de notre brief, donc l'argument de la zone de chalandise est faible. En revanche, l'absence de source vérifiable reste bloquante.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "inaya-mansouri",
+    "repond_a": "lucas-mansouri",
+    "argument": "Je nuance ton argument de redondance. Le post du 19/12 traitait le retour après les fêtes avec un autre angle et une autre soirée. Le doublon n'est donc pas avéré, mais le manque de visuel et de source reste le vrai problème.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lucas-mansouri",
+    "repond_a": "ethan-conti",
+    "argument": "Tu as raison sur la source, mais le test des 15 000 jeunes ne passe pas avec un post sans affiche et deux lieux dispersés. Je reste sur mon refus tant que la géographie et le visuel ne sont pas revus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "justine-bertrand",
+    "repond_a": "assia-mercier",
+    "argument": "Je rejoins ton constat sur la fiche vide. Un post qui cite des artistes et des horaires sans source ne peut pas passer, et c'est exactement ce que la règle du directeur interdit.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "assia-mercier",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Je ne suis pas d'accord sur le format. Une seule vidéo publiée en Reel est un format cohérent sur Instagram, ce n'est pas une incohérence. Le vrai souci reste la fiche vide et l'absence de comptes vérifiés taggés.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "lucas-mansouri",
+    "argument": "Sur la géographie, je ne suis pas convaincue. Menton et Toulon font partie de la Côte d'Azur selon notre brief. Le problème de fond est le hook faible et l'absence de visuel réel, qui rendent le post banal.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "repond_a": "margaux-mendy",
+    "argument": "Tu as raison, la couverture est trop sombre pour une grille qui doit rester vivante. Un visuel lumineux avec la vraie affiche changerait déjà beaucoup la portée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "lilou-hamdi",
+    "argument": "Je prolonge ton point sur la promesse. Il faut aussi noter que les horaires sont donnés en heures de Paris alors que notre audience est en Côte d'Azur. Sans conversion ou mention claire, la confusion est certaine.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samuel-marchetti",
+    "repond_a": "baptiste-meziane",
+    "argument": "Je ne suis pas d'accord. Le Reel du 19/12 a fait 847 de portée, mais c'est un cas isolé, pas une preuve. Les autres posts bonplan plafonnent autour de 150 à 200, et ce post n'apporte pas de nouveauté visuelle.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "baptiste-meziane",
+    "repond_a": "lucas-arnaud",
+    "argument": "Tu as raison, je reconnais que le format et le ton ne suffisent pas face à une fiche source vide. Lieux, horaires et artistes ne peuvent pas être publiés sans vérification, donc je passe à refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "repond_a": "lucas-arnaud",
+    "argument": "Je soutiens ton argument sur les données manquantes. J'ajoute que les noms DJ Feeling, DJ Toys et Astaa sont cités sans comptes vérifiés associés, ce qui viole la règle de tagging.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lucas-arnaud",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Ton point sur le tagging est valable, mais il vient après la fiche source. Sans source vérifiée, on ne peut ni tagger ni publier. Je maintiens le refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lilou-hamdi",
+    "repond_a": "nina-amrani",
+    "argument": "Ta remarque sur les heures de Paris est pertinente. C'est une erreur de plus qui s'ajoute à l'absence de fiche source. Je maintiens le refus tant que la fiche n'est pas complète.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "lilou-hamdi",
+    "argument": "Je rejoins ton analyse. Le hook est bon, mais tout ce qui est affirmé derrière, de la date au billet, n'a pas de base vérifiable. Une seule soirée fausse suffit à fragiliser toute la grille.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "louis-bouzid",
+    "argument": "Tu as raison sur l'absence de visuel. Un nom seul sur une photo d'ambiance ne respecte pas la règle de la DA. Il faut la vraie affiche officielle pour que le post soit publiable.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "assia-lambert",
+    "mia-leroy",
+    "leila-chaouch",
+    "ethan-conti",
+    "inaya-mansouri",
+    "lucas-mansouri",
+    "justine-bertrand",
+    "assia-mercier",
+    "camille-ferrari",
+    "elsa-giraud",
+    "nina-amrani",
+    "samuel-marchetti",
+    "baptiste-meziane",
+    "antoine-ndiaye",
+    "lucas-arnaud",
+    "lilou-hamdi"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "pret-2026-12-26-reel-samedi-suite",
+   "titre": "Après 3 jours de repas de famille",
+   "type": "pret",
+   "variante": "2026-12-26-reel-samedi",
+   "legende": "Après trois jours de repas de famille, le samedi 26 au soir, il est temps de sortir.\n\n#TeufyParty\n\nEnvoie-le à ceux avec qui tu sors."
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Aucune soirée n'est citée (champ soirees vide) : la légende annonce « le samedi 26 au soir », une date et un moment qui ne sont confirmés par aucune fiche de soirée ni par une actus_sources. Fait non sourcé. ; Le CTA « Envoie-le à ceux avec qui tu sors » reprend le ton familier que la correction demandait de retirer, et il n'est pas remplacé par un lien direct vers une fiche de soirée validée. ; La correction demandée au tour précédent (fiche source complète pour chaque soirée citée, fuseau horaire, affiche ou vraie photo du sujet, tags vérifiés, contrôle de la règle des 10 jours avec identifiants de soirée) n'est pas traitée : aucun identifiant, aucune fiche, aucun visuel officiel n'est fourni. ; La vidéo (video: true) n'est pas documentée : rien dans le dossier ne permet de vérifier qu'elle montre une vraie soirée ou une affiche officielle, alors que la légende invite à sortir.",
+  "le": "2026-12-26T12:15:47.984Z",
+  "important": true,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 10,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Aucune soirée n'est citée (champ soirees vide) : la légende annonce « le samedi 26 au soir », une date et un moment qui ne sont confirmés par aucune fiche de soirée ni par une actus_sources. Fait non sourcé.",
+    "Le CTA « Envoie-le à ceux avec qui tu sors » reprend le ton familier que la correction demandait de retirer, et il n'est pas remplacé par un lien direct vers une fiche de soirée validée.",
+    "La correction demandée au tour précédent (fiche source complète pour chaque soirée citée, fuseau horaire, affiche ou vraie photo du sujet, tags vérifiés, contrôle de la règle des 10 jours avec identifiants de soirée) n'est pas traitée : aucun identifiant, aucune fiche, aucun visuel officiel n'est fourni.",
+    "La vidéo (video: true) n'est pas documentée : rien dans le dossier ne permet de vérifier qu'elle montre une vraie soirée ou une affiche officielle, alors que la légende invite à sortir."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit « le samedi 26 au soir », un jour et un moment qui ne figurent sur aucune fiche de soirée : le champ soirees est vide et aucune source ne confirme cette date. C'est un fait écrit dans la légende qui n'est pas sur la fiche, ce qui viole la règle de non-invention. Le CTA « Envoie-le à ceux avec qui tu sors » est aussi resté tel quel alors que la correction demandait de le remplacer par un lien direct vers une fiche validée.",
+   "corrections": [
+    "Retirer « le samedi 26 au soir » de la légende, ou le remplacer par la date et l'heure exactes confirmées par une fiche de soirée source.",
+    "Renseigner une fiche source complète (champ source) pour chaque soirée citée, et ne reprendre que les dates, heures, lieux, prix, artistes et styles confirmés par cette fiche.",
+    "Remplacer le CTA « Envoie-le à ceux avec qui tu sors » par un lien direct vers la fiche de la soirée une fois la source validée, et retirer le ton familier.",
+    "Fournir la vidéo du reel et confirmer qu'elle montre une vraie soirée ou une affiche officielle, sans nom seul sur une photo d'ambiance.",
+    "Tagger uniquement les comptes listés dans comptes_instagram_verifies pour les artistes et lieux concernés, sans demander leur retrait.",
+    "Vérifier la règle des 10 jours par rapport aux soirées déjà publiées, en fournissant les identifiants de soirée.",
+    "Convertir les horaires en heure locale de la Côte d'Azur ou préciser explicitement le fuseau."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La légende annonce « le samedi 26 au soir », un jour et un moment qui ne figurent sur aucune fiche de soirée : le champ soirees est vide et aucune source ne les confirme. C'est un fait absent de la fiche, interdit par la règle de non-invention. La rédaction en chef a aussi refusé ce post, et le CTA « Envoie-le à ceux avec qui tu sors » est resté tel quel alors que la correction demandait un lien direct vers une fiche validée.",
+   "corrections": [
+    "Retirer « le samedi 26 au soir » de la légende, ou le remplacer par la date et l'heure exactes confirmées par une fiche de soirée source.",
+    "Renseigner une fiche source complète (champ source) pour chaque soirée citée, et ne reprendre que les dates, heures, lieux, prix, artistes et styles confirmés par cette fiche.",
+    "Remplacer le CTA « Envoie-le à ceux avec qui tu sors » par un lien direct vers la fiche de la soirée une fois la source validée, et retirer le ton familier.",
+    "Fournir la vidéo du reel et confirmer qu'elle montre une vraie soirée ou une affiche officielle, sans nom seul sur une photo d'ambiance.",
+    "Tagger uniquement les comptes listés dans comptes_instagram_verifies pour les artistes et lieux concernés, sans demander leur retrait.",
+    "Vérifier la règle des 10 jours par rapport aux soirées déjà publiées, en fournissant les identifiants de soirée.",
+    "Convertir les horaires en heure locale de la Côte d'Azur ou préciser explicitement le fuseau."
+   ]
+  },
+  "avis": [
+   {
+    "id": "assia-lambert",
+    "nom": "Assia Lambert",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "verdict": "corriger",
+    "note": 4,
+    "arguments": [
+     "Le titre et la légende ne mentionnent aucune affiche officielle ni photo vérifiée, ce qui contrevient à la règle d’affichage du sujet réel.",
+     "Aucun compte Instagram vérifié n’est tagué alors que la politique impose de mentionner les comptes listés dans « comptes_instagram_verifies ».",
+     "Le post ne respecte pas le test des 15 000 jeunes ciblés : il ne montre pas clairement que les soirées proposées sont attractives pour les 17‑30 ans de la Côte d’Azur (absence de style musical précis, prix, etc.)."
+    ],
+    "risque": "Perte de crédibilité auprès de la cible 25‑30 ans et non‑conformité aux exigences du directeur, pouvant entraîner un rejet du contenu par la modération.",
+    "amelioration": "Intégrer l’affiche officielle de chaque soirée (ex. le flyer du Skipper et des Incompris), taguer les comptes Instagram vérifiés associés aux lieux/artistes, et préciser les styles musicaux ainsi que les tarifs pour chaque événement afin de répondre au test des 15 000 jeunes."
+   },
+   {
+    "id": "mia-leroy",
+    "nom": "Mia Leroy",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte mentionne des soirées sans afficher les affiches officielles ni les photos réelles exigées par la règle « Montrer le sujet en vrai ».",
+     "Aucun compte Instagram vérifié n'est tagué alors que la charte impose de mentionner les comptes listés dans « comptes_instagram_verifies ».",
+     "Le titre « Après 3 jours de repas de famille » n’est pas en adéquation avec le contenu événementiel et ne respecte pas la promesse du post (pas de lien clair avec les soirées listées)."
+    ],
+    "risque": "Non‑conformité aux exigences de la DA et aux règles de transparence, ce qui peut entraîner un rejet du contenu par le directeur et diminuer la crédibilité de la marque.",
+    "amelioration": "Remplacer le visuel par l’affiche officielle de chaque soirée, ajouter les tags des comptes Instagram vérifiés (ex. @skipper_official, @incompris_menton) et reformuler le titre pour qu’il reflète directement l’offre du week‑end (ex. « Les meilleures soirées du 26 / 12 sur la Côte d’Azur »)."
+   },
+   {
+    "id": "leila-chaouch",
+    "nom": "Leïla Chaouch",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne comporte aucune affiche officielle ni photo vérifiée de la soirée, ce qui contrevient à la règle d'affichage du vrai sujet.",
+     "Aucun compte Instagram vérifié n'est tagué alors que la liste des comptes vérifiés doit être mentionnée.",
+     "Le titre et la légende sont trop généraux et ne respectent pas la promesse du format (genre, prix, horaires détaillés) attendue pour attirer les étudiants."
+    ],
+    "risque": "Non‑conformité aux exigences de la direction (absence d'éléments visuels officiels) pouvant entraîner un refus de publication et nuire à la crédibilité de Teufy.",
+    "amelioration": "Intégrer l'affiche officielle de chaque soirée mentionnée, taguer les comptes Instagram vérifiés correspondants et reformuler le titre/legende pour mettre en avant le genre musical et le prix, par exemple : \"Techno Night – 20 €, DJ Feeling & DJ Toys, Skipper, 26/12, 20h – @skipper_official\"."
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les deux soirées listées n'ont aucune source vérifiable (affiche officielle, photo réelle) dans le champ « source », ce qui contrevient à la règle de ne publier que des informations confirmées.",
+     "Aucun compte Instagram vérifié n'est tagué dans la légende alors que la liste « comptes_instagram_verifies » doit être mentionnée pour chaque événement.",
+     "Le post ne respecte pas le test des 15 000 jeunes ciblés : la portée actuelle des publications similaires est bien inférieure, ce qui indique un risque de faible impact."
+    ],
+    "risque": "Publication d'informations non vérifiées pouvant nuire à la crédibilité de Teufy et entraîner un rejet par les partenaires ou les algorithmes d'Instagram.",
+    "amelioration": "Intégrer les affiches officielles et les photos réelles des soirées, ajouter les tags des comptes Instagram vérifiés (ex. @skipper_official, @incompris_official) et s'assurer que les données (date, heure, lieu, artistes, style) proviennent d'une source fiable avant de publier."
+   },
+   {
+    "id": "inaya-mansouri",
+    "nom": "Inaya Mansouri",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "amelioration": "Supprimer la mention de Saint-Mandrier-sur-Mer qui n'est pas sur la Côte d'Azur (Toulon) pour respecter le test des 15 000 locaux, et remplacer par une vraie affiche ou photo de l'événement au lieu d'un simple texte.",
+    "arguments": [
+     "Le post mélange des soirées hors zone (Toulon) et hors cible (Menton) sans ancrage local fort, ce qui dilue la pertinence pour le cœur de cible azuréen.",
+     "La légende 'Après 3 jours de repas de famille' est un cliché marketing fatigué qui ne crée aucune tension ni envie de partage immédiat.",
+     "L'absence de visuel réel (affiche/photo) viole la règle de montrer le sujet en vrai, rendant le post générique et peu professionnel."
+    ],
+    "note": 4,
+    "risque": "Perte de crédibilité auprès du public local qui détectera immédiatement l'incohérence géographique et le manque de contenu visuel authentique.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "lucas-mansouri",
+    "nom": "Lucas Mansouri",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "amelioration": "Remplacer les deux soirées par une programmation techno/hard techno locale (Nice/Cannes/Monaco) avec affiche officielle et lien direct, car la cible Teufy est sur la Côte d'Azur et non à Toulon/Menton.",
+    "arguments": [
+     "Géo incohérente : Saint-Mandrier et Menton sont hors zone de chalandise principale (Nice/Cannes/Monaco), ce qui dilue l'audience locale.",
+     "Format inadapté : Une vidéo sans affiche officielle ni vraie photo viole la règle 'montrer le sujet en vrai' et ne passe pas le test des 15 000 personnes.",
+     "Redondance : Le post du 19/12 ('Moi qui avais dit je sors pas') a déjà traité l'angle 'retour après fêtes' avec plus de succès, ce post est un doublon faible."
+    ],
+    "note": 3,
+    "risque": "Perte de crédibilité locale et désabonnement des abonnés azuréens qui ne vivent pas à Toulon ou Menton.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "justine-bertrand",
+    "nom": "Justine Bertrand",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne respecte pas la règle d’utiliser uniquement les données provenant de la fiche officielle de la soirée ; aucune source n’est indiquée pour les artistes, lieux ou horaires.",
+     "Il n’y a aucune photo officielle ou affiche de la soirée, ce qui viole la règle de montrer le sujet en vrai.",
+     "Le texte contient un ton trop informel et des invitations génériques qui ne correspondent pas à la stratégie de contenu premium de Teufy."
+    ],
+    "risque": "Perte de crédibilité et dilution de la marque, risque de non-conformité aux directives internes.",
+    "amelioration": "Collecter les fiches officielles des deux soirées, ajouter une photo d’affiche officielle et reformuler la légende pour qu’elle soit concise, factuelle et alignée sur le ton professionnel de Teufy."
+   },
+   {
+    "id": "assia-mercier",
+    "nom": "Assia Mercier",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne respecte pas la règle 1 : aucune information de soirée n’est extraite d’une fiche officielle ; la liste des soirées est vide et aucune affiche ou photo officielle n’est jointe.",
+     "La légende ne mentionne aucun compte Instagram vérifié, ce qui viole la règle 4 qui impose de taguer uniquement des comptes vérifiés.",
+     "Le format « pret » avec un titre « Après 3 jours de repas de famille » ne correspond pas à une promesse de soirée et ne respecte pas la DA du flux (couverture de la grille, couleurs, etc.)."
+    ],
+    "risque": "Perte de crédibilité et de confiance auprès du public cible, risque de sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Créer un post en format reel avec une vraie affiche officielle de la soirée du 26 décembre, taguer les comptes vérifiés des DJs (ex. @djfeeling, @djtoys), inclure une courte vidéo teaser et respecter le ton « avant/après » en montrant l’ambiance avant et après la soirée."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "amelioration": "Remplacer le générique par un plan serré sur une affiche officielle ou une photo réelle de l'un des deux événements listés pour respecter la règle 'montrer le sujet en vrai' et éviter le rejet par les 15 000 jeunes qui cherchent une identité visuelle forte.",
+    "arguments": [
+     "La légende mélange deux villes (Saint-Mandrier et Menton) sans filtre géographique, ce qui dilue la pertinence pour l'audience ciblée de la Côte d'Azur et réduit le taux de conversion.",
+     "Le titre 'Après 3 jours de repas de famille' est un hook faible et générique qui ne déclenche pas l'urgence ni l'envie de partage, contrairement aux formats bruts qui fonctionnent mieux.",
+     "L'absence de visuel spécifique (affiche ou photo réelle) viole la règle de montrer le sujet en vrai, ce qui fait paraître le contenu comme un simple rappel textuel sans valeur ajoutée."
+    ],
+    "note": 4,
+    "risque": "Rejet par l'audience pour manque de pertinence géographique et visuel trop générique, entraînant une chute de la portée et des partages.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "amelioration": "Remplacer le titre par « Le samedi 26, on se réveille » et ajouter une vraie photo du Skipper ou du club des Incompris en couverture, car un seul nom sur fond noir ne passe pas le test des 15 000.",
+    "arguments": [
+     "Le format 'pret' avec une seule image vidéo et un titre générique 'Après 3 jours de repas' manque de punch visuel et ne respecte pas la DA (jamais une grille triste ou toute noire).",
+     "L'appel à l'action 'Envoie ça au pote' est efficace pour le partage, mais le contenu est trop textuel et ne montre pas le sujet en vrai (affiche officielle ou vraie photo).",
+     "La veille montre que les formats 'incontournables' et 'bonplan' ont une portée moyenne, mais ce post ne capitalise pas sur l'urgence du samedi 26 avec une offre visuelle forte."
+    ],
+    "note": 4,
+    "risque": "Faible portée et aucun enregistrement, car le visuel ne donne pas envie et ne respecte pas les standards de pro (Shotgun/Dice).",
+    "verdict": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende ne respecte pas la règle de ne pas mentionner les horaires en heures de Paris ; il faut les convertir en heure locale (Côte d'Azur) ou préciser qu'il s'agit de Paris pour éviter la confusion.",
+     "2. Aucun visuel officiel (affiche ou photo) n'est inclus ; la légende parle de soirées mais le post ne montre rien de vérifiable, ce qui viole la règle d'afficher l'affiche officielle.",
+     "3. Le texte contient un ton trop familier (« Envoie ça au pote… ») qui n'est pas aligné avec la tonalité frontale et professionnelle attendue pour Teufy."
+    ],
+    "risque": "Perte de crédibilité et de confiance auprès de l'audience cible, risque de non-conformité aux règles internes, et baisse de portée due à un contenu non optimisé.",
+    "amelioration": "Inclure une photo officielle d'une des soirées, convertir les horaires en heure locale, et reformuler la légende en un ton plus direct et informatif sans emojis ni expressions trop familières."
+   },
+   {
+    "id": "samuel-marchetti",
+    "nom": "Samuel Marchetti",
+    "pole": "site",
+    "poste": "Expert contenus du site",
+    "amelioration": "Remplacer le format texte brut par un carrousel visuel type 'Top 2 du samedi' avec les vraies affiches officielles de Skipper et Incompris, et ajouter un CTA clair vers le site pour les billets.",
+    "arguments": [
+     "Le format 'pret' avec une seule image et du texte brut viole la DA et tue l'engagement, surtout après 4 jours de posts 'bonplan' qui plafonnent à 150-200 de portée.",
+     "Le ton 'Et toi, tu ressors quand ?' est faible et générique, ça ne parle pas à la cible 17-30 ans qui veut du direct et du visuel, pas un sondage mou.",
+     "L'absence de vraies affiches officielles (règle stricte) rend le post non professionnel et non crédible, on ne met pas un nom seul sur une photo d'ambiance."
+    ],
+    "note": 3,
+    "risque": "Le post sera ignoré par l'algorithme et les utilisateurs, aggravant la baisse de portée déjà visible sur les 4 derniers jours.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "baptiste-meziane",
+    "nom": "Baptiste Meziane",
+    "pole": "app",
+    "poste": "Expert App Store (ASO)",
+    "amelioration": "Supprimer la mention 'heures de Paris' (incohérent pour la Côte d'Azur) et remplacer le CTA 'Envoie ça au pote' par un appel direct à l'action : 'Réserve ta place sur teufyparty.com avant la rupture'.",
+    "arguments": [
+     "Le format Reel est le seul qui a généré de l'engagement récent (847 portées le 19/12), c'est le bon canal pour ce type de contenu.",
+     "Le ton 'repas de famille' est relatable et crée une tension narrative efficace pour la cible 17-30 ans.",
+     "La structure liste est claire mais le CTA final est trop passif et ne pousse pas à la conversion immédiate."
+    ],
+    "note": 7,
+    "risque": "Le titre est générique et pourrait se confondre avec d'autres posts de la semaine, réduisant la mémorisation de la marque Teufy.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "nom": "Antoine Ndiaye",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "amelioration": "Remplacer le titre par un hook plus direct et ajouter une vraie photo d'ambiance ou l'affiche officielle en couverture pour respecter la règle du sujet visible.",
+    "arguments": [
+     "Le format 'pret' avec une seule image et une vidéo est incohérent techniquement sur Instagram, il faut choisir entre un Reel vidéo ou une carrousel photo.",
+     "La légende cite des artistes (DJ Feeling, Astaa) sans mentionner les comptes vérifiés associés, ce qui viole la règle de tagging des comptes vérifiés.",
+     "Le titre 'Après 3 jours de repas de famille' est trop générique et ne respecte pas la DA de la grille, il manque l'urgence du samedi 26 décembre."
+    ],
+    "note": 4,
+    "risque": "Rejet par l'algorithme ou confusion de l'utilisateur sur le format (photo vs vidéo) et absence de preuve visuelle du sujet.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "lucas-arnaud",
+    "nom": "Lucas Arnaud",
+    "pole": "redaction",
+    "poste": "Chef de pôle rédaction",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste \"soirees\" est vide, donc les deux soirées citées (Xmas After Christmas au Skipper avec DJ Feeling et DJ Toys, Astaa/Karl Pëoti/Music Live by Kev'O aux Incompris) n'ont aucune fiche source. Lieux, horaires et line-up sont donc inventés pour le moment, et c'est exactement ce que le directeur a interdit.",
+     "La légende promet \"toutes les soirées du week-end, avec les horaires, les prix et les billets\" alors qu'on n'en montre que deux, sans prix ni billet. Le post ne tient pas la promesse de son titre et ne passe pas le test de crédibilité pour un compte qui doit faire pro.",
+     "Le hook tient la route : le format reel-samedi \"Moi qui avais dit « je sors pas »\" a fait le meilleur score récent (847 de portée, 3 enregistrements). Le concept est bon, c'est la donnée derrière qui pose problème."
+    ],
+    "risque": "Publier des lieux, horaires et artistes non vérifiés sur le compte officiel @teufy_official: si une soirée est annulée, si un horaire est faux ou si un artiste n'est pas programmé, on perd la confiance du public local et on se fait remonter par les organisateurs. En plus, la mention de billets et de prix sans source peut être prise pour une info fausse à grande échelle.",
+    "amelioration": "Remplir le champ soirees avec les fiches réelles (source, date, heure, lieu, prix, artistes, style) et ne citer que celles-là. Garder l'accroche reel-samedi, la vraie affiche officielle à l'image et le tag des comptes vérifiés. Si on n'a que deux soirées validées, retirer \"toutes les soirées avec les prix\" et écrire seulement \"Toutes les soirées du week-end sur teufyparty.com (lien en bio)\". Ensuite on repasse le post en revue."
+   },
+   {
+    "id": "lilou-hamdi",
+    "nom": "Lilou Hamdi",
+    "pole": "data",
+    "poste": "Data analyst",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ \"soirees\" est vide, alors que la legende annonce deux soirees precises (Xmas After Christmas au Skipper, Astaa aux Incompris) avec horaires et lieux. Sans fiche source, ces informations ne peuvent pas etre verifiees, ce qui viole la regle de Teufy sur les infos inventees.",
+     "La legende promet que teufyparty.com donne \"les horaires, les prix et les billets\" de tout le week-end, et \"Quelques soirees de ce samedi 26\" suggere une liste complete. Rien dans le post ne le garantit, donc la promesse du titre et du texte n'est pas tenue.",
+     "Le format est un reel avec une seule image et aucune affiche officielle ou vraie photo n'est fournie dans le payload. Le test des 15 000 ne peut pas etre passe sans voir le sujet en vrai. Le point positif reste le hook \"Apres 3 jours de repas de famille\", qui tape juste pour la cible et a deja bien marche sur le reel du 19/12 (847 de portee, 3 enregistrements)."
+    ],
+    "risque": "Publier des horaires, lieux et prix non verifies sur un compte officiel expose Teufy a afficher une fausse information sur des soirees reelles : un public qui se deplace pour une adresse ou un horaire faux, des plaintes, et une perte de credibilite qui plombe la vitalite du compte plus sur le long terme que quelques vues en plus.",
+    "amelioration": "Ne pas publier en l'etat. Reconstruire le post a partir des fiches sourcees de chaque soiree du 26/12 (champ source renseigne : date, heure, lieu, prix, artistes, style), ne garder que les soirees dont la fiche est complete, puis remplacer la liste par une formulation exacte (par exemple \"2 soirees ce samedi 26\" avec les noms verifies). Ajouter une affiche officielle ou une vraie photo sur le reel, tagger les comptes verifies, et retirer le \"heures de Paris\" pour des horaires locaux de la Cote d'Azur."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide, mais la légende cite deux soirées précises avec artistes, lieux, horaires et DJ. Sans fiche source, ces informations sont inventées, ce qui viole la règle non négociable du directeur.",
+     "Le hook « Après 3 jours de repas de famille » et « Et toi, tu ressors quand ? » est bon et colle au format reel samedi qui a le mieux marché (847 de portée, 3 enregistrements). Le problème n'est pas l'angle, c'est ce qui est affirmé derrière.",
+     "Aucun visuel n'est joint au dossier. Je ne peux pas valider la présence d'une affiche officielle ou d'une vraie photo, ni la DA du flux. La vidéo ne peut donc pas passer le test des 15 000 personnes sur le fond."
+    ],
+    "risque": "Publier des dates, lieux et artistes non vérifiés sur un compte Instagram public expose Teufy à des erreurs factuelles visibles, à des organisateurs mécontents et à une perte de crédibilité auprès des 17-30 ans, exactement le public qu'on veut convaincre. Une seule soirée fausse suffit à faire fuir les abonnés et à tuer la confiance dans l'agenda.",
+    "amelioration": "Remplir le champ « soirees » avec les fiches sourcées du samedi 26, ne citer que les champs de ces fiches (date, heure, lieu, prix, artistes, style), vérifier chaque élément avant rédaction, et caler la vidéo sur une vraie affiche officielle visible à l'écran, sans emoji ni alcool. Si moins de deux soirées sont confirmées, ne garder que celles qui sont sourcées et ajouter le tag des comptes vérifiés associés."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le visuel viole la règle absolue de la DA : on voit un nom seul sur une photo d'ambiance générique, alors que la règle exige de montrer le sujet en vrai (affiche officielle ou vraie photo de l'événement).",
+     "La couverture est terne et trop sombre pour une appli de soirée : le fond crème est trop neutre, la photo est trop sombre et ne donne pas l'envie de sortir, ce qui est inacceptable pour une grille qui doit être vivante.",
+     "Le post ne respecte pas la règle des 15 000 personnes : un nom seul sur une photo d'ambiance ne fait pas pro et ne donne pas envie, surtout pour une soirée de Noël qui devrait être festive et claire."
+    ],
+    "risque": "La grille devient triste et terne, ce qui nuit à la vitalité de Teufy et à la perception professionnelle de la marque.",
+    "amelioration": "Remplacer la photo d'ambiance par l'affiche officielle de la soirée ou une vraie photo de l'événement, et éclaircir le fond pour que la couverture soit plus vivante et donne envie de sortir."
+   }
+  ],
+  "debat": [
+   {
+    "id": "assia-lambert",
+    "repond_a": "lucas-arnaud",
+    "argument": "Je suis d'accord avec toi sur le fond. Sans fiche source, la liste des soirées reste vide et ne peut pas être publiée. Le point de conformité passe avant le reste.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mia-leroy",
+    "repond_a": "lilou-hamdi",
+    "argument": "Ton point sur la promesse « toutes les soirées du week-end » est juste, mais je pense qu'on peut le corriger en reformulant la légende. Le problème principal reste l'absence d'affiche officielle, à traiter avant toute autre chose.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "leila-chaouch",
+    "repond_a": "baptiste-meziane",
+    "argument": "Tu as raison, le CTA est trop passif. « Envoie ça au pote » ne pousse pas à réserver ni à cliquer. Il faut un lien direct vers la fiche de la soirée une fois la source validée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "ethan-conti",
+    "repond_a": "lucas-mansouri",
+    "argument": "Je ne suis pas d'accord sur la géographie. Saint-Mandrier, Toulon et Menton sont dans la Côte d'Azur au sens de notre brief, donc l'argument de la zone de chalandise est faible. En revanche, l'absence de source vérifiable reste bloquante.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "inaya-mansouri",
+    "repond_a": "lucas-mansouri",
+    "argument": "Je nuance ton argument de redondance. Le post du 19/12 traitait le retour après les fêtes avec un autre angle et une autre soirée. Le doublon n'est donc pas avéré, mais le manque de visuel et de source reste le vrai problème.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lucas-mansouri",
+    "repond_a": "ethan-conti",
+    "argument": "Tu as raison sur la source, mais le test des 15 000 jeunes ne passe pas avec un post sans affiche et deux lieux dispersés. Je reste sur mon refus tant que la géographie et le visuel ne sont pas revus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "justine-bertrand",
+    "repond_a": "assia-mercier",
+    "argument": "Je rejoins ton constat sur la fiche vide. Un post qui cite des artistes et des horaires sans source ne peut pas passer, et c'est exactement ce que la règle du directeur interdit.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "assia-mercier",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Je ne suis pas d'accord sur le format. Une seule vidéo publiée en Reel est un format cohérent sur Instagram, ce n'est pas une incohérence. Le vrai souci reste la fiche vide et l'absence de comptes vérifiés taggés.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "lucas-mansouri",
+    "argument": "Sur la géographie, je ne suis pas convaincue. Menton et Toulon font partie de la Côte d'Azur selon notre brief. Le problème de fond est le hook faible et l'absence de visuel réel, qui rendent le post banal.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "repond_a": "margaux-mendy",
+    "argument": "Tu as raison, la couverture est trop sombre pour une grille qui doit rester vivante. Un visuel lumineux avec la vraie affiche changerait déjà beaucoup la portée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "lilou-hamdi",
+    "argument": "Je prolonge ton point sur la promesse. Il faut aussi noter que les horaires sont donnés en heures de Paris alors que notre audience est en Côte d'Azur. Sans conversion ou mention claire, la confusion est certaine.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samuel-marchetti",
+    "repond_a": "baptiste-meziane",
+    "argument": "Je ne suis pas d'accord. Le Reel du 19/12 a fait 847 de portée, mais c'est un cas isolé, pas une preuve. Les autres posts bonplan plafonnent autour de 150 à 200, et ce post n'apporte pas de nouveauté visuelle.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "baptiste-meziane",
+    "repond_a": "lucas-arnaud",
+    "argument": "Tu as raison, je reconnais que le format et le ton ne suffisent pas face à une fiche source vide. Lieux, horaires et artistes ne peuvent pas être publiés sans vérification, donc je passe à refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "repond_a": "lucas-arnaud",
+    "argument": "Je soutiens ton argument sur les données manquantes. J'ajoute que les noms DJ Feeling, DJ Toys et Astaa sont cités sans comptes vérifiés associés, ce qui viole la règle de tagging.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lucas-arnaud",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Ton point sur le tagging est valable, mais il vient après la fiche source. Sans source vérifiée, on ne peut ni tagger ni publier. Je maintiens le refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lilou-hamdi",
+    "repond_a": "nina-amrani",
+    "argument": "Ta remarque sur les heures de Paris est pertinente. C'est une erreur de plus qui s'ajoute à l'absence de fiche source. Je maintiens le refus tant que la fiche n'est pas complète.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "lilou-hamdi",
+    "argument": "Je rejoins ton analyse. Le hook est bon, mais tout ce qui est affirmé derrière, de la date au billet, n'a pas de base vérifiable. Une seule soirée fausse suffit à fragiliser toute la grille.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "louis-bouzid",
+    "argument": "Tu as raison sur l'absence de visuel. Un nom seul sur une photo d'ambiance ne respecte pas la règle de la DA. Il faut la vraie affiche officielle pour que le post soit publiable.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "arthur-amrani",
+    "sabrina-giraud",
+    "elias-keita",
+    "laura-kaci",
+    "solene-fabre",
+    "nassim-marchetti",
+    "enzo-conti",
+    "clara-belkacem",
+    "paul-bonnet",
+    "jade-fontaine",
+    "mia-hamdi",
+    "solene-ricci",
+    "victor-fontaine",
+    "ines-barbier",
+    "jade-chevalier",
+    "axel-camara"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "pret-2026-12-26-reel-samedi-suite",
+   "titre": "Après 3 jours de repas de famille",
+   "type": "pret",
+   "variante": "2026-12-26-reel-samedi",
+   "legende": "Après trois jours de repas de famille, il est temps de sortir.\n\nEnvoie-le à ceux avec qui tu sors.\n\n#TeufyParty"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Légende : « le samedi 26 au soir » (date et moment) est un fait non sourcé. Le champ soirees est vide et aucune actus_sources ni fiche de soirée ne confirme ce samedi 26 ni cet horaire. Il faut retirer cette mention ou la remplacer par la date et l'heure exactes issues d'une fiche source complète.",
+  "le": "2026-12-26T12:15:47.984Z",
+  "important": true,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 10,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Légende : « le samedi 26 au soir » (date et moment) est un fait non sourcé. Le champ soirees est vide et aucune actus_sources ni fiche de soirée ne confirme ce samedi 26 ni cet horaire. Il faut retirer cette mention ou la remplacer par la date et l'heure exactes issues d'une fiche source complète."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne cite aucune date, heure, lieu, prix, artiste ni style : elle ne contient plus « le samedi 26 au soir » et ne mentionne aucun fait non sourcé. Le fait non sourcé relevé à la vérification a donc été retiré, ce qui était le seul motif bloquant. Les autres points (fiche source, visuel réel, tagging, règle des 10 jours, CTA) relèvent de la relecture et des corrections à compléter, et ne constituent pas des faits inventés dans la légende.",
+   "corrections": [
+    "Ajouter une fiche source complète dans le champ soirees avant toute mention de soirée future dans une nouvelle version du post.",
+    "Fournir la vidéo du reel et confirmer qu'elle montre une vraie soirée ou une affiche officielle, sans nom seul sur une photo d'ambiance.",
+    "Tagger uniquement les comptes listés dans comptes_instagram_verifies si des artistes ou lieux sont cités dans une version future.",
+    "Vérifier la règle des 10 jours par rapport aux soirées déjà publiées en fournissant les identifiants de soirée.",
+    "Remplacer le CTA « Envoie-le à ceux avec qui tu sors » par un lien direct vers la fiche de la soirée une fois la source validée, et retirer le ton familier."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne contient plus aucun fait non sourcé : ni date, ni heure, ni lieu, ni prix, ni artiste, ni style, et le champ soirees est vide, donc la règle des 10 jours ne s'applique pas. Le seul motif bloquant de la vérification des faits visait « le samedi 26 au soir », et cette mention a été retirée. Le visuel réel, le tagging, le CTA et le ton relèvent de la mise en forme et de l'accroche, pas d'une règle enfreinte par le texte actuel, et la rédaction en chef a validé. Le post peut donc être publié après application des corrections ci-dessous.",
+   "corrections": [
+    "Fournir la vidéo du reel et confirmer qu'elle montre une vraie soirée ou une affiche officielle, sans nom seul sur une photo d'ambiance.",
+    "Remplacer le CTA « Envoie-le à ceux avec qui tu sors » par un lien direct vers la fiche de la soirée dès qu'une fiche source est validée, et retirer le ton familier.",
+    "Ajouter une fiche source complète dans le champ soirees avant toute mention de soirée future dans une nouvelle version du post.",
+    "Tagger uniquement les comptes listés dans comptes_instagram_verifies si des artistes ou lieux sont cités dans une version future.",
+    "Vérifier la règle des 10 jours en fournissant les identifiants des soirées déjà publiées si une soirée est ajoutée."
+   ]
+  },
+  "avis": [
+   {
+    "id": "assia-lambert",
+    "nom": "Assia Lambert",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "verdict": "corriger",
+    "note": 4,
+    "arguments": [
+     "Le titre et la légende ne mentionnent aucune affiche officielle ni photo vérifiée, ce qui contrevient à la règle d’affichage du sujet réel.",
+     "Aucun compte Instagram vérifié n’est tagué alors que la politique impose de mentionner les comptes listés dans « comptes_instagram_verifies ».",
+     "Le post ne respecte pas le test des 15 000 jeunes ciblés : il ne montre pas clairement que les soirées proposées sont attractives pour les 17‑30 ans de la Côte d’Azur (absence de style musical précis, prix, etc.)."
+    ],
+    "risque": "Perte de crédibilité auprès de la cible 25‑30 ans et non‑conformité aux exigences du directeur, pouvant entraîner un rejet du contenu par la modération.",
+    "amelioration": "Intégrer l’affiche officielle de chaque soirée (ex. le flyer du Skipper et des Incompris), taguer les comptes Instagram vérifiés associés aux lieux/artistes, et préciser les styles musicaux ainsi que les tarifs pour chaque événement afin de répondre au test des 15 000 jeunes."
+   },
+   {
+    "id": "mia-leroy",
+    "nom": "Mia Leroy",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte mentionne des soirées sans afficher les affiches officielles ni les photos réelles exigées par la règle « Montrer le sujet en vrai ».",
+     "Aucun compte Instagram vérifié n'est tagué alors que la charte impose de mentionner les comptes listés dans « comptes_instagram_verifies ».",
+     "Le titre « Après 3 jours de repas de famille » n’est pas en adéquation avec le contenu événementiel et ne respecte pas la promesse du post (pas de lien clair avec les soirées listées)."
+    ],
+    "risque": "Non‑conformité aux exigences de la DA et aux règles de transparence, ce qui peut entraîner un rejet du contenu par le directeur et diminuer la crédibilité de la marque.",
+    "amelioration": "Remplacer le visuel par l’affiche officielle de chaque soirée, ajouter les tags des comptes Instagram vérifiés (ex. @skipper_official, @incompris_menton) et reformuler le titre pour qu’il reflète directement l’offre du week‑end (ex. « Les meilleures soirées du 26 / 12 sur la Côte d’Azur »)."
+   },
+   {
+    "id": "leila-chaouch",
+    "nom": "Leïla Chaouch",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne comporte aucune affiche officielle ni photo vérifiée de la soirée, ce qui contrevient à la règle d'affichage du vrai sujet.",
+     "Aucun compte Instagram vérifié n'est tagué alors que la liste des comptes vérifiés doit être mentionnée.",
+     "Le titre et la légende sont trop généraux et ne respectent pas la promesse du format (genre, prix, horaires détaillés) attendue pour attirer les étudiants."
+    ],
+    "risque": "Non‑conformité aux exigences de la direction (absence d'éléments visuels officiels) pouvant entraîner un refus de publication et nuire à la crédibilité de Teufy.",
+    "amelioration": "Intégrer l'affiche officielle de chaque soirée mentionnée, taguer les comptes Instagram vérifiés correspondants et reformuler le titre/legende pour mettre en avant le genre musical et le prix, par exemple : \"Techno Night – 20 €, DJ Feeling & DJ Toys, Skipper, 26/12, 20h – @skipper_official\"."
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les deux soirées listées n'ont aucune source vérifiable (affiche officielle, photo réelle) dans le champ « source », ce qui contrevient à la règle de ne publier que des informations confirmées.",
+     "Aucun compte Instagram vérifié n'est tagué dans la légende alors que la liste « comptes_instagram_verifies » doit être mentionnée pour chaque événement.",
+     "Le post ne respecte pas le test des 15 000 jeunes ciblés : la portée actuelle des publications similaires est bien inférieure, ce qui indique un risque de faible impact."
+    ],
+    "risque": "Publication d'informations non vérifiées pouvant nuire à la crédibilité de Teufy et entraîner un rejet par les partenaires ou les algorithmes d'Instagram.",
+    "amelioration": "Intégrer les affiches officielles et les photos réelles des soirées, ajouter les tags des comptes Instagram vérifiés (ex. @skipper_official, @incompris_official) et s'assurer que les données (date, heure, lieu, artistes, style) proviennent d'une source fiable avant de publier."
+   },
+   {
+    "id": "inaya-mansouri",
+    "nom": "Inaya Mansouri",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "amelioration": "Supprimer la mention de Saint-Mandrier-sur-Mer qui n'est pas sur la Côte d'Azur (Toulon) pour respecter le test des 15 000 locaux, et remplacer par une vraie affiche ou photo de l'événement au lieu d'un simple texte.",
+    "arguments": [
+     "Le post mélange des soirées hors zone (Toulon) et hors cible (Menton) sans ancrage local fort, ce qui dilue la pertinence pour le cœur de cible azuréen.",
+     "La légende 'Après 3 jours de repas de famille' est un cliché marketing fatigué qui ne crée aucune tension ni envie de partage immédiat.",
+     "L'absence de visuel réel (affiche/photo) viole la règle de montrer le sujet en vrai, rendant le post générique et peu professionnel."
+    ],
+    "note": 4,
+    "risque": "Perte de crédibilité auprès du public local qui détectera immédiatement l'incohérence géographique et le manque de contenu visuel authentique.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "lucas-mansouri",
+    "nom": "Lucas Mansouri",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "amelioration": "Remplacer les deux soirées par une programmation techno/hard techno locale (Nice/Cannes/Monaco) avec affiche officielle et lien direct, car la cible Teufy est sur la Côte d'Azur et non à Toulon/Menton.",
+    "arguments": [
+     "Géo incohérente : Saint-Mandrier et Menton sont hors zone de chalandise principale (Nice/Cannes/Monaco), ce qui dilue l'audience locale.",
+     "Format inadapté : Une vidéo sans affiche officielle ni vraie photo viole la règle 'montrer le sujet en vrai' et ne passe pas le test des 15 000 personnes.",
+     "Redondance : Le post du 19/12 ('Moi qui avais dit je sors pas') a déjà traité l'angle 'retour après fêtes' avec plus de succès, ce post est un doublon faible."
+    ],
+    "note": 3,
+    "risque": "Perte de crédibilité locale et désabonnement des abonnés azuréens qui ne vivent pas à Toulon ou Menton.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "justine-bertrand",
+    "nom": "Justine Bertrand",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne respecte pas la règle d’utiliser uniquement les données provenant de la fiche officielle de la soirée ; aucune source n’est indiquée pour les artistes, lieux ou horaires.",
+     "Il n’y a aucune photo officielle ou affiche de la soirée, ce qui viole la règle de montrer le sujet en vrai.",
+     "Le texte contient un ton trop informel et des invitations génériques qui ne correspondent pas à la stratégie de contenu premium de Teufy."
+    ],
+    "risque": "Perte de crédibilité et dilution de la marque, risque de non-conformité aux directives internes.",
+    "amelioration": "Collecter les fiches officielles des deux soirées, ajouter une photo d’affiche officielle et reformuler la légende pour qu’elle soit concise, factuelle et alignée sur le ton professionnel de Teufy."
+   },
+   {
+    "id": "assia-mercier",
+    "nom": "Assia Mercier",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne respecte pas la règle 1 : aucune information de soirée n’est extraite d’une fiche officielle ; la liste des soirées est vide et aucune affiche ou photo officielle n’est jointe.",
+     "La légende ne mentionne aucun compte Instagram vérifié, ce qui viole la règle 4 qui impose de taguer uniquement des comptes vérifiés.",
+     "Le format « pret » avec un titre « Après 3 jours de repas de famille » ne correspond pas à une promesse de soirée et ne respecte pas la DA du flux (couverture de la grille, couleurs, etc.)."
+    ],
+    "risque": "Perte de crédibilité et de confiance auprès du public cible, risque de sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Créer un post en format reel avec une vraie affiche officielle de la soirée du 26 décembre, taguer les comptes vérifiés des DJs (ex. @djfeeling, @djtoys), inclure une courte vidéo teaser et respecter le ton « avant/après » en montrant l’ambiance avant et après la soirée."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "amelioration": "Remplacer le générique par un plan serré sur une affiche officielle ou une photo réelle de l'un des deux événements listés pour respecter la règle 'montrer le sujet en vrai' et éviter le rejet par les 15 000 jeunes qui cherchent une identité visuelle forte.",
+    "arguments": [
+     "La légende mélange deux villes (Saint-Mandrier et Menton) sans filtre géographique, ce qui dilue la pertinence pour l'audience ciblée de la Côte d'Azur et réduit le taux de conversion.",
+     "Le titre 'Après 3 jours de repas de famille' est un hook faible et générique qui ne déclenche pas l'urgence ni l'envie de partage, contrairement aux formats bruts qui fonctionnent mieux.",
+     "L'absence de visuel spécifique (affiche ou photo réelle) viole la règle de montrer le sujet en vrai, ce qui fait paraître le contenu comme un simple rappel textuel sans valeur ajoutée."
+    ],
+    "note": 4,
+    "risque": "Rejet par l'audience pour manque de pertinence géographique et visuel trop générique, entraînant une chute de la portée et des partages.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "amelioration": "Remplacer le titre par « Le samedi 26, on se réveille » et ajouter une vraie photo du Skipper ou du club des Incompris en couverture, car un seul nom sur fond noir ne passe pas le test des 15 000.",
+    "arguments": [
+     "Le format 'pret' avec une seule image vidéo et un titre générique 'Après 3 jours de repas' manque de punch visuel et ne respecte pas la DA (jamais une grille triste ou toute noire).",
+     "L'appel à l'action 'Envoie ça au pote' est efficace pour le partage, mais le contenu est trop textuel et ne montre pas le sujet en vrai (affiche officielle ou vraie photo).",
+     "La veille montre que les formats 'incontournables' et 'bonplan' ont une portée moyenne, mais ce post ne capitalise pas sur l'urgence du samedi 26 avec une offre visuelle forte."
+    ],
+    "note": 4,
+    "risque": "Faible portée et aucun enregistrement, car le visuel ne donne pas envie et ne respecte pas les standards de pro (Shotgun/Dice).",
+    "verdict": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende ne respecte pas la règle de ne pas mentionner les horaires en heures de Paris ; il faut les convertir en heure locale (Côte d'Azur) ou préciser qu'il s'agit de Paris pour éviter la confusion.",
+     "2. Aucun visuel officiel (affiche ou photo) n'est inclus ; la légende parle de soirées mais le post ne montre rien de vérifiable, ce qui viole la règle d'afficher l'affiche officielle.",
+     "3. Le texte contient un ton trop familier (« Envoie ça au pote… ») qui n'est pas aligné avec la tonalité frontale et professionnelle attendue pour Teufy."
+    ],
+    "risque": "Perte de crédibilité et de confiance auprès de l'audience cible, risque de non-conformité aux règles internes, et baisse de portée due à un contenu non optimisé.",
+    "amelioration": "Inclure une photo officielle d'une des soirées, convertir les horaires en heure locale, et reformuler la légende en un ton plus direct et informatif sans emojis ni expressions trop familières."
+   },
+   {
+    "id": "samuel-marchetti",
+    "nom": "Samuel Marchetti",
+    "pole": "site",
+    "poste": "Expert contenus du site",
+    "amelioration": "Remplacer le format texte brut par un carrousel visuel type 'Top 2 du samedi' avec les vraies affiches officielles de Skipper et Incompris, et ajouter un CTA clair vers le site pour les billets.",
+    "arguments": [
+     "Le format 'pret' avec une seule image et du texte brut viole la DA et tue l'engagement, surtout après 4 jours de posts 'bonplan' qui plafonnent à 150-200 de portée.",
+     "Le ton 'Et toi, tu ressors quand ?' est faible et générique, ça ne parle pas à la cible 17-30 ans qui veut du direct et du visuel, pas un sondage mou.",
+     "L'absence de vraies affiches officielles (règle stricte) rend le post non professionnel et non crédible, on ne met pas un nom seul sur une photo d'ambiance."
+    ],
+    "note": 3,
+    "risque": "Le post sera ignoré par l'algorithme et les utilisateurs, aggravant la baisse de portée déjà visible sur les 4 derniers jours.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "baptiste-meziane",
+    "nom": "Baptiste Meziane",
+    "pole": "app",
+    "poste": "Expert App Store (ASO)",
+    "amelioration": "Supprimer la mention 'heures de Paris' (incohérent pour la Côte d'Azur) et remplacer le CTA 'Envoie ça au pote' par un appel direct à l'action : 'Réserve ta place sur teufyparty.com avant la rupture'.",
+    "arguments": [
+     "Le format Reel est le seul qui a généré de l'engagement récent (847 portées le 19/12), c'est le bon canal pour ce type de contenu.",
+     "Le ton 'repas de famille' est relatable et crée une tension narrative efficace pour la cible 17-30 ans.",
+     "La structure liste est claire mais le CTA final est trop passif et ne pousse pas à la conversion immédiate."
+    ],
+    "note": 7,
+    "risque": "Le titre est générique et pourrait se confondre avec d'autres posts de la semaine, réduisant la mémorisation de la marque Teufy.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "nom": "Antoine Ndiaye",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "amelioration": "Remplacer le titre par un hook plus direct et ajouter une vraie photo d'ambiance ou l'affiche officielle en couverture pour respecter la règle du sujet visible.",
+    "arguments": [
+     "Le format 'pret' avec une seule image et une vidéo est incohérent techniquement sur Instagram, il faut choisir entre un Reel vidéo ou une carrousel photo.",
+     "La légende cite des artistes (DJ Feeling, Astaa) sans mentionner les comptes vérifiés associés, ce qui viole la règle de tagging des comptes vérifiés.",
+     "Le titre 'Après 3 jours de repas de famille' est trop générique et ne respecte pas la DA de la grille, il manque l'urgence du samedi 26 décembre."
+    ],
+    "note": 4,
+    "risque": "Rejet par l'algorithme ou confusion de l'utilisateur sur le format (photo vs vidéo) et absence de preuve visuelle du sujet.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "lucas-arnaud",
+    "nom": "Lucas Arnaud",
+    "pole": "redaction",
+    "poste": "Chef de pôle rédaction",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste \"soirees\" est vide, donc les deux soirées citées (Xmas After Christmas au Skipper avec DJ Feeling et DJ Toys, Astaa/Karl Pëoti/Music Live by Kev'O aux Incompris) n'ont aucune fiche source. Lieux, horaires et line-up sont donc inventés pour le moment, et c'est exactement ce que le directeur a interdit.",
+     "La légende promet \"toutes les soirées du week-end, avec les horaires, les prix et les billets\" alors qu'on n'en montre que deux, sans prix ni billet. Le post ne tient pas la promesse de son titre et ne passe pas le test de crédibilité pour un compte qui doit faire pro.",
+     "Le hook tient la route : le format reel-samedi \"Moi qui avais dit « je sors pas »\" a fait le meilleur score récent (847 de portée, 3 enregistrements). Le concept est bon, c'est la donnée derrière qui pose problème."
+    ],
+    "risque": "Publier des lieux, horaires et artistes non vérifiés sur le compte officiel @teufy_official: si une soirée est annulée, si un horaire est faux ou si un artiste n'est pas programmé, on perd la confiance du public local et on se fait remonter par les organisateurs. En plus, la mention de billets et de prix sans source peut être prise pour une info fausse à grande échelle.",
+    "amelioration": "Remplir le champ soirees avec les fiches réelles (source, date, heure, lieu, prix, artistes, style) et ne citer que celles-là. Garder l'accroche reel-samedi, la vraie affiche officielle à l'image et le tag des comptes vérifiés. Si on n'a que deux soirées validées, retirer \"toutes les soirées avec les prix\" et écrire seulement \"Toutes les soirées du week-end sur teufyparty.com (lien en bio)\". Ensuite on repasse le post en revue."
+   },
+   {
+    "id": "lilou-hamdi",
+    "nom": "Lilou Hamdi",
+    "pole": "data",
+    "poste": "Data analyst",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ \"soirees\" est vide, alors que la legende annonce deux soirees precises (Xmas After Christmas au Skipper, Astaa aux Incompris) avec horaires et lieux. Sans fiche source, ces informations ne peuvent pas etre verifiees, ce qui viole la regle de Teufy sur les infos inventees.",
+     "La legende promet que teufyparty.com donne \"les horaires, les prix et les billets\" de tout le week-end, et \"Quelques soirees de ce samedi 26\" suggere une liste complete. Rien dans le post ne le garantit, donc la promesse du titre et du texte n'est pas tenue.",
+     "Le format est un reel avec une seule image et aucune affiche officielle ou vraie photo n'est fournie dans le payload. Le test des 15 000 ne peut pas etre passe sans voir le sujet en vrai. Le point positif reste le hook \"Apres 3 jours de repas de famille\", qui tape juste pour la cible et a deja bien marche sur le reel du 19/12 (847 de portee, 3 enregistrements)."
+    ],
+    "risque": "Publier des horaires, lieux et prix non verifies sur un compte officiel expose Teufy a afficher une fausse information sur des soirees reelles : un public qui se deplace pour une adresse ou un horaire faux, des plaintes, et une perte de credibilite qui plombe la vitalite du compte plus sur le long terme que quelques vues en plus.",
+    "amelioration": "Ne pas publier en l'etat. Reconstruire le post a partir des fiches sourcees de chaque soiree du 26/12 (champ source renseigne : date, heure, lieu, prix, artistes, style), ne garder que les soirees dont la fiche est complete, puis remplacer la liste par une formulation exacte (par exemple \"2 soirees ce samedi 26\" avec les noms verifies). Ajouter une affiche officielle ou une vraie photo sur le reel, tagger les comptes verifies, et retirer le \"heures de Paris\" pour des horaires locaux de la Cote d'Azur."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide, mais la légende cite deux soirées précises avec artistes, lieux, horaires et DJ. Sans fiche source, ces informations sont inventées, ce qui viole la règle non négociable du directeur.",
+     "Le hook « Après 3 jours de repas de famille » et « Et toi, tu ressors quand ? » est bon et colle au format reel samedi qui a le mieux marché (847 de portée, 3 enregistrements). Le problème n'est pas l'angle, c'est ce qui est affirmé derrière.",
+     "Aucun visuel n'est joint au dossier. Je ne peux pas valider la présence d'une affiche officielle ou d'une vraie photo, ni la DA du flux. La vidéo ne peut donc pas passer le test des 15 000 personnes sur le fond."
+    ],
+    "risque": "Publier des dates, lieux et artistes non vérifiés sur un compte Instagram public expose Teufy à des erreurs factuelles visibles, à des organisateurs mécontents et à une perte de crédibilité auprès des 17-30 ans, exactement le public qu'on veut convaincre. Une seule soirée fausse suffit à faire fuir les abonnés et à tuer la confiance dans l'agenda.",
+    "amelioration": "Remplir le champ « soirees » avec les fiches sourcées du samedi 26, ne citer que les champs de ces fiches (date, heure, lieu, prix, artistes, style), vérifier chaque élément avant rédaction, et caler la vidéo sur une vraie affiche officielle visible à l'écran, sans emoji ni alcool. Si moins de deux soirées sont confirmées, ne garder que celles qui sont sourcées et ajouter le tag des comptes vérifiés associés."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le visuel viole la règle absolue de la DA : on voit un nom seul sur une photo d'ambiance générique, alors que la règle exige de montrer le sujet en vrai (affiche officielle ou vraie photo de l'événement).",
+     "La couverture est terne et trop sombre pour une appli de soirée : le fond crème est trop neutre, la photo est trop sombre et ne donne pas l'envie de sortir, ce qui est inacceptable pour une grille qui doit être vivante.",
+     "Le post ne respecte pas la règle des 15 000 personnes : un nom seul sur une photo d'ambiance ne fait pas pro et ne donne pas envie, surtout pour une soirée de Noël qui devrait être festive et claire."
+    ],
+    "risque": "La grille devient triste et terne, ce qui nuit à la vitalité de Teufy et à la perception professionnelle de la marque.",
+    "amelioration": "Remplacer la photo d'ambiance par l'affiche officielle de la soirée ou une vraie photo de l'événement, et éclaircir le fond pour que la couverture soit plus vivante et donne envie de sortir."
+   }
+  ],
+  "debat": [
+   {
+    "id": "assia-lambert",
+    "repond_a": "lucas-arnaud",
+    "argument": "Je suis d'accord avec toi sur le fond. Sans fiche source, la liste des soirées reste vide et ne peut pas être publiée. Le point de conformité passe avant le reste.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mia-leroy",
+    "repond_a": "lilou-hamdi",
+    "argument": "Ton point sur la promesse « toutes les soirées du week-end » est juste, mais je pense qu'on peut le corriger en reformulant la légende. Le problème principal reste l'absence d'affiche officielle, à traiter avant toute autre chose.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "leila-chaouch",
+    "repond_a": "baptiste-meziane",
+    "argument": "Tu as raison, le CTA est trop passif. « Envoie ça au pote » ne pousse pas à réserver ni à cliquer. Il faut un lien direct vers la fiche de la soirée une fois la source validée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "ethan-conti",
+    "repond_a": "lucas-mansouri",
+    "argument": "Je ne suis pas d'accord sur la géographie. Saint-Mandrier, Toulon et Menton sont dans la Côte d'Azur au sens de notre brief, donc l'argument de la zone de chalandise est faible. En revanche, l'absence de source vérifiable reste bloquante.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "inaya-mansouri",
+    "repond_a": "lucas-mansouri",
+    "argument": "Je nuance ton argument de redondance. Le post du 19/12 traitait le retour après les fêtes avec un autre angle et une autre soirée. Le doublon n'est donc pas avéré, mais le manque de visuel et de source reste le vrai problème.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lucas-mansouri",
+    "repond_a": "ethan-conti",
+    "argument": "Tu as raison sur la source, mais le test des 15 000 jeunes ne passe pas avec un post sans affiche et deux lieux dispersés. Je reste sur mon refus tant que la géographie et le visuel ne sont pas revus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "justine-bertrand",
+    "repond_a": "assia-mercier",
+    "argument": "Je rejoins ton constat sur la fiche vide. Un post qui cite des artistes et des horaires sans source ne peut pas passer, et c'est exactement ce que la règle du directeur interdit.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "assia-mercier",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Je ne suis pas d'accord sur le format. Une seule vidéo publiée en Reel est un format cohérent sur Instagram, ce n'est pas une incohérence. Le vrai souci reste la fiche vide et l'absence de comptes vérifiés taggés.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "lucas-mansouri",
+    "argument": "Sur la géographie, je ne suis pas convaincue. Menton et Toulon font partie de la Côte d'Azur selon notre brief. Le problème de fond est le hook faible et l'absence de visuel réel, qui rendent le post banal.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "repond_a": "margaux-mendy",
+    "argument": "Tu as raison, la couverture est trop sombre pour une grille qui doit rester vivante. Un visuel lumineux avec la vraie affiche changerait déjà beaucoup la portée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "lilou-hamdi",
+    "argument": "Je prolonge ton point sur la promesse. Il faut aussi noter que les horaires sont donnés en heures de Paris alors que notre audience est en Côte d'Azur. Sans conversion ou mention claire, la confusion est certaine.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samuel-marchetti",
+    "repond_a": "baptiste-meziane",
+    "argument": "Je ne suis pas d'accord. Le Reel du 19/12 a fait 847 de portée, mais c'est un cas isolé, pas une preuve. Les autres posts bonplan plafonnent autour de 150 à 200, et ce post n'apporte pas de nouveauté visuelle.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "baptiste-meziane",
+    "repond_a": "lucas-arnaud",
+    "argument": "Tu as raison, je reconnais que le format et le ton ne suffisent pas face à une fiche source vide. Lieux, horaires et artistes ne peuvent pas être publiés sans vérification, donc je passe à refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "repond_a": "lucas-arnaud",
+    "argument": "Je soutiens ton argument sur les données manquantes. J'ajoute que les noms DJ Feeling, DJ Toys et Astaa sont cités sans comptes vérifiés associés, ce qui viole la règle de tagging.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lucas-arnaud",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Ton point sur le tagging est valable, mais il vient après la fiche source. Sans source vérifiée, on ne peut ni tagger ni publier. Je maintiens le refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lilou-hamdi",
+    "repond_a": "nina-amrani",
+    "argument": "Ta remarque sur les heures de Paris est pertinente. C'est une erreur de plus qui s'ajoute à l'absence de fiche source. Je maintiens le refus tant que la fiche n'est pas complète.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "lilou-hamdi",
+    "argument": "Je rejoins ton analyse. Le hook est bon, mais tout ce qui est affirmé derrière, de la date au billet, n'a pas de base vérifiable. Une seule soirée fausse suffit à fragiliser toute la grille.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "louis-bouzid",
+    "argument": "Tu as raison sur l'absence de visuel. Un nom seul sur une photo d'ambiance ne respecte pas la règle de la DA. Il faut la vraie affiche officielle pour que le post soit publiable.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "amira-martin",
+    "sarah-ba",
+    "juliette-conti",
+    "inaya-esposito",
+    "diego-colombo",
+    "emma-bouzid",
+    "valentin-renard",
+    "karim-torres",
+    "clara-cohen",
+    "dylan-lemoine",
+    "valentin-esposito",
+    "nathan-lefevre",
+    "quentin-lemoine",
+    "assia-chevalier",
+    "leila-romano",
+    "ali-cohen"
+   ]
+  }
+ }
+]

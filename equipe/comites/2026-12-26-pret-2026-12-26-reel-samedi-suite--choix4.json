@@ -1,0 +1,247 @@
+[
+ {
+  "post": {
+   "id": "pret-2026-12-26-reel-samedi-suite--choix4",
+   "titre": "3 dates techno à ne pas rater",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Dernières nuits de 2026. Basses lourdes, lever du jour. Les soirées techno sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau.\n- Soirées techno à Cannes, Nice et Antibes du 31 décembre au 10 janvier\n\n- La plus attendue : Platurne – New Year Techno Blast, le collectif en vue Platurne qui privatise l'un des tiers-lieux branchés de Cannes.\n\n→ Jeu 31 déc · Platurne – New Year Techno Blast (Techno) · Gare Croisette, Cannes · 21h00 · 28,25 €\nLa Saint-Sylvestre techno cannoise dans le tiers-lieu du port par Platurne. @laplaturne @garecroisette\n→ Jeu 31 déc · New Year's Eve: Skeno / K-Net Trakkass · L'Antre, Nice · 21h00 · 11 €\nRéveillon 100% sound system et mix vinyle dans le Vieux-Nice pour passer 2027. @lantretechno @nightcore_musicoff\n→ Dim 10 janv · Anl B2B Disrupt Tchaï · Spot La Berlinoise, Antibes · 19h00 · 5 €\n\nTu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nouvelancotedazur #soireecotedazur #hardtechno #soiréetechno"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 (Platurne – New Year Techno Blast) : la légende écrit « (Techno) » alors que styles_sur_la_fiche est vide. Le style cité n'est pas confirmé par le champ de style de la fiche. ; Soirée 1 (Platurne) : « privatise l'un des tiers-lieux branchés de Cannes » et « le tiers-lieu du port » ne figurent pas dans la fiche, qui parle de la halle de Gare Croisette et d'une carte blanche offerte au collectif underground. « En vue » est une promesse non sourcée. ; Soirée 2 (New Year's Eve: Skeno / K-Net Trakkass) : « Réveillon 100% sound system et mix vinyle » ne figure pas dans la fiche, qui annonce une ambiance techno tribe et mentale. ; Soirée 2 (L'Antre) : le prix 11 € contredit la description de la fiche, qui indique « Entrée gratuite ». La légende publie 11 € sans signaler ce conflit. ; Hashtag #hardtechno (soirées 2 et 3, et ambiance générale) : le style « hard techno » n'est pas dans styles_sur_la_fiche des soirées concernées.",
+  "le": "2026-12-26T12:21:00.971Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 (Platurne – New Year Techno Blast) : la légende écrit « (Techno) » alors que styles_sur_la_fiche est vide. Le style cité n'est pas confirmé par le champ de style de la fiche.",
+    "Soirée 1 (Platurne) : « privatise l'un des tiers-lieux branchés de Cannes » et « le tiers-lieu du port » ne figurent pas dans la fiche, qui parle de la halle de Gare Croisette et d'une carte blanche offerte au collectif underground. « En vue » est une promesse non sourcée.",
+    "Soirée 2 (New Year's Eve: Skeno / K-Net Trakkass) : « Réveillon 100% sound system et mix vinyle » ne figure pas dans la fiche, qui annonce une ambiance techno tribe et mentale.",
+    "Soirée 2 (L'Antre) : le prix 11 € contredit la description de la fiche, qui indique « Entrée gratuite ». La légende publie 11 € sans signaler ce conflit.",
+    "Hashtag #hardtechno (soirées 2 et 3, et ambiance générale) : le style « hard techno » n'est pas dans styles_sur_la_fiche des soirées concernées."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Le post écrit plusieurs faits absents de la fiche ou contredits par elle, ce qui est interdit par la règle d'exactitude : le style « (Techno) » pour Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false ; « privatise l'un des tiers-lieux branchés de Cannes », « tiers-lieu du port » et « collectif en vue » pour Gare Croisette, alors que la fiche parle de la halle de Gare Croisette et d'un collectif underground ; « sound system et mix vinyle » pour L'Antre, absents de la fiche qui annonce une ambiance techno tribe et mentale ; le prix de L'Antre à 11 € alors que la description de la fiche indique « Entrée gratuite », conflit non signalé ; et les hashtags #hardtechno, qui affichent un style non confirmé. Les sources illisibles et la relecture non faite ne sont pas des motifs de refus en eux-mêmes ; ce sont les informations écrites en contradiction ou en absence de la fiche qui le sont.",
+   "corrections": [
+    "Supprimer « (Techno) » du titre et de la légende, ou le remplacer par un terme repris exactement de la fiche ; ne pas afficher de style absent de styles_sur_la_fiche.",
+    "Remplacer « privatise l'un des tiers-lieux branchés de Cannes » et « le tiers-lieu du port » par la formulation de la fiche : la halle de Gare Croisette, carte blanche offerte au collectif underground Platurne.",
+    "Retirer « collectif en vue » et « La plus attendue ».",
+    "Retirer « sound system et mix vinyle » pour L'Antre et reprendre la description de la fiche (techno tribe et mentale, de 21h jusqu'au lever du jour).",
+    "Trancher le prix de L'Antre avec la billetterie avant toute publication : la fiche indique à la fois 11 € et « Entrée gratuite ». Tant que ce conflit n'est pas levé, ne pas publier de prix pour cette soirée.",
+    "Préciser pour Platurne que 28,25 € correspond aux préventes early, comme indiqué sur la fiche.",
+    "Retirer #hardtechno et les autres hashtags de style non confirmés.",
+    "Vérifier que les soirées ne repassent pas moins de 10 jours après les posts du 19/12 et du 20/12, en confirmant la liste exacte de leurs soirées.",
+    "Fournir les vraies affiches officielles pour les visuels, sans texte ni style ajouté, dans la DA de Teufy (crème, corail, affiches réelles)."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus pour raisons bloquantes : le post affiche des faits absents de la fiche ou contredits par elle. Le style « (Techno) » pour Platurne n'apparaît pas dans styles_sur_la_fiche (vide, styles_confirmes_par_la_source à faux). « Sound system et mix vinyle » pour L'Antre ne figure pas dans la description de la fiche. Le prix de L'Antre (11 €) contredit la mention « Entrée gratuite » de la fiche, et ce conflit n'est pas signalé. La légende ajoute aussi « privatise l'un des tiers-lieux branchés de Cannes », « tiers-lieu du port » et « collectif en vue », qui ne viennent pas de la fiche. La rédaction en chef a refusé le post pour ces mêmes motifs. Les sources illisibles et la relecture non faite ne sont pas un motif de refus en elles-mêmes.",
+   "corrections": [
+    "Supprimer « (Techno) » du titre et de la légende, ou le remplacer par un terme repris exactement de la fiche ; ne pas afficher de style absent de styles_sur_la_fiche.",
+    "Remplacer « privatise l'un des tiers-lieux branchés de Cannes » et « le tiers-lieu du port » par la formulation de la fiche : la halle de Gare Croisette, carte blanche offerte au collectif underground Platurne.",
+    "Retirer « collectif en vue » et « La plus attendue ».",
+    "Retirer « sound system et mix vinyle » pour L'Antre et reprendre la description de la fiche (techno tribe et mentale, de 21h jusqu'au lever du jour).",
+    "Trancher le prix de L'Antre avec la billetterie avant toute publication : la fiche indique à la fois 11 € et « Entrée gratuite ». Tant que ce conflit n'est pas levé, ne pas publier de prix pour cette soirée.",
+    "Préciser pour Platurne que 28,25 € correspond aux préventes early, comme indiqué sur la fiche.",
+    "Retirer #hardtechno et les autres hashtags de style non confirmés.",
+    "Vérifier que les soirées ne repassent pas moins de 10 jours après les posts du 19/12 et du 20/12, en confirmant la liste exacte de leurs soirées.",
+    "Fournir les vraies affiches officielles pour les visuels, sans texte ni style ajouté, dans la DA de Teufy (crème, corail, affiches réelles)."
+   ]
+  },
+  "avis": [
+   {
+    "id": "nassim-lopez",
+    "nom": "Nassim Lopez",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée Skeno / K-Net Trakkass est annoncée à 11 € dans le post et le champ prix, alors que la description de la fiche dit « Entrée gratuite ». Cette contradiction sur le prix est une information fausse en puissance, et la règle du directeur interdit d'inventer le prix. Il faut trancher avec la billetterie avant toute publication.",
+     "Plusieurs détails ne viennent pas de la fiche : « sound system et mix vinyle » pour L'Antre, « tiers-lieu du port » et « l'un des tiers-lieux branchés de Cannes » pour Gare Croisette, et « collectif en vue » alors que la fiche parle de « collectif underground ». Le style « (Techno) » est écrit dans le titre alors que styles_sur_la_fiche est vide et que la source ne confirme pas les styles. Le post ne tient pas la promesse de sa source.",
+     "Le test des 15 000 jeunes passe sur le fond (trois dates réelles, prix cohérents pour 2 soirées sur 3, comptes vérifiés bien tagués, pas d'alcool ni de fausse rareté), mais le format est déjà faible : la variante techno du 20/12 a fait 429 de portée et 0 enregistrement. Il faut vérifier aussi que les soirées ne repassent pas avant 10 jours par rapport au post du 19/12 « Ton 31 décembre sur la Côte »."
+    ],
+    "risque": "Publier avec 11 € alors que la fiche dit entrée gratuite, et avec des détails inventés (sound system, tiers-lieu branché, collectif en vue), c'est une information fausse diffusée sous le nom de Teufy à 15 000 jeunes de la Côte. En cas de plainte d'un organisateur ou de remontée en commentaires, la marque perd sa crédibilité en pleine semaine du réveillon.",
+    "amelioration": "Avant publication : 1) faire confirmer par la billetterie le prix de Skeno / K-Net Trakkass (11 € ou gratuit) et ajuster la légende et le champ prix ; 2) retirer « 100% sound system et mix vinyle », « tiers-lieux branchés », « collectif en vue » et le « (Techno) » du titre, et reprendre uniquement la description de la fiche (hard groove, trance, techno, tribe et mentale selon la source) ; 3) vérifier l'historique des posts pour respecter le délai de 10 jours ; 4) mettre en tête la vraie affiche officielle de Platurne plutôt qu'une photo d'ambiance avec un nom seul. Ensuite, le post peut sortir en version « incontournables » avec une accroche plus concrète sur les trois sorties."
+   },
+   {
+    "id": "mehdi-arnaud",
+    "nom": "Mehdi Arnaud",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le prix de la soirée Antre est faux ou incertain : le post annonce 11 € alors que la description de la fiche dit « Entrée gratuite ». Un prix contredit par la source ne passe pas le test des 15 000, il faut trancher avant publication.",
+     "Plusieurs formulations ne viennent pas de la fiche : « La plus attendue », « collectif en vue », « tiers-lieux branchés » pour Gare Croisette, « Réveillon 100% sound system et mix vinyle ». Le champ styles_sur_la_fiche est vide, et la fiche Platurne cite aussi trance et hard groove, que le post réduit à « techno ». Ça sent le cliché de tendance, c'est mon défaut aussi, mais la règle du directeur est claire : rien d'inventé.",
+     "Le contenu est tiède pour une grille qui se veut vivante : le carrousel techno du 20/12 a fait 429 de portée, 0 enregistrement et 1 partage. Il faut aussi vérifier que ces trois soirées ne reviennent pas trop tôt après ce post, car la règle des 10 jours n'est pas vérifiable ici."
+    ],
+    "risque": "Publier un prix faux (11 € contre gratuit) ou un qualificatif inventé devant 15 000 jeunes de la Côte, avec trois soirées dont la relecture est illisible ou pas encore faite, expose Teufy à une correction publique et à une perte de confiance dans l'agenda. Le risque de répétition avec le post du 20/12 sur la même période est aussi réel.",
+    "amelioration": "Vérifier le prix de la soirée Antre sur la billetterie officielle et l'aligner partout (légende et visuel) ; retirer « La plus attendue », « en vue », « tiers-lieux branchés », « sound system et mix vinyle » ; reprendre les styles exactement comme la fiche (hard groove, trance et techno pour Platurne ; techno tribe et mentale pour L'Antre) ; contrôler que ces soirées ne figurent pas dans le post du 20/12 ; mettre de vraies affiches officielles sur les 5 visuels, sans emoji, puis republier."
+   },
+   {
+    "id": "sabrina-colombo",
+    "nom": "Sabrina Colombo",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le prix de l'Antre est contradictoire : le champ prix indique 11 €, mais la description de la fiche dit 'Entrée gratuite'. On ne peut pas publier un prix que la source contredit, la règle sur les informations inventées est non négociable.",
+     "Le post ajoute des détails absents de la fiche : '(Techno)' pour Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false, 'sound system' et 'mix vinyle' pour l'Antre, 'privatise' et 'tiers-lieux branchés' pour Gare Croisette, 'collectif en vue'. Un style absent de la fiche ne doit pas apparaître, et le #hardtechno pose le même problème.",
+     "Le post titré '3 dates techno' a déjà été décliné en 'Ça tape fort du 31 décembre au 16 janvier' (20/12) et 'Ton 31 décembre sur la Côte' (19/12). Si les soirées du 31 décembre étaient dans ces posts, la règle de 10 jours n'est pas respectée. Le risque est aussi que l'audience se lasse, vu les portées faibles de ces posts (429 et 471)."
+    ],
+    "risque": "Publier un prix faux (Antre 11 € ou gratuit) et des styles non confirmés (techno, sound system) expose Teufy à une erreur factuelle visible par 15 000 jeunes et à un signalement de la billetterie ou de l'organisateur, en plus d'un repost déjà fait sur les mêmes soirées.",
+    "amelioration": "Retirer '(Techno)', 'sound system', 'mix vinyle', 'privatise' et '#hardtechno' tant que la source ne les confirme pas, ou les reprendre mot pour mot de la fiche. Pour l'Antre, vérifier le prix sur la billetterie ou l'afficher seulement après confirmation. Contrôler dans le journal que les soirées du 31 décembre ne sont pas dans les posts du 19 et du 20 décembre. Et garder les 5 images sur les vraies affiches officielles, sans nom seul sur une photo d'ambiance."
+   },
+   {
+    "id": "adam-ricci",
+    "nom": "Adam Ricci",
+    "pole": "evenementiel",
+    "poste": "Chef de pôle experts événementiel",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Prix contradictoire pour L'Antre : la fiche indique une entrée gratuite, alors que le champ prix et la légende affichent 11 €. On ne publie pas un prix qu'on ne peut pas tenir, et la règle du directeur sur les prix est non négociable.",
+     "Styles et détails non sourcés : « (Techno) » sur Platurne, « sound system et mix vinyle » sur L'Antre et « #hardtechno » alors que styles_sur_la_fiche est vide et que la source ne confirme pas ces styles. « Tiers-lieu du port » et « collectif en vue » sont aussi des ajouts. Le robot invente, et le test des 15 000 jeunes ne pardonne pas ça.",
+     "Le post est fort dans l'idée (les nuits de 2026 à 2027, le lever du jour, le titre tient la promesse de genre et de dates) et les comptes vérifiés sont bien tagués, mais deux soirées sur trois ont une source illisible et la relecture ne peut pas confirmer la fiche. Il faut un contrôle avant publication, et je dois vérifier que le post ne repasse pas trop tôt après « Ça tape fort » du 20/12."
+    ],
+    "risque": "Publier un prix faux (gratuit contre 11 €) et des styles inventés sur des soirées de réveillon : déception en caisse, commentaires négatifs, perte de crédibilité de Teufy et sanction du directeur sur le respect des fiches.",
+    "amelioration": "Passer L'Antre à « entrée à confirmer sur la billetterie » ou choisir le prix de la source officielle et l'écrire partout (légende et visuel), retirer « (Techno) », « sound system et mix vinyle », « #hardtechno » et « tiers-lieu » tant que la fiche ne les confirme pas, ne garder que les styles de la description, faire relire les soirées 1 et 2 une fois la billetterie accessible, puis vérifier dans le suivi qu'aucune de ces trois soirées n'est passée dans un post il y a moins de 10 jours avant de publier."
+   },
+   {
+    "id": "laura-pereira",
+    "nom": "Laura Pereira",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Soirée 2 (L'Antre) : la ligne « 11 € » contredit la description de la fiche, qui dit « Entrée gratuite ». Le prix est faux dans un post destiné à 15 000 jeunes, et la règle « aucune information inventée » est violée. Il faut trancher avec la source avant publication.",
+     "Les styles ne viennent pas de la fiche : styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. Pourtant le post affiche « (Techno) » pour Platurne et « #hardtechno » en hashtag, et invente « 100% sound system et mix vinyle » pour L'Antre, qui n'apparaît nulle part dans la description. Un style absent de la fiche ne doit pas apparaître.",
+     "Le format et le titre tiennent leur promesse (3 dates, 31 déc au 10 janv, prix et horaires justes pour Platurne et Antibes), et les comptes taggés sont bien vérifiés. Mais le format « techno » a déjà tourné le 20 décembre avec 429 de portée et 0 enregistrement : sans angle neuf, on refait le même post, et les posts qui marchent sont les reels et les stories, pas les listes."
+    ],
+    "risque": "Publier un prix faux (11 € au lieu d'entrée gratuite) et des styles inventés (« techno », « sound system », « mix vinyle ») devant 15 000 personnes : c'est une information fausse sur une soirée réelle, avec des tags d'organisateurs dessus, et ça abîme la crédibilité de Teufy. Il y a aussi un risque de répétition : si Platurne ou L'Antre figuraient déjà dans le post du 20 décembre, on passe sous les 10 jours.",
+    "amelioration": "Vérifier le prix de L'Antre sur la fiche et corriger la ligne (ou retirer le prix si la source reste contradictoire). Retirer « (Techno) », « #hardtechno » et « sound system et mix vinyle » tant qu'ils ne sont pas dans la fiche, ou les reprendre mot pour mot de la description (« tribe et mentale », « hard groove, trance et techno »). Vérifier que les 3 soirées ne sont pas dans le post du 20 décembre. Remplacer les 5 visuels par de vraies affiches officielles, sans emoji, et penser à une version reel ou story, qui marche mieux chez nous."
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Soirée Nice (L'Antre) : le post affiche 11 € alors que la fiche dit « Entrée gratuite ». C'est une information fausse sur le prix, qui viole la règle de Teufy. Les mentions « sound system » et « mix vinyle » ne figurent pas non plus sur la fiche.",
+     "Soirée Cannes (Platurne) : « en vue », « tiers-lieux branchés » et « tiers-lieu du port » ne viennent pas de la fiche. Le style « Techno » est affiché alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source est faux. Le prix 28,25 € est présenté comme le prix, alors que la fiche parle de préventes early à partir de 28,25 €.",
+     "Recoupement avec les posts précédents : le post du 20/12 (« Ça tape fort du 31 décembre au 16 janvier », incontournables techno) et celui du 19/12 (« Ton 31 décembre sur la Côte ») traitent probablement les mêmes soirées du 31 décembre. Il n'y a que 6 jours d'écart au lieu des 10 exigés, à vérifier avant publication."
+    ],
+    "risque": "Publier tel quel, c'est diffuser un prix faux pour la soirée gratuite de Nice et des descriptifs inventés (ambiance, style, « tiers-lieu branché »), devant 15 000 jeunes de la Côte. En cas de plainte d'un organisateur ou d'un retour négatif sur un prix, la crédibilité de Teufy en pâtit, et on enfreint à la fois la règle des informations non inventées et celle des 10 jours entre deux passages.",
+    "amelioration": "Nice : écrire « Entrée gratuite » (ou retirer le prix) et supprimer « sound system » et « mix vinyle ». Cannes : remplacer par « dès 28,25 € (préventes) », retirer « en vue », « branchés » et « (Techno) » tant que le style n'est pas confirmé, et mentionner « réservé aux majeurs », qui est sur la fiche. Retirer #hardtechno, car la fiche parle de techno tribe et mentale. Vérifier les soirées du 31 décembre déjà présentes dans les posts du 19 et 20/12. Pour les visuels, utiliser les affiches officielles de chaque soirée, pas de nom seul. Idée en plus : un carrousel « coulisses » où un organisateur raconte sa Saint-Sylvestre, ça tranche avec la grille."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Prix faux sur la soirée L'Antre : le post annonce 11 €, alors que la fiche dit « Entrée gratuite ». Une erreur de prix sur un post destiné à rassurer le public ne passe pas, il faut corriger avant publication.",
+     "Contenus absents de la fiche : « sound system », « mix vinyle », « tiers-lieux branchés », « collectif en vue » et « La plus attendue » ne viennent d'aucun champ source. Le style « Techno » est affiché alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source est faux, et l'accroche « 3 dates techno » repose sur ce style non confirmé.",
+     "Visuels non fournis dans le dossier : je ne peux pas valider la lisibilité, la DA, ni vérifier que les 5 images montrent les vraies affiches officielles. Sans affiches réelles et sans preuve de la couverture crème, corail ou vive, je ne donne pas le feu vert. Le carrousel doit aussi donner envie de sortir, pas ressembler à une grille sombre."
+    ],
+    "risque": "Publier une information fausse ou non sourcée (prix du 31 décembre à L'Antre, styles, ambiance inventée) : le public se retrouve avec un billet ou un genre qui ne correspondent pas, la crédibilité de Teufy s'effondre et le test des 15 000 personnes échoue. Risque secondaire : répétition des soirées avec le post du 20/12 (« Ça tape fort du 31 décembre au 16 janvier », techno, 429 de portée et 0 enregistrement) sans vérifier le délai de 10 jours.",
+    "amelioration": "Corriger le prix de L'Antre en « entrée gratuite » ou laisser la fiche trancher, retirer les formulations non sourcées (sound system, mix vinyle, tiers-lieux branchés, La plus attendue, collectif en vue), n'afficher le style techno que s'il est confirmé ou le formuler comme « ambiance » tirée de la description, puis fournir les 5 visuels avec les vraies affiches officielles en crème, corail et couleurs vives. Garder les tags vérifiés @laplaturne @garecroisette @lantretechno @nightcore_musicoff et vérifier le délai de 10 jours avant publication."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Contradiction sur le prix de L'Antre : la légende annonce 11 € (la fiche donne prix 11) mais la description de la fiche dit « Entrée gratuite ». La relecture n'a pas pu trancher, donc on ne publie pas un chiffre contesté, sinon on viole la règle « aucune information inventée ».",
+     "Détails sans appui dans la fiche : « sound system et mix vinyle » (Antre), « tiers-lieu branché » et « en vue » (Platurne), et l'étiquette « (Techno) » alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. Pour Platurne, 28,25 € est présenté comme le prix alors que la fiche parle de préventes early.",
+     "Résultats faibles et risque de répétition : la variante techno du 20/12 (« Ça tape fort du 31 décembre au 16 janvier ») a fait 429 de portée, 0 enregistrement, 1 partage. Si ces soirées y figuraient, elles repassent moins de 10 jours après. Les formats bonplan et commercial ont fait entre 146 et 197 de portée, le reel du 19/12 a fait 3 enregistrements : le format liste est pertinent, mais il faut un vrai angle."
+    ],
+    "risque": "Publier sur un compte public un prix faux (gratuit ou 11 €) ou un style inventé, ce qui casse la promesse du titre et la confiance des abonnés, puis repasser des soirées déjà publiées dans les 10 jours.",
+    "amelioration": "Confirmer sur la billetterie le prix de L'Antre, sinon retirer le chiffre et renvoyer vers la fiche ; retirer « sound system », « mix vinyle », « tiers-lieu branché », « en vue » et l'étiquette « Techno » tant que la fiche ne les confirme pas ; écrire « préventes à partir de 28,25 € » pour Platurne ; vérifier le chevauchement avec le post du 20/12 avant publication. Visuels : aucun visuel joint à ce stade ; il faut de vraies affiches officielles et une couverture crème ou corail avec lumière, jamais un fond noir ni un nom seul sur une photo d'ambiance."
+   }
+  ],
+  "debat": [
+   {
+    "id": "nassim-lopez",
+    "repond_a": "sabrina-colombo",
+    "argument": "Sabrina a raison de pointer le risque de repost, mais il faut vérifier avant de conclure. Les posts du 19/12 et du 20/12 ne sont pas listés avec leurs soirées dans le dossier. Je demande à la collecte de confirmer la liste exacte des soirées de chaque post précédent avant de dire qu'il y a répétition. Si Platurne ou L'Antre y figurent, on décale ce post de 10 jours ou on retire les soirées concernées.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mehdi-arnaud",
+    "repond_a": "nassim-lopez",
+    "argument": "Nassim a raison sur le fond : le prix de L'Antre n'est pas tranchable tant que la fiche dit à la fois 11 et entrée gratuite. Je ne peux pas défendre un chiffre contredit par la source, et je le retire de la légende. Mais je ne suis pas d'accord pour dire que le post est sauvable en gardant « sound system » et « mix vinyle » : ces détails sont inventés, il faut les supprimer, pas les reformuler.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "sabrina-colombo",
+    "repond_a": "adam-ricci",
+    "argument": "Adam dit que le post est fort dans l'idée, mais l'idée ne suffit pas quand le style « Techno » n'est pas confirmé par la source. L'accroche « 3 dates techno » tient sur un genre que styles_sur_la_fiche ne donne pas. Il faut soit reformuler le titre en « 3 dates de nuit » ou « 3 soirées du réveillon », soit obtenir la confirmation du style par la source avant de le garder.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "adam-ricci",
+    "repond_a": "jade-fontaine",
+    "argument": "Jade soulève le recoupement avec les posts du 19/12 et 20/12, mais elle parle de 6 jours d'écart sans l'avoir vérifié. Je propose de ne pas le compter comme une faute avant d'avoir la liste exacte des soirées de ces deux posts. Si la vérification confirme le recoupement, le post doit être décalé, et il faut retirer les soirées communes. Dans tous les cas, la règle des 10 jours se vérifie sur les dates de publication, pas sur des estimations.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-pereira",
+    "repond_a": "noah-perrin",
+    "argument": "Noah a raison de réclamer les visuels, mais il ne faut pas bloquer le texte sur ce point. Les 5 images doivent être les vraies affiches officielles de chaque soirée, pas des montages. Je demande qu'on vérifie la présence des affiches réelles pour Platurne, L'Antre et La Berlinoise avant la publication, et qu'on retire toute mention de sound system ou de mix vinyle qui n'apparaît pas dans la fiche.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "laura-pereira",
+    "argument": "Laura a raison sur la faiblesse des listes : le post techno du 20/12 n'a fait que 429 de portée et 0 enregistrement. Mais je ne vais pas dire que le format est mauvais parce que la portée a été faible. Le format liste marche mieux en bonplan et en commercial dans ce dossier. Il faut un angle neuf, par exemple un reel de la soirée avec une vraie affiche et le lieu réel, plutôt que de refaire une liste de dates.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux pose le bon constat : on ne peut pas publier un prix que la relecture n'a pas tranché, et Platurne présente 28,25 € comme un prix alors que la fiche parle de préventes early. Je demande qu'on précise « préventes à partir de 28,25 € » dans la légende. Le visuel doit aussi montrer l'affiche officielle de chaque soirée, et je ne valide pas tant que ces affiches ne sont pas fournies.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "nassim-lopez",
+    "argument": "Nassim a raison de rappeler que le prix de L'Antre est faux ou incertain, et que la règle des informations non inventées ne laisse pas de marge. Je vais plus loin : tant que la relecture de Platurne et de L'Antre reste illisible, aucun prix ne doit être publié sans confirmation. Je demande donc la confirmation humaine de la billetterie, pas seulement une nouvelle tentative du robot, avant de réécrire la légende.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "nassim-lopez",
+    "mehdi-arnaud",
+    "sabrina-colombo",
+    "adam-ricci",
+    "laura-pereira",
+    "jade-fontaine"
+   ]
+  }
+ }
+]

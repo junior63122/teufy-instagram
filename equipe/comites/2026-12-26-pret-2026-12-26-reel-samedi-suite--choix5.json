@@ -1,0 +1,1369 @@
+[
+ {
+  "post": {
+   "id": "pret-2026-12-26-reel-samedi-suite--choix5",
+   "titre": "Après 3 jours de repas de famille",
+   "type": "pret",
+   "variante": "2026-12-26-reel-samedi",
+   "legende": "Après les repas de famille, retrouvez les soirées annoncées sur teufyparty.com (lien en bio). Consultez le programme sur teufyparty.com. #TeufyParty\n\nEnvoie-le à ceux avec qui tu sors."
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Post sans fiche de soirée (champ soirees vide, aucun actus_sources) : le titre « Après 3 jours de repas de famille » et la variante « 2026-12-26-reel-samedi » promettent une sortie du samedi, mais aucune date, heure, lieu, prix, artiste ni style n'est sourcé. ; Date du samedi 26/12 (présente uniquement dans la variante) : elle n'est reprise ni par une fiche de soirée ni par la légende, elle est non sourcée. ; Promesse de période non tenue : le titre annonce un week-end de sortie, alors que la légende ne cite aucune soirée précise et renvoie seulement vers teufyparty.com, ce qui ne respecte pas la règle selon laquelle un post doit tenir la promesse de son titre (période, genre, prix). ; Aucune vidéo du reel n'est fournie : impossible de confirmer qu'elle montre une vraie soirée ou une affiche officielle, donc la règle de montrer le sujet en vrai n'est pas vérifiable.",
+  "le": "2026-12-26T12:24:14.211Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 3,
+   "refuser": 15
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Post sans fiche de soirée (champ soirees vide, aucun actus_sources) : le titre « Après 3 jours de repas de famille » et la variante « 2026-12-26-reel-samedi » promettent une sortie du samedi, mais aucune date, heure, lieu, prix, artiste ni style n'est sourcé.",
+    "Date du samedi 26/12 (présente uniquement dans la variante) : elle n'est reprise ni par une fiche de soirée ni par la légende, elle est non sourcée.",
+    "Promesse de période non tenue : le titre annonce un week-end de sortie, alors que la légende ne cite aucune soirée précise et renvoie seulement vers teufyparty.com, ce qui ne respecte pas la règle selon laquelle un post doit tenir la promesse de son titre (période, genre, prix).",
+    "Aucune vidéo du reel n'est fournie : impossible de confirmer qu'elle montre une vraie soirée ou une affiche officielle, donc la règle de montrer le sujet en vrai n'est pas vérifiable."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende n'écrit aucun fait précis sur une soirée : ni date, ni heure, ni lieu, ni prix, ni artiste, ni style. Elle renvoie seulement vers teufyparty.com et parle de « soirées annoncées » sans en nommer une. Le titre « Après 3 jours de repas de famille » est une accroche et non une information de soirée. Le samedi 26 n'apparaît que dans le nom de la variante interne, pas dans le texte publié. Aucun fait écrit n'est donc contredit par la fiche. L'absence de fiche, l'absence de vidéo à relire et le ton du CTA sont des points de qualité, pas des motifs de refus au regard de la règle d'exactitude.",
+   "corrections": [
+    "Remplacer le CTA « Envoie-le à ceux avec qui tu sors » par une formulation sobre renvoyant vers teufyparty.com.",
+    "Supprimer la répétition de teufyparty.com dans la légende (une seule mention suffit).",
+    "Avant publication, vérifier que la vidéo montre une vraie soirée ou une affiche officielle, sans nom seul sur une photo d'ambiance.",
+    "Si une soirée est citée, la rattacher à une fiche source complète (date, heure, lieu, prix, artistes, style) et ne tagger que les comptes de comptes_instagram_verifies.",
+    "Ne pas mentionner de samedi ni de date dans le texte publié tant qu'aucune fiche ne les confirme."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "Le texte publié n'écrit aucun fait précis de soirée : ni date, ni heure, ni lieu, ni prix, ni artiste, ni style. Il renvoie vers teufyparty.com sans nommer d'événement, donc rien n'est inventé ni contredit par une fiche. La mention du samedi 26 n'existe que dans le nom interne de la variante. Les points restants (CTA familier, répétition de l'adresse, vidéo non fournie, promesse du titre trop vague) relèvent de la qualité et de la mise en forme, pas d'un fait faux ni d'une règle bloquante, et seront traités avant publication. Le vote de 15 refus est noté, mais la rédaction en chef a validé et ce post ne contient aucun fait à corriger.",
+   "corrections": [
+    "Remplacer le CTA « Envoie-le à ceux avec qui tu sors » par une formulation sobre renvoyant vers teufyparty.com.",
+    "Ne garder qu'une seule mention de teufyparty.com dans la légende.",
+    "Avant publication, vérifier que la vidéo du reel montre une vraie soirée ou une affiche officielle, sans nom seul sur une photo d'ambiance.",
+    "Aligner le titre sur le contenu réel : ne pas promettre de sortie de week-end tant qu'aucune soirée n'est citée.",
+    "Si une soirée est citée dans une version future, la rattacher à une fiche source complète (date, heure, lieu, prix, artistes, style) et ne tagger que les comptes de comptes_instagram_verifies.",
+    "Ne pas mentionner de samedi ni de date dans le texte publié tant qu'aucune fiche ne les confirme."
+   ]
+  },
+  "avis": [
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Après 3 jours de repas de famille » combiné à la variante « 2026-12-26-reel-samedi » promet une sortie du samedi 26, mais le champ soirees est vide : aucune date, heure, lieu, prix, artistes ni style ne sont sourcés. Ça viole la règle d'or (rien d'inventé) et la promesse du titre n'est pas tenue.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier que le reel montre une vraie soirée ou une affiche officielle, alors que c'est la règle de montrer le sujet en vrai. Le même point est déjà remonté au tour précédent et n'a pas été corrigé.",
+     "Le test des 15 000 échoue : un jeune de 17 à 30 ans qui tombe sur ce reel ne sait pas quoi faire, où aller ni combien ça coûte, et la légende répète deux fois « consultez le programme » sans rien montrer. Ça ne fait pas pro, à côté de Shotgun ou Dice. Le format reel a pourtant bien marché le 19/12 (847 de portée, 3 enregistrements), donc le problème est le fond, pas la forme."
+    ],
+    "risque": "Publier un reel qui promet une sortie de week-end sans soirée sourcée expose Teufy à une annonce fausse ou invérifiable, sur un compte institutionnel, et fait perdre la confiance d'une audience déjà sensible à la fausse rareté et aux promesses vides. Les résultats des posts « bonplan » et « commercial » récents (146 à 197 de portée, presque aucun partage) montrent que sans contenu concret l'audience ne suit pas.",
+    "amelioration": "Ne rien publier tant qu'il n'y a pas de fiche de soirée complète (date, heure, lieu, prix, artistes, style, tirés du champ source), avec une vraie affiche officielle en vidéo, sans emoji ni nom seul sur une photo d'ambiance. Remplacer la légende par une formulation sobre du type « Retrouvez le programme sur teufyparty.com », sans « Envoie-le à ceux avec qui tu sors ». Taguer uniquement les comptes de comptes_instagram_verifies et vérifier la règle des 10 jours avant toute republication."
+   },
+   {
+    "id": "baptiste-mansouri",
+    "nom": "Baptiste Mansouri",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide et la variante 2026-12-26-reel-samedi promet une sortie du samedi sans date, heure, lieu, prix, artistes ni style sourcés : la règle de non-invention et la promesse du titre ne sont pas tenues.",
+     "Aucune vidéo n'est fournie pour le reel, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la règle du sujet montré en vrai n'est pas contrôlable.",
+     "La légende répète deux fois la même phrase, garde le CTA familier « Envoie-le à ceux avec qui tu sors » malgré la recommandation déjà faite, et ne donne aucun contenu concret : au test des 15 000 jeunes de la Côte, ça ne donne pas envie et ça ne fait pas pro, comme Shotgun ou Dice."
+    ],
+    "risque": "Publier un reel qui annonce une sortie du week-end sans fiche source expose Teufy à une information inventée (date, lieu, style) et à un visuel non vérifié, ce qui contredit directement les règles non négociables du directeur ; en plus, les corrections demandées au tour précédent n'ont pas été appliquées.",
+    "amelioration": "Rattacher le reel à une fiche source complète (date, heure, lieu, prix, artistes, style) prise dans un événement réel et vérifié, filmer ou utiliser une vraie affiche officielle plutôt qu'un nom seul, réécrire le titre pour qu'il tienne la promesse de la fiche, remplacer le CTA familier par « Programme complet sur teufyparty.com, lien en bio » et supprimer la phrase dupliquée. Idées complémentaires à tester ensuite : un carrousel des soirées du week-end avec affiches officielles, une story interactive de type sondage « Tu sors samedi ? » renvoyant vers la fiche, et un reel de la grille des fêtes de fin d'année."
+   },
+   {
+    "id": "salome-lemoine",
+    "nom": "Salomé Lemoine",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source n'est rattachée au post, donc ni date, ni heure, ni lieu, ni prix, ni artistes, ni style ne sont sourcés, alors que la règle de Teufy exige que ces informations viennent de la fiche.",
+     "Le titre « Après 3 jours de repas de famille » combiné à la variante 2026-12-26-reel-samedi promet une sortie du samedi 26 sans rien derrière : la promesse du titre n'est pas tenue, et la date du samedi 26 n'est reprise ni par une fiche ni par la légende.",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. La légende renvoie vers un programme qu'elle ne montre pas, et le CTA « Envoie-le à ceux avec qui tu sors » reste familier et ne renvoie à rien de concret."
+    ],
+    "risque": "Publier un reel qui annonce une sortie de samedi sans fiche source, sans date ni lieu ni prix, induit les jeunes de la Côte en erreur et ne passe pas le test des 15 000 personnes : on attire des gens qui cherchent une soirée et ne trouvent rien à réserver, ce qui abîme la crédibilité du compte et sa portée future.",
+    "amelioration": "Rattacher le reel à une vraie soirée avec une fiche source complète (date, heure, lieu, prix, artistes, style), montrer dans la vidéo son affiche officielle ou une vraie photo de la soirée, aligner le titre sur cette fiche, remplacer le CTA par « Retrouvez le programme sur teufyparty.com », et ne tagger que des comptes de comptes_instagram_verifies."
+   },
+   {
+    "id": "malik-benali",
+    "nom": "Malik Benali",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide et aucune fiche source n'est fournie : date, heure, lieu, prix, artistes et style restent non sourcés, alors que le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du week-end précise. Ça ne passe ni la règle de la fiche source ni le test des 15 000, parce qu'un jeune de 17 à 30 ans qui clique ne trouve rien de concret à réserver.",
+     "Aucune vidéo n'est fournie pour le reel. Impossible de vérifier qu'il montre une vraie soirée ou une affiche officielle, donc la règle de montrer le sujet en vrai n'est pas tenue. Les deux recommandations du tour précédent restent sans réponse.",
+     "Le CTA « Envoie-le à ceux avec qui tu sors » est familier et ne renvoie vers rien de précis, et la légende répète deux fois « Consultez le programme sur teufyparty.com ». Les résultats récents montrent que les posts sans soirée identifiée tournent autour de 150 à 200 de portée et 0 à 1 enregistrement, alors que le reel du 19/12 monte à 847 de portée avec des soirées réelles."
+    ],
+    "risque": "Publier maintenant un reel qui promet une sortie du samedi sans soirée sourcée, sans vidéo vérifiée et avec un CTA familier. On expose Teufy à une promesse non tenue (date, lieu, style inventés ou simplement absents), à une règle non respectée du directeur, et on brûle une audience qu'on n'aura pas deux fois.",
+    "amelioration": "Rattacher le post à une soirée réelle du week-end dont la fiche source est complète (date, heure, lieu, prix, artistes, style), utiliser la vraie affiche officielle ou une vidéo tournée sur un événement réel, faire correspondre le titre à ces éléments (période, genre, prix), tagguer uniquement les comptes de comptes_instagram_verifies, et remplacer le CTA par une formule sobre du type « Programme et réservations sur teufyparty.com ». Si une soirée du même type a déjà été publiée il y a moins de 10 jours, attendre avant de la repasser."
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post n'a aucune fiche de soirée (champ soirees vide) et la légende ne donne ni date, ni heure, ni lieu, ni prix, ni artistes, ni style, alors que le titre et la variante 2026-12-26-reel-samedi promettent une sortie du week-end. C'est une promesse non sourcée, contraire à la règle de la fiche source.",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. Le reel ne passe donc pas la règle de montrer le sujet en vrai, et le test des 15 000 jeunes ne peut pas être fait sur du vide.",
+     "Le CTA « Envoie-le à ceux avec qui tu sors » est familier, et la légende répète deux fois le renvoi vers teufyparty.com. Ça fait amateur, pas pro à la Shotgun ou Dice, et ça ne donne aucune raison concrète de cliquer."
+    ],
+    "risque": "Publier un reel qui annonce une sortie du samedi 26 sans soirée sourcée revient à inventer une offre : les jeunes qui cliquent ne trouvent rien de précis, la crédibilité de Teufy prend un coup, et la règle de non-invention du directeur est violée. Les résultats récents montrent d'ailleurs que les posts vagues tombent à 146-200 de portée.",
+    "amelioration": "Ne pas publier en l'état. Rattacher le reel à une vraie fiche de soirée complète (date, heure, lieu, prix, artistes, style issus du champ source), montrer la vraie affiche officielle ou une vraie vidéo de la soirée, tagger uniquement les comptes de comptes_instagram_verifies, et remplacer le CTA familier par une formulation sobre du type « Programme complet sur teufyparty.com (lien en bio). »"
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide et la legende ne cite aucune soiree : date, heure, lieu, prix, artistes et style ne sont sourcés nulle part, alors que la règle de Teufy interdit toute information non issue d'une fiche source.",
+     "Le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du samedi sans que le post la tienne : le public du test des 15 000 jeunes ne saura ni où aller ni quoi faire, donc ni envie ni pertinence.",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la légende reste un CTA familier (« Envoie-le à ceux avec qui tu sors ») qui ne fait pas pro, contrairement à Shotgun ou Dice."
+    ],
+    "risque": "Publier ce reel fait le même constat que les posts sans soirée récents : portée faible et aucun enregistrement attendu, tout en risquant de tromper l'audience sur une sortie du 26 qui n'existe pas dans les données, et de violer la règle de montrer le sujet en vrai.",
+    "amelioration": "Reprendre le post autour d'une vraie soirée du samedi 26 décembre 2026, avec une fiche source complète (date, heure, lieu, prix, artistes, style), une affiche officielle ou une vraie photo dans la vidéo, un titre qui annonce cette soirée précise, et une légende sobre renvoyant vers teufyparty.com, en tagant uniquement les comptes de comptes_instagram_verifies."
+   },
+   {
+    "id": "valentin-renard",
+    "nom": "Valentin Renard",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source ne fournit date, heure, lieu, prix, artistes ni style, alors que le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du samedi. Le post ne tient pas sa promesse et enfreint la règle d'absence d'information inventée.",
+     "Aucune vidéo n'est fournie et aucune affiche officielle n'est citée : impossible de vérifier qu'on montre le sujet en vrai, et la légende ne renvoie à aucun événement précis. Au test des 15 000 jeunes de la Côte, ça ne donne ni envie ni information, et ça ne fait pas pro.",
+     "Le format reel-samedi a déjà donné ses meilleurs chiffres quand il était adossé à une vraie sortie (847 de portée et 3 enregistrements le 19/12). Un post vide de contenu sourcé va plutôt brûler cette régularité, alors que c'est justement ce qu'on veut construire sur six mois. Les résultats des posts sans soirée (146 et 166 de portée) confirment qu'il faut du concret."
+    ],
+    "risque": "Publier un reel de samedi sans soirée sourcée, avec une vidéo non vérifiée, expose Teufy à une promesse non tenue (date et sortie inventées) et à une baisse de confiance du public, sans aucun gain de portée ni d'enregistrements.",
+    "amelioration": "Repartir d'une vraie fiche de soirée complète (date, heure, lieu, prix, artistes, style, tous issus de la source), choisir une affiche officielle ou une vraie vidéo filmée à l'appli, rédiger un titre qui annonce cette soirée précise, remplacer le CTA familier par « Retrouvez le programme sur teufyparty.com », et taguer seulement les comptes vérifiés de la fiche."
+   },
+   {
+    "id": "lilou-mercier",
+    "nom": "Lilou Mercier",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : le post promet des soirées annoncées et une sortie du samedi 26 sans aucune date, heure, lieu, prix, artistes ni style sourcés, ce qui viole la règle d'absence d'information inventée et ne tient pas la promesse du titre.",
+     "La vidéo n'est pas fournie : impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la règle de montrer le sujet en vrai n'est donc pas respectée. Le test des 15 000 jeunes échoue aussi : une formule vague sur les repas de famille ne donne ni envie ni image pro à la Shotgun ou Dice.",
+     "La légende répète deux fois la même consigne vers teufyparty.com, garde le CTA familier « Envoie-le à ceux avec qui tu sors » que le robot avait déjà reçu en correction, et ne fait rien pour convertir. Les corrections du tour précédent n'ont pas été appliquées."
+    ],
+    "risque": "Publier un reel qui annonce une sortie du week-end sans fiche source expose Teufy à une promesse trompeuse envers 17-30 ans de la Côte d'Azur, à une image de compte qui improvise, et au non-respect d'une règle non négociable du directeur, sans aucune donnée pour défendre le post.",
+    "amelioration": "Rattacher le reel à une vraie soirée : créer la fiche source complète (date, heure, lieu, prix, artistes, style), monter la vidéo à partir de l'affiche officielle ou d'une vraie photo de la soirée, réécrire le titre pour qu'il corresponde exactement à cette fiche, remplacer le CTA par une formule sobre du type Programme complet sur teufyparty.com, lien en bio, et ne taguer que les comptes de comptes_instagram_verifies."
+   },
+   {
+    "id": "inaya-ricci",
+    "nom": "Inaya Ricci",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source ne fournit date, heure, lieu, prix, artistes ni style, alors que la variante 2026-12-26-reel-samedi et le titre promettent une sortie du week-end. C'est une violation directe de la règle « aucune information inventée ».",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. La règle du sujet montré en vrai n'est pas respectée à ce stade.",
+     "Le CTA « Envoie-le à ceux avec qui tu sors » reste tel quel malgré la demande de correction, et la légende répète deux fois teufyparty.com sans rien proposer de concret. Le test des 15 000 personnes ne passe pas : ça ne fait pas pro et ça n'indique rien de précis à faire."
+    ],
+    "risque": "Publier une promesse de sortie sans date, lieu ni prix sourcés expose Teufy à une info fausse ou inventée, ce qui peut casser la confiance des abonnés et des réservations, et gaspiller le format reel qui a déjà fait 847 de portée sur une vraie accroche.",
+    "amelioration": "Reprendre le reel avec une vraie soirée de la Côte annoncée pour le 26/12 ou une autre date, avec une fiche source complète (date, heure, lieu, prix, artistes, style), une vidéo tirée d'une affiche officielle ou d'une vraie photo, un titre qui tient la promesse, une légende sobre renvoyant vers teufyparty.com une seule fois, et un tag uniquement sur les comptes de comptes_instagram_verifies. Si aucune soirée sourcée n'existe pour cette date, décaler le post plutôt que de publier une sortie inventée."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne contient aucune soirée : le champ soirees est vide, aucune fiche source ne donne date, heure, lieu, prix, artistes ni style, alors que la légende renvoie vers un programme sans rien montrer. Il promet une sortie du week-end (variante 2026-12-26-reel-samedi) sans rien de sourcé, ce qui viole la règle d'absence d'information inventée.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. Le test des 15 000 jeunes ne peut pas être passé sur un contenu dont on ne voit ni le sujet ni la promesse.",
+     "Le texte ne tient pas la route en pro : « Envoie-le à ceux avec qui tu sors » est familier, la légende répète deux fois « teufyparty.com » et le hashtag seul ne fait pas une accroche. Les résultats récents le confirment : le reel le plus efficace (« Moi qui avais dit je sors pas », 847 de portée, 3 enregistrements) avait un sujet clair, pas une phrase d'ambiance."
+    ],
+    "risque": "Publier un reel de week-end sans soirée sourcée fait promettre à Teufy une sortie qu'on ne peut pas décrire, ce qui casse la confiance des abonnés et expose le compte à une règle non négociable du directeur. Un post de ce type dilue aussi la marque avec une portée qui reste faible, à l'image de la série bonplan à 146-197 de portée.",
+    "amelioration": "Rattacher le reel à une fiche source complète d'une soirée réelle du 26 décembre (date, heure, lieu, prix, artistes, style, tirés du champ source), montrer dans la vidéo son affiche officielle ou une vraie photo de la soirée, tagger uniquement les comptes de comptes_instagram_verifies, remplacer le CTA par une formulation sobre du type « Programme et réservations sur teufyparty.com », et reprendre un titre qui annonce le sujet (nom de la soirée, genre, prix) plutôt qu'une phrase d'ambiance."
+   },
+   {
+    "id": "quentin-rolland",
+    "nom": "Quentin Rolland",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : le post ne rattache aucune soiree a une fiche source, donc aucune date, heure, lieu, prix, artiste ni style ne peut etre verifie, ce qui viole la regle « aucune information inventee ».",
+     "Le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du samedi 26 que ni la legende ni une fiche ne confirment : la promesse du titre n'est pas tenue, et la date du 26 est non sourcee.",
+     "Aucune video n'est fournie pour le reel : impossible de verifier qu'elle montre une vraie soiree ou une affiche officielle. Au test des 15 000, un reel qui ne montre rien de concret et renvoie vers un site ne donne pas envie et ne fait pas pro. Le format reel-samedi a pourtant fait 847 de portee et 3 enregistrements le 19/12, donc le format marche : il lui faut du concret."
+    ],
+    "risque": "Publier ce reel revient a promettre une sortie du week-end sans rien derriere : soiree inventee ou non sourcee, video absente ou non verifiable, et une legende qui repete teufyparty.com deux fois sans information utile. Risque de desinteret, de perte de credibilite aupres des 17-30 ans, et de non-conformite aux regles du directeur.",
+    "amelioration": "Ne pas publier en l'etat. Choisir une soiree reelle, creer sa fiche source complete (date, heure, lieu, prix, artistes, style), monter le reel avec son affiche officielle ou une vraie photo de la soiree, puis reecrire la legende sobrement : « Le programme de la semaine est en ligne sur teufyparty.com (lien en bio). » Titre aligne sur la soiree reelle, et taguer uniquement les comptes de comptes_instagram_verifies."
+   },
+   {
+    "id": "kenza-hamdi",
+    "nom": "Kenza Hamdi",
+    "pole": "site",
+    "poste": "Expert SEO",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post n'a aucune fiche de soirée (champ soirees vide) : ni date, ni heure, ni lieu, ni prix, ni artistes, ni style ne sont sourcés, alors que le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du samedi 26 que rien ne permet de tenir.",
+     "Les corrections du tour précédent ne sont pas appliquées : le CTA « Envoie-le à ceux avec qui tu sors » reste familier, aucune vidéo n'est fournie pour vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la liste de corrections est dupliquée, donc le robot n'a pas traité son propre retour.",
+     "Au test des 15 000, un lien vers un agenda générique sans sujet précis ne donne ni envie ni impression pro. Le reel « Moi qui avais dit je sors pas » a fait 847 de portée et 3 enregistrements parce qu'il avait une accroche, mais les posts bonplan et commerciaux sans soirée identifiée sont restés entre 146 et 197 de portée : sans sujet, la vitalité ne suit pas."
+    ],
+    "risque": "Publier une promesse de sortie du 26 sans date, lieu ni prix sourcés viole la règle des fiches sources et la règle de tenir la promesse du titre : perte de confiance de l'audience, signalements possibles et posts qui font de la portée mais aucun enregistrement.",
+    "amelioration": "Rattacher le reel à une vraie soirée avec une fiche source complète (date, heure, lieu, prix, artistes, style), montrer sa vraie affiche officielle ou une vidéo réelle de l'événement, garder l'accroche « Moi qui avais dit je sors pas » si elle colle à la soirée, remplacer le CTA par « Retrouvez le programme complet sur teufyparty.com, lien en bio », et taguer uniquement les comptes vérifiés de la fiche."
+   },
+   {
+    "id": "pauline-saidi",
+    "nom": "Pauline Saidi",
+    "pole": "app",
+    "poste": "Expert onboarding",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide et la variante 2026-12-26-reel-samedi annonce une sortie de samedi sans date, heure, lieu, prix, artistes ni style sourcés : la promesse du titre n'est tenue par aucune fiche, ce qui viole la règle d'absence d'information inventée et le critère de tenir la promesse du titre.",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. Les corrections demandées au tour précédent sont répétées à l'identique (doublons dans la liste) et n'ont pas été appliquées, ce qui pose un problème de suivi.",
+     "Le test des 15 000 personnes échoue : une légende sans contenu concret (« retrouvez les soirées annoncées ») et un CTA familier (« Envoie-le à ceux avec qui tu sors ») ne font pas pro, alors que Shotgun ou DICE affichent systématiquement la soirée, le lieu et le prix. Le reel du 19/12 a fait 847 de portée et 3 enregistrements, mais ce résultat ne couvre pas une promesse non sourcée."
+    ],
+    "risque": "Publier un reel qui promet une sortie du week-end du 26 décembre sans fiche de soirée ni vidéo vérifiée expose Teufy à une information inventée diffusée sur Instagram, avec une date et un contenu non confirmés, et à une perte de confiance des abonnés qui se déplacent pour une soirée inexistante ou mal décrite.",
+    "amelioration": "Ne publier qu'une fois une fiche source complète (date, heure, lieu, prix, artistes, style) rattachée à une soirée réelle, avec la vraie affiche officielle en vidéo et tag uniquement des comptes de comptes_instagram_verifies ; en attendant, remplacer le CTA par « Retrouvez le programme sur teufyparty.com (lien en bio). » et supprimer la mention « samedi 26 » de la variante."
+   },
+   {
+    "id": "assia-chevalier",
+    "nom": "Assia Chevalier",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source (date, heure, lieu, prix, artistes, style) ne vient étayer le titre, alors que la règle de Teufy interdit tout élément non sourcé. Le 26 de la variante n'est repris ni par une fiche ni par la légende.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et le test du sujet en vrai ne peut pas être passé.",
+     "Le texte tient mal sa promesse : « Après 3 jours de repas de famille » annonce une sortie, et la légende ne donne qu'une redirection vers teufyparty.com répétée deux fois, avec un CTA familier. Les corrections des tours précédents n'ont pas été appliquées. Le reel du 19/12 a fait 847 de portée et 3 enregistrements parce qu'il y avait une promesse précise : ici il n'y a rien à réserver."
+    ],
+    "risque": "Publier un reel qui promet une sortie du week-end sans soirée identifiable envoie des jeunes de 17 à 30 ans vers un site sans rien à leur montrer, ce qui casse la confiance et l'image pro de Teufy face à Shotgun ou Dice, et expose la marque à une plainte pour information non sourcée.",
+    "amelioration": "Choisir une soirée réelle du samedi 26 avec une fiche source complète (date, heure, lieu, prix, artistes, style), utiliser l'affiche officielle ou une vraie photo de la soirée dans la vidéo, écrire une légende sobre qui renvoie vers teufyparty.com sans CTA familier, tagger uniquement les comptes de comptes_instagram_verifies et respecter le délai de 10 jours si la soirée a déjà été postée."
+   },
+   {
+    "id": "quentin-moreau",
+    "nom": "Quentin Moreau",
+    "pole": "redaction",
+    "poste": "Secrétaire de rédaction",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source ne vient étayer la date du samedi 26, l'heure, le lieu, le prix, les artistes ni le style, alors que le titre et la variante promettent une sortie précise. Sans source, je ne peux rien valider.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la règle de montrer le sujet en vrai n'est donc pas respectée.",
+     "Le texte ne tient pas le test des 15 000 : « Après les repas de famille » et « Envoie-le à ceux avec qui tu sors » sont flous, familiers et ne font pas pro, et la légende répète deux fois « Consultez le programme » sans rien montrer du programme."
+    ],
+    "risque": "Publier une promesse de sortie du week-end sans soirée sourcée ni vidéo vérifiée expose Teufy à une publication trompeuse, qui ne tient pas la promesse de son titre, et à des réservations ou partages qui se retournent contre la marque.",
+    "amelioration": "Rattacher le reel à une soirée réelle dont la fiche source est complète (date, heure, lieu, prix, artistes, style), montrer une vraie photo ou l'affiche officielle, tagger uniquement les comptes de comptes_instagram_verifies, remplacer le CTA familier par une formulation sobre renvoyant vers teufyparty.com, et ne republier aucune soirée avant 10 jours."
+   },
+   {
+    "id": "axel-camara",
+    "nom": "Axel Camara",
+    "pole": "data",
+    "poste": "Analyste performance",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source, donc ni date, ni heure, ni lieu, ni prix, ni artistes, ni style. La variante 2026-12-26-reel-samedi promet pourtant une sortie du week-end que rien ne sourcé ne vient étayer, ce qui viole la règle d'absence d'information inventée et la règle de tenir la promesse du titre.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier qu'on voit une vraie soirée ou une affiche officielle, et le titre seul ne suffit pas à faire passer le test des 15 000 : c'est un slogan d'humeur, pas une raison de sortir. Le test de pertinence et de professionnalisme ne passe pas en l'état.",
+     "La légende répète deux fois la même phrase sur teufyparty.com, et le CTA « Envoie-le à ceux avec qui tu sors » a un ton familier que le robot lui-même a déjà signalé. Ça fait amateur, pas comme Shotgun ou Dice. Les résultats récents vont dans le même sens : le format prêt sans soirée sourcée n'a fait que 0 à 3 enregistrements, et les posts bonplan sans fiche ont peu porté."
+    ],
+    "risque": "Publier ce reel revient à promettre une sortie du week-end sans aucune soirée derrière, ce qui frustre les abonnés, abîme la crédibilité de Teufy auprès des 17-30 ans de la Côte et risque de publier une date et un contenu non sourcés, en contradiction directe avec les règles non négociables du directeur.",
+    "amelioration": "Refaire le post autour d'une vraie soirée : créer la fiche source complète (date, heure, lieu, prix, artistes, style) avec l'affiche officielle comme visuel vidéo, renommer le titre pour qu'il colle à cette soirée, n'utiliser que des comptes de comptes_instagram_verifies, remplacer le CTA familier par une formulation sobre renvoyant vers teufyparty.com et supprimer la phrase dupliquée. Attendre ensuite le délai de 10 jours avant toute reprise de cette soirée."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune fiche de soirée (champ soirees vide) : le titre « Après 3 jours de repas de famille » et la variante « 2026-12-26-reel-samedi » promettent une sortie du samedi sans date, heure, lieu, prix, artistes ni style sourcés, ce qui viole la règle d'aucune information inventée.",
+     "Le titre ne tient pas sa promesse : rien dans le post ne précise une soirée concrète, et la légende renvoie seulement vers teufyparty.com sans rien montrer. Le test des 15 000 personnes n'est pas passé : ça ne donne ni envie, ni information utile, et ça ne fait pas pro à la Shotgun ou Dice.",
+     "Aucune vidéo n'est fournie et aucune affiche officielle n'est citée, donc impossible de vérifier la règle de montrer le sujet en vrai. Les résultats récents montrent que les posts « bonplan » et « commercial » sans soirée précise plafonnent entre 146 et 197 de portée, avec 0 à 1 enregistrement."
+    ],
+    "risque": "Publier un reel sans soirée sourcée ni vidéo vérifiée expose Teufy à promettre une sortie inexistante ou mal décrite, avec une image floue et peu crédible face au public de 17 à 30 ans, et à reproduire la faible traction des posts sans sujet précis.",
+    "amelioration": "Ne pas publier en l'état. Rattacher le reel à une vraie fiche de soirée complète (date, heure, lieu, prix, artistes, style, source), montrer l'affiche officielle ou une vraie photo de la soirée dans la vidéo, remplacer le CTA familier par une formulation sobre du type « Programme complet sur teufyparty.com », et ne tagger que les comptes de comptes_instagram_verifies. Pour la DA, privilégier couleurs crème et corail avec vraies affiches plutôt qu'une couverture sombre ou terne."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne contient aucune soirée : le champ soirees est vide, donc la promesse d'une sortie du week-end (variante 2026-12-26-reel-samedi) n'est adossée à aucune date, heure, lieu, prix, artistes ni style sourcés, ce qui viole la règle d'information non inventée.",
+     "Aucune vidéo du reel n'est fournie : impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et le titre « Après 3 jours de repas de famille » ne tient aucune promesse vérifiable.",
+     "La légende est répétitive (« Consultez le programme sur teufyparty.com » après « retrouvez les soirées annoncées sur teufyparty.com ») et le CTA « Envoie-le à ceux avec qui tu sors » est familier, sans valeur pour le test des 15 000 personnes ; il ne ferait pas pro à côté de Shotgun ou Dice. Les résultats récents confirment que les posts sans soirée précise sous-performent (146 à 197 de portée pour les posts bonplan et commercial), alors que le reel « Moi qui avais dit je sors pas » atteint 847 de portée avec 3 enregistrements."
+    ],
+    "risque": "Publier un reel sans soirée sourcée ni vidéo vérifiée expose Teufy à promettre une sortie datée (samedi 26) qui n'existe pas dans la fiche, et à mettre en avant une vidéo non contrôlée ; si la vidéo contient un nom seul sur une photo d'ambiance, la règle est violée directement.",
+    "amelioration": "Rattacher le reel à une vraie fiche de soirée complète (date, heure, lieu, prix, artistes, style, source), fournir la vidéo et vérifier qu'elle montre une vraie soirée ou l'affiche officielle, remplacer le CTA familier par une formulation sobre renvoyant vers teufyparty.com, et ne taguer que des comptes de comptes_instagram_verifies. Sans cela, je ne publie pas. Concernant les visuels : aucun visuel fixe n'est joint au dossier, donc je ne peux pas juger la lisibilité ni la DA ; une couverture de grille doit rester lumineuse (crème, corail, vraies affiches), pas sombre."
+   }
+  ],
+  "debat": [
+   {
+    "id": "solene-aubert",
+    "repond_a": "lilou-mercier",
+    "argument": "Lilou a raison sur la règle de non-invention, mais le vrai problème n'est pas la forme : c'est la promesse du titre qui n'a aucune fiche derrière elle. Je garde refuser tant que la fiche source et la vidéo ne sont pas rattachées.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "baptiste-mansouri",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin me convainc sur le point central : le format reel-samedi a fait 847 de portée et 3 enregistrements quand il était adossé à une vraie sortie. On garde le format et on repart d'une fiche source complète. Je passe à corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "salome-lemoine",
+    "repond_a": "malik-benali",
+    "argument": "Malik a raison sur le CTA familier et sur la répétition de teufyparty.com. J'ajoute que le test des 15 000 échoue d'abord parce qu'on ne peut pas dire quoi réserver, avant même le ton. Refuser en l'état.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "malik-benali",
+    "repond_a": "kenza-hamdi",
+    "argument": "Kenza a raison de pointer les corrections dupliquées, mais c'est un point de process, pas de contenu. Je ne fais pas du suivi la raison du refus : le fond reste l'absence de soirée sourcée et de vidéo vérifiée. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "raphael-amrani",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo a raison : la légende ne cite aucune soirée et rien ne permet de tenir la promesse. Je ne dirais pas que la faible portée vient seulement de là, mais sans contenu sourcé le post n'a pas de raison de passer. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "axel-camara",
+    "argument": "Axel a raison : le titre seul n'est pas une raison de sortir, c'est un slogan d'humeur. Changer le CTA ne corrige pas un post qui ne montre aucune soirée. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-renard",
+    "repond_a": "solene-aubert",
+    "argument": "Solène a raison sur le test des 15 000 et sur la promesse non tenue, mais le reel n'est pas le problème : c'est la fiche absente. Une fois une soirée sourcée rattachée et une vraie affiche montrée, je passe le post en corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lilou-mercier",
+    "repond_a": "inaya-ricci",
+    "argument": "Inaya a raison : le CTA demandé en correction n'a pas été appliqué, c'est une faute de suivi qui se voit. Je maintiens refuser parce que la vidéo et la fiche manquent toujours.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "inaya-ricci",
+    "repond_a": "nina-amrani",
+    "argument": "Nina a raison sur la répétition de teufyparty.com et sur l'absence d'accroche concrète. J'ajoute que la correction du CTA n'a pas été faite. Refuser tant que le contenu n'est pas sourcé.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "quentin-rolland",
+    "argument": "Quentin a raison : le 847 vient d'une accroche précise avec une vraie sortie. Ça montre ce qui manque au post, mais ça ne le rend pas publiable. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-rolland",
+    "repond_a": "pauline-saidi",
+    "argument": "Pauline a raison sur le risque d'information inventée diffusée sur Instagram. Le point sur les corrections répétées est juste aussi. Je reste sur refuser, la fiche source et la vidéo sont obligatoires.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "kenza-hamdi",
+    "repond_a": "baptiste-mansouri",
+    "argument": "Baptiste a raison sur la règle de non-invention et sur la promesse du titre. Mon point sur l'agenda générique se corrige avec une fiche précise, donc je maintiens refuser pour l'instant.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "pauline-saidi",
+    "repond_a": "assia-chevalier",
+    "argument": "Assia a raison de pointer le 26 repris nulle part : c'est la question centrale, et c'est aussi ce qui exposerait Teufy à une plainte. Refuser sans fiche datée.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "assia-chevalier",
+    "repond_a": "samy-garcia",
+    "argument": "Samy a raison : les posts sans soirée précise restent entre 146 et 197 de portée. Ça renforce mon point sur le besoin d'une fiche, sans changer mon vote. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-moreau",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le nom seul sur une photo d'ambiance et sur la règle du sujet montré en vrai. Sans fiche source, je ne peux rien valider. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "axel-camara",
+    "repond_a": "raphael-amrani",
+    "argument": "Raphaël a raison : c'est une promesse de week-end sans contenu. Je rajoute que le test de pertinence passe avant le ton, et que le ton ne rattrape pas un post vide. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin a raison : le format a déjà marché avec une vraie sortie. Mon point sur l'image floue vient de l'absence de visuel vérifié, pas du format. Si une vraie affiche est fournie avec une fiche, je passe en corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "solene-aubert",
+    "argument": "Solène a raison sur la promesse non tenue du samedi 26. Sans vidéo vérifiée ni fiche, je maintiens refuser.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "solene-aubert",
+    "baptiste-mansouri",
+    "salome-lemoine",
+    "malik-benali",
+    "raphael-amrani",
+    "enzo-conti",
+    "valentin-renard",
+    "lilou-mercier",
+    "inaya-ricci",
+    "nina-amrani",
+    "quentin-rolland",
+    "kenza-hamdi",
+    "pauline-saidi",
+    "assia-chevalier",
+    "quentin-moreau",
+    "axel-camara"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "pret-2026-12-26-reel-samedi-suite--choix5",
+   "titre": "Après 3 jours de repas de famille",
+   "type": "pret",
+   "variante": "2026-12-26-reel-samedi",
+   "legende": "Après les repas de famille, retrouvez les soirées annoncées sur teufyparty.com (lien en bio). #TeufyParty\n\nEnvoie-le à ceux avec qui tu sors."
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Dossier sans soiree citee (soirees vide) : la legende annonce « retrouvez les soirees annoncees » sans aucune fiche source pour la confirmer, ce qui est une promesse non sourcee. ; Le CTA « Envoie-le à ceux avec qui tu sors » est toujours present dans la legende alors que la correction demandee au tour precedent exigeait de le remplacer par une formulation sobre renvoyant vers teufyparty.com. ; La video du reel n'est pas verifiable dans le dossier : rien n'atteste qu'elle montre une vraie soiree ou une affiche officielle, alors que la correction demandee l'exigeait avant publication. ; Le titre « Apres 3 jours de repas de famille » n'est pas aligne sur le contenu reel, puisque aucune soiree n'est citee pour appuyer la promesse de sortie implicite du reel.",
+  "le": "2026-12-26T12:24:14.211Z",
+  "important": true,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 3,
+   "refuser": 15
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Dossier sans soiree citee (soirees vide) : la legende annonce « retrouvez les soirees annoncees » sans aucune fiche source pour la confirmer, ce qui est une promesse non sourcee.",
+    "Le CTA « Envoie-le à ceux avec qui tu sors » est toujours present dans la legende alors que la correction demandee au tour precedent exigeait de le remplacer par une formulation sobre renvoyant vers teufyparty.com.",
+    "La video du reel n'est pas verifiable dans le dossier : rien n'atteste qu'elle montre une vraie soiree ou une affiche officielle, alors que la correction demandee l'exigeait avant publication.",
+    "Le titre « Apres 3 jours de repas de famille » n'est pas aligne sur le contenu reel, puisque aucune soiree n'est citee pour appuyer la promesse de sortie implicite du reel."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende actuelle n'est pas corrigée : le CTA « Envoie-le à ceux avec qui tu sors » est toujours présent alors que la correction demandée le remplaçait par une formulation sobre renvoyant vers teufyparty.com. Elle affirme aussi « retrouvez les soirées annoncées » alors que le champ soirees est vide : aucune fiche source ne confirme l'existence d'une soirée annoncée, donc ce fait écrit n'est pas sourcé.",
+   "corrections": [
+    "Remplacer le CTA « Envoie-le à ceux avec qui tu sors » par une formulation sobre renvoyant vers teufyparty.com.",
+    "Supprimer ou reformuler « retrouvez les soirées annoncées » tant qu'aucune fiche source ne confirme une soirée annoncée.",
+    "Rattacher une fiche source complète (date, heure, lieu, prix, artistes, style) si une soirée est citée, et ne tagger que les comptes de comptes_instagram_verifies.",
+    "Ne mentionner aucun samedi ni aucune date dans le texte tant qu'aucune fiche ne les confirme.",
+    "Vérifier avant publication que la vidéo montre une vraie soirée ou une affiche officielle, sans nom seul sur une photo d'ambiance.",
+    "Aligner le titre sur le contenu réel : ne pas promettre de sortie de week-end tant qu'aucune soirée n'est citée."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant : la rédaction en chef refuse le post, et la légende actuelle n'est pas corrigée. Le CTA « Envoie-le à ceux avec qui tu sors » est toujours présent alors que la correction demandée le remplaçait par une formulation sobre renvoyant vers teufyparty.com. La légende affirme « retrouvez les soirées annoncées » alors que le champ soirees est vide : aucune fiche source ne confirme une soirée annoncée, donc cette promesse n'est pas sourcée. Le titre « Après 3 jours de repas de famille » promet une sortie que rien ne vient étayer, et la vidéo du reel n'est pas vérifiable comme vraie soirée ou affiche officielle.",
+   "corrections": [
+    "Remplacer le CTA « Envoie-le à ceux avec qui tu sors » par une formulation sobre renvoyant vers teufyparty.com.",
+    "Supprimer ou reformuler « retrouvez les soirées annoncées » tant qu'aucune fiche source ne confirme une soirée annoncée.",
+    "Rattacher une fiche source complète (date, heure, lieu, prix, artistes, style) si une soirée est citée, et ne tagger que les comptes de comptes_instagram_verifies.",
+    "Ne mentionner aucun samedi ni aucune date dans le texte tant qu'aucune fiche ne les confirme.",
+    "Vérifier avant publication que la vidéo montre une vraie soirée ou une affiche officielle, sans nom seul sur une photo d'ambiance.",
+    "Aligner le titre sur le contenu réel : ne pas promettre de sortie de week-end tant qu'aucune soirée n'est citée."
+   ]
+  },
+  "avis": [
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Après 3 jours de repas de famille » combiné à la variante « 2026-12-26-reel-samedi » promet une sortie du samedi 26, mais le champ soirees est vide : aucune date, heure, lieu, prix, artistes ni style ne sont sourcés. Ça viole la règle d'or (rien d'inventé) et la promesse du titre n'est pas tenue.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier que le reel montre une vraie soirée ou une affiche officielle, alors que c'est la règle de montrer le sujet en vrai. Le même point est déjà remonté au tour précédent et n'a pas été corrigé.",
+     "Le test des 15 000 échoue : un jeune de 17 à 30 ans qui tombe sur ce reel ne sait pas quoi faire, où aller ni combien ça coûte, et la légende répète deux fois « consultez le programme » sans rien montrer. Ça ne fait pas pro, à côté de Shotgun ou Dice. Le format reel a pourtant bien marché le 19/12 (847 de portée, 3 enregistrements), donc le problème est le fond, pas la forme."
+    ],
+    "risque": "Publier un reel qui promet une sortie de week-end sans soirée sourcée expose Teufy à une annonce fausse ou invérifiable, sur un compte institutionnel, et fait perdre la confiance d'une audience déjà sensible à la fausse rareté et aux promesses vides. Les résultats des posts « bonplan » et « commercial » récents (146 à 197 de portée, presque aucun partage) montrent que sans contenu concret l'audience ne suit pas.",
+    "amelioration": "Ne rien publier tant qu'il n'y a pas de fiche de soirée complète (date, heure, lieu, prix, artistes, style, tirés du champ source), avec une vraie affiche officielle en vidéo, sans emoji ni nom seul sur une photo d'ambiance. Remplacer la légende par une formulation sobre du type « Retrouvez le programme sur teufyparty.com », sans « Envoie-le à ceux avec qui tu sors ». Taguer uniquement les comptes de comptes_instagram_verifies et vérifier la règle des 10 jours avant toute republication."
+   },
+   {
+    "id": "baptiste-mansouri",
+    "nom": "Baptiste Mansouri",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide et la variante 2026-12-26-reel-samedi promet une sortie du samedi sans date, heure, lieu, prix, artistes ni style sourcés : la règle de non-invention et la promesse du titre ne sont pas tenues.",
+     "Aucune vidéo n'est fournie pour le reel, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la règle du sujet montré en vrai n'est pas contrôlable.",
+     "La légende répète deux fois la même phrase, garde le CTA familier « Envoie-le à ceux avec qui tu sors » malgré la recommandation déjà faite, et ne donne aucun contenu concret : au test des 15 000 jeunes de la Côte, ça ne donne pas envie et ça ne fait pas pro, comme Shotgun ou Dice."
+    ],
+    "risque": "Publier un reel qui annonce une sortie du week-end sans fiche source expose Teufy à une information inventée (date, lieu, style) et à un visuel non vérifié, ce qui contredit directement les règles non négociables du directeur ; en plus, les corrections demandées au tour précédent n'ont pas été appliquées.",
+    "amelioration": "Rattacher le reel à une fiche source complète (date, heure, lieu, prix, artistes, style) prise dans un événement réel et vérifié, filmer ou utiliser une vraie affiche officielle plutôt qu'un nom seul, réécrire le titre pour qu'il tienne la promesse de la fiche, remplacer le CTA familier par « Programme complet sur teufyparty.com, lien en bio » et supprimer la phrase dupliquée. Idées complémentaires à tester ensuite : un carrousel des soirées du week-end avec affiches officielles, une story interactive de type sondage « Tu sors samedi ? » renvoyant vers la fiche, et un reel de la grille des fêtes de fin d'année."
+   },
+   {
+    "id": "salome-lemoine",
+    "nom": "Salomé Lemoine",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source n'est rattachée au post, donc ni date, ni heure, ni lieu, ni prix, ni artistes, ni style ne sont sourcés, alors que la règle de Teufy exige que ces informations viennent de la fiche.",
+     "Le titre « Après 3 jours de repas de famille » combiné à la variante 2026-12-26-reel-samedi promet une sortie du samedi 26 sans rien derrière : la promesse du titre n'est pas tenue, et la date du samedi 26 n'est reprise ni par une fiche ni par la légende.",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. La légende renvoie vers un programme qu'elle ne montre pas, et le CTA « Envoie-le à ceux avec qui tu sors » reste familier et ne renvoie à rien de concret."
+    ],
+    "risque": "Publier un reel qui annonce une sortie de samedi sans fiche source, sans date ni lieu ni prix, induit les jeunes de la Côte en erreur et ne passe pas le test des 15 000 personnes : on attire des gens qui cherchent une soirée et ne trouvent rien à réserver, ce qui abîme la crédibilité du compte et sa portée future.",
+    "amelioration": "Rattacher le reel à une vraie soirée avec une fiche source complète (date, heure, lieu, prix, artistes, style), montrer dans la vidéo son affiche officielle ou une vraie photo de la soirée, aligner le titre sur cette fiche, remplacer le CTA par « Retrouvez le programme sur teufyparty.com », et ne tagger que des comptes de comptes_instagram_verifies."
+   },
+   {
+    "id": "malik-benali",
+    "nom": "Malik Benali",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide et aucune fiche source n'est fournie : date, heure, lieu, prix, artistes et style restent non sourcés, alors que le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du week-end précise. Ça ne passe ni la règle de la fiche source ni le test des 15 000, parce qu'un jeune de 17 à 30 ans qui clique ne trouve rien de concret à réserver.",
+     "Aucune vidéo n'est fournie pour le reel. Impossible de vérifier qu'il montre une vraie soirée ou une affiche officielle, donc la règle de montrer le sujet en vrai n'est pas tenue. Les deux recommandations du tour précédent restent sans réponse.",
+     "Le CTA « Envoie-le à ceux avec qui tu sors » est familier et ne renvoie vers rien de précis, et la légende répète deux fois « Consultez le programme sur teufyparty.com ». Les résultats récents montrent que les posts sans soirée identifiée tournent autour de 150 à 200 de portée et 0 à 1 enregistrement, alors que le reel du 19/12 monte à 847 de portée avec des soirées réelles."
+    ],
+    "risque": "Publier maintenant un reel qui promet une sortie du samedi sans soirée sourcée, sans vidéo vérifiée et avec un CTA familier. On expose Teufy à une promesse non tenue (date, lieu, style inventés ou simplement absents), à une règle non respectée du directeur, et on brûle une audience qu'on n'aura pas deux fois.",
+    "amelioration": "Rattacher le post à une soirée réelle du week-end dont la fiche source est complète (date, heure, lieu, prix, artistes, style), utiliser la vraie affiche officielle ou une vidéo tournée sur un événement réel, faire correspondre le titre à ces éléments (période, genre, prix), tagguer uniquement les comptes de comptes_instagram_verifies, et remplacer le CTA par une formule sobre du type « Programme et réservations sur teufyparty.com ». Si une soirée du même type a déjà été publiée il y a moins de 10 jours, attendre avant de la repasser."
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post n'a aucune fiche de soirée (champ soirees vide) et la légende ne donne ni date, ni heure, ni lieu, ni prix, ni artistes, ni style, alors que le titre et la variante 2026-12-26-reel-samedi promettent une sortie du week-end. C'est une promesse non sourcée, contraire à la règle de la fiche source.",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. Le reel ne passe donc pas la règle de montrer le sujet en vrai, et le test des 15 000 jeunes ne peut pas être fait sur du vide.",
+     "Le CTA « Envoie-le à ceux avec qui tu sors » est familier, et la légende répète deux fois le renvoi vers teufyparty.com. Ça fait amateur, pas pro à la Shotgun ou Dice, et ça ne donne aucune raison concrète de cliquer."
+    ],
+    "risque": "Publier un reel qui annonce une sortie du samedi 26 sans soirée sourcée revient à inventer une offre : les jeunes qui cliquent ne trouvent rien de précis, la crédibilité de Teufy prend un coup, et la règle de non-invention du directeur est violée. Les résultats récents montrent d'ailleurs que les posts vagues tombent à 146-200 de portée.",
+    "amelioration": "Ne pas publier en l'état. Rattacher le reel à une vraie fiche de soirée complète (date, heure, lieu, prix, artistes, style issus du champ source), montrer la vraie affiche officielle ou une vraie vidéo de la soirée, tagger uniquement les comptes de comptes_instagram_verifies, et remplacer le CTA familier par une formulation sobre du type « Programme complet sur teufyparty.com (lien en bio). »"
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide et la legende ne cite aucune soiree : date, heure, lieu, prix, artistes et style ne sont sourcés nulle part, alors que la règle de Teufy interdit toute information non issue d'une fiche source.",
+     "Le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du samedi sans que le post la tienne : le public du test des 15 000 jeunes ne saura ni où aller ni quoi faire, donc ni envie ni pertinence.",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la légende reste un CTA familier (« Envoie-le à ceux avec qui tu sors ») qui ne fait pas pro, contrairement à Shotgun ou Dice."
+    ],
+    "risque": "Publier ce reel fait le même constat que les posts sans soirée récents : portée faible et aucun enregistrement attendu, tout en risquant de tromper l'audience sur une sortie du 26 qui n'existe pas dans les données, et de violer la règle de montrer le sujet en vrai.",
+    "amelioration": "Reprendre le post autour d'une vraie soirée du samedi 26 décembre 2026, avec une fiche source complète (date, heure, lieu, prix, artistes, style), une affiche officielle ou une vraie photo dans la vidéo, un titre qui annonce cette soirée précise, et une légende sobre renvoyant vers teufyparty.com, en tagant uniquement les comptes de comptes_instagram_verifies."
+   },
+   {
+    "id": "valentin-renard",
+    "nom": "Valentin Renard",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source ne fournit date, heure, lieu, prix, artistes ni style, alors que le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du samedi. Le post ne tient pas sa promesse et enfreint la règle d'absence d'information inventée.",
+     "Aucune vidéo n'est fournie et aucune affiche officielle n'est citée : impossible de vérifier qu'on montre le sujet en vrai, et la légende ne renvoie à aucun événement précis. Au test des 15 000 jeunes de la Côte, ça ne donne ni envie ni information, et ça ne fait pas pro.",
+     "Le format reel-samedi a déjà donné ses meilleurs chiffres quand il était adossé à une vraie sortie (847 de portée et 3 enregistrements le 19/12). Un post vide de contenu sourcé va plutôt brûler cette régularité, alors que c'est justement ce qu'on veut construire sur six mois. Les résultats des posts sans soirée (146 et 166 de portée) confirment qu'il faut du concret."
+    ],
+    "risque": "Publier un reel de samedi sans soirée sourcée, avec une vidéo non vérifiée, expose Teufy à une promesse non tenue (date et sortie inventées) et à une baisse de confiance du public, sans aucun gain de portée ni d'enregistrements.",
+    "amelioration": "Repartir d'une vraie fiche de soirée complète (date, heure, lieu, prix, artistes, style, tous issus de la source), choisir une affiche officielle ou une vraie vidéo filmée à l'appli, rédiger un titre qui annonce cette soirée précise, remplacer le CTA familier par « Retrouvez le programme sur teufyparty.com », et taguer seulement les comptes vérifiés de la fiche."
+   },
+   {
+    "id": "lilou-mercier",
+    "nom": "Lilou Mercier",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : le post promet des soirées annoncées et une sortie du samedi 26 sans aucune date, heure, lieu, prix, artistes ni style sourcés, ce qui viole la règle d'absence d'information inventée et ne tient pas la promesse du titre.",
+     "La vidéo n'est pas fournie : impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la règle de montrer le sujet en vrai n'est donc pas respectée. Le test des 15 000 jeunes échoue aussi : une formule vague sur les repas de famille ne donne ni envie ni image pro à la Shotgun ou Dice.",
+     "La légende répète deux fois la même consigne vers teufyparty.com, garde le CTA familier « Envoie-le à ceux avec qui tu sors » que le robot avait déjà reçu en correction, et ne fait rien pour convertir. Les corrections du tour précédent n'ont pas été appliquées."
+    ],
+    "risque": "Publier un reel qui annonce une sortie du week-end sans fiche source expose Teufy à une promesse trompeuse envers 17-30 ans de la Côte d'Azur, à une image de compte qui improvise, et au non-respect d'une règle non négociable du directeur, sans aucune donnée pour défendre le post.",
+    "amelioration": "Rattacher le reel à une vraie soirée : créer la fiche source complète (date, heure, lieu, prix, artistes, style), monter la vidéo à partir de l'affiche officielle ou d'une vraie photo de la soirée, réécrire le titre pour qu'il corresponde exactement à cette fiche, remplacer le CTA par une formule sobre du type Programme complet sur teufyparty.com, lien en bio, et ne taguer que les comptes de comptes_instagram_verifies."
+   },
+   {
+    "id": "inaya-ricci",
+    "nom": "Inaya Ricci",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source ne fournit date, heure, lieu, prix, artistes ni style, alors que la variante 2026-12-26-reel-samedi et le titre promettent une sortie du week-end. C'est une violation directe de la règle « aucune information inventée ».",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. La règle du sujet montré en vrai n'est pas respectée à ce stade.",
+     "Le CTA « Envoie-le à ceux avec qui tu sors » reste tel quel malgré la demande de correction, et la légende répète deux fois teufyparty.com sans rien proposer de concret. Le test des 15 000 personnes ne passe pas : ça ne fait pas pro et ça n'indique rien de précis à faire."
+    ],
+    "risque": "Publier une promesse de sortie sans date, lieu ni prix sourcés expose Teufy à une info fausse ou inventée, ce qui peut casser la confiance des abonnés et des réservations, et gaspiller le format reel qui a déjà fait 847 de portée sur une vraie accroche.",
+    "amelioration": "Reprendre le reel avec une vraie soirée de la Côte annoncée pour le 26/12 ou une autre date, avec une fiche source complète (date, heure, lieu, prix, artistes, style), une vidéo tirée d'une affiche officielle ou d'une vraie photo, un titre qui tient la promesse, une légende sobre renvoyant vers teufyparty.com une seule fois, et un tag uniquement sur les comptes de comptes_instagram_verifies. Si aucune soirée sourcée n'existe pour cette date, décaler le post plutôt que de publier une sortie inventée."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne contient aucune soirée : le champ soirees est vide, aucune fiche source ne donne date, heure, lieu, prix, artistes ni style, alors que la légende renvoie vers un programme sans rien montrer. Il promet une sortie du week-end (variante 2026-12-26-reel-samedi) sans rien de sourcé, ce qui viole la règle d'absence d'information inventée.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. Le test des 15 000 jeunes ne peut pas être passé sur un contenu dont on ne voit ni le sujet ni la promesse.",
+     "Le texte ne tient pas la route en pro : « Envoie-le à ceux avec qui tu sors » est familier, la légende répète deux fois « teufyparty.com » et le hashtag seul ne fait pas une accroche. Les résultats récents le confirment : le reel le plus efficace (« Moi qui avais dit je sors pas », 847 de portée, 3 enregistrements) avait un sujet clair, pas une phrase d'ambiance."
+    ],
+    "risque": "Publier un reel de week-end sans soirée sourcée fait promettre à Teufy une sortie qu'on ne peut pas décrire, ce qui casse la confiance des abonnés et expose le compte à une règle non négociable du directeur. Un post de ce type dilue aussi la marque avec une portée qui reste faible, à l'image de la série bonplan à 146-197 de portée.",
+    "amelioration": "Rattacher le reel à une fiche source complète d'une soirée réelle du 26 décembre (date, heure, lieu, prix, artistes, style, tirés du champ source), montrer dans la vidéo son affiche officielle ou une vraie photo de la soirée, tagger uniquement les comptes de comptes_instagram_verifies, remplacer le CTA par une formulation sobre du type « Programme et réservations sur teufyparty.com », et reprendre un titre qui annonce le sujet (nom de la soirée, genre, prix) plutôt qu'une phrase d'ambiance."
+   },
+   {
+    "id": "quentin-rolland",
+    "nom": "Quentin Rolland",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : le post ne rattache aucune soiree a une fiche source, donc aucune date, heure, lieu, prix, artiste ni style ne peut etre verifie, ce qui viole la regle « aucune information inventee ».",
+     "Le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du samedi 26 que ni la legende ni une fiche ne confirment : la promesse du titre n'est pas tenue, et la date du 26 est non sourcee.",
+     "Aucune video n'est fournie pour le reel : impossible de verifier qu'elle montre une vraie soiree ou une affiche officielle. Au test des 15 000, un reel qui ne montre rien de concret et renvoie vers un site ne donne pas envie et ne fait pas pro. Le format reel-samedi a pourtant fait 847 de portee et 3 enregistrements le 19/12, donc le format marche : il lui faut du concret."
+    ],
+    "risque": "Publier ce reel revient a promettre une sortie du week-end sans rien derriere : soiree inventee ou non sourcee, video absente ou non verifiable, et une legende qui repete teufyparty.com deux fois sans information utile. Risque de desinteret, de perte de credibilite aupres des 17-30 ans, et de non-conformite aux regles du directeur.",
+    "amelioration": "Ne pas publier en l'etat. Choisir une soiree reelle, creer sa fiche source complete (date, heure, lieu, prix, artistes, style), monter le reel avec son affiche officielle ou une vraie photo de la soiree, puis reecrire la legende sobrement : « Le programme de la semaine est en ligne sur teufyparty.com (lien en bio). » Titre aligne sur la soiree reelle, et taguer uniquement les comptes de comptes_instagram_verifies."
+   },
+   {
+    "id": "kenza-hamdi",
+    "nom": "Kenza Hamdi",
+    "pole": "site",
+    "poste": "Expert SEO",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post n'a aucune fiche de soirée (champ soirees vide) : ni date, ni heure, ni lieu, ni prix, ni artistes, ni style ne sont sourcés, alors que le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du samedi 26 que rien ne permet de tenir.",
+     "Les corrections du tour précédent ne sont pas appliquées : le CTA « Envoie-le à ceux avec qui tu sors » reste familier, aucune vidéo n'est fournie pour vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la liste de corrections est dupliquée, donc le robot n'a pas traité son propre retour.",
+     "Au test des 15 000, un lien vers un agenda générique sans sujet précis ne donne ni envie ni impression pro. Le reel « Moi qui avais dit je sors pas » a fait 847 de portée et 3 enregistrements parce qu'il avait une accroche, mais les posts bonplan et commerciaux sans soirée identifiée sont restés entre 146 et 197 de portée : sans sujet, la vitalité ne suit pas."
+    ],
+    "risque": "Publier une promesse de sortie du 26 sans date, lieu ni prix sourcés viole la règle des fiches sources et la règle de tenir la promesse du titre : perte de confiance de l'audience, signalements possibles et posts qui font de la portée mais aucun enregistrement.",
+    "amelioration": "Rattacher le reel à une vraie soirée avec une fiche source complète (date, heure, lieu, prix, artistes, style), montrer sa vraie affiche officielle ou une vidéo réelle de l'événement, garder l'accroche « Moi qui avais dit je sors pas » si elle colle à la soirée, remplacer le CTA par « Retrouvez le programme complet sur teufyparty.com, lien en bio », et taguer uniquement les comptes vérifiés de la fiche."
+   },
+   {
+    "id": "pauline-saidi",
+    "nom": "Pauline Saidi",
+    "pole": "app",
+    "poste": "Expert onboarding",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide et la variante 2026-12-26-reel-samedi annonce une sortie de samedi sans date, heure, lieu, prix, artistes ni style sourcés : la promesse du titre n'est tenue par aucune fiche, ce qui viole la règle d'absence d'information inventée et le critère de tenir la promesse du titre.",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. Les corrections demandées au tour précédent sont répétées à l'identique (doublons dans la liste) et n'ont pas été appliquées, ce qui pose un problème de suivi.",
+     "Le test des 15 000 personnes échoue : une légende sans contenu concret (« retrouvez les soirées annoncées ») et un CTA familier (« Envoie-le à ceux avec qui tu sors ») ne font pas pro, alors que Shotgun ou DICE affichent systématiquement la soirée, le lieu et le prix. Le reel du 19/12 a fait 847 de portée et 3 enregistrements, mais ce résultat ne couvre pas une promesse non sourcée."
+    ],
+    "risque": "Publier un reel qui promet une sortie du week-end du 26 décembre sans fiche de soirée ni vidéo vérifiée expose Teufy à une information inventée diffusée sur Instagram, avec une date et un contenu non confirmés, et à une perte de confiance des abonnés qui se déplacent pour une soirée inexistante ou mal décrite.",
+    "amelioration": "Ne publier qu'une fois une fiche source complète (date, heure, lieu, prix, artistes, style) rattachée à une soirée réelle, avec la vraie affiche officielle en vidéo et tag uniquement des comptes de comptes_instagram_verifies ; en attendant, remplacer le CTA par « Retrouvez le programme sur teufyparty.com (lien en bio). » et supprimer la mention « samedi 26 » de la variante."
+   },
+   {
+    "id": "assia-chevalier",
+    "nom": "Assia Chevalier",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source (date, heure, lieu, prix, artistes, style) ne vient étayer le titre, alors que la règle de Teufy interdit tout élément non sourcé. Le 26 de la variante n'est repris ni par une fiche ni par la légende.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et le test du sujet en vrai ne peut pas être passé.",
+     "Le texte tient mal sa promesse : « Après 3 jours de repas de famille » annonce une sortie, et la légende ne donne qu'une redirection vers teufyparty.com répétée deux fois, avec un CTA familier. Les corrections des tours précédents n'ont pas été appliquées. Le reel du 19/12 a fait 847 de portée et 3 enregistrements parce qu'il y avait une promesse précise : ici il n'y a rien à réserver."
+    ],
+    "risque": "Publier un reel qui promet une sortie du week-end sans soirée identifiable envoie des jeunes de 17 à 30 ans vers un site sans rien à leur montrer, ce qui casse la confiance et l'image pro de Teufy face à Shotgun ou Dice, et expose la marque à une plainte pour information non sourcée.",
+    "amelioration": "Choisir une soirée réelle du samedi 26 avec une fiche source complète (date, heure, lieu, prix, artistes, style), utiliser l'affiche officielle ou une vraie photo de la soirée dans la vidéo, écrire une légende sobre qui renvoie vers teufyparty.com sans CTA familier, tagger uniquement les comptes de comptes_instagram_verifies et respecter le délai de 10 jours si la soirée a déjà été postée."
+   },
+   {
+    "id": "quentin-moreau",
+    "nom": "Quentin Moreau",
+    "pole": "redaction",
+    "poste": "Secrétaire de rédaction",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source ne vient étayer la date du samedi 26, l'heure, le lieu, le prix, les artistes ni le style, alors que le titre et la variante promettent une sortie précise. Sans source, je ne peux rien valider.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la règle de montrer le sujet en vrai n'est donc pas respectée.",
+     "Le texte ne tient pas le test des 15 000 : « Après les repas de famille » et « Envoie-le à ceux avec qui tu sors » sont flous, familiers et ne font pas pro, et la légende répète deux fois « Consultez le programme » sans rien montrer du programme."
+    ],
+    "risque": "Publier une promesse de sortie du week-end sans soirée sourcée ni vidéo vérifiée expose Teufy à une publication trompeuse, qui ne tient pas la promesse de son titre, et à des réservations ou partages qui se retournent contre la marque.",
+    "amelioration": "Rattacher le reel à une soirée réelle dont la fiche source est complète (date, heure, lieu, prix, artistes, style), montrer une vraie photo ou l'affiche officielle, tagger uniquement les comptes de comptes_instagram_verifies, remplacer le CTA familier par une formulation sobre renvoyant vers teufyparty.com, et ne republier aucune soirée avant 10 jours."
+   },
+   {
+    "id": "axel-camara",
+    "nom": "Axel Camara",
+    "pole": "data",
+    "poste": "Analyste performance",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source, donc ni date, ni heure, ni lieu, ni prix, ni artistes, ni style. La variante 2026-12-26-reel-samedi promet pourtant une sortie du week-end que rien ne sourcé ne vient étayer, ce qui viole la règle d'absence d'information inventée et la règle de tenir la promesse du titre.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier qu'on voit une vraie soirée ou une affiche officielle, et le titre seul ne suffit pas à faire passer le test des 15 000 : c'est un slogan d'humeur, pas une raison de sortir. Le test de pertinence et de professionnalisme ne passe pas en l'état.",
+     "La légende répète deux fois la même phrase sur teufyparty.com, et le CTA « Envoie-le à ceux avec qui tu sors » a un ton familier que le robot lui-même a déjà signalé. Ça fait amateur, pas comme Shotgun ou Dice. Les résultats récents vont dans le même sens : le format prêt sans soirée sourcée n'a fait que 0 à 3 enregistrements, et les posts bonplan sans fiche ont peu porté."
+    ],
+    "risque": "Publier ce reel revient à promettre une sortie du week-end sans aucune soirée derrière, ce qui frustre les abonnés, abîme la crédibilité de Teufy auprès des 17-30 ans de la Côte et risque de publier une date et un contenu non sourcés, en contradiction directe avec les règles non négociables du directeur.",
+    "amelioration": "Refaire le post autour d'une vraie soirée : créer la fiche source complète (date, heure, lieu, prix, artistes, style) avec l'affiche officielle comme visuel vidéo, renommer le titre pour qu'il colle à cette soirée, n'utiliser que des comptes de comptes_instagram_verifies, remplacer le CTA familier par une formulation sobre renvoyant vers teufyparty.com et supprimer la phrase dupliquée. Attendre ensuite le délai de 10 jours avant toute reprise de cette soirée."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune fiche de soirée (champ soirees vide) : le titre « Après 3 jours de repas de famille » et la variante « 2026-12-26-reel-samedi » promettent une sortie du samedi sans date, heure, lieu, prix, artistes ni style sourcés, ce qui viole la règle d'aucune information inventée.",
+     "Le titre ne tient pas sa promesse : rien dans le post ne précise une soirée concrète, et la légende renvoie seulement vers teufyparty.com sans rien montrer. Le test des 15 000 personnes n'est pas passé : ça ne donne ni envie, ni information utile, et ça ne fait pas pro à la Shotgun ou Dice.",
+     "Aucune vidéo n'est fournie et aucune affiche officielle n'est citée, donc impossible de vérifier la règle de montrer le sujet en vrai. Les résultats récents montrent que les posts « bonplan » et « commercial » sans soirée précise plafonnent entre 146 et 197 de portée, avec 0 à 1 enregistrement."
+    ],
+    "risque": "Publier un reel sans soirée sourcée ni vidéo vérifiée expose Teufy à promettre une sortie inexistante ou mal décrite, avec une image floue et peu crédible face au public de 17 à 30 ans, et à reproduire la faible traction des posts sans sujet précis.",
+    "amelioration": "Ne pas publier en l'état. Rattacher le reel à une vraie fiche de soirée complète (date, heure, lieu, prix, artistes, style, source), montrer l'affiche officielle ou une vraie photo de la soirée dans la vidéo, remplacer le CTA familier par une formulation sobre du type « Programme complet sur teufyparty.com », et ne tagger que les comptes de comptes_instagram_verifies. Pour la DA, privilégier couleurs crème et corail avec vraies affiches plutôt qu'une couverture sombre ou terne."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne contient aucune soirée : le champ soirees est vide, donc la promesse d'une sortie du week-end (variante 2026-12-26-reel-samedi) n'est adossée à aucune date, heure, lieu, prix, artistes ni style sourcés, ce qui viole la règle d'information non inventée.",
+     "Aucune vidéo du reel n'est fournie : impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et le titre « Après 3 jours de repas de famille » ne tient aucune promesse vérifiable.",
+     "La légende est répétitive (« Consultez le programme sur teufyparty.com » après « retrouvez les soirées annoncées sur teufyparty.com ») et le CTA « Envoie-le à ceux avec qui tu sors » est familier, sans valeur pour le test des 15 000 personnes ; il ne ferait pas pro à côté de Shotgun ou Dice. Les résultats récents confirment que les posts sans soirée précise sous-performent (146 à 197 de portée pour les posts bonplan et commercial), alors que le reel « Moi qui avais dit je sors pas » atteint 847 de portée avec 3 enregistrements."
+    ],
+    "risque": "Publier un reel sans soirée sourcée ni vidéo vérifiée expose Teufy à promettre une sortie datée (samedi 26) qui n'existe pas dans la fiche, et à mettre en avant une vidéo non contrôlée ; si la vidéo contient un nom seul sur une photo d'ambiance, la règle est violée directement.",
+    "amelioration": "Rattacher le reel à une vraie fiche de soirée complète (date, heure, lieu, prix, artistes, style, source), fournir la vidéo et vérifier qu'elle montre une vraie soirée ou l'affiche officielle, remplacer le CTA familier par une formulation sobre renvoyant vers teufyparty.com, et ne taguer que des comptes de comptes_instagram_verifies. Sans cela, je ne publie pas. Concernant les visuels : aucun visuel fixe n'est joint au dossier, donc je ne peux pas juger la lisibilité ni la DA ; une couverture de grille doit rester lumineuse (crème, corail, vraies affiches), pas sombre."
+   }
+  ],
+  "debat": [
+   {
+    "id": "solene-aubert",
+    "repond_a": "lilou-mercier",
+    "argument": "Lilou a raison sur la règle de non-invention, mais le vrai problème n'est pas la forme : c'est la promesse du titre qui n'a aucune fiche derrière elle. Je garde refuser tant que la fiche source et la vidéo ne sont pas rattachées.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "baptiste-mansouri",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin me convainc sur le point central : le format reel-samedi a fait 847 de portée et 3 enregistrements quand il était adossé à une vraie sortie. On garde le format et on repart d'une fiche source complète. Je passe à corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "salome-lemoine",
+    "repond_a": "malik-benali",
+    "argument": "Malik a raison sur le CTA familier et sur la répétition de teufyparty.com. J'ajoute que le test des 15 000 échoue d'abord parce qu'on ne peut pas dire quoi réserver, avant même le ton. Refuser en l'état.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "malik-benali",
+    "repond_a": "kenza-hamdi",
+    "argument": "Kenza a raison de pointer les corrections dupliquées, mais c'est un point de process, pas de contenu. Je ne fais pas du suivi la raison du refus : le fond reste l'absence de soirée sourcée et de vidéo vérifiée. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "raphael-amrani",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo a raison : la légende ne cite aucune soirée et rien ne permet de tenir la promesse. Je ne dirais pas que la faible portée vient seulement de là, mais sans contenu sourcé le post n'a pas de raison de passer. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "axel-camara",
+    "argument": "Axel a raison : le titre seul n'est pas une raison de sortir, c'est un slogan d'humeur. Changer le CTA ne corrige pas un post qui ne montre aucune soirée. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-renard",
+    "repond_a": "solene-aubert",
+    "argument": "Solène a raison sur le test des 15 000 et sur la promesse non tenue, mais le reel n'est pas le problème : c'est la fiche absente. Une fois une soirée sourcée rattachée et une vraie affiche montrée, je passe le post en corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lilou-mercier",
+    "repond_a": "inaya-ricci",
+    "argument": "Inaya a raison : le CTA demandé en correction n'a pas été appliqué, c'est une faute de suivi qui se voit. Je maintiens refuser parce que la vidéo et la fiche manquent toujours.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "inaya-ricci",
+    "repond_a": "nina-amrani",
+    "argument": "Nina a raison sur la répétition de teufyparty.com et sur l'absence d'accroche concrète. J'ajoute que la correction du CTA n'a pas été faite. Refuser tant que le contenu n'est pas sourcé.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "quentin-rolland",
+    "argument": "Quentin a raison : le 847 vient d'une accroche précise avec une vraie sortie. Ça montre ce qui manque au post, mais ça ne le rend pas publiable. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-rolland",
+    "repond_a": "pauline-saidi",
+    "argument": "Pauline a raison sur le risque d'information inventée diffusée sur Instagram. Le point sur les corrections répétées est juste aussi. Je reste sur refuser, la fiche source et la vidéo sont obligatoires.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "kenza-hamdi",
+    "repond_a": "baptiste-mansouri",
+    "argument": "Baptiste a raison sur la règle de non-invention et sur la promesse du titre. Mon point sur l'agenda générique se corrige avec une fiche précise, donc je maintiens refuser pour l'instant.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "pauline-saidi",
+    "repond_a": "assia-chevalier",
+    "argument": "Assia a raison de pointer le 26 repris nulle part : c'est la question centrale, et c'est aussi ce qui exposerait Teufy à une plainte. Refuser sans fiche datée.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "assia-chevalier",
+    "repond_a": "samy-garcia",
+    "argument": "Samy a raison : les posts sans soirée précise restent entre 146 et 197 de portée. Ça renforce mon point sur le besoin d'une fiche, sans changer mon vote. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-moreau",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le nom seul sur une photo d'ambiance et sur la règle du sujet montré en vrai. Sans fiche source, je ne peux rien valider. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "axel-camara",
+    "repond_a": "raphael-amrani",
+    "argument": "Raphaël a raison : c'est une promesse de week-end sans contenu. Je rajoute que le test de pertinence passe avant le ton, et que le ton ne rattrape pas un post vide. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin a raison : le format a déjà marché avec une vraie sortie. Mon point sur l'image floue vient de l'absence de visuel vérifié, pas du format. Si une vraie affiche est fournie avec une fiche, je passe en corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "solene-aubert",
+    "argument": "Solène a raison sur la promesse non tenue du samedi 26. Sans vidéo vérifiée ni fiche, je maintiens refuser.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "dylan-traore",
+    "tom-bertrand",
+    "lou-ndiaye",
+    "laura-santos",
+    "laura-nguyen",
+    "emma-bouzid",
+    "nassim-marchetti",
+    "nassim-brun",
+    "theo-meziane",
+    "elsa-giraud",
+    "mia-hamdi",
+    "agathe-vidal",
+    "lina-chaouch",
+    "ines-barbier",
+    "quentin-bonnet",
+    "ali-cohen"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "pret-2026-12-26-reel-samedi-suite--choix5",
+   "titre": "Après 3 jours de repas de famille",
+   "type": "pret",
+   "variante": "2026-12-26-reel-samedi",
+   "legende": "Après les repas de famille, découvrez teufyparty.com (lien en bio). #TeufyParty\n\nEnvoie-le à ceux avec qui tu sors."
+  },
+  "decision": "valide",
+  "motif": "La légende actuelle n'écrit aucun fait sur une soirée : ni date, ni heure, ni lieu, ni prix, ni artiste, ni style, donc rien n'est inventé par rapport à la fiche vide. Sa seule affirmation, renvoyer vers teufyparty.com, est exacte. Les votes de refus portent sur la qualité, la fiche absente et le titre, qui sont des points à corriger et non des faits faux dans la légende. Aucune règle bloquante du directeur n'est enfreinte : pas d'emoji, pas d'alcool, pas de fausse rareté, pas de compte tagué. La rédaction en chef valide également.",
+  "le": "2026-12-26T12:24:14.211Z",
+  "important": true,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 3,
+   "refuser": 15
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle n'écrit aucun fait sur une soirée : elle ne cite ni date, ni heure, ni lieu, ni prix, ni artiste, ni style, donc rien n'est inventé par rapport à la fiche (vide). Ses seules affirmations, « découvrez teufyparty.com (lien en bio) », sont vraies. Le motif de refus porte sur la fiche, la vidéo et le titre, pas sur un fait écrit dans la légende. Les votes de refus du panel restent des avis sur la qualité et ne constituent pas une erreur factuelle de la légende.",
+   "corrections": [
+    "Remplacer le CTA « Envoie-le à ceux avec qui tu sors » par une formulation sobre renvoyant vers teufyparty.com, comme demandé au tour précédent.",
+    "Aligner le titre « Après 3 jours de repas de famille » sur le contenu réel, car il suggère une sortie de week-end qu'aucune fiche ne confirme.",
+    "Vérifier avant publication que la vidéo montre une vraie soirée ou une affiche officielle, sans nom seul sur une photo d'ambiance.",
+    "Ne pas reprendre de date, de samedi ni de soirée tant qu'aucune fiche source ne les confirme."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La légende actuelle n'écrit aucun fait sur une soirée : ni date, ni heure, ni lieu, ni prix, ni artiste, ni style, donc rien n'est inventé par rapport à la fiche vide. Sa seule affirmation, renvoyer vers teufyparty.com, est exacte. Les votes de refus portent sur la qualité, la fiche absente et le titre, qui sont des points à corriger et non des faits faux dans la légende. Aucune règle bloquante du directeur n'est enfreinte : pas d'emoji, pas d'alcool, pas de fausse rareté, pas de compte tagué. La rédaction en chef valide également.",
+   "corrections": [
+    "Remplacer le CTA « Envoie-le à ceux avec qui tu sors » par une formulation sobre renvoyant vers teufyparty.com, comme demandé au tour précédent.",
+    "Aligner le titre « Après 3 jours de repas de famille » sur le contenu réel, car il suggère une sortie de week-end qu'aucune fiche ne confirme.",
+    "Supprimer la répétition de « teufyparty.com » dans la légende pour n'garder qu'un seul renvoi clair.",
+    "Vérifier avant publication que la vidéo montre une vraie soirée ou une affiche officielle, sans nom seul sur une photo d'ambiance.",
+    "Ne reprendre aucune date, aucun samedi ni aucune soirée tant qu'une fiche source ne les confirme pas."
+   ]
+  },
+  "avis": [
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Après 3 jours de repas de famille » combiné à la variante « 2026-12-26-reel-samedi » promet une sortie du samedi 26, mais le champ soirees est vide : aucune date, heure, lieu, prix, artistes ni style ne sont sourcés. Ça viole la règle d'or (rien d'inventé) et la promesse du titre n'est pas tenue.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier que le reel montre une vraie soirée ou une affiche officielle, alors que c'est la règle de montrer le sujet en vrai. Le même point est déjà remonté au tour précédent et n'a pas été corrigé.",
+     "Le test des 15 000 échoue : un jeune de 17 à 30 ans qui tombe sur ce reel ne sait pas quoi faire, où aller ni combien ça coûte, et la légende répète deux fois « consultez le programme » sans rien montrer. Ça ne fait pas pro, à côté de Shotgun ou Dice. Le format reel a pourtant bien marché le 19/12 (847 de portée, 3 enregistrements), donc le problème est le fond, pas la forme."
+    ],
+    "risque": "Publier un reel qui promet une sortie de week-end sans soirée sourcée expose Teufy à une annonce fausse ou invérifiable, sur un compte institutionnel, et fait perdre la confiance d'une audience déjà sensible à la fausse rareté et aux promesses vides. Les résultats des posts « bonplan » et « commercial » récents (146 à 197 de portée, presque aucun partage) montrent que sans contenu concret l'audience ne suit pas.",
+    "amelioration": "Ne rien publier tant qu'il n'y a pas de fiche de soirée complète (date, heure, lieu, prix, artistes, style, tirés du champ source), avec une vraie affiche officielle en vidéo, sans emoji ni nom seul sur une photo d'ambiance. Remplacer la légende par une formulation sobre du type « Retrouvez le programme sur teufyparty.com », sans « Envoie-le à ceux avec qui tu sors ». Taguer uniquement les comptes de comptes_instagram_verifies et vérifier la règle des 10 jours avant toute republication."
+   },
+   {
+    "id": "baptiste-mansouri",
+    "nom": "Baptiste Mansouri",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide et la variante 2026-12-26-reel-samedi promet une sortie du samedi sans date, heure, lieu, prix, artistes ni style sourcés : la règle de non-invention et la promesse du titre ne sont pas tenues.",
+     "Aucune vidéo n'est fournie pour le reel, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la règle du sujet montré en vrai n'est pas contrôlable.",
+     "La légende répète deux fois la même phrase, garde le CTA familier « Envoie-le à ceux avec qui tu sors » malgré la recommandation déjà faite, et ne donne aucun contenu concret : au test des 15 000 jeunes de la Côte, ça ne donne pas envie et ça ne fait pas pro, comme Shotgun ou Dice."
+    ],
+    "risque": "Publier un reel qui annonce une sortie du week-end sans fiche source expose Teufy à une information inventée (date, lieu, style) et à un visuel non vérifié, ce qui contredit directement les règles non négociables du directeur ; en plus, les corrections demandées au tour précédent n'ont pas été appliquées.",
+    "amelioration": "Rattacher le reel à une fiche source complète (date, heure, lieu, prix, artistes, style) prise dans un événement réel et vérifié, filmer ou utiliser une vraie affiche officielle plutôt qu'un nom seul, réécrire le titre pour qu'il tienne la promesse de la fiche, remplacer le CTA familier par « Programme complet sur teufyparty.com, lien en bio » et supprimer la phrase dupliquée. Idées complémentaires à tester ensuite : un carrousel des soirées du week-end avec affiches officielles, une story interactive de type sondage « Tu sors samedi ? » renvoyant vers la fiche, et un reel de la grille des fêtes de fin d'année."
+   },
+   {
+    "id": "salome-lemoine",
+    "nom": "Salomé Lemoine",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source n'est rattachée au post, donc ni date, ni heure, ni lieu, ni prix, ni artistes, ni style ne sont sourcés, alors que la règle de Teufy exige que ces informations viennent de la fiche.",
+     "Le titre « Après 3 jours de repas de famille » combiné à la variante 2026-12-26-reel-samedi promet une sortie du samedi 26 sans rien derrière : la promesse du titre n'est pas tenue, et la date du samedi 26 n'est reprise ni par une fiche ni par la légende.",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. La légende renvoie vers un programme qu'elle ne montre pas, et le CTA « Envoie-le à ceux avec qui tu sors » reste familier et ne renvoie à rien de concret."
+    ],
+    "risque": "Publier un reel qui annonce une sortie de samedi sans fiche source, sans date ni lieu ni prix, induit les jeunes de la Côte en erreur et ne passe pas le test des 15 000 personnes : on attire des gens qui cherchent une soirée et ne trouvent rien à réserver, ce qui abîme la crédibilité du compte et sa portée future.",
+    "amelioration": "Rattacher le reel à une vraie soirée avec une fiche source complète (date, heure, lieu, prix, artistes, style), montrer dans la vidéo son affiche officielle ou une vraie photo de la soirée, aligner le titre sur cette fiche, remplacer le CTA par « Retrouvez le programme sur teufyparty.com », et ne tagger que des comptes de comptes_instagram_verifies."
+   },
+   {
+    "id": "malik-benali",
+    "nom": "Malik Benali",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide et aucune fiche source n'est fournie : date, heure, lieu, prix, artistes et style restent non sourcés, alors que le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du week-end précise. Ça ne passe ni la règle de la fiche source ni le test des 15 000, parce qu'un jeune de 17 à 30 ans qui clique ne trouve rien de concret à réserver.",
+     "Aucune vidéo n'est fournie pour le reel. Impossible de vérifier qu'il montre une vraie soirée ou une affiche officielle, donc la règle de montrer le sujet en vrai n'est pas tenue. Les deux recommandations du tour précédent restent sans réponse.",
+     "Le CTA « Envoie-le à ceux avec qui tu sors » est familier et ne renvoie vers rien de précis, et la légende répète deux fois « Consultez le programme sur teufyparty.com ». Les résultats récents montrent que les posts sans soirée identifiée tournent autour de 150 à 200 de portée et 0 à 1 enregistrement, alors que le reel du 19/12 monte à 847 de portée avec des soirées réelles."
+    ],
+    "risque": "Publier maintenant un reel qui promet une sortie du samedi sans soirée sourcée, sans vidéo vérifiée et avec un CTA familier. On expose Teufy à une promesse non tenue (date, lieu, style inventés ou simplement absents), à une règle non respectée du directeur, et on brûle une audience qu'on n'aura pas deux fois.",
+    "amelioration": "Rattacher le post à une soirée réelle du week-end dont la fiche source est complète (date, heure, lieu, prix, artistes, style), utiliser la vraie affiche officielle ou une vidéo tournée sur un événement réel, faire correspondre le titre à ces éléments (période, genre, prix), tagguer uniquement les comptes de comptes_instagram_verifies, et remplacer le CTA par une formule sobre du type « Programme et réservations sur teufyparty.com ». Si une soirée du même type a déjà été publiée il y a moins de 10 jours, attendre avant de la repasser."
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post n'a aucune fiche de soirée (champ soirees vide) et la légende ne donne ni date, ni heure, ni lieu, ni prix, ni artistes, ni style, alors que le titre et la variante 2026-12-26-reel-samedi promettent une sortie du week-end. C'est une promesse non sourcée, contraire à la règle de la fiche source.",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. Le reel ne passe donc pas la règle de montrer le sujet en vrai, et le test des 15 000 jeunes ne peut pas être fait sur du vide.",
+     "Le CTA « Envoie-le à ceux avec qui tu sors » est familier, et la légende répète deux fois le renvoi vers teufyparty.com. Ça fait amateur, pas pro à la Shotgun ou Dice, et ça ne donne aucune raison concrète de cliquer."
+    ],
+    "risque": "Publier un reel qui annonce une sortie du samedi 26 sans soirée sourcée revient à inventer une offre : les jeunes qui cliquent ne trouvent rien de précis, la crédibilité de Teufy prend un coup, et la règle de non-invention du directeur est violée. Les résultats récents montrent d'ailleurs que les posts vagues tombent à 146-200 de portée.",
+    "amelioration": "Ne pas publier en l'état. Rattacher le reel à une vraie fiche de soirée complète (date, heure, lieu, prix, artistes, style issus du champ source), montrer la vraie affiche officielle ou une vraie vidéo de la soirée, tagger uniquement les comptes de comptes_instagram_verifies, et remplacer le CTA familier par une formulation sobre du type « Programme complet sur teufyparty.com (lien en bio). »"
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide et la legende ne cite aucune soiree : date, heure, lieu, prix, artistes et style ne sont sourcés nulle part, alors que la règle de Teufy interdit toute information non issue d'une fiche source.",
+     "Le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du samedi sans que le post la tienne : le public du test des 15 000 jeunes ne saura ni où aller ni quoi faire, donc ni envie ni pertinence.",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la légende reste un CTA familier (« Envoie-le à ceux avec qui tu sors ») qui ne fait pas pro, contrairement à Shotgun ou Dice."
+    ],
+    "risque": "Publier ce reel fait le même constat que les posts sans soirée récents : portée faible et aucun enregistrement attendu, tout en risquant de tromper l'audience sur une sortie du 26 qui n'existe pas dans les données, et de violer la règle de montrer le sujet en vrai.",
+    "amelioration": "Reprendre le post autour d'une vraie soirée du samedi 26 décembre 2026, avec une fiche source complète (date, heure, lieu, prix, artistes, style), une affiche officielle ou une vraie photo dans la vidéo, un titre qui annonce cette soirée précise, et une légende sobre renvoyant vers teufyparty.com, en tagant uniquement les comptes de comptes_instagram_verifies."
+   },
+   {
+    "id": "valentin-renard",
+    "nom": "Valentin Renard",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source ne fournit date, heure, lieu, prix, artistes ni style, alors que le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du samedi. Le post ne tient pas sa promesse et enfreint la règle d'absence d'information inventée.",
+     "Aucune vidéo n'est fournie et aucune affiche officielle n'est citée : impossible de vérifier qu'on montre le sujet en vrai, et la légende ne renvoie à aucun événement précis. Au test des 15 000 jeunes de la Côte, ça ne donne ni envie ni information, et ça ne fait pas pro.",
+     "Le format reel-samedi a déjà donné ses meilleurs chiffres quand il était adossé à une vraie sortie (847 de portée et 3 enregistrements le 19/12). Un post vide de contenu sourcé va plutôt brûler cette régularité, alors que c'est justement ce qu'on veut construire sur six mois. Les résultats des posts sans soirée (146 et 166 de portée) confirment qu'il faut du concret."
+    ],
+    "risque": "Publier un reel de samedi sans soirée sourcée, avec une vidéo non vérifiée, expose Teufy à une promesse non tenue (date et sortie inventées) et à une baisse de confiance du public, sans aucun gain de portée ni d'enregistrements.",
+    "amelioration": "Repartir d'une vraie fiche de soirée complète (date, heure, lieu, prix, artistes, style, tous issus de la source), choisir une affiche officielle ou une vraie vidéo filmée à l'appli, rédiger un titre qui annonce cette soirée précise, remplacer le CTA familier par « Retrouvez le programme sur teufyparty.com », et taguer seulement les comptes vérifiés de la fiche."
+   },
+   {
+    "id": "lilou-mercier",
+    "nom": "Lilou Mercier",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : le post promet des soirées annoncées et une sortie du samedi 26 sans aucune date, heure, lieu, prix, artistes ni style sourcés, ce qui viole la règle d'absence d'information inventée et ne tient pas la promesse du titre.",
+     "La vidéo n'est pas fournie : impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la règle de montrer le sujet en vrai n'est donc pas respectée. Le test des 15 000 jeunes échoue aussi : une formule vague sur les repas de famille ne donne ni envie ni image pro à la Shotgun ou Dice.",
+     "La légende répète deux fois la même consigne vers teufyparty.com, garde le CTA familier « Envoie-le à ceux avec qui tu sors » que le robot avait déjà reçu en correction, et ne fait rien pour convertir. Les corrections du tour précédent n'ont pas été appliquées."
+    ],
+    "risque": "Publier un reel qui annonce une sortie du week-end sans fiche source expose Teufy à une promesse trompeuse envers 17-30 ans de la Côte d'Azur, à une image de compte qui improvise, et au non-respect d'une règle non négociable du directeur, sans aucune donnée pour défendre le post.",
+    "amelioration": "Rattacher le reel à une vraie soirée : créer la fiche source complète (date, heure, lieu, prix, artistes, style), monter la vidéo à partir de l'affiche officielle ou d'une vraie photo de la soirée, réécrire le titre pour qu'il corresponde exactement à cette fiche, remplacer le CTA par une formule sobre du type Programme complet sur teufyparty.com, lien en bio, et ne taguer que les comptes de comptes_instagram_verifies."
+   },
+   {
+    "id": "inaya-ricci",
+    "nom": "Inaya Ricci",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source ne fournit date, heure, lieu, prix, artistes ni style, alors que la variante 2026-12-26-reel-samedi et le titre promettent une sortie du week-end. C'est une violation directe de la règle « aucune information inventée ».",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. La règle du sujet montré en vrai n'est pas respectée à ce stade.",
+     "Le CTA « Envoie-le à ceux avec qui tu sors » reste tel quel malgré la demande de correction, et la légende répète deux fois teufyparty.com sans rien proposer de concret. Le test des 15 000 personnes ne passe pas : ça ne fait pas pro et ça n'indique rien de précis à faire."
+    ],
+    "risque": "Publier une promesse de sortie sans date, lieu ni prix sourcés expose Teufy à une info fausse ou inventée, ce qui peut casser la confiance des abonnés et des réservations, et gaspiller le format reel qui a déjà fait 847 de portée sur une vraie accroche.",
+    "amelioration": "Reprendre le reel avec une vraie soirée de la Côte annoncée pour le 26/12 ou une autre date, avec une fiche source complète (date, heure, lieu, prix, artistes, style), une vidéo tirée d'une affiche officielle ou d'une vraie photo, un titre qui tient la promesse, une légende sobre renvoyant vers teufyparty.com une seule fois, et un tag uniquement sur les comptes de comptes_instagram_verifies. Si aucune soirée sourcée n'existe pour cette date, décaler le post plutôt que de publier une sortie inventée."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne contient aucune soirée : le champ soirees est vide, aucune fiche source ne donne date, heure, lieu, prix, artistes ni style, alors que la légende renvoie vers un programme sans rien montrer. Il promet une sortie du week-end (variante 2026-12-26-reel-samedi) sans rien de sourcé, ce qui viole la règle d'absence d'information inventée.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. Le test des 15 000 jeunes ne peut pas être passé sur un contenu dont on ne voit ni le sujet ni la promesse.",
+     "Le texte ne tient pas la route en pro : « Envoie-le à ceux avec qui tu sors » est familier, la légende répète deux fois « teufyparty.com » et le hashtag seul ne fait pas une accroche. Les résultats récents le confirment : le reel le plus efficace (« Moi qui avais dit je sors pas », 847 de portée, 3 enregistrements) avait un sujet clair, pas une phrase d'ambiance."
+    ],
+    "risque": "Publier un reel de week-end sans soirée sourcée fait promettre à Teufy une sortie qu'on ne peut pas décrire, ce qui casse la confiance des abonnés et expose le compte à une règle non négociable du directeur. Un post de ce type dilue aussi la marque avec une portée qui reste faible, à l'image de la série bonplan à 146-197 de portée.",
+    "amelioration": "Rattacher le reel à une fiche source complète d'une soirée réelle du 26 décembre (date, heure, lieu, prix, artistes, style, tirés du champ source), montrer dans la vidéo son affiche officielle ou une vraie photo de la soirée, tagger uniquement les comptes de comptes_instagram_verifies, remplacer le CTA par une formulation sobre du type « Programme et réservations sur teufyparty.com », et reprendre un titre qui annonce le sujet (nom de la soirée, genre, prix) plutôt qu'une phrase d'ambiance."
+   },
+   {
+    "id": "quentin-rolland",
+    "nom": "Quentin Rolland",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : le post ne rattache aucune soiree a une fiche source, donc aucune date, heure, lieu, prix, artiste ni style ne peut etre verifie, ce qui viole la regle « aucune information inventee ».",
+     "Le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du samedi 26 que ni la legende ni une fiche ne confirment : la promesse du titre n'est pas tenue, et la date du 26 est non sourcee.",
+     "Aucune video n'est fournie pour le reel : impossible de verifier qu'elle montre une vraie soiree ou une affiche officielle. Au test des 15 000, un reel qui ne montre rien de concret et renvoie vers un site ne donne pas envie et ne fait pas pro. Le format reel-samedi a pourtant fait 847 de portee et 3 enregistrements le 19/12, donc le format marche : il lui faut du concret."
+    ],
+    "risque": "Publier ce reel revient a promettre une sortie du week-end sans rien derriere : soiree inventee ou non sourcee, video absente ou non verifiable, et une legende qui repete teufyparty.com deux fois sans information utile. Risque de desinteret, de perte de credibilite aupres des 17-30 ans, et de non-conformite aux regles du directeur.",
+    "amelioration": "Ne pas publier en l'etat. Choisir une soiree reelle, creer sa fiche source complete (date, heure, lieu, prix, artistes, style), monter le reel avec son affiche officielle ou une vraie photo de la soiree, puis reecrire la legende sobrement : « Le programme de la semaine est en ligne sur teufyparty.com (lien en bio). » Titre aligne sur la soiree reelle, et taguer uniquement les comptes de comptes_instagram_verifies."
+   },
+   {
+    "id": "kenza-hamdi",
+    "nom": "Kenza Hamdi",
+    "pole": "site",
+    "poste": "Expert SEO",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post n'a aucune fiche de soirée (champ soirees vide) : ni date, ni heure, ni lieu, ni prix, ni artistes, ni style ne sont sourcés, alors que le titre « Après 3 jours de repas de famille » et la variante 2026-12-26-reel-samedi promettent une sortie du samedi 26 que rien ne permet de tenir.",
+     "Les corrections du tour précédent ne sont pas appliquées : le CTA « Envoie-le à ceux avec qui tu sors » reste familier, aucune vidéo n'est fournie pour vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la liste de corrections est dupliquée, donc le robot n'a pas traité son propre retour.",
+     "Au test des 15 000, un lien vers un agenda générique sans sujet précis ne donne ni envie ni impression pro. Le reel « Moi qui avais dit je sors pas » a fait 847 de portée et 3 enregistrements parce qu'il avait une accroche, mais les posts bonplan et commerciaux sans soirée identifiée sont restés entre 146 et 197 de portée : sans sujet, la vitalité ne suit pas."
+    ],
+    "risque": "Publier une promesse de sortie du 26 sans date, lieu ni prix sourcés viole la règle des fiches sources et la règle de tenir la promesse du titre : perte de confiance de l'audience, signalements possibles et posts qui font de la portée mais aucun enregistrement.",
+    "amelioration": "Rattacher le reel à une vraie soirée avec une fiche source complète (date, heure, lieu, prix, artistes, style), montrer sa vraie affiche officielle ou une vidéo réelle de l'événement, garder l'accroche « Moi qui avais dit je sors pas » si elle colle à la soirée, remplacer le CTA par « Retrouvez le programme complet sur teufyparty.com, lien en bio », et taguer uniquement les comptes vérifiés de la fiche."
+   },
+   {
+    "id": "pauline-saidi",
+    "nom": "Pauline Saidi",
+    "pole": "app",
+    "poste": "Expert onboarding",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide et la variante 2026-12-26-reel-samedi annonce une sortie de samedi sans date, heure, lieu, prix, artistes ni style sourcés : la promesse du titre n'est tenue par aucune fiche, ce qui viole la règle d'absence d'information inventée et le critère de tenir la promesse du titre.",
+     "Aucune vidéo n'est fournie, donc impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle. Les corrections demandées au tour précédent sont répétées à l'identique (doublons dans la liste) et n'ont pas été appliquées, ce qui pose un problème de suivi.",
+     "Le test des 15 000 personnes échoue : une légende sans contenu concret (« retrouvez les soirées annoncées ») et un CTA familier (« Envoie-le à ceux avec qui tu sors ») ne font pas pro, alors que Shotgun ou DICE affichent systématiquement la soirée, le lieu et le prix. Le reel du 19/12 a fait 847 de portée et 3 enregistrements, mais ce résultat ne couvre pas une promesse non sourcée."
+    ],
+    "risque": "Publier un reel qui promet une sortie du week-end du 26 décembre sans fiche de soirée ni vidéo vérifiée expose Teufy à une information inventée diffusée sur Instagram, avec une date et un contenu non confirmés, et à une perte de confiance des abonnés qui se déplacent pour une soirée inexistante ou mal décrite.",
+    "amelioration": "Ne publier qu'une fois une fiche source complète (date, heure, lieu, prix, artistes, style) rattachée à une soirée réelle, avec la vraie affiche officielle en vidéo et tag uniquement des comptes de comptes_instagram_verifies ; en attendant, remplacer le CTA par « Retrouvez le programme sur teufyparty.com (lien en bio). » et supprimer la mention « samedi 26 » de la variante."
+   },
+   {
+    "id": "assia-chevalier",
+    "nom": "Assia Chevalier",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source (date, heure, lieu, prix, artistes, style) ne vient étayer le titre, alors que la règle de Teufy interdit tout élément non sourcé. Le 26 de la variante n'est repris ni par une fiche ni par la légende.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et le test du sujet en vrai ne peut pas être passé.",
+     "Le texte tient mal sa promesse : « Après 3 jours de repas de famille » annonce une sortie, et la légende ne donne qu'une redirection vers teufyparty.com répétée deux fois, avec un CTA familier. Les corrections des tours précédents n'ont pas été appliquées. Le reel du 19/12 a fait 847 de portée et 3 enregistrements parce qu'il y avait une promesse précise : ici il n'y a rien à réserver."
+    ],
+    "risque": "Publier un reel qui promet une sortie du week-end sans soirée identifiable envoie des jeunes de 17 à 30 ans vers un site sans rien à leur montrer, ce qui casse la confiance et l'image pro de Teufy face à Shotgun ou Dice, et expose la marque à une plainte pour information non sourcée.",
+    "amelioration": "Choisir une soirée réelle du samedi 26 avec une fiche source complète (date, heure, lieu, prix, artistes, style), utiliser l'affiche officielle ou une vraie photo de la soirée dans la vidéo, écrire une légende sobre qui renvoie vers teufyparty.com sans CTA familier, tagger uniquement les comptes de comptes_instagram_verifies et respecter le délai de 10 jours si la soirée a déjà été postée."
+   },
+   {
+    "id": "quentin-moreau",
+    "nom": "Quentin Moreau",
+    "pole": "redaction",
+    "poste": "Secrétaire de rédaction",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source ne vient étayer la date du samedi 26, l'heure, le lieu, le prix, les artistes ni le style, alors que le titre et la variante promettent une sortie précise. Sans source, je ne peux rien valider.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et la règle de montrer le sujet en vrai n'est donc pas respectée.",
+     "Le texte ne tient pas le test des 15 000 : « Après les repas de famille » et « Envoie-le à ceux avec qui tu sors » sont flous, familiers et ne font pas pro, et la légende répète deux fois « Consultez le programme » sans rien montrer du programme."
+    ],
+    "risque": "Publier une promesse de sortie du week-end sans soirée sourcée ni vidéo vérifiée expose Teufy à une publication trompeuse, qui ne tient pas la promesse de son titre, et à des réservations ou partages qui se retournent contre la marque.",
+    "amelioration": "Rattacher le reel à une soirée réelle dont la fiche source est complète (date, heure, lieu, prix, artistes, style), montrer une vraie photo ou l'affiche officielle, tagger uniquement les comptes de comptes_instagram_verifies, remplacer le CTA familier par une formulation sobre renvoyant vers teufyparty.com, et ne republier aucune soirée avant 10 jours."
+   },
+   {
+    "id": "axel-camara",
+    "nom": "Axel Camara",
+    "pole": "data",
+    "poste": "Analyste performance",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : aucune fiche source, donc ni date, ni heure, ni lieu, ni prix, ni artistes, ni style. La variante 2026-12-26-reel-samedi promet pourtant une sortie du week-end que rien ne sourcé ne vient étayer, ce qui viole la règle d'absence d'information inventée et la règle de tenir la promesse du titre.",
+     "Aucune vidéo n'est fournie. Impossible de vérifier qu'on voit une vraie soirée ou une affiche officielle, et le titre seul ne suffit pas à faire passer le test des 15 000 : c'est un slogan d'humeur, pas une raison de sortir. Le test de pertinence et de professionnalisme ne passe pas en l'état.",
+     "La légende répète deux fois la même phrase sur teufyparty.com, et le CTA « Envoie-le à ceux avec qui tu sors » a un ton familier que le robot lui-même a déjà signalé. Ça fait amateur, pas comme Shotgun ou Dice. Les résultats récents vont dans le même sens : le format prêt sans soirée sourcée n'a fait que 0 à 3 enregistrements, et les posts bonplan sans fiche ont peu porté."
+    ],
+    "risque": "Publier ce reel revient à promettre une sortie du week-end sans aucune soirée derrière, ce qui frustre les abonnés, abîme la crédibilité de Teufy auprès des 17-30 ans de la Côte et risque de publier une date et un contenu non sourcés, en contradiction directe avec les règles non négociables du directeur.",
+    "amelioration": "Refaire le post autour d'une vraie soirée : créer la fiche source complète (date, heure, lieu, prix, artistes, style) avec l'affiche officielle comme visuel vidéo, renommer le titre pour qu'il colle à cette soirée, n'utiliser que des comptes de comptes_instagram_verifies, remplacer le CTA familier par une formulation sobre renvoyant vers teufyparty.com et supprimer la phrase dupliquée. Attendre ensuite le délai de 10 jours avant toute reprise de cette soirée."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune fiche de soirée (champ soirees vide) : le titre « Après 3 jours de repas de famille » et la variante « 2026-12-26-reel-samedi » promettent une sortie du samedi sans date, heure, lieu, prix, artistes ni style sourcés, ce qui viole la règle d'aucune information inventée.",
+     "Le titre ne tient pas sa promesse : rien dans le post ne précise une soirée concrète, et la légende renvoie seulement vers teufyparty.com sans rien montrer. Le test des 15 000 personnes n'est pas passé : ça ne donne ni envie, ni information utile, et ça ne fait pas pro à la Shotgun ou Dice.",
+     "Aucune vidéo n'est fournie et aucune affiche officielle n'est citée, donc impossible de vérifier la règle de montrer le sujet en vrai. Les résultats récents montrent que les posts « bonplan » et « commercial » sans soirée précise plafonnent entre 146 et 197 de portée, avec 0 à 1 enregistrement."
+    ],
+    "risque": "Publier un reel sans soirée sourcée ni vidéo vérifiée expose Teufy à promettre une sortie inexistante ou mal décrite, avec une image floue et peu crédible face au public de 17 à 30 ans, et à reproduire la faible traction des posts sans sujet précis.",
+    "amelioration": "Ne pas publier en l'état. Rattacher le reel à une vraie fiche de soirée complète (date, heure, lieu, prix, artistes, style, source), montrer l'affiche officielle ou une vraie photo de la soirée dans la vidéo, remplacer le CTA familier par une formulation sobre du type « Programme complet sur teufyparty.com », et ne tagger que les comptes de comptes_instagram_verifies. Pour la DA, privilégier couleurs crème et corail avec vraies affiches plutôt qu'une couverture sombre ou terne."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne contient aucune soirée : le champ soirees est vide, donc la promesse d'une sortie du week-end (variante 2026-12-26-reel-samedi) n'est adossée à aucune date, heure, lieu, prix, artistes ni style sourcés, ce qui viole la règle d'information non inventée.",
+     "Aucune vidéo du reel n'est fournie : impossible de vérifier qu'elle montre une vraie soirée ou une affiche officielle, et le titre « Après 3 jours de repas de famille » ne tient aucune promesse vérifiable.",
+     "La légende est répétitive (« Consultez le programme sur teufyparty.com » après « retrouvez les soirées annoncées sur teufyparty.com ») et le CTA « Envoie-le à ceux avec qui tu sors » est familier, sans valeur pour le test des 15 000 personnes ; il ne ferait pas pro à côté de Shotgun ou Dice. Les résultats récents confirment que les posts sans soirée précise sous-performent (146 à 197 de portée pour les posts bonplan et commercial), alors que le reel « Moi qui avais dit je sors pas » atteint 847 de portée avec 3 enregistrements."
+    ],
+    "risque": "Publier un reel sans soirée sourcée ni vidéo vérifiée expose Teufy à promettre une sortie datée (samedi 26) qui n'existe pas dans la fiche, et à mettre en avant une vidéo non contrôlée ; si la vidéo contient un nom seul sur une photo d'ambiance, la règle est violée directement.",
+    "amelioration": "Rattacher le reel à une vraie fiche de soirée complète (date, heure, lieu, prix, artistes, style, source), fournir la vidéo et vérifier qu'elle montre une vraie soirée ou l'affiche officielle, remplacer le CTA familier par une formulation sobre renvoyant vers teufyparty.com, et ne taguer que des comptes de comptes_instagram_verifies. Sans cela, je ne publie pas. Concernant les visuels : aucun visuel fixe n'est joint au dossier, donc je ne peux pas juger la lisibilité ni la DA ; une couverture de grille doit rester lumineuse (crème, corail, vraies affiches), pas sombre."
+   }
+  ],
+  "debat": [
+   {
+    "id": "solene-aubert",
+    "repond_a": "lilou-mercier",
+    "argument": "Lilou a raison sur la règle de non-invention, mais le vrai problème n'est pas la forme : c'est la promesse du titre qui n'a aucune fiche derrière elle. Je garde refuser tant que la fiche source et la vidéo ne sont pas rattachées.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "baptiste-mansouri",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin me convainc sur le point central : le format reel-samedi a fait 847 de portée et 3 enregistrements quand il était adossé à une vraie sortie. On garde le format et on repart d'une fiche source complète. Je passe à corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "salome-lemoine",
+    "repond_a": "malik-benali",
+    "argument": "Malik a raison sur le CTA familier et sur la répétition de teufyparty.com. J'ajoute que le test des 15 000 échoue d'abord parce qu'on ne peut pas dire quoi réserver, avant même le ton. Refuser en l'état.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "malik-benali",
+    "repond_a": "kenza-hamdi",
+    "argument": "Kenza a raison de pointer les corrections dupliquées, mais c'est un point de process, pas de contenu. Je ne fais pas du suivi la raison du refus : le fond reste l'absence de soirée sourcée et de vidéo vérifiée. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "raphael-amrani",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo a raison : la légende ne cite aucune soirée et rien ne permet de tenir la promesse. Je ne dirais pas que la faible portée vient seulement de là, mais sans contenu sourcé le post n'a pas de raison de passer. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "axel-camara",
+    "argument": "Axel a raison : le titre seul n'est pas une raison de sortir, c'est un slogan d'humeur. Changer le CTA ne corrige pas un post qui ne montre aucune soirée. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-renard",
+    "repond_a": "solene-aubert",
+    "argument": "Solène a raison sur le test des 15 000 et sur la promesse non tenue, mais le reel n'est pas le problème : c'est la fiche absente. Une fois une soirée sourcée rattachée et une vraie affiche montrée, je passe le post en corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lilou-mercier",
+    "repond_a": "inaya-ricci",
+    "argument": "Inaya a raison : le CTA demandé en correction n'a pas été appliqué, c'est une faute de suivi qui se voit. Je maintiens refuser parce que la vidéo et la fiche manquent toujours.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "inaya-ricci",
+    "repond_a": "nina-amrani",
+    "argument": "Nina a raison sur la répétition de teufyparty.com et sur l'absence d'accroche concrète. J'ajoute que la correction du CTA n'a pas été faite. Refuser tant que le contenu n'est pas sourcé.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "quentin-rolland",
+    "argument": "Quentin a raison : le 847 vient d'une accroche précise avec une vraie sortie. Ça montre ce qui manque au post, mais ça ne le rend pas publiable. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-rolland",
+    "repond_a": "pauline-saidi",
+    "argument": "Pauline a raison sur le risque d'information inventée diffusée sur Instagram. Le point sur les corrections répétées est juste aussi. Je reste sur refuser, la fiche source et la vidéo sont obligatoires.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "kenza-hamdi",
+    "repond_a": "baptiste-mansouri",
+    "argument": "Baptiste a raison sur la règle de non-invention et sur la promesse du titre. Mon point sur l'agenda générique se corrige avec une fiche précise, donc je maintiens refuser pour l'instant.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "pauline-saidi",
+    "repond_a": "assia-chevalier",
+    "argument": "Assia a raison de pointer le 26 repris nulle part : c'est la question centrale, et c'est aussi ce qui exposerait Teufy à une plainte. Refuser sans fiche datée.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "assia-chevalier",
+    "repond_a": "samy-garcia",
+    "argument": "Samy a raison : les posts sans soirée précise restent entre 146 et 197 de portée. Ça renforce mon point sur le besoin d'une fiche, sans changer mon vote. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-moreau",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le nom seul sur une photo d'ambiance et sur la règle du sujet montré en vrai. Sans fiche source, je ne peux rien valider. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "axel-camara",
+    "repond_a": "raphael-amrani",
+    "argument": "Raphaël a raison : c'est une promesse de week-end sans contenu. Je rajoute que le test de pertinence passe avant le ton, et que le ton ne rattrape pas un post vide. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin a raison : le format a déjà marché avec une vraie sortie. Mon point sur l'image floue vient de l'absence de visuel vérifié, pas du format. Si une vraie affiche est fournie avec une fiche, je passe en corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "solene-aubert",
+    "argument": "Solène a raison sur la promesse non tenue du samedi 26. Sans vidéo vérifiée ni fiche, je maintiens refuser.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "emma-pereira",
+    "tom-arnaud",
+    "paul-bertrand",
+    "ayoub-blanc",
+    "karim-santos",
+    "anais-vidal",
+    "justine-bertrand",
+    "mathis-romano",
+    "arthur-guerin",
+    "zoe-fontaine",
+    "dylan-lemoine",
+    "imane-pereira",
+    "thomas-nguyen",
+    "alice-aubert",
+    "lucas-arnaud",
+    "camille-lemoine"
+   ]
+  }
+ }
+]
