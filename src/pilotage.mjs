@@ -158,7 +158,7 @@ ${bloc('Planning de la semaine', planning)}`;
 
 export function pagePilotage(D, code = process.env.TIKTOK_CODE) {
   return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><title>Pilotage · Teufy</title>
+<meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><title>Pilotage | Teufy</title>
 <style>:root{--nuit:#0B0B0F;--creme:#F4EFE6;--corail:#FF5A3C;--live:#3DFF8A}*{box-sizing:border-box}body{margin:0;background:var(--nuit);color:var(--creme);font:16px/1.45 system-ui,sans-serif;padding:16px;max-width:860px;margin:auto}
 h1{font-size:28px;margin:8px 0 4px}p.i{opacity:.8;margin:0 0 16px}section{background:#16161C;border:1px solid #ffffff22;border-radius:16px;padding:14px 16px;margin-bottom:14px}h2{font-size:19px;margin:0 0 10px;color:var(--corail)}
 a{color:var(--creme)}table{width:100%;border-collapse:collapse;display:block;overflow-x:auto;max-width:100%}td{word-break:break-word}td,th{text-align:left;padding:8px 6px;border-top:1px solid #ffffff14;vertical-align:top}small{opacity:.75}ul{padding-left:20px;margin:6px 0}li{margin:3px 0}

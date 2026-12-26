@@ -14,11 +14,11 @@ test('audit 14/12 : un titre raccourci ne finit jamais sur un petit mot (« sur 
   for (const [t] of cas) {
     const x = titrePage(t);
     assert.ok(x.length <= 90, x);
-    assert.match(x, / · Teufy$/);
-    assert.doesNotMatch(x.replace(/ · Teufy$/, ''), /[\s(](sur|la|le|de|en|el|del|della|e|y|à|and|of|the)$/i, x);
+    assert.match(x, / \| Teufy$/);
+    assert.doesNotMatch(x.replace(/ \| Teufy$/, ''), /[\s(](sur|la|le|de|en|el|del|della|e|y|à|and|of|the)$/i, x);
   }
   // un titre court n'est jamais touché, même s'il finit par un petit mot
-  assert.equal(titrePage('Sortir à Nice · Teufy'), 'Sortir à Nice · Teufy');
+  assert.equal(titrePage('Sortir à Nice · Teufy'), 'Sortir à Nice | Teufy');
 });
 
 test('audit 14/12 : nom déjà entre guillemets, jamais « « Nom » » sur une page retirée', () => {

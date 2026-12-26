@@ -61,7 +61,7 @@ test('panel6 : ancienne fiche retirée = vraie page (titre, message, bouton), 6 
   for (const l of LANGUES) {
     const r = pageAncienneFiche({ lang: l, rel: l === 'fr' ? '../../' : '../../../', cible: '#agenda', nom: 'Soirée Test', ville: 'Nice', id: 'soiree-test-2026-12-12' });
     assert.doesNotMatch(r, /<title>Teufy<\/title>/, l);
-    assert.match(r, /<title>[^<]{12,} · Teufy<\/title>/, l);
+    assert.match(r, /<title>[^<]{12,} \| Teufy<\/title>/, l);
     assert.ok(r.replace(/\u00a0/g, ' ').includes(`<h1>${TXT[l].retireeNom('Soirée Test').replace(/'/g, '&#39;')}</h1>`), l); // panel tour 8 : la soirée est nommée
     assert.ok(r.includes(TXT[l].retireeAgenda), l);
     assert.match(r, /<meta name="robots" content="noindex">/);

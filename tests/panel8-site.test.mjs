@@ -34,7 +34,7 @@ test('panel8 : page de soirée retirée : nom dans le titre et le h1, même vill
     const r = pageAncienneFiche({ lang: l, rel: '../../', id: 'afterwork-06-nice-2026-12-16', nom: 'Afterwork 06', ville: 'Nice', soirees, now }).replace(/\u00a0/g, ' ');
     const t = TXT[l].retireeNom('Afterwork 06').replace(/'/g, '&#39;');
     assert.ok(r.includes(`<h1>${t}</h1>`), l);
-    assert.ok(r.includes(`<title>${t} · Nice · Teufy</title>`), `${l} titre`); // tour 9 : le lieu aussi
+    assert.ok(r.includes(`<title>${t}, Nice | Teufy</title>`), `${l} titre`); // tour 9 : le lieu aussi
     assert.doesNotMatch(r, /soiree\/cannes\//, l);
   }
   // Nom perdu d'une reconstruction à l'autre : relu dans les soirées brutes des sources (même identifiant).

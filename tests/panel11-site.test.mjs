@@ -143,9 +143,9 @@ test('panel11 6 : titre des pages retirées : lieu retiré d\'abord, puis nom ra
   for (const l of LANGUES) {
     const x = titrePage(titreRetiree({ t: TXT[l], nom, ou: 'Palais des Festivals, Cannes' }));
     assert.ok(x.length <= 60, `${l} ${x}`); // 60 depuis l'audit du 25/12/2026 (90 avant)
-    assert.match(x, / · Teufy$/, l);
+    assert.match(x, / \| Teufy$/, l);
     assert.ok(x.includes('…'), `${l} ${x}`);
-    assert.ok(x.startsWith(TXT[l].retireeNom('X').split('X')[0]) && x.replace(/ · Teufy$/, '').endsWith(TXT[l].retireeNom('X').split('X')[1]), `${l} : phrase entière (${x})`);
+    assert.ok(x.startsWith(TXT[l].retireeNom('X').split('X')[0]) && x.replace(/ \| Teufy$/, '').endsWith(TXT[l].retireeNom('X').split('X')[1]), `${l} : phrase entière (${x})`);
     assert.doesNotMatch(x, /· Palais des · Teufy/);
   }
   assert.equal(titreRetiree({ t: TXT.fr, nom: 'Court', ou: 'Le Club, Nice' }), '« Court » n\'est plus au programme · Le Club, Nice · Teufy');

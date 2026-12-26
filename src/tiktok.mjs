@@ -139,7 +139,7 @@ export function pageTiktok(plan, aujourdhui, code = process.env.TIKTOK_CODE) {
    <label class="fait"><input type="checkbox"> Publié</label>
   </article>`;
   return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'"><title>Planning TikTok · Teufy</title>
+<meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'"><title>Planning TikTok | Teufy</title>
 <style>:root{--nuit:#0B0B0F;--creme:#F4EFE6;--corail:#FF5A3C;--live:#3DFF8A}*{box-sizing:border-box}body{margin:0;background:var(--nuit);color:var(--creme);font:16px/1.4 system-ui,sans-serif;padding:16px;max-width:760px;margin:auto}
 h1{font-size:28px;margin:8px 0 4px}p.i{opacity:.8;margin:0 0 20px}h2{font-size:20px;margin:28px 0 10px;text-transform:capitalize}h2.auj{color:var(--corail)}
 .v{background:#16161C;border:1px solid #ffffff22;border-radius:16px;padding:14px;margin-bottom:14px}.v.ok{opacity:.45}

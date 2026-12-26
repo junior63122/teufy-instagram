@@ -4,11 +4,11 @@ export const LANGUES = ['fr', 'en', 'it', 'es', 'zh', 'ar'];
 
 const fr = {
   nom: 'Français', locale: 'fr-FR', og: 'fr_FR', dir: 'ltr',
-  villes: { nice: 'Nice', cannes: 'Cannes', monaco: 'Monaco', antibes: 'Antibes · Juan-les-Pins', antibesCourt: 'Antibes', toulon: 'Toulon', sttropez: 'Saint-Tropez', frejus: 'Fréjus · Saint-Raphaël' },
+  villes: { nice: 'Nice', cannes: 'Cannes', monaco: 'Monaco', antibes: 'Antibes et Juan-les-Pins', antibesCourt: 'Antibes', toulon: 'Toulon', sttropez: 'Saint-Tropez', frejus: 'Fréjus et Saint-Raphaël' },
   agenda: 'Agenda', carte: 'Carte', qui: 'Qui sommes-nous', langue: 'Langue',
   billets: 'Billets', infos: 'Infos', trouverBillets: 'Rechercher sur le web', prixBillet: 'Prix sur la billetterie', prixNC: 'Prix non communiqué', gratuit: 'Gratuit', des: (p) => `dès ${p} €`, surPlace: (p) => `${p} € sur place (selon l’organisateur)`, affiche: 'Affiche : ',
   quand: ['Tout', 'Ce soir', 'Ce week-end', '7 jours'], partout: 'Partout', ailleurs: 'Ailleurs',
-  sons: ['Tous les sons', 'Techno', 'House', 'Afro · Latino', 'Rap · RnB', 'Commercial'], prix: ['Tous les prix', 'Gratuit', 'Moins de 10 €'],
+  sons: ['Tous les sons', 'Techno', 'House', 'Afro et Latino', 'Rap et RnB', 'Commercial'], prix: ['Tous les prix', 'Gratuit', 'Moins de 10 €'],
   aucune: 'Aucune soirée ne correspond à ces filtres.', vide: 'Pas encore de soirée annoncée pour les prochains jours : reviens demain.',
   js: { horsSaisonFlou: "Hors saison : ouverture non garantie, vérifie avant d'y aller", toutCote: 'Toute la Côte d\'Azur et le Var', listePartagee: 'Liste partagée par un ami · {n}', toutAjouter: 'Tout ajouter à mes favoris', partagerListe: 'Partager ma liste', voirAgenda: 'Voir tout l\'agenda', ouvertJusqua: 'Ouvert maintenant · jusqu\'à {h}', ouvreA: 'Ouvre ce soir à {h}', ouvreAJour: 'Ouvre à {h}', fermeCeSoir: 'Fermé ce soir', nonConfirmes: 'Horaires non confirmés', fermeMaint: 'Fermé maintenant', soireeA: 'Soirée ce soir à {h}', horairesInconnus: 'Horaires non confirmés', saison: 'horaires de saison', horsSaison: 'Fermé hors saison', filtres: 'Filtres', fermer: 'Voir les soirées', soirees: '{n} soirées', soiree: '1 soirée', live: 'En ce moment', ceSoir: 'Ce soir', plusTard: 'Plus tard ce soir', dansH: 'Dans {d}', bientot: 'Commence à {h}', carteVide: 'Aucune soirée à placer sur la carte avec ces filtres.', approx: 'emplacement approximatif', billets: 'Billets' },
   heroEtiquette: "Agenda · Côte d'Azur", heroH1: "Où sortir ce soir sur la <em>Côte d'Azur</em>&nbsp;?",
@@ -64,11 +64,11 @@ const fr = {
 
 const en = {
   nom: 'English', locale: 'en-GB', og: 'en_GB', dir: 'ltr',
-  villes: { nice: 'Nice', cannes: 'Cannes', monaco: 'Monaco', antibes: 'Antibes · Juan-les-Pins', antibesCourt: 'Antibes', toulon: 'Toulon', sttropez: 'Saint-Tropez', frejus: 'Fréjus · Saint-Raphaël' },
+  villes: { nice: 'Nice', cannes: 'Cannes', monaco: 'Monaco', antibes: 'Antibes and Juan-les-Pins', antibesCourt: 'Antibes', toulon: 'Toulon', sttropez: 'Saint-Tropez', frejus: 'Fréjus and Saint-Raphaël' },
   agenda: 'Events', carte: 'Map', qui: 'About us', langue: 'Language',
   billets: 'Tickets', infos: 'Info', trouverBillets: 'Search the web', prixBillet: 'Price on ticket site', prixNC: 'Price not given', gratuit: 'Free', des: (p) => `from €${p}`, surPlace: (p) => `€${p} at the door (according to the organiser)`, affiche: 'Poster: ',
   quand: ['All', 'Tonight', 'This weekend', 'Next 7 days'], partout: 'Everywhere', ailleurs: 'Elsewhere',
-  sons: ['All music', 'Techno', 'House', 'Afro · Latin', 'Rap · RnB', 'Mainstream'], prix: ['Any price', 'Free', 'Under €10'],
+  sons: ['All music', 'Techno', 'House', 'Afro and Latin', 'Rap and RnB', 'Mainstream'], prix: ['Any price', 'Free', 'Under €10'],
   aucune: 'No party matches these filters.', vide: 'No party listed for the coming days yet: come back tomorrow.',
   js: { horsSaisonFlou: "Off season: opening not guaranteed, check before you go", toutCote: 'All of the Côte d\'Azur and the Var', listePartagee: 'List shared by a friend · {n}', toutAjouter: 'Add all to my saved', partagerListe: 'Share my list', voirAgenda: 'See all events', ouvertJusqua: 'Open now · until {h}', ouvreA: 'Opens tonight at {h}', ouvreAJour: 'Opens at {h}', fermeCeSoir: 'Closed tonight', nonConfirmes: 'Hours not confirmed', fermeMaint: 'Closed now', soireeA: 'Party tonight at {h}', horairesInconnus: 'Hours not confirmed', saison: 'seasonal hours', horsSaison: 'Closed off-season', filtres: 'Filters', fermer: 'Show parties', soirees: '{n} parties', soiree: '1 party', live: 'Happening now', ceSoir: 'Tonight', plusTard: 'Later tonight', dansH: 'In {d}', bientot: 'Starts at {h}', carteVide: 'No party to show on the map with these filters.', approx: 'approximate location', billets: 'Tickets' },
   heroEtiquette: 'Events · French Riviera', heroH1: 'Where to party tonight on the <em>French Riviera</em>?',
@@ -124,11 +124,11 @@ const en = {
 
 const it = {
   nom: 'Italiano', locale: 'it-IT', og: 'it_IT', dir: 'ltr',
-  villes: { nice: 'Nizza', cannes: 'Cannes', monaco: 'Monaco', antibes: 'Antibes · Juan-les-Pins', antibesCourt: 'Antibes', toulon: 'Tolone', sttropez: 'Saint-Tropez', frejus: 'Fréjus · Saint-Raphaël' },
+  villes: { nice: 'Nizza', cannes: 'Cannes', monaco: 'Monaco', antibes: 'Antibes e Juan-les-Pins', antibesCourt: 'Antibes', toulon: 'Tolone', sttropez: 'Saint-Tropez', frejus: 'Fréjus e Saint-Raphaël' },
   agenda: 'Eventi', carte: 'Mappa', qui: 'Chi siamo', langue: 'Lingua',
   billets: 'Biglietti', infos: 'Info', trouverBillets: 'Cerca sul web', prixBillet: 'Prezzo sulla biglietteria', prixNC: 'Prezzo non comunicato', gratuit: 'Gratis', des: (p) => `da ${p} €`, surPlace: (p) => `${p} € all’ingresso (secondo l’organizzatore)`, affiche: 'Locandina: ',
   quand: ['Tutto', 'Stasera', 'Questo weekend', '7 giorni'], partout: 'Ovunque', ailleurs: 'Altrove',
-  sons: ['Tutta la musica', 'Techno', 'House', 'Afro · Latino', 'Rap · RnB', 'Commerciale'], prix: ['Tutti i prezzi', 'Gratis', 'Meno di 10 €'],
+  sons: ['Tutta la musica', 'Techno', 'House', 'Afro e Latino', 'Rap e RnB', 'Commerciale'], prix: ['Tutti i prezzi', 'Gratis', 'Meno di 10 €'],
   aucune: 'Nessuna serata corrisponde a questi filtri.', vide: 'Ancora nessuna serata annunciata per i prossimi giorni: torna domani.',
   js: { horsSaisonFlou: "Fuori stagione: apertura non garantita, verifica prima di andare", toutCote: 'Tutta la Costa Azzurra e il Var', listePartagee: 'Lista condivisa da un amico · {n}', toutAjouter: 'Aggiungi tutto ai preferiti', partagerListe: 'Condividi la mia lista', voirAgenda: 'Vedi tutto l\'agenda', ouvertJusqua: 'Aperto ora · fino alle {h}', ouvreA: 'Apre stasera alle {h}', ouvreAJour: 'Apre alle {h}', fermeCeSoir: 'Chiuso stasera', nonConfirmes: 'Orari non confermati', fermeMaint: 'Chiuso ora', soireeA: 'Serata stasera alle {h}', horairesInconnus: 'Orari non confermati', saison: 'orari stagionali', horsSaison: 'Chiuso fuori stagione', filtres: 'Filtri', fermer: 'Vedi le serate', soirees: '{n} serate', soiree: '1 serata', live: 'In corso', ceSoir: 'Stasera', plusTard: 'Più tardi stasera', dansH: 'Tra {d}', bientot: 'Inizia alle {h}', carteVide: 'Nessuna serata da mostrare sulla mappa con questi filtri.', approx: 'posizione approssimativa', billets: 'Biglietti' },
   heroEtiquette: 'Eventi · Costa Azzurra', heroH1: 'Dove uscire stasera in <em>Costa Azzurra</em>?',
@@ -184,11 +184,11 @@ const it = {
 
 const es = {
   nom: 'Español', locale: 'es-ES', og: 'es_ES', dir: 'ltr',
-  villes: { nice: 'Niza', cannes: 'Cannes', monaco: 'Mónaco', antibes: 'Antibes · Juan-les-Pins', antibesCourt: 'Antibes', toulon: 'Tolón', sttropez: 'Saint-Tropez', frejus: 'Fréjus · Saint-Raphaël' },
+  villes: { nice: 'Niza', cannes: 'Cannes', monaco: 'Mónaco', antibes: 'Antibes y Juan-les-Pins', antibesCourt: 'Antibes', toulon: 'Tolón', sttropez: 'Saint-Tropez', frejus: 'Fréjus y Saint-Raphaël' },
   agenda: 'Eventos', carte: 'Mapa', qui: 'Quiénes somos', langue: 'Idioma',
   billets: 'Entradas', infos: 'Info', trouverBillets: 'Buscar en la web', prixBillet: 'Precio en la web de entradas', prixNC: 'Precio no comunicado', gratuit: 'Gratis', des: (p) => `desde ${p} €`, surPlace: (p) => `${p} € en la puerta (según el organizador)`, affiche: 'Cartel: ',
   quand: ['Todo', 'Esta noche', 'Este finde', '7 días'], partout: 'En todas partes', ailleurs: 'Otros lugares',
-  sons: ['Toda la música', 'Techno', 'House', 'Afro · Latino', 'Rap · RnB', 'Comercial'], prix: ['Todos los precios', 'Gratis', 'Menos de 10 €'],
+  sons: ['Toda la música', 'Techno', 'House', 'Afro y Latino', 'Rap y RnB', 'Comercial'], prix: ['Todos los precios', 'Gratis', 'Menos de 10 €'],
   aucune: 'Ninguna fiesta coincide con estos filtros.', vide: 'Aún no hay fiestas anunciadas para los próximos días: vuelve mañana.',
   js: { horsSaisonFlou: "Fuera de temporada: apertura no garantizada, compruébalo antes de ir", toutCote: 'Toda la Costa Azul y el Var', listePartagee: 'Lista compartida por un amigo · {n}', toutAjouter: 'Añadir todo a favoritos', partagerListe: 'Compartir mi lista', voirAgenda: 'Ver toda la agenda', ouvertJusqua: 'Abierto ahora · hasta las {h}', ouvreA: 'Abre esta noche a las {h}', ouvreAJour: 'Abre a las {h}', fermeCeSoir: 'Cerrado esta noche', nonConfirmes: 'Horario sin confirmar', fermeMaint: 'Cerrado ahora', soireeA: 'Fiesta esta noche a las {h}', horairesInconnus: 'Horario sin confirmar', saison: 'horario de temporada', horsSaison: 'Cerrado fuera de temporada', filtres: 'Filtros', fermer: 'Ver las fiestas', soirees: '{n} fiestas', soiree: '1 fiesta', live: 'Ahora mismo', ceSoir: 'Esta noche', plusTard: 'Más tarde esta noche', dansH: 'En {d}', bientot: 'Empieza a las {h}', carteVide: 'No hay fiestas que mostrar en el mapa con estos filtros.', approx: 'ubicación aproximada', billets: 'Entradas' },
   heroEtiquette: 'Eventos · Costa Azul', heroH1: '¿Dónde salir esta noche en la <em>Costa&nbsp;Azul</em>?',
@@ -244,11 +244,11 @@ const es = {
 
 const zh = {
   nom: '中文', locale: 'zh-CN', og: 'zh_CN', dir: 'ltr',
-  villes: { nice: '尼斯', cannes: '戛纳', monaco: '摩纳哥', antibes: '昂蒂布 · 瑞昂莱潘', antibesCourt: '昂蒂布', toulon: '土伦', sttropez: '圣特罗佩', frejus: '弗雷瑞斯 · 圣拉斐尔' },
+  villes: { nice: '尼斯', cannes: '戛纳', monaco: '摩纳哥', antibes: '昂蒂布和瑞昂莱潘', antibesCourt: '昂蒂布', toulon: '土伦', sttropez: '圣特罗佩', frejus: '弗雷瑞斯和圣拉斐尔' },
   agenda: '活动', carte: '地图', qui: '关于我们', langue: '语言',
   billets: '购票', infos: '详情', trouverBillets: '网上搜索', prixBillet: '价格见票务网站', prixNC: '价格未公布', gratuit: '免费', des: (p) => `${p} 欧元起`, surPlace: (p) => `现场 ${p} 欧元（据主办方）`, affiche: '海报：',
   quand: ['全部', '今晚', '本周末', '7 天内'], partout: '所有地区', ailleurs: '其他地区',
-  sons: ['全部音乐', 'Techno', 'House', '非洲 · 拉丁', '说唱 · R&B', '流行'], prix: ['全部价格', '免费', '10 欧元以下'],
+  sons: ['全部音乐', 'Techno', 'House', '非洲和拉丁', '说唱和 R&B', '流行'], prix: ['全部价格', '免费', '10 欧元以下'],
   aucune: '没有符合这些筛选条件的派对。', vide: '未来几天暂无已公布的派对，请明天再来看看。',
   js: { horsSaisonFlou: "淡季：不保证营业，出发前请先确认", toutCote: '整个蔚蓝海岸和瓦尔省', listePartagee: '朋友分享的清单 · {n}', toutAjouter: '全部加入收藏', partagerListe: '分享我的清单', voirAgenda: '查看全部活动', ouvertJusqua: '营业中 · 至 {h}', ouvreA: '今晚 {h} 开门', ouvreAJour: '{h} 开门', fermeCeSoir: '今晚不营业', nonConfirmes: '营业时间未确认', fermeMaint: '现已打烊', soireeA: '今晚 {h} 有派对', horairesInconnus: '营业时间未确认', saison: '季节性营业', horsSaison: '淡季休息', filtres: '筛选', fermer: '查看派对', soirees: '{n} 场派对', soiree: '1 场派对', live: '正在进行', ceSoir: '今晚', plusTard: '今晚稍后', dansH: '{d}后开始', bientot: '{h} 开始', carteVide: '在当前筛选条件下，地图上没有可显示的派对。', approx: '大致位置', billets: '购票' },
   heroEtiquette: '活动 · 蔚蓝海岸', heroH1: '今晚在<em>蔚蓝海岸</em>去哪里玩？',
@@ -304,11 +304,11 @@ const zh = {
 
 const ar = {
   nom: 'العربية', locale: 'ar-u-nu-latn', og: 'ar_AR', dir: 'rtl',
-  villes: { nice: 'نيس', cannes: 'كان', monaco: 'موناكو', antibes: 'أنتيب · جوان لي بان', antibesCourt: 'أنتيب', toulon: 'تولون', sttropez: 'سان تروبيه', frejus: 'فريجوس · سان رافاييل' },
+  villes: { nice: 'نيس', cannes: 'كان', monaco: 'موناكو', antibes: 'أنتيب وجوان لي بان', antibesCourt: 'أنتيب', toulon: 'تولون', sttropez: 'سان تروبيه', frejus: 'فريجوس وسان رافاييل' },
   agenda: 'الفعاليات', carte: 'الخريطة', qui: 'من نحن', langue: 'اللغة',
   billets: 'التذاكر', infos: 'معلومات', trouverBillets: 'ابحث على الإنترنت', prixBillet: 'السعر على موقع التذاكر', prixNC: 'السعر غير معلن', gratuit: 'مجاني', des: (p) => `ابتداءً من ${p} €`, surPlace: (p) => `${p} € عند الباب (حسب المنظم)`, affiche: 'ملصق: ',
   quand: ['الكل', 'الليلة', 'نهاية هذا الأسبوع', '7 أيام'], partout: 'كل المدن', ailleurs: 'أماكن أخرى',
-  sons: ['كل الأنواع', 'تكنو', 'هاوس', 'أفرو · لاتيني', 'راب · آر أند بي', 'تجاري'], prix: ['كل الأسعار', 'مجاني', 'أقل من 10 €'],
+  sons: ['كل الأنواع', 'تكنو', 'هاوس', 'أفرو ولاتيني', 'راب وآر أند بي', 'تجاري'], prix: ['كل الأسعار', 'مجاني', 'أقل من 10 €'],
   aucune: 'لا توجد حفلة تطابق هذه الفلاتر.', vide: 'لا توجد بعد حفلات مؤكدة للأيام القادمة: عُد غدًا.',
   js: { horsSaisonFlou: "خارج الموسم: الافتتاح غير مضمون، تحقّق قبل الذهاب", toutCote: 'كل الكوت دازور ومنطقة فار', listePartagee: 'قائمة شاركها صديق · {n}', toutAjouter: 'أضف الكل إلى المفضلة', partagerListe: 'شارك قائمتي', voirAgenda: 'عرض كل الحفلات', ouvertJusqua: 'مفتوح الآن · حتى {h}', ouvreA: 'يفتح الليلة الساعة {h}', ouvreAJour: 'يفتح الساعة {h}', fermeCeSoir: 'مغلق الليلة', nonConfirmes: 'مواعيد غير مؤكدة', fermeMaint: 'مغلق الآن', soireeA: 'حفلة الليلة الساعة {h}', horairesInconnus: 'مواعيد غير مؤكدة', saison: 'مواعيد موسمية', horsSaison: 'مغلق خارج الموسم', filtres: 'الفلاتر', fermer: 'عرض الحفلات', soirees: '{n} حفلة', soiree: 'حفلة واحدة', live: 'جارية الآن', ceSoir: 'الليلة', plusTard: 'لاحقًا الليلة', dansH: 'بعد {d}', bientot: 'تبدأ الساعة {h}', carteVide: 'لا توجد حفلات لعرضها على الخريطة بهذه الفلاتر.', approx: 'موقع تقريبي', billets: 'التذاكر' },
   heroEtiquette: 'الفعاليات · الكوت دازور', heroH1: 'أين تسهر الليلة على <em>الكوت دازور</em>؟',
@@ -371,11 +371,11 @@ const PLUS = {
     aussi: 'Aussi sur Teufy', pasDeSoireeMais: 'Pas de soirée à venir, mais sur Teufy',
     rechercher: 'Rechercher', placeholder: 'Ex. : techno ce soir à Cannes, artiste, lieu…', placeholderCourt: 'Soirée, artiste, lieu…', resultats: '{n} résultats pour « {q} »', aucunRes: 'Aucune soirée pour « {q} » pour l\'instant.', effacer: 'Effacer', populaires: 'Populaire :',
     favoris: '♥ Favoris', ajouterFav: 'Ajouter aux favoris', partager: 'Partager', lienCopie: 'Lien copié !', calendrier: 'Ajouter au calendrier', itineraire: 'Itinéraire', comparer: 'Comparer les prix', voir: 'Voir la soirée', memeSoir: 'Le même soir', memeStyle: 'Dans le même style', toutes: "Toutes les soirées", ou: 'Où', quandL: 'Quand', prixL: 'Prix', meilleurPrix: 'le moins cher',
-    festivals: 'Festivals', actus: 'Actus', partenaires: 'Partenaires', ambassadeurs: 'Ambassadeurs', bde: 'BDE · Assos', legal: 'Mentions légales', stylesL: 'Styles', villesL: 'Villes', teufyL: 'Teufy', haut: 'Haut de page', contenu: 'Aller au contenu', majLe: 'Agenda mis à jour le {d}',
+    festivals: 'Festivals', actus: 'Actus', partenaires: 'Partenaires', ambassadeurs: 'Ambassadeurs', bde: 'BDE et assos', legal: 'Mentions légales', stylesL: 'Styles', villesL: 'Villes', teufyL: 'Teufy', haut: 'Haut de page', contenu: 'Aller au contenu', majLe: 'Agenda mis à jour le {d}',
     styleTitre: (s) => `Soirées ${s} sur la Côte d'Azur : Nice, Cannes, Monaco · Teufy`, styleH1: (s) => `Soirées <em>${s}</em> sur la Côte d'Azur`, styleDesc: (s, n) => `Toutes les soirées ${s} de la Côte d'Azur et du Var (Nice, Cannes, Monaco, Antibes, Toulon…)${n ? ` : ${n} soirées à venir, avec horaires, prix et billetterie.` : ', avec horaires, prix et billetterie dès leur annonce.'} Mis à jour chaque jour.`, styleEtiquette: 'Style',
     festTitre: "Festivals sur la Côte d'Azur : l'été à Nice, Cannes, Monaco · Teufy", festDesc: "Les festivals de la Côte d'Azur : prochaines dates dans l'agenda et guide des festivals de l'été (Nice Jazz Festival, Jazz à Juan, Nuits du Sud…) et des grands rendez-vous de l'année.", festH1: "Les <em>festivals</em> de la Côte d'Azur", festP: "Les prochains festivals de l'agenda, et le guide des festivals de l'été et des grands rendez-vous de l'année sur la Côte.", festAgendaH2: 'Prochainement dans <em>l\'agenda</em>', festAgendaVide: "Aucun festival dans notre agenda pour les prochaines semaines. Un festival seulement annoncé dans nos actus n'y entre qu'une fois ses dates et sa billetterie vérifiées.", festGuideH2: "Les festivals de <em>l'été</em>", festRdvH2: "Les grands rendez-vous de <em>l'année</em>", festAvert: "Les dates changent chaque année : elles sont ajoutées à l'agenda dès qu'elles sont officielles. Vérifie toujours sur le site officiel.", siteOfficiel: 'Site officiel',
     actusTitre: "Actus de la nuit sur la Côte d'Azur · Teufy", actusDesc: "Les actualités de la nuit et de l'événementiel sur la Côte d'Azur, expliquées simplement : festivals, clubs, ouvertures, fermetures, règles qui changent.", actusH1: 'Les <em>actus</em> de la nuit', actusP: "Festivals, clubs, ouvertures, fermetures, règles qui changent : ce qui se passe dans la nuit et l'événementiel, expliqué simplement et toujours sourcé.", actusVide: "Les premières actus arrivent : la veille Teufy tourne toute la journée et ajoute ici les infos importantes, expliquées simplement.", source: 'Source', lire: "Lire l'article", publie: 'Publié le {d}', autresActus: 'Autres actus',
-    prosH2: 'Tu fais vivre la <em>nuit</em> ?', pros: [['Partenaires', "Clubs, organisateurs, festivals, artistes : fais connaître tes soirées avec Teufy."], ['Ambassadeurs', 'Représente Teufy dans ta ville ou ton école.'], ['BDE · Associations', 'Vos soirées étudiantes en grand, avec nos partenaires.']], decouvrir: 'Découvrir',
+    prosH2: 'Tu fais vivre la <em>nuit</em> ?', pros: [['Partenaires', "Clubs, organisateurs, festivals, artistes : fais connaître tes soirées avec Teufy."], ['Ambassadeurs', 'Représente Teufy dans ta ville ou ton école.'], ['BDE et associations', 'Vos soirées étudiantes en grand, avec nos partenaires.']], decouvrir: 'Découvrir',
     faqH: 'Questions <em>fréquentes</em>', faqHome: [["Comment Teufy trouve les soirées ?", "Chaque jour, Teufy parcourt les billetteries (Shotgun, DICE, Resident Advisor, Weezevent…), les sites des clubs, les agendas des villes et les comptes des organisateurs, supprime les doublons et cite sur chaque fiche la source officielle de la soirée."], ["Est-ce que je peux acheter mes billets sur Teufy ?", "Non : le bouton « Billets » t'envoie directement sur la billetterie officielle de l'organisateur. Quand la soirée est vendue sur plusieurs sites, Teufy compare les prix."], ["Comment trouver une soirée shatta, techno ou afro ?", "Tape le style dans la recherche ou utilise les filtres de l'agenda. Chaque style a aussi sa page : techno, house, afro, shatta, latino, rap."], ["Comment ajouter ma soirée ?", "Envoie l'affiche, la date et le lien de billetterie en message à @teufy_official : on l'ajoute gratuitement."]],
     e404: 'Page introuvable', e404p: "Cette page n'existe pas ou la soirée est passée. Toutes les soirées à venir sont dans l'agenda.", e404b: "Voir l'agenda",
   },

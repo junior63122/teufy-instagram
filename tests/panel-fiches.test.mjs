@@ -99,11 +99,11 @@ test('Clubs & bars et Ce soir comptent les mêmes lieux', () => {
 test('titres : jamais de « … » écrit en dur', () => {
   const long = 'AFRO HEAT’S THURSDAY : le nouveau rendez-vous du jeudi à Marseille pour toute la scène afro de la ville';
   assert.doesNotMatch(titrePage(`${long} · Teufy`), /…/);
-  assert.match(titrePage(`${long} · Teufy`), / · Teufy$/);
+  assert.match(titrePage(`${long} · Teufy`), / \| Teufy$/);
   assert.doesNotMatch(titreCourt([long, 'sam. 12 déc.', 'Le Club']), /…/);
   // Audit du 25/12/2026 : sujet d'abord, marque ensuite, 60 caractères au plus.
-  assert.equal(titrePage("Soirées Côte d'Azur ce soir : Nice, Cannes, Monaco · Teufy"), "Soirées Côte d'Azur ce soir : Nice, Cannes, Monaco · Teufy");
-  assert.equal(titrePage("Teufy · Soirées à Nice"), "Soirées à Nice · Teufy");
+  assert.equal(titrePage("Soirées Côte d'Azur ce soir : Nice, Cannes, Monaco · Teufy"), "Soirées Côte d'Azur ce soir : Nice, Cannes, Monaco | Teufy");
+  assert.equal(titrePage("Teufy · Soirées à Nice"), "Soirées à Nice | Teufy");
   assert.equal(couperMot('un deux trois quatre', 12), 'un deux');
 });
 

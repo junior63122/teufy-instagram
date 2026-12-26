@@ -34,7 +34,7 @@ async function tout(chemin) { const out = []; let apres = ''; for (let i = 0; i 
 async function mail(a, sujet, texte) {
   if (DRY || !BREVO || !a) { console.log(`[e-mail ${DRY ? 'non envoyé (essai)' : 'impossible'}] ${sujet}`); return; }
   const r = await fetch('https://api.brevo.com/v3/smtp/email', { method: 'POST', headers: { 'api-key': BREVO, 'content-type': 'application/json' }, signal: AbortSignal.timeout(20000),
-    body: JSON.stringify({ sender: { name: 'Junior · Teufy', email: EXPEDITEUR }, to: [{ email: a }], replyTo: { email: EQUIPE }, subject: sujet, textContent: texte, tags: ['paiement'] }) });
+    body: JSON.stringify({ sender: { name: 'Junior de Teufy', email: EXPEDITEUR }, to: [{ email: a }], replyTo: { email: EQUIPE }, subject: sujet, textContent: texte, tags: ['paiement'] }) });
   if (!r.ok) console.log(`E-mail refusé par Brevo (${r.status})`);
 }
 const champ = (s, k) => (s.custom_fields || []).find((c) => c.key === k)?.text?.value?.trim() || '';

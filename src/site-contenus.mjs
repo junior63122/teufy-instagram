@@ -10,15 +10,15 @@ export const STYLES = [
     intro: "Deep house, tech house, disco et french touch : les soirées house de la Côte d'Azur, rooftops, beach clubs et clubs, avec horaires, prix et billetterie." },
   { cle: 'afro', re: /afro(?![\s‑-]?latin)|amapiano|afrobeat|afro.?house|ndombolo|coup[ée].?d[ée]cal[ée]|\bkompas?\b|\bkonpa\b|kizomba/i /* 08/12/2026 (panel tour 6) : kompa et kizomba ici, plus dans Shatta (Kompa Raboday, étiquette « Afro · Kompa ») */, nom: 'Afro',
     intro: "Afrobeats, amapiano, afro house : toutes les soirées afro de Nice, Cannes, Antibes et Monaco, mises à jour chaque jour." },
-  { cle: 'shatta', re: /shatta|dancehall|bouyon|zouk|soca|antillais|carib/i, nom: 'Shatta · Dancehall',
+  { cle: 'shatta', re: /shatta|dancehall|bouyon|zouk|soca|antillais|carib/i, nom: 'Shatta et dancehall',
     intro: "Shatta, dancehall, bouyon, kompa et zouk : les soirées caribéennes et shatta de la Côte d'Azur, avec horaires, prix et billetterie." },
-  { cle: 'latino', re: /\b(?:reggaeton|(?<!afro[\s‑-]?)latin[oa]?s?(?![\s‑-]?tech)|salsa|bachata|perreo|cumbia|baile|dembow)\b/i /* 08/12/2026 (panel tour 6) : « rythmes afro-latins » et « latin tech » (Ben Carter, afro house) ne font pas latino */, nom: 'Latino · Reggaeton',
+  { cle: 'latino', re: /\b(?:reggaeton|(?<!afro[\s‑-]?)latin[oa]?s?(?![\s‑-]?tech)|salsa|bachata|perreo|cumbia|baile|dembow)\b/i /* 08/12/2026 (panel tour 6) : « rythmes afro-latins » et « latin tech » (Ben Carter, afro house) ne font pas latino */, nom: 'Latino et reggaeton',
     intro: "Reggaeton, perreo, salsa et bachata : toutes les soirées latino de Nice, Cannes, Antibes et Monaco, mises à jour chaque jour." },
-  { cle: 'rap', re: /\brap\b|hip.?hop|\btrap\b|\bdrill\b|\burban\b|(?<!pop\s)\burbain(?:e|es|s)?\b|^(?![\s\S]*\b(?:soul|funk|blues)\b)[\s\S]*(?:\brnb\b|r&b|r'n'b)/i /* 08/12/2026 (panel tour 6) : le RnB soul / funk / old school (Tiwayo, Nico Pac) et la « pop urbaine » ne sont pas du rap */, nom: 'Rap · RnB',
+  { cle: 'rap', re: /\brap\b|hip.?hop|\btrap\b|\bdrill\b|\burban\b|(?<!pop\s)\burbain(?:e|es|s)?\b|^(?![\s\S]*\b(?:soul|funk|blues)\b)[\s\S]*(?:\brnb\b|r&b|r'n'b)/i /* 08/12/2026 (panel tour 6) : le RnB soul / funk / old school (Tiwayo, Nico Pac) et la « pop urbaine » ne sont pas du rap */, nom: 'Rap et RnB',
     intro: "Rap, hip-hop, RnB, trap et drill : les soirées urbaines de la Côte d'Azur et les concerts rap de Nice à Monaco." },
   { cle: 'commercial', re: /commercial|ann[ée]es ?(80|90|2000)|\b(80|90|2000)s?\b|pop|g[ée]n[ée]raliste|open format|hits|tubes|disco ?fever/i, nom: 'Commercial',
     intro: "Hits, années 2000, généraliste et open format : les soirées commerciales de la Côte d'Azur." },
-  { cle: 'live', re: /concert|live|jazz|rock|band|groupe|acoustique|showcase/i, nom: 'Concerts · Live',
+  { cle: 'live', re: /concert|live|jazz|rock|band|groupe|acoustique|showcase/i, nom: 'Concerts live',
     intro: "Concerts, showcases et lives : la musique en vrai sur la Côte d'Azur." },
 ];
 export const PAGES_STYLES = ['techno', 'house', 'afro', 'shatta', 'latino', 'rap'];
@@ -116,7 +116,7 @@ export const AMBASSADEUR = {
 export const BDE = {
   titre: 'BDE et associations étudiantes · Partenariat Teufy',
   desc: "BDE, BDS, associations étudiantes de Nice, Sophia Antipolis, Cannes et Monaco : fais connaître tes soirées gratuitement sur Teufy et organise tes événements avec nos partenaires.",
-  etiquette: 'BDE · Associations', h1: 'Tes soirées étudiantes, <em>en grand</em>',
+  etiquette: 'BDE et associations', h1: 'Tes soirées étudiantes, <em>en grand</em>',
   chapo: "BDE, BDS, BDA, associations d'Université Côte d'Azur, de Sophia Antipolis, des écoles de Nice, Cannes et Monaco : Teufy t'aide à faire connaître tes soirées et à les organiser.",
   offreH2: 'Ce que Teufy te <em>propose</em>',
   offre: [
@@ -163,7 +163,7 @@ export const SORTIES = {
     etiquette: 'Activités', h1: 'Des <em>activités</em> pour changer', p: "Quand tu veux faire autre chose que danser : les activités des partenaires Teufy, entre potes ou en date.", photo: 'rire',
   },
   vide: "La sélection arrive : Teufy identifie ses partenaires un par un. Tu es un restaurant, un bar ou une activité de la Côte ? Rejoins les partenaires Teufy.",
-  categories: { restaurant: 'Restaurant', bar: 'Bar', rooftop: 'Rooftop', club: 'Club', 'beach-club': 'Plage · Beach club', activite: 'Activité', hotel: 'Hôtel', organisateur: 'Organisateur', festival: 'Festival', artiste: 'Artiste', media: 'Média', marque: 'Marque', service: 'Service', pub: 'Pub', autre: 'Partenaire' }, // panel tour 30 : « Naya Cannes » (service) et les pubs avaient une catégorie vide
+  categories: { restaurant: 'Restaurant', bar: 'Bar', rooftop: 'Rooftop', club: 'Club', 'beach-club': 'Plage et beach club', activite: 'Activité', hotel: 'Hôtel', organisateur: 'Organisateur', festival: 'Festival', artiste: 'Artiste', media: 'Média', marque: 'Marque', service: 'Service', pub: 'Pub', autre: 'Partenaire' }, // panel tour 30 : « Naya Cannes » (service) et les pubs avaient une catégorie vide
 };
 
 // Spots pour un date : de vrais lieux (pas que des partenaires), choisis à la main. Pas d'horaires ni de prix : ils changent.
@@ -245,7 +245,7 @@ export const FAQ = {
       ['Quelles sont les formules pour les établissements ?', "Il existe une offre gratuite (ta soirée dans l'agenda) et des formules payantes sans engagement, présentées sur la page Partenaires : Visibilité à 20 € HT par mois, Premium à 50 € HT par mois (la plus complète : post ou reel sur le compte Teufy, stories et bilan chiffré), un post dédié à 40 € HT ou une story dédiée à 15 € HT. Le paiement se fait en ligne et ta mise en avant (badge, logo) s'active automatiquement."],
       ['Comment proposer un avantage à vos lecteurs ?', "Avec le formulaire « Propose ton avantage » de la page Partenaires (une minute) : entrée offerte, code promo, réduction… (jamais d'alcool offert). C'est gratuit, et ton avantage est mis en avant sur la page Avantages et dans nos stories."],
       ['Comment résilier ou retrouver mes factures ?', "Depuis l'espace client accessible sur la page Partenaires (lien « Gérer mon abonnement ») : résiliation en un clic à la fin de la période en cours, carte bancaire et historique des factures."],
-      ['Comment devenir ambassadeur ou BDE partenaire ?', "Tout est expliqué sur les pages Ambassadeurs et BDE · Associations, avec le formulaire pour candidater."],
+      ['Comment devenir ambassadeur ou BDE partenaire ?', "Tout est expliqué sur les pages « Ambassadeurs » et « BDE et associations », avec le formulaire pour candidater."],
       ['Comment vous contacter ?', "Par message Instagram (@teufy_official), le plus rapide, ou par e-mail à teufy.app@gmail.com."],
     ]],
   ],

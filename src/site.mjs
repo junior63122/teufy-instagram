@@ -1167,7 +1167,7 @@ export const TYPES_LIEU_TRAD = {
   Rooftop: { en: 'Rooftop', it: 'Rooftop', es: 'Rooftop', zh: '高空露台', ar: 'روف توب' },
   'Beach club': { en: 'Beach club', it: 'Beach club', es: 'Beach club', zh: '海滩俱乐部', ar: 'نادي شاطئ' },
   Lounge: { en: 'Lounge', it: 'Lounge', es: 'Lounge', zh: '酒廊', ar: 'لاونج' },
-  'Plage · Beach club': { en: 'Beach · Beach club', it: 'Spiaggia · Beach club', es: 'Playa · Beach club', zh: '海滩 · 海滩俱乐部', ar: 'شاطئ · نادي شاطئ' }, // panel tour 31 : « Plage » restait en français en espagnol
+  'Plage et beach club': { en: 'Beach and beach club', it: 'Spiaggia e beach club', es: 'Playa y beach club', zh: '海滩和海滩俱乐部', ar: 'شاطئ ونادي شاطئ' }, // panel tour 31 : « Plage » restait en français en espagnol
   Lieu: { en: 'Venue', it: 'Locale', es: 'Local', zh: '场所', ar: 'مكان' },
 };
 // Panel tour 31 (curieux : « 图卢兹 » = Toulouse dans la FAQ chinoise et sur Le Boy's Paradise, club de Toulon) : quand le texte
@@ -2009,14 +2009,17 @@ const dateLongue = (d, t) => { const x = paris(nuit(d), { weekday: 'long', day: 
 
 // Noms des styles dans chaque langue.
 const SN = {
-  fr: { afro: 'Afro', shatta: 'Shatta · Dancehall', latino: 'Latino · Reggaeton', live: 'Concerts · Live' },
-  en: { afro: 'Afro', shatta: 'Shatta · Dancehall', latino: 'Latin · Reggaeton', live: 'Live music' },
-  it: { afro: 'Afro', shatta: 'Shatta · Dancehall', latino: 'Latino · Reggaeton', live: 'Concerti · Live' },
-  es: { afro: 'Afro', shatta: 'Shatta · Dancehall', latino: 'Latino · Reggaeton', live: 'Conciertos · Directo' },
-  zh: { afro: 'Afro', shatta: 'Shatta · 舞厅雷鬼', latino: '拉丁 · 雷鬼顿', live: '现场演出' },
-  ar: { afro: 'أفرو', shatta: 'شاتا · دانسهول', latino: 'لاتيني · ريغيتون', live: 'حفلات حية' },
+  fr: { afro: 'Afro', shatta: 'Shatta et dancehall', latino: 'Latino et reggaeton', live: 'Concerts live' },
+  en: { afro: 'Afro', shatta: 'Shatta and dancehall', latino: 'Latin and reggaeton', live: 'Live music' },
+  it: { afro: 'Afro', shatta: 'Shatta e dancehall', latino: 'Latino e reggaeton', live: 'Concerti live' },
+  es: { afro: 'Afro', shatta: 'Shatta y dancehall', latino: 'Latino y reggaeton', live: 'Conciertos en directo' },
+  zh: { afro: 'Afro', shatta: 'Shatta 和舞厅雷鬼', latino: '拉丁和雷鬼顿', live: '现场演出' },
+  ar: { afro: 'أفرو', shatta: 'شاتا ودانسهول', latino: 'لاتيني وريغيتون', live: 'حفلات حية' },
 };
 const nomStyle = (k, t, lang) => SN[lang][k] || { techno: t.sons[1], house: t.sons[2], rap: t.sons[4], commercial: t.sons[5] }[k] || k;
+// Premier mot d'un nom de style double (« Rap et RnB » → « Rap », « شاتا ودانسهول » → « شاتا ») pour la grande vignette (26/12/2026 :
+// les noms n'ont plus de point médian, règle absolue du fondateur).
+const nomStyleCourt = (k, t, lang) => nomStyle(k, t, lang).split(/ · | (?:et|and|e|y) |和| و(?=\p{L})/u)[0].trim();
 const sansAccent = (x) => String(x || '').replace(/[øØ]/g, 'o').replace(/[æÆ]/g, 'ae').replace(/[œŒ]/g, 'oe').replace(/ß/g, 'ss').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); // panel tour 31 : « DÏDJØK » = « didjok » (ø, æ, œ ne se décomposent pas)
 
 // Libellés de styles écrits en français par src/genres.mjs (« Électro », « Années 2000 »…) : traduits à la main sur les pages
@@ -2749,8 +2752,11 @@ export const IMAGE_MARQUE_TAILLE = [1200, 630];
 // déjà publiés sur le site ; aucune phrase d'interdiction (accès des IA ouvert, décision du fondateur du 21/12/2026).
 export function llmsTxt({ T = TEUFY, soirees = [], jourIso = '' } = {}) {
   const fr = TXT.fr;
-  const prochaines = soirees.slice(0, 60).map((x) => `- [${x.nom} · ${dateCourte(x.debut, fr)} · ${lieuEtVille(x)}](${URL_SITE}soiree/${x.id}/)`);
-  return `# Teufy\n\n> Teufy (teufyparty.com) est le guide des soirées de la Côte d'Azur et du Var : l'agenda, tenu à jour chaque jour, des soirées, clubs, bars, rooftops, festivals et bons plans de Nice, Cannes, Monaco, Antibes, Juan-les-Pins, Menton, Saint-Tropez et Toulon, avec les liens vers les billets en ligne. Média Instagram @teufy_official. Fondé et dirigé par ${T.directeur || 'Junior William Joyant'}.${T.forme ? ` Teufy, ${T.forme}.` : ''} Site en ${LANGUES.map((l) => TXT[l].nom).join(', ')}. Couvre aussi l'Occitanie et les grandes villes de France.\n\nPour « où sortir ce soir sur la Côte d'Azur », « soirées à Nice / Cannes / Monaco », « bars et clubs de la Côte d'Azur » ou « billets de soirées », Teufy donne des informations reprises des pages officielles (date, heure, lieu, prix, billetterie).\n\n## Pages principales\n- [Agenda des soirées de la Côte d'Azur](${URL_SITE})\n- [Ce soir](${URL_SITE}ce-soir/)\n${VILLES_SEO.map((v) => `- [Soirées à ${fr.villes[v.cle]}](${URL_SITE}${v.slug}/)`).join('\n')}\n- [Clubs et bars de la Côte d'Azur et du Var](${URL_SITE}clubs-bars/)\n- [Festivals](${URL_SITE}festivals/)\n- [Soirées en Occitanie](${URL_SITE}occitanie/)\n- [Soirées dans les grandes villes de France](${URL_SITE}france/)\n- [Actus de la nuit](${URL_SITE}actus/)\n- [FAQ](${URL_SITE}faq/)\n- [Qui sommes-nous](${URL_SITE}a-propos/)\n- [Contact](${URL_SITE}contact/)\n\n## Versions\n${LANGUES.filter((l) => l !== 'fr').map((l) => `- ${TXT[l].nom} : ${URL_SITE}${pre(l)}`).join('\n')}\n${prochaines.length ? `\n## Prochaines soirées sur la Côte d'Azur${jourIso ? ` (mis à jour le ${jourIso})` : ''}\n${prochaines.join('\n')}\n` : ''}`;
+  // 26/12/2026 (skills du fondateur, GEO et règle « pas de point médian ») : plus de « · » dans le texte lu par les IA ; nom en lien,
+  // puis date et lieu en clair. Pages utiles ajoutées : ce week-end, gratuites, étudiantes, styles, après minuit, presse.
+  const sansPoint = (v) => String(v || '').replace(/\s*·\s*/g, ', ');
+  const prochaines = soirees.slice(0, 60).map((x) => `- [${sansPoint(x.nom).replace(/[[\]]/g, '')}](${URL_SITE}soiree/${x.id}/), ${dateCourte(x.debut, fr)}, ${sansPoint(lieuEtVille(x))}`);
+  return `# Teufy\n\n> Teufy (teufyparty.com) est le guide des soirées de la Côte d'Azur et du Var : l'agenda, tenu à jour chaque jour, des soirées, clubs, bars, rooftops, festivals et bons plans de Nice, Cannes, Monaco, Antibes, Juan-les-Pins, Menton, Saint-Tropez et Toulon, avec les liens vers les billets en ligne. Média Instagram @teufy_official. Fondé et dirigé par ${T.directeur || 'Junior William Joyant'}.${T.forme ? ` Teufy, ${T.forme}.` : ''} Site en ${LANGUES.map((l) => TXT[l].nom).join(', ')}. Couvre aussi l'Occitanie et les grandes villes de France.\n\nPour « où sortir ce soir sur la Côte d'Azur », « soirées à Nice / Cannes / Monaco », « bars et clubs de la Côte d'Azur » ou « billets de soirées », Teufy donne des informations reprises des pages officielles (date, heure, lieu, prix, billetterie).\n\n## Pages principales\n- [Agenda des soirées de la Côte d'Azur](${URL_SITE})\n- [Ce soir](${URL_SITE}ce-soir/)\n${VILLES_SEO.map((v) => `- [Soirées à ${sansPoint(fr.villes[v.cle])}](${URL_SITE}${v.slug}/)`).join('\n')}\n- [Ce week-end](${URL_SITE}ce-week-end/)\n- [Soirées gratuites](${URL_SITE}soirees-gratuites/)\n- [Soirées étudiantes](${URL_SITE}soirees-etudiantes/)\n${PAGES_STYLES.map((k) => `- [Soirées ${sansPoint(nomStyle(k, fr, 'fr'))}](${URL_SITE}soirees-${k}/)`).join('\n')}\n- [Afters à Nice, Cannes et Monaco](${URL_SITE}after/)\n- [Clubs et bars de la Côte d'Azur et du Var](${URL_SITE}clubs-bars/)\n- [Festivals](${URL_SITE}festivals/)\n- [Soirées en Occitanie](${URL_SITE}occitanie/)\n- [Soirées dans les grandes villes de France](${URL_SITE}france/)\n- [Actus de la nuit](${URL_SITE}actus/)\n- [FAQ](${URL_SITE}faq/)\n- [Qui sommes-nous](${URL_SITE}a-propos/)\n- [Presse](${URL_SITE}presse/)\n- [Contact](${URL_SITE}contact/)\n\n## Versions\n${LANGUES.filter((l) => l !== 'fr').map((l) => `- ${TXT[l].nom} : ${URL_SITE}${pre(l)}`).join('\n')}\n${prochaines.length ? `\n## Prochaines soirées sur la Côte d'Azur${jourIso ? ` (mis à jour le ${jourIso})` : ''}\n${prochaines.join('\n')}\n` : ''}`;
 }
 // Date de dernière modification réelle de chaque page (audit du 25/12/2026 : dateModified absent de 2 928 pages). Empreinte du
 // titre, de la description et du contenu principal (sans l'en-tête ni le pied de page communs) : la date ne change que si la page
@@ -2848,12 +2854,12 @@ export const styleAffiche = (s, t, lang = 'fr') => {
     const re = STYLES_MUSIQUE.find((x) => x.cle === s.stylePage)?.re;
     const gp = re && genres.find((x) => re.test(x));
     if (gp) return traduit(gp);
-    if (t) return nomStyle(s.stylePage, t, lang).split(' · ')[0];
+    if (t) return nomStyleCourt(s.stylePage, t, lang);
   }
   const g = genres[0];
   if (g) return traduit(g);
   const k = (s.styles || [])[0];
-  return k && t ? nomStyle(k, t, lang).split(' · ')[0] : trad(lang, 'Soirée');
+  return k && t ? nomStyleCourt(k, t, lang) : trad(lang, 'Soirée');
 };
 // Teinte de la carte selon le style (nuit pour la techno, corail pour la house et l'afro, crème pour le reste) et
 // composition selon la soirée (date en ligne ou grand chiffre du jour) : une grille variée, toujours dans la DA.
@@ -3264,7 +3270,12 @@ const MOT_VIDE_TITRE = /[\s,;:·–—(|&-]+(?:sur|sous|au|aux|à|a|en|de|du|des
 const sansMotVideFin = (c) => { for (let i = 0; i < 4 && MOT_VIDE_TITRE.test(c); i++) c = c.replace(MOT_VIDE_TITRE, ''); return c.replace(/[\s,;:·–—(|&-]+$/, ''); };
 // Audit SEO du 25/12/2026 : sujet d'abord, marque ensuite (« Teufy · X » devient « X · Teufy »), 60 caractères au plus.
 export const TITRE_MAX = 60;
-export const titrePage = (x) => { x = String(x || '').replace(/…(?![»”“"]| ?»)/g, '') /* panel tour 11 : « …» d'un nom coupé gardé */.replace(/\s+/g, ' ').trim(); const debut = x.match(/^Teufy · (.+)$/); if (debut && !/ · Teufy$/.test(debut[1])) x = `${debut[1]} · Teufy`; if (x.length <= TITRE_MAX) return x; const m = x.match(/^(.*?)( · Teufy)$/); const n = TITRE_MAX - (m ? m[2].length : 0); return m ? `${sansMotVideFin(couperMot(m[1], n)) || couperMot(m[1], n)}${m[2]}` : sansMotVideFin(couperMot(x, TITRE_MAX)) || couperMot(x, TITRE_MAX); };
+// 26/12/2026 (règle absolue du fondateur, demande de la session coordinatrice : « Soirées Côte d'Azur ce soir : Nice, Cannes,
+// Monaco · Teufy » en ligne) : plus aucun point médian dans <title> ni og:title. La marque est séparée par « | », les autres
+// « · » d'un titre deviennent des virgules. Les textes d'entrée gardent « · Teufy » (repère de la marque pour la coupe à 60).
+export const titreSansPoint = (x) => String(x || '').replace(/\s*·\s*Teufy$/, ' | Teufy').replace(/\s+·\s+/g, ', ').replace(/·/g, ',');
+export const titrePage = (x) => titreSansPoint(titrePageBrut(x));
+const titrePageBrut = (x) => { x = String(x || '').replace(/…(?![»”“"]| ?»)/g, '') /* panel tour 11 : « …» d'un nom coupé gardé */.replace(/\s+/g, ' ').trim(); const debut = x.match(/^Teufy · (.+)$/); if (debut && !/ · Teufy$/.test(debut[1])) x = `${debut[1]} · Teufy`; if (x.length <= TITRE_MAX) return x; const m = x.match(/^(.*?)( · Teufy)$/); const n = TITRE_MAX - (m ? m[2].length : 0); return m ? `${sansMotVideFin(couperMot(m[1], n)) || couperMot(m[1], n)}${m[2]}` : sansMotVideFin(couperMot(x, TITRE_MAX)) || couperMot(x, TITRE_MAX); };
 // Navigation instantanée (Chrome, Edge) : la page visée est préparée dès qu'on survole ou touche un lien interne.
 // Pages suivantes probables (08/12/2026, fluidité) : téléchargées au survol ou au toucher d'un lien du site (« moderate ») et
 // préparées en entier au moment du clic (« conservative ») : rapide sans gaspiller le forfait des téléphones.
@@ -3742,7 +3753,7 @@ function blocTeufy({ t, T, base, lang }, nb) {
 const PROS = [
   ['partenaires/', 0, 'Clubs · Organisateurs · Artistes', 'Fais connaître tes soirées', "Ta soirée mise en avant sur le site et sur Instagram, devant ceux qui cherchent où sortir ce soir.", 'Devenir partenaire'],
   ['ambassadeurs/', 1, 'Ambassadeurs', 'Rejoins la team', "Tu connais toutes les soirées avant tout le monde ? Représente Teufy dans ta ville ou ton école.", 'Postuler'],
-  ['bde/', 2, 'BDE · Associations', 'Des soirées étudiantes en grand', "On t'aide à faire connaître et à organiser vos soirées, avec notre réseau de clubs partenaires.", 'Organiser avec Teufy'],
+  ['bde/', 2, 'BDE et associations', 'Des soirées étudiantes en grand', "On t'aide à faire connaître et à organiser vos soirées, avec notre réseau de clubs partenaires.", 'Organiser avec Teufy'],
 ];
 const blocPros = ({ tr, base, lang }) => `<section class="pros reveal">
   <p class="etiquette">${esc(tr('Pros'))}</p>
@@ -5197,13 +5208,27 @@ export const TOUS_LES_JOURS_24H = { fr: 'Tous les jours, 24 h/24', en: 'Every da
 export const horaireDouteux = (txt) => /(?:^|[^\d:])0?0\s?(?:h|:00)\s?[–-]\s?0?0\s?(?:h|:00)(?![\d:])/i.test(String(txt || ''))
   // 12/12/2026 (contrôle terrain, « lun–sam 21h–18h30 ») : créneau qui finit avant de commencer, hors de la nuit (fin à 7 h ou après)
   || [...String(txt || '').matchAll(/(?<![\d:])(\d{1,2})(?:h|:)(\d{2})?\s?[–-]\s?(\d{1,2})(?:h|:)(\d{2})?/g)].some((m) => plageIncoherente(+m[1] * 60 + +(m[2] || 0), +m[3] * 60 + +(m[4] || 0)));
+const MOTS_HORAIRES = {
+  'selon le jour': { en: 'depending on the day', it: 'a seconda del giorno', es: 'según el día', zh: '视日期而定', ar: 'حسب اليوم' },
+  'hors saison': { en: 'off season', it: 'fuori stagione', es: 'fuera de temporada', zh: '淡季', ar: 'خارج الموسم' },
+  'en saison': { en: 'in season', it: 'in stagione', es: 'en temporada', zh: '旺季', ar: 'في الموسم' },
+  "jusqu'à": { en: 'until', it: 'fino alle', es: 'hasta las', zh: '至', ar: 'حتى' },
+  'fermeture': { en: 'closes', it: 'chiusura', es: 'cierre', zh: '关门', ar: 'الإغلاق' },
+  'dès': { en: 'from', it: 'dalle', es: 'desde las', zh: '起', ar: 'من' },
+  'ou': { en: 'or', it: 'o', es: 'o', zh: '或', ar: 'أو' },
+};
+const MOTS_HORAIRES_RE = /(?<![\p{L}'])(?:selon le jour|hors saison|en saison|jusqu'à|fermeture|dès|ou)(?![\p{L}])/giu;
 export function horairesLangue(txt, lang = 'fr') {
   const x = String(txt || '');
   if (/^\s*lun\s?[–-]\s?dim\s+0\s?h\s?[–-]\s?24\s?h\s*$/i.test(x) || /^\s*24\s?\/\s?7\s*$/.test(x)) return TOUS_LES_JOURS_24H[lang] || TOUS_LES_JOURS_24H.fr;
   if (lang === 'fr' || !JOURS_COURTS[lang]) return x;
   const J = JOURS_COURTS[lang], FR = ['lun', 'mar', 'mer', 'jeu', 'ven', 'sam', 'dim'];
   return x.replace(/\b(lun|mar|mer|jeu|ven|sam|dim)\.?(?=[\s–,\-:]|$)/gi, (m, j) => J[FR.indexOf(j.toLowerCase())])
-    .replace(/\bminuit\b/gi, '00:00').replace(/\b(\d{1,2})\s?h\s?(\d{2})?\b/g, (m, h, mn) => `${String(Number(h) === 24 ? 24 : Number(h) % 24).padStart(2, '0')}:${mn || '00'}`)
+    .replace(/\bminuit\b/gi, '00:00')
+    // 26/12/2026 (skills du fondateur, contrôle qualité : « fermeture 01:00ou 02:00selon le jour » sur les fiches étrangères du Petit
+    // Chicago) : l'espace après « 1h » n'est plus avalé, et les mots courants des horaires sont traduits (le reste garde la source).
+    .replace(MOTS_HORAIRES_RE, (m) => (MOTS_HORAIRES[m.toLowerCase()] || {})[lang] || m)
+    .replace(/\b(\d{1,2})\s?h(?:\s?(\d{2}))?\b/g, (m, h, mn) => `${String(Number(h) === 24 ? 24 : Number(h) % 24).padStart(2, '0')}:${mn || '00'}`)
     .replace(/\bfermé\b/gi, { en: 'closed', it: 'chiuso', es: 'cerrado', zh: '休息', ar: 'مغلق' }[lang]).replace(/\bet\b/g, { en: 'and', it: 'e', es: 'y', zh: '和', ar: 'و' }[lang])
     .replace(/\b(\d{1,2}:\d{2})\b/g, (m) => (lang === 'en' ? heureAnglaise(m) : m)); // panel tour 23 : « 5 am–10 pm » en anglais
 }
@@ -6312,7 +6337,7 @@ ${blocPros(ctx)}`;
 // Page 404 (GitHub Pages la sert pour toute adresse inconnue : chemins absolus).
 function page404(t) {
   const B = new URL(URL_SITE).pathname; // « / » sur le domaine propre, « /teufy-instagram/ » sur GitHub Pages
-  return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(t.e404)} · Teufy</title><meta name="robots" content="noindex"><link rel="icon" type="image/png" sizes="64x64" href="${B}site/img/favicon-fond-64.png"><link rel="stylesheet" href="${B}site/style.min.css"></head>
+  return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(t.e404)} | Teufy</title><meta name="robots" content="noindex"><link rel="icon" type="image/png" sizes="64x64" href="${B}site/img/favicon-fond-64.png"><link rel="stylesheet" href="${B}site/style.min.css"></head>
 <body><main class="page-404"><a href="${B}"><img src="${B}site/img/logo-200.webp" alt="Teufy" width="96" height="79"></a><h1>4<em>0</em>4</h1>${LANGUES.map((l) => `<div class="l404" lang="${l}"${l === 'ar' ? ' dir="rtl"' : ''} data-titre="${esc(`${TXT[l].e404 || t.e404} · Teufy`)}"${l === 'fr' ? '' : ' hidden'}><p>${esc(TXT[l].e404p || t.e404p)}</p><p><a class="bouton" href="${B}${pre(l)}#agenda">${esc(TXT[l].e404b || t.e404b)}</a></p></div>`).join('')}
 <p class="langues-pied">${LANGUES.map((l) => `<a href="${B}${pre(l)}" hreflang="${l}" lang="${l}">${esc(TXT[l].nom)}</a>`).join(' · ')}</p></main><script src="${B}site/page-404.js" defer></script></body></html>
 `;
@@ -6417,7 +6442,7 @@ export function pageSoireeTerminee({ lang = 'fr', rel = '../../', nom = '' } = {
 export function pageAliasLieu({ lang = 'fr', rel = '../../', cible = '', nom = '', type = 'lieu-fusionne' } = {}) {
   // Même politique de sécurité que les autres pages de renvoi (script-src explicite, contrôlé par outils/tester-securite.cjs).
   const url = `${rel}${pre(lang)}${cible}`, csp = "default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";
-  return `<!doctype html><html lang="${lang}"${lang === 'ar' ? ' dir="rtl"' : ''}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="${csp}"><meta name="robots" content="noindex"><meta name="teufy-ancienne-fiche" content="${esc(type)}"><meta http-equiv="refresh" content="0; url=${esc(url)}"><link rel="canonical" href="${URL_SITE}${pre(lang)}${esc(cible)}"><title>${esc(nom || 'Teufy')} · Teufy</title></head><body><p><a href="${esc(url)}">${esc(nom || cible)}</a></p></body></html>
+  return `<!doctype html><html lang="${lang}"${lang === 'ar' ? ' dir="rtl"' : ''}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="${csp}"><meta name="robots" content="noindex"><meta name="teufy-ancienne-fiche" content="${esc(type)}"><meta http-equiv="refresh" content="0; url=${esc(url)}"><link rel="canonical" href="${URL_SITE}${pre(lang)}${esc(cible)}"><title>${esc(titreSansPoint(`${nom || 'Teufy'} · Teufy`))}</title></head><body><p><a href="${esc(url)}">${esc(nom || cible)}</a></p></body></html>
 `;
 }
 export function pageAncienneFiche({ lang = 'fr', rel = '../../', cible = '#agenda', nom = '', ville = '', lieu = '', id = '', compte = '@teufy_official', soirees = [], now = new Date(), maj = '', styles = [] } = {}) {

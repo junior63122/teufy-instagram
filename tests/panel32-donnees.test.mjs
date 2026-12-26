@@ -19,7 +19,7 @@ const main = (html) => html.slice(html.indexOf('<main'), html.indexOf('</main>')
 test('panel32 1 : <title>, og:title et JSON-LD reprennent le nom nettoyé du H1, jamais le nom brut de la source', () => {
   const html = fiche();
   const titre = html.match(/<title>([^<]*)<\/title>/)[1];
-  assert.match(titre, /^Brodinski · /);
+  assert.match(titre, /^Brodinski, /); // 26/12/2026 : « · » du titre devenu virgule
   assert.doesNotMatch(titre, /BRODINSKI|Tobhi/);
   const og = html.match(/property="og:title" content="([^"]*)"/);
   if (og) assert.match(og[1], /^Brodinski/);

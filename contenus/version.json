@@ -2,6 +2,15 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.12.08",
+   "date": "2026-12-26",
+   "titre": "Noms et horaires plus nets",
+   "public": [
+    "Les noms des villes et des styles s'écrivent en toutes lettres (« Antibes et Juan-les-Pins », « Rap et RnB »), et les horaires des bars et des clubs sont bien traduits dans chaque langue."
+   ],
+   "notes": "Passage des skills du fondateur du 26/12/2026 (SEO et visibilité IA, sécurité, design anti-IA, tests). Règle absolue « pas de point médian » : villes (antibes, frejus), sons (Afro et Latino, Rap et RnB), styles SN et STYLES (Shatta et dancehall, Latino et reggaeton, Concerts live), BDE et assos, Plage et beach club, dans les 6 langues ; nomStyleCourt pour la grande vignette ; llms.txt sans « · » et avec ce week-end, gratuites, étudiantes, pages de style, afters, presse. horairesLangue : l'espace après « 1h » n'est plus avalé (« 01:00ou ») et dès, fermeture, ou, jusqu'à, en saison, hors saison, selon le jour traduits. 404 en 100svh. Titres d'onglet et og:title : « · Teufy » devient « | Teufy », les autres « · » d'un titre deviennent des virgules (titreSansPoint, demande de la session coordinatrice du 26/12) ; expéditeur des e-mails « Junior de Teufy ». Tests de format des titres adaptés (audit-14-12, audit-seo-2512, panel-fiches, panel11-site, panel32-donnees, panel6-contenu, panel8-site). Tests : tests/skills-2612.test.mjs ; panel31-donnees adapté. Reste : environ 100 « · » de séparation par page (question separateur-point-median au comité)."
+  },
+  {
    "numero": "2.12.07",
    "date": "2026-12-25",
    "titre": "Titres plus clairs",

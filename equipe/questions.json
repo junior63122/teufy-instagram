@@ -1811,6 +1811,18 @@
    },
    "applique_le": "2026-12-25",
    "application": "Contrôle du soir (Claude) : contenus/planning-auto.json, liste techno (incontournables techno) le samedi 02/01/2027 à la place du post libre, le réel du samedi garde sa place ; le jeudi 31/12 reçoit un post libre au lieu de la liste techno, pour garder les grosses dates de début janvier pour le 02/01 (règle des 10 jours). Conditions du comité tenues par le code : 3 affiches officielles minimum, comptes vérifiés, DA, faits de la fiche seulement, comité avant publication. Test : tests/revue-2512.test.mjs."
+  },
+  {
+   "id": "separateur-point-median",
+   "posee_le": "2026-12-26",
+   "par": "Claude (passage des skills du fondateur, 26/12)",
+   "question": "Par quoi remplacer le séparateur « · » qui reste dans le texte du site (lignes « Club · Nice », horaires « 9h–2h · », compteurs « Bars · 129 », pied de page) ?",
+   "contexte": "Règle absolue du fondateur (source de vérité, RESUME.md) : pas de point médian dans les textes publiés. Le 26/12, les noms de villes, de styles et de menus n'en ont plus (« Antibes et Juan-les-Pins », « Rap et RnB », « BDE et assos ») et llms.txt non plus : environ 30 % des « · » visibles en moins (accueil 149 à 105). Il en reste environ 100 par page, dans des lignes de détails, des compteurs et le pied de page. Les titres d'onglet « … · Teufy » restent une exception écrite (tests/pages-juridiques.test.mjs). Garder « · » n'est pas une option : c'est une règle du fondateur, seule la façon de la remplacer est à trancher.",
+   "options": [
+    "Virgule dans les lignes de détails (« Club, Nice »), parenthèses pour les compteurs (« Bars (129) »), retour à la ligne dans le pied de page",
+    "Espace plus large dessiné en CSS (aucun caractère dans le texte), mêmes compteurs entre parenthèses",
+    "Mots selon la phrase (« Club à Nice », « 129 bars ») là où c'est possible, virgule ailleurs"
+   ]
   }
  ]
 }

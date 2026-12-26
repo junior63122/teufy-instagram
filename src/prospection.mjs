@@ -210,7 +210,7 @@ async function brevo(chemin, corps, methode = 'POST') {
 const html = (t) => `<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.55;color:#111">${t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/(https:\/\/[^\s]+)/g, '<a href="$1">$1</a>').replace(/\n/g, '<br>')}</div>`;
 async function envoyer(p, m) {
   const exp = P.expediteur || config.site?.email;
-  return brevo('smtp/email', { sender: { name: 'Junior · Teufy', email: exp }, to: [{ email: p.email, name: p.nom }], replyTo: { email: config.site?.email || exp, name: 'Teufy' },
+  return brevo('smtp/email', { sender: { name: 'Junior de Teufy', email: exp }, to: [{ email: p.email, name: p.nom }], replyTo: { email: config.site?.email || exp, name: 'Teufy' },
     subject: m.sujet, textContent: m.texte, htmlContent: html(m.texte), headers: { 'List-Unsubscribe': `<mailto:${config.site?.email || exp}?subject=STOP>` }, tags: ['prospection'] });
 }
 const ouvre = () => { const d = now.getUTCDay(); return d >= 1 && d <= 5; };

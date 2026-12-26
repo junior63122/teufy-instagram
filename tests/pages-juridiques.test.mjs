@@ -30,7 +30,7 @@ test('pages juridiques : aucun trou visible ni valeur inventée, dans aucune lan
   assert.doesNotMatch(toutesLangues, /\bTODO\b|\bXXX\b|\[\s*\]|\bundefined\b|\bnull\b|\{[a-z]+\}|\bNaN\b/);
   // Interdits de la source de vérité : adresse et ville de l'ancienne structure, numéros non publiés.
   assert.doesNotMatch(toutesLangues, /Ceyrat|Clermont|Pinsons|63122|897 ?422 ?879|SIREN|SIRET|\bRCI\b|capital social|share capital/i);
-  // Style du site : ni emoji, ni tiret cadratin ; point médian seulement dans les titres d'onglet (« … · Teufy »).
+  // Style du site : ni emoji, ni tiret cadratin ; point médian nulle part, titres d'onglet compris depuis le 26/12/2026 (« … | Teufy »).
   assert.doesNotMatch(toutesLangues, /\p{Extended_Pictographic}|—/u);
   for (const x of tout.filter((y) => !Object.values(pages).some((C) => C.titre === y))) assert.doesNotMatch(x, /·/, x.slice(0, 50));
 });

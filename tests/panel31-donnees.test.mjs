@@ -121,8 +121,8 @@ test('panel31 6 : vitrine sans doublon « Le Bar Éphémère », partenaires san
   assert.deepEqual(o.map((x) => x.nom), ['C', 'B', 'A']);
   assert.equal(ALIAS_PAGES_LANGUE.en.partners, 'partenaires/');
   assert.match(lire('src/site.mjs'), /ALIAS_PAGES_LANGUE\[l\]/);
-  assert.equal(TYPES_LIEU_TRAD['Plage · Beach club'].es, 'Playa · Beach club');
-  assert.doesNotMatch(TYPES_LIEU_TRAD['Plage · Beach club'].zh, /[a-z]/i);
+  assert.equal(TYPES_LIEU_TRAD['Plage et beach club'].es, 'Playa y beach club');
+  assert.doesNotMatch(TYPES_LIEU_TRAD['Plage et beach club'].zh, /[a-z]/i);
 });
 
 test('panel31 7 : texte français resté en chinois ou en arabe marqué lang="fr", même hors du relevé des traductions', () => {

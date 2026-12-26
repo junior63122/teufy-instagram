@@ -7,16 +7,16 @@ import { titrePage, TITRE_MAX, ldAvecDate, datePage, IMAGE_MARQUE, IMAGE_MARQUE_
 import { LANGUES, TXT } from '../src/site-langues.mjs';
 
 test('titres : 60 caractères au plus, marque à la fin', () => {
-  assert.equal(titrePage('Teufy · Soirées à Nice'), 'Soirées à Nice · Teufy');
+  assert.equal(titrePage('Teufy · Soirées à Nice'), 'Soirées à Nice | Teufy');
   const long = titrePage('Thursday Live Sessions avec un très long nom de soirée au Grimaldi Forum Monaco · Teufy');
   assert.ok(long.length <= TITRE_MAX, long);
-  assert.match(long, / · Teufy$/);
+  assert.match(long, / \| Teufy$/);
   assert.ok(titrePage('x'.repeat(30) + ' ' + 'y'.repeat(40)).length <= TITRE_MAX);
   for (const l of LANGUES) {
     const h = titrePage(TXT[l].homeTitre);
     assert.ok(h.length <= TITRE_MAX, `${l} : ${h}`);
     assert.doesNotMatch(h, /^Teufy/, l);
-    assert.match(h, / · Teufy$/, l);
+    assert.match(h, / \| Teufy$/, l);
   }
 });
 
