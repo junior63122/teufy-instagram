@@ -1,121 +1,5 @@
 [
   {
-    "id": "c-2026-11-20-sb572s",
-    "titre": "Le DJ et LA chanson",
-    "format": "POV",
-    "accroche": "POV : 3 h que t'attends LA chanson",
-    "plans": [
-      {
-        "texte": "Minuit. Tu demandes LA chanson au DJ.",
-        "video": "person talking to dj booth club"
-      },
-      {
-        "texte": "1 h. Il te fait un signe. Tu y crois.",
-        "video": "dj nodding booth club lights"
-      },
-      {
-        "texte": "2 h. Toujours rien. Tu fixes la cabine.",
-        "video": "woman staring at dj booth crowd"
-      },
-      {
-        "texte": "3 h. Tu t'éloignes juste deux minutes.",
-        "video": "club corridor neon walking"
-      },
-      {
-        "texte": "Tu reviens. Tout le monde chante LA chanson.",
-        "video": "crowd singing hands up club"
-      },
-      {
-        "texte": "Le DJ te regarde. Il savait.",
-        "video": "dj smiling at crowd close up"
-      }
-    ],
-    "musique": "house euphorique 124 bpm, montée qui explose au dernier plan",
-    "legende": "3 h d'attente, deux minutes d'absence, et c'est là qu'elle tombe. Le DJ savait. On le sait tous. C'est quoi, la chanson que tu rates à chaque fois ? Dis-la en com 👇",
-    "cta": "Tague celui qui rate toujours LA chanson",
-    "inspire_de": "boilerroomtv (plans serrés cabine et foule)",
-    "pourquoi_viral": "Situation vécue par tous, chute à la fin qui pousse à revoir le reel, et commentaires faciles : chacun donne sa chanson.",
-    "test_du_partage": "Au pote qui disparaît pile au drop : « c'est trop toi ».",
-    "statut": "propose",
-    "ajout": "2026-11-20"
-  },
-  {
-    "id": "c-2026-11-20-11kzew0",
-    "titre": "Ce qu'il dit à 23 h, ce qu'il fait à 7 h",
-    "format": "avant-apres",
-    "accroche": "Il dit « je rentre tôt ». Regarde la suite.",
-    "plans": [
-      {
-        "texte": "23 h : « Je viens, mais je rentre tôt. »",
-        "video": "young man putting jacket leaving apartment night"
-      },
-      {
-        "texte": "Minuit : « Je reste juste pour un son. »",
-        "video": "friends arriving club entrance night"
-      },
-      {
-        "texte": "2 h : c'est lui le premier sur la piste.",
-        "video": "man dancing center of crowd club"
-      },
-      {
-        "texte": "4 h : il demande s'il y a un after.",
-        "video": "friends outside club laughing night"
-      },
-      {
-        "texte": "7 h : il propose de finir sur la plage.",
-        "video": "friends walking beach sunrise"
-      },
-      {
-        "texte": "Lundi : « Moi ? J'suis parti tôt. »",
-        "video": "man yawning coffee morning"
-      }
-    ],
-    "musique": "afro house solaire 120 bpm",
-    "legende": "On a tous ce pote. Il annonce un départ à minuit, il ferme la boîte et propose la Prom' au lever du soleil. Lundi, il nie tout. Tague-le, on veut sa version 👇",
-    "cta": "Tague celui qui « rentre tôt » à chaque fois",
-    "inspire_de": "boilerroomtv (énergie de foule brute, réactions sans filtre)",
-    "pourquoi_viral": "Chacun a ce pote : le tag est immédiat, le dernier plan fait rire et donne envie de l'envoyer en privé.",
-    "test_du_partage": "Au pote qui « rentre tôt » : « c'est littéralement toi samedi ».",
-    "statut": "propose",
-    "ajout": "2026-11-20"
-  },
-  {
-    "id": "c-2026-11-20-uj53yl",
-    "titre": "Les 5 potes qu'on a tous en soirée",
-    "format": "classement",
-    "accroche": "Les 5 potes qu'on a tous en soirée sur la Côte",
-    "plans": [
-      {
-        "texte": "Celle qui a pris la prévente mardi. La légende.",
-        "video": "woman showing phone ticket smiling"
-      },
-      {
-        "texte": "Celui qui « connaît le physio ». Il le connaît pas.",
-        "video": "man walking confidently to club door"
-      },
-      {
-        "texte": "Celle qui voulait juste passer dire bonjour.",
-        "video": "woman dancing joyful club lights"
-      },
-      {
-        "texte": "Celui qui gère le retour quand plus rien ne roule.",
-        "video": "friends getting into car city night"
-      },
-      {
-        "texte": "Et celui qui défend sa ville contre tout le monde.",
-        "video": "friends laughing arguing street night"
-      }
-    ],
-    "musique": "afro house rythmée 122 bpm, un coup de basse à chaque profil",
-    "legende": "La prévente de mardi, le faux pote du physio, celle qui passait juste dire bonjour… Ton groupe a forcément les cinq. Tague chacun dans sa case, et dis-nous lequel t'es 👇",
-    "cta": "Tague chaque pote dans la bonne case",
-    "inspire_de": "dicefm (format liste qui présente des profils et des lieux)",
-    "pourquoi_viral": "Format liste rapide, chaque profil appelle un tag différent, donc plusieurs partages par personne qui regarde.",
-    "test_du_partage": "Dans le groupe WhatsApp du week-end : « on a les cinq, c'est fou ».",
-    "statut": "propose",
-    "ajout": "2026-11-20"
-  },
-  {
     "id": "c-2026-11-21-m10kqn",
     "titre": "Décembre en 4 soirées qu'on vit tous",
     "format": "classement",
@@ -3138,5 +3022,121 @@
     "test_du_partage": "Dans le groupe WhatsApp du 31 : « on parie qu'on fait exactement pareil cette année ? ».",
     "statut": "propose",
     "ajout": "2026-12-25"
+  },
+  {
+    "id": "c-2026-12-26-1ytnamj",
+    "titre": "Le bingo du 31 sur la Côte",
+    "format": "challenge",
+    "accroche": "Le bingo du 31 : combien de cases tu coches ?",
+    "plans": [
+      {
+        "texte": "Case 1 : le before devait durer 1 h. Il en a duré 3.",
+        "video": "friends getting ready apartment party night"
+      },
+      {
+        "texte": "Case 2 : la file à minuit, le vent de la mer, pas de veste",
+        "video": "queue outside club night wind cold"
+      },
+      {
+        "texte": "Case 3 : « bonne année » envoyé à 0 h 07. Réseau saturé.",
+        "video": "phone screen countdown crowd new year"
+      },
+      {
+        "texte": "Case 4 : celui qui « rentre tôt » ferme la boîte",
+        "video": "crowd dancing club lights late night"
+      },
+      {
+        "texte": "Case 5 : la photo floue postée dans 14 stories",
+        "video": "blurry party photo flash friends"
+      },
+      {
+        "texte": "Case 6 : le lever du jour sur la Prom'",
+        "video": "sunrise sea promenade nice friends"
+      }
+    ],
+    "musique": "house festive énergique 124 bpm, montée au dernier plan",
+    "legende": "Le bingo officieux du 31 sur la Côte. Fais une capture, coche tes cases le 1er janvier et renvoie-la au groupe. Celui qui coche les 6 paie le petit-déj. Ton score en com 👇",
+    "cta": "Capture, envoie au groupe du 31, et écris ton score en com",
+    "inspire_de": "https://www.instagram.com/p/DhQ2omrnJzK/",
+    "pourquoi_viral": "Grille à capturer, partage avant et après le 31, et chaque case est une situation que tout le monde a vécue. Le score en com crée la compétition.",
+    "test_du_partage": "Au groupe WhatsApp du 31 avec « on va tout cocher » : il sert deux fois, avant et après.",
+    "statut": "propose",
+    "ajout": "2026-12-26"
+  },
+  {
+    "id": "c-2026-12-26-exs5u6",
+    "titre": "Le groupe du 31 commenté comme un match",
+    "format": "personnage",
+    "accroche": "Le groupe du 31, commenté comme une finale",
+    "plans": [
+      {
+        "texte": "19 h : coup d'envoi. Il annonce « on part à 22 h ».",
+        "video": "group chat phone friends laughing"
+      },
+      {
+        "texte": "22 h 40 : personne a bougé. L'arbitre regarde sa montre.",
+        "video": "friends sitting couch waiting clock"
+      },
+      {
+        "texte": "23 h 30 : contre-attaque, quelqu'un a trouvé un VTC !",
+        "video": "friends running street night city lights"
+      },
+      {
+        "texte": "23 h 58 : il est encore dans la file. Tension maximale.",
+        "video": "crowd queue club entrance night"
+      },
+      {
+        "texte": "Minuit : il entre pile. Le public est debout !",
+        "video": "new year countdown crowd cheering confetti"
+      },
+      {
+        "texte": "6 h : fin du match. Qui ramène qui ? Prolongations.",
+        "video": "friends walking sunrise street tired"
+      }
+    ],
+    "musique": "voix off façon commentateur sportif, ambiance stade, puis drop house au plan de minuit",
+    "legende": "Le 31 sur la Côte, c'est pas une soirée, c'est un match. Coup d'envoi à 19 h, prolongations jusqu'au lever du jour. Tague celui qui se fait toujours siffler pour retard.",
+    "cta": "Tague le joueur qui arrive toujours à la 90e minute",
+    "inspire_de": "https://www.instagram.com/reel/DhGjMLLOvnl/",
+    "pourquoi_viral": "Le décalage du commentaire sportif plaqué sur une situation vécue par tous. Chaque groupe a son retardataire à taguer.",
+    "test_du_partage": "Au pote toujours en retard, avec « c'est trop toi ». La cible est évidente dès le 2e plan.",
+    "statut": "propose",
+    "ajout": "2026-12-26"
+  },
+  {
+    "id": "c-2026-12-26-1ek45el",
+    "titre": "Les avis de ta nuit du 31",
+    "format": "autre",
+    "accroche": "Ta nuit du 31, notée comme un avis en ligne",
+    "plans": [
+      {
+        "texte": "★★★★★ « Le before. 3 h au lieu d'une. Rien à redire. »",
+        "video": "friends apartment party laughing night"
+      },
+      {
+        "texte": "★☆☆☆☆ « La file à minuit. Le vent. Ma veste au before. »",
+        "video": "people waiting outside club cold night"
+      },
+      {
+        "texte": "★★★★★ « Le DJ a enfin passé LA chanson à 3 h. »",
+        "video": "crowd hands up dj booth lights"
+      },
+      {
+        "texte": "★★☆☆☆ « Le retour à 6 h. On en parlera pas. »",
+        "video": "empty street dawn taxi city"
+      },
+      {
+        "texte": "★★★★★ « Le lever du jour sur la Prom'. Je reviens. »",
+        "video": "sunrise mediterranean sea promenade"
+      }
+    ],
+    "musique": "lo-fi house calme qui s'accélère, 118 bpm",
+    "legende": "On a lu tous les avis du 31 sur la Côte. Verdict : 4 sur 5, on recommande, on revient l'an prochain. Et toi, tu mets combien d'étoiles à ta nuit ? Écris ta note en com.",
+    "cta": "Ta note en étoiles en com, et envoie-le à ceux qui étaient là",
+    "inspire_de": "https://www.instagram.com/p/DhI51IpkZGW/",
+    "pourquoi_viral": "Format avis familier, détourné avec humour. Chaque étoile est un souvenir partagé, la note en com est facile à écrire et fait parler.",
+    "test_du_partage": "Au groupe du 31 le 1er janvier, avec « le 2 étoiles c'est toi qui conduisais ».",
+    "statut": "propose",
+    "ajout": "2026-12-26"
   }
 ]

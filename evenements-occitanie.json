@@ -1,6 +1,30 @@
 {
-  "maj": "2026-12-24T02:31:59.008Z",
+  "maj": "2026-12-26T02:17:54.748Z",
   "evenements": [
+    {
+      "source": "web",
+      "source_site": "instagram",
+      "name": "O'Sullivans Montpellier – FAN CLUB hommage à PAUL KALKBRENNER",
+      "start": "2026-12-26T19:00:00.000Z",
+      "venue": "O’Sullivan",
+      "city": "Montpellier",
+      "address": "",
+      "url": "https://www.instagram.com/osullivans_mtp",
+      "image": "",
+      "price": 8,
+      "tags": [
+        "Techno",
+        "mélodique"
+      ],
+      "description": "Le club O’Sullivan accueille le FAN CLUB hommage à Paul Kalkbrenner le 26 décembre. La soirée promet des sets inspirés du style techno mélodique du légendaire DJ, avec DJ Yuan aka si et d’autres DJs locaux. L’ambiance sera rave, avec éclairage scénique et platines. L’entrée est à 20h et se termine à 02h, le billet à 8 € est disponible via Shotgun. L’événement s’adresse aux 18‑30 ans qui aiment la techno mélodique et l’énergie club.",
+      "public_cible": 0.8,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.5,
+      "accroche": "Soirée hommage à Paul Kalkbrenner avec DJ‑sets mélodiques et ambiance rave à Montpellier",
+      "instagram": [],
+      "styles_web": true
+    },
     {
       "source": "web",
       "source_site": "Shotgun – \"Kaleido Bar Upcoming Events\"",

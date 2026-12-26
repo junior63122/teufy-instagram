@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T14:18:43.511Z",
+ "maj": "2026-12-26T02:24:14.297Z",
  "evenements": [
   {
    "source": "source-auto",
@@ -214,7 +214,7 @@
    "name": "BLACK CODE - DRESS IN BLACK - OMA CLUB - 26.12",
    "start": "2026-12-26T22:55:00.000Z",
    "end": null,
-   "venue": "OMA",
+   "venue": "Oma Club",
    "city": "Nice",
    "address": "",
    "url": "https://lupop.fr/sortir/nice/evenement/black-code-dress-in-black-oma-club-2612",
@@ -225,8 +225,7 @@
    "popularite": null,
    "source_site": "lupop.fr",
    "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "confiance": 0.85,
-   "_lieu_source": "OMA CLUB"
+   "confiance": 0.85
   },
   {
    "source": "source-auto",
@@ -252,7 +251,7 @@
    "name": "AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 31.12",
    "start": "2026-12-31T18:00:00.000Z",
    "end": null,
-   "venue": "AZTEK OFC",
+   "venue": "Aztek Ofc",
    "city": "Mandelieu-la-Napoule",
    "address": "",
    "url": "https://lupop.fr/sortir/mandelieu-la-napoule/evenement/aztek-x-club-sonore-x-playa-chica-new-year-eve-3112",
@@ -325,7 +324,7 @@
    "name": "NYE 2027 - SPÉCIAL GUEST « DAVY »- OMA CLUB - 31.12",
    "start": "2026-12-31T22:30:00.000Z",
    "end": null,
-   "venue": "OMA",
+   "venue": "Oma Club",
    "city": "Nice",
    "address": "",
    "url": "",
@@ -337,7 +336,6 @@
    "source_site": "lupop.fr",
    "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
    "confiance": 0.85,
-   "_lieu_source": "OMA CLUB",
    "_lien_retire": [
     "https://lupop.fr/sortir/nice/evenement/new-years-eve-gatsby-edition-oma-club-3112"
    ]
@@ -365,7 +363,7 @@
    "name": "BLACK CODE - DRESS IN BLACK - OMA CLUB - 26.12",
    "start": "2026-12-26T22:55:00.000Z",
    "end": null,
-   "venue": "OMA",
+   "venue": "Oma Club",
    "city": "Nice",
    "address": "",
    "url": "https://lupop.fr/sortir/nice/evenement/black-code-dress-in-black-oma-club-2612",
@@ -376,8 +374,7 @@
    "popularite": null,
    "source_site": "lupop.fr",
    "source_auto": "https://lupop.fr/sortir/nice/techno",
-   "confiance": 0.85,
-   "_lieu_source": "OMA CLUB"
+   "confiance": 0.85
   },
   {
    "source": "source-auto",
@@ -439,7 +436,7 @@
    "name": "NYE 2027 - SPÉCIAL GUEST « DAVY »- OMA CLUB - 31.12",
    "start": "2026-12-31T22:30:00.000Z",
    "end": null,
-   "venue": "OMA",
+   "venue": "Oma Club",
    "city": "Nice",
    "address": "",
    "url": "",
@@ -451,30 +448,30 @@
    "source_site": "lupop.fr",
    "source_auto": "https://lupop.fr/sortir/nice/techno",
    "confiance": 0.85,
-   "_lieu_source": "OMA CLUB",
    "_lien_retire": [
     "https://lupop.fr/sortir/nice/evenement/new-years-eve-gatsby-edition-oma-club-3112"
    ]
   },
   {
    "source": "source-auto",
-   "name": "No Sleep Mode - DJ Kenzo",
-   "start": "2026-12-25T22:59:00.000Z",
-   "venue": "16 Rue de l'Abbaye 06300 Nice",
-   "city": "Nice",
-   "address": "",
+   "name": "Concert : What elle's",
+   "start": "2026-12-26T22:59:00.000Z",
+   "venue": "Port Hercule – quai Albert Ier",
+   "city": "Monaco",
+   "address": "98000 Monaco",
    "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaYuujqnc2Hy9xLeOGPV1dwJZcRaXlIs4iUpFq",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCa54ilwf10oLqahSpcYU6x34FT0GkjvtWCbO9Q",
    "price": null,
    "tags": [
-    "soiree"
+    "concert"
    ],
    "description": "",
    "popularite": null,
    "heure_inconnue": true,
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85
+   "confiance": 0.85,
+   "_lieu_source": "Port Hercule, quai Albert Ier, 98000 Monaco"
   },
   {
    "source": "source-auto",
@@ -601,27 +598,6 @@
    "confiance": 0.85,
    "_lieu_source": "45 Promenade des Anglais, Nice",
    "_titre_source": "New Year 2027 @ High Club"
-  },
-  {
-   "source": "source-auto",
-   "name": "Concert : What elle's",
-   "start": "2026-12-26T22:59:00.000Z",
-   "venue": "Port Hercule – quai Albert Ier",
-   "city": "Monaco",
-   "address": "98000 Monaco",
-   "url": "https://beehiveevents.app/fr/evenements/nice",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCa54ilwf10oLqahSpcYU6x34FT0GkjvtWCbO9Q",
-   "price": null,
-   "tags": [
-    "concert"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "Port Hercule, quai Albert Ier, 98000 Monaco"
   },
   {
    "source": "source-auto",
@@ -788,32 +764,6 @@
   },
   {
    "source": "source-auto",
-   "name": "Soirée Latino avec Fito & Latin Xperience",
-   "start": "2026-12-25T22:59:00.000Z",
-   "venue": "Corsic'Havana",
-   "city": "Villeneuve-Loubet",
-   "address": "avenue de l'Église Saint-Christophe Villeneuve-Loubet",
-   "url": "https://www.facebook.com/events/1881880546282451/",
-   "image": "",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "salsa06.com",
-   "source_auto": "https://www.salsa06.com",
-   "confiance": 0.85,
-   "artistes": [
-    "Fito",
-    "Latin Xperience"
-   ],
-   "_artistes_du_titre": true,
-   "autres_dates": [
-    "2027-01-01T22:59:00.000Z"
-   ]
-  },
-  {
-   "source": "source-auto",
    "name": "Afro Love Kizomba - 4 ans du Monkeys",
    "start": "2026-12-29T22:59:00.000Z",
    "venue": "Monkeys",
@@ -913,6 +863,29 @@
   },
   {
    "source": "source-auto",
+   "name": "Soirée Latino avec Fito & Latin Xperience",
+   "start": "2027-01-01T22:59:00.000Z",
+   "venue": "Corsic'Havana",
+   "city": "Villeneuve-Loubet",
+   "address": "avenue de l'Église Saint-Christophe Villeneuve-Loubet",
+   "url": "https://www.facebook.com/events/1881880539615785/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "salsa06.com",
+   "source_auto": "https://www.salsa06.com",
+   "confiance": 0.85,
+   "artistes": [
+    "Fito",
+    "Latin Xperience"
+   ],
+   "_artistes_du_titre": true
+  },
+  {
+   "source": "source-auto",
    "name": "Soirée 100% Salsa - guest Jacopo & Linda",
    "start": "2027-01-23T22:59:00.000Z",
    "venue": "Salsa Nice",
@@ -953,7 +926,7 @@
    "soirees": 6
   },
   "https://beehiveevents.app/fr/evenements/nice/decembre-2026": {
-   "soirees": 14
+   "soirees": 13
   },
   "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing": {
    "soirees": 2

@@ -4,14 +4,14 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:concert-what-elle-s-2026-12-26@teufy
-DTSTAMP:20261226T022008Z
+DTSTAMP:20261226T022721Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Concert : What elle's
 LOCATION:Port Hercule\, Monaco
-DESCRIPTION:Info : https://beehiveevents.app/fr/evenements/nice\nVia Teufy 
- @teufy_official
-URL:https://beehiveevents.app/fr/evenements/nice
+DESCRIPTION:Info : https://beehiveevents.app/fr/evenements/nice/decembre-20
+ 26\nVia Teufy @teufy_official
+URL:https://beehiveevents.app/fr/evenements/nice/decembre-2026
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

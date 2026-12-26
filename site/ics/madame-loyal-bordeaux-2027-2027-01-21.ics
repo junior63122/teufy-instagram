@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:madame-loyal-bordeaux-2027-2027-01-21@teufy
+DTSTAMP:20261226T022721Z
+DTSTART:20270121T230000Z
+DTEND:20270122T040000Z
+SUMMARY:Madame Loyal Bordeaux 2027
+LOCATION:Parc des Expositions\, Bordeaux
+DESCRIPTION:Billets : https://shotgun.live/en/festivals/madame-loyal-bordea
+ ux-2027\nVia Teufy @teufy_official
+URL:https://shotgun.live/en/festivals/madame-loyal-bordeaux-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Madame Loyal Bordeaux 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Madame Loyal Bordeaux 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

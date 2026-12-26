@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ritual-by-ipn-unfiltered-26-12-2026-12-26@teufy
+DTSTAMP:20261226T022721Z
+DTSTART:20261226T225000Z
+DTEND:20261227T035000Z
+SUMMARY:RITUAL. BY IPN : Unfiltered 26.12
+LOCATION:IPN\, Aix-en-Provence
+DESCRIPTION:التذاكر : https://festscanner.com/de/event/ritual-by-ipn
+ -unfiltered-2612-aix-en-provence-2026-12-26\nVia Teufy @teufy_official
+URL:https://festscanner.com/de/event/ritual-by-ipn-unfiltered-2612-aix-en-p
+ rovence-2026-12-26
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : RITUAL. BY IPN : Unfiltered 26.12
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : RITUAL. BY IPN : Unfiltered 26.12
+END:VALARM
+END:VEVENT
+END:VCALENDAR

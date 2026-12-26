@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:l-entrepot-noel-des-raveurs-2026-12-25@teufy
+DTSTAMP:20261226T022721Z
+DTSTART:20261225T230000Z
+DTEND:20261226T040000Z
+SUMMARY:L’ENTREPÔT – Noël des Raveurs
+LOCATION:L’ENTREPÔT\, 36 av. du Dr Schinazi\, 33300 Bordeaux
+DESCRIPTION:详情 : https://www.instagram.com/entrepot.bordeaux\nVia Teufy
+  @teufy_official
+URL:https://www.instagram.com/entrepot.bordeaux
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : L’ENTREPÔT – Noël des Raveurs
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : L’ENTREPÔT – Noël des Raveurs
+END:VALARM
+END:VEVENT
+END:VCALENDAR

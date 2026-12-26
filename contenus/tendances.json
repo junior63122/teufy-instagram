@@ -419,6 +419,16 @@
         "titre": "Le 31 : « on part à 22 h ». Il est 23 h 50.",
         "sous": "Envoie-le à ton groupe",
         "ajout": "2026-12-25"
+      },
+      {
+        "titre": "Minuit et une : il souhaite la bonne année au groupe du taf",
+        "sous": "Tague-le",
+        "ajout": "2026-12-26"
+      },
+      {
+        "titre": "Le 31 : la veste est restée au before. Il fait 7 degrés.",
+        "sous": "Envoie-le à ton groupe",
+        "ajout": "2026-12-26"
       }
     ],
     "techno": [
@@ -637,6 +647,11 @@
         "titre": "Le 31, ton binôme a pris un pull. Erreur de débutant.",
         "sous": "Tague ton binôme",
         "ajout": "2026-12-25"
+      },
+      {
+        "titre": "Minuit tombe en plein drop. Personne a compté.",
+        "sous": "Tague ton binôme",
+        "ajout": "2026-12-26"
       }
     ],
     "petits-prix": [
@@ -831,6 +846,11 @@
         "titre": "Premier samedi de 2027 : compte à 0, envie à 100",
         "sous": "Petits prix · Côte d'Azur",
         "ajout": "2026-12-25"
+      },
+      {
+        "titre": "Samedi 2 janvier : 15 € en poche, le groupe au complet",
+        "sous": "Petits prix · Côte d'Azur",
+        "ajout": "2026-12-26"
       }
     ]
   },
@@ -916,7 +936,9 @@
       "Le 31 approche et le groupe pose toujours la même question : on le passe où ? Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui doit encore décider.",
       "Le 1er janvier, tout le monde a juré « plus jamais ». Vendredi, le groupe veut ressortir. Trois ambiances de Nice à Monaco. Tague celui qui l'a juré le plus fort.",
       "Le 31, la vraie question n'est plus « où ». C'est « comment on rentre ». Une soirée à Nice, une à Cannes, une à Monaco. Ta ville en com, et envoie-le à celui qui a promis de conduire.",
-      "Minuit dans la file ou minuit sur le dancefloor ? Trois ambiances de Nice à Monaco pour le 31. Réponds 1, 2 ou 3 en com et envoie-le au groupe qui n'a pas encore sa prévente."
+      "Minuit dans la file ou minuit sur le dancefloor ? Trois ambiances de Nice à Monaco pour le 31. Réponds 1, 2 ou 3 en com et envoie-le au groupe qui n'a pas encore sa prévente.",
+      "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.",
+      "Le 1er janvier, tout le monde a juré « plus jamais ». Le 2, le groupe se réveille. Trois ambiances ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com et tague celui qui a craqué le premier."
     ],
     "techno": [
       "Les caissons tremblent déjà. Ce week-end, la scène underground du 06 ne fait aucun compromis sur les BPM.",
@@ -985,11 +1007,13 @@
       "Pas juste un réveillon. Une nuit entière. Les dates qui tapent de Nice à Toulon pour passer en 2027. Envoie-le à ton binôme.",
       "2027 commence comme 2026 a fini : au premier rang. Les dates qui tapent ce week-end de Nice à Toulon. Envoie-le à ton binôme.",
       "Minuit passe, personne ne compte. Le kick continue. Les dates qui tapent de Nice à Toulon pour passer en 2027. Envoie-le à ton binôme et écris ton camp en un mot en com.",
-      "Premier kick de 2027 : tu l'entends où ? Les dates techno de Nice à Toulon pour finir l'année au premier rang. Enregistre, et envoie-le à celui qui ne rentre jamais avant le jour."
+      "Premier kick de 2027 : tu l'entends où ? Les dates techno de Nice à Toulon pour finir l'année au premier rang. Enregistre, et envoie-le à celui qui ne rentre jamais avant le jour.",
+      "Dernier kick de 2026, premier kick de 2027 : même nuit, même binôme. Les dates qui tapent de Nice à Toulon pour le passage. Envoie-le à ton binôme et écris ton camp en un mot en com.",
+      "Janvier, la ville dort. Les warehouses, non. Les soirées techno du premier week-end de 2027 sur la Côte, à envoyer à celui qui a déjà oublié ses résolutions."
     ]
   },
-  "objectif_semaine": 42,
-  "derniere_analyse": "2026-12-25T02:28:10.955Z",
+  "objectif_semaine": 40,
+  "derniere_analyse": "2026-12-26T02:15:24.204Z",
   "concurrents": {
     "_note": "Comptes concurrents ou similaires (guides de sorties, médias nightlife). Le bot regarde chaque jour ce qui marche chez eux (formats, accroches, hashtags, heures). Un nom inexistant est simplement ignoré.",
     "liste": [
@@ -1018,28 +1042,34 @@
   },
   "formats_a_tester": [
     {
-      "format": "Commentaire déclencheur : « Écris ton heure de retour du 1er janvier », réutilisé ensuite dans un post de résultats",
-      "pourquoi": "Le reel Partiful « comment your birthday » a le meilleur score des comptes suivis (95 537). Une réponse en un mot fait commenter tout le monde.",
-      "source": "https://www.instagram.com/reel/DhOKHC0MGVD/ (partiful)",
-      "ajout": "2026-12-25"
+      "format": "Post sur une seule soirée nommée (lieu, date, ambiance en une phrase), publié à 18 h",
+      "pourquoi": "C'est un plan concret qu'on envoie avec « on y va ? ». Le Bal des Fous a fait 8 partages, contre 0 pour les listes génériques de la même semaine.",
+      "source": "Chiffres du compte : post du 18/12 (note 100) contre ceux des 19/12 et 24/12 (note 17)",
+      "ajout": "2026-12-26"
     },
     {
-      "format": "Post événement nommé : nom, date et lieu dans le titre, une phrase sensorielle, « envoie-le à celui avec qui tu y vas »",
-      "pourquoi": "Meilleur ratio de partages du compte en décembre hors Nouvel An.",
-      "source": "Compte : Bal des Fous du 18/12, 79/100, 6 partages",
-      "ajout": "2026-12-25"
+      "format": "Carrousel « grille » humoristique à capturer et renvoyer au groupe (bingo du 31, tableau des profils)",
+      "pourquoi": "Le format grille se partage en message privé et s'enregistre. Partiful dépasse 10 000 de score avec ses « please see the chart ».",
+      "source": "https://www.instagram.com/p/DhQ2omrnJzK/",
+      "ajout": "2026-12-26"
     },
     {
-      "format": "Même reel en Trial Reel avec deux accroches différentes, puis publication de la gagnante à 18 h UTC",
-      "pourquoi": "Permet de tester l'accroche sur des non-abonnés sans gâcher la portée du compte. Les comptes suivis performent à 18-19 h UTC.",
-      "source": "Veille (Trial Reels) + tendances_autres_comptes.heures",
-      "ajout": "2026-12-25"
+      "format": "Reel « commente ta date » : on demande une info perso en com (date d'anniv, heure de retour, ville)",
+      "pourquoi": "Le commentaire perso fait débattre et pousse à taguer. C'est le meilleur score des inspirations (95 537).",
+      "source": "https://www.instagram.com/reel/DhOKHC0MGVD/",
+      "ajout": "2026-12-26"
     },
     {
-      "format": "Concours de places pour une date du 31 ou de janvier : tague un pote et commente ta date",
-      "pourquoi": "Le concours DICE est le 2e meilleur score concurrent. Chez nous, le concours Frigo 16 a obtenu 48/100 et 2 commentaires, au-dessus de la moyenne.",
-      "source": "https://www.instagram.com/reel/DhN6rKggyYn/ (dicefm) + compte : concours du 20/11",
-      "ajout": "2026-12-25"
+      "format": "Reel aveu à la première personne, publié le samedi à 17 h",
+      "pourquoi": "« Moi qui avais dit je sors pas » a fait 847 de portée et 2 partages, contre 0 partage pour les reels de pure annonce.",
+      "source": "Chiffres du compte : reel du 19/12 (note 41)",
+      "ajout": "2026-12-26"
+    },
+    {
+      "format": "Concours de places uniquement si un organisateur les offre, avec la consigne « tague ton binôme »",
+      "pourquoi": "Le concours Frigo 16 a fait 10 likes, 2 commentaires et 1 abonné. Le giveaway de DICE est son meilleur post récent.",
+      "source": "https://www.instagram.com/reel/DhN6rKggyYn/",
+      "ajout": "2026-12-26"
     }
   ],
   "inspirations_internationales": {

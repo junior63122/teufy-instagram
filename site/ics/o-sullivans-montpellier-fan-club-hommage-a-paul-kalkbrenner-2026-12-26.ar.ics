@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:o-sullivans-montpellier-fan-club-hommage-a-paul-kalkbrenner-2026-12-26@
+ teufy
+DTSTAMP:20261226T022721Z
+DTSTART:20261226T190000Z
+DTEND:20261227T000000Z
+SUMMARY:O'Sullivans Montpellier – FAN CLUB hommage à PAUL KALKBRENNER
+LOCATION:O’Sullivan\, Montpellier
+DESCRIPTION:معلومات : https://www.instagram.com/osullivans_mtp\nVia 
+ Teufy @teufy_official
+URL:https://www.instagram.com/osullivans_mtp
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : O'Sullivans Montpellier – FAN CLUB hommage à PAUL
+  KALKBRENNER
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : O'Sullivans Montpellier – FAN CLUB homm
+ age à PAUL KALKBRENNER
+END:VALARM
+END:VEVENT
+END:VCALENDAR
