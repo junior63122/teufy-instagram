@@ -4,14 +4,14 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:la-mescla-2026-12-26@teufy
-DTSTAMP:20261226T111939Z
+DTSTAMP:20261226T131959Z
 DTSTART:20261226T190000Z
 DTEND:20261227T010000Z
 SUMMARY:La Mescla
 LOCATION:Gare Maritime de Cannes
-DESCRIPTION:Info : https://www.instagram.com/p/DhSnpeZmsAK/\nVia Teufy @teu
- fy_official
-URL:https://www.instagram.com/p/DhSnpeZmsAK/
+DESCRIPTION:Info : https://www.instagram.com/reel/DhYQ-swNr9K/\nVia Teufy @
+ teufy_official
+URL:https://www.instagram.com/reel/DhYQ-swNr9K/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
