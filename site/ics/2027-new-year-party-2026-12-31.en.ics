@@ -4,15 +4,15 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-new-year-party-2026-12-31@teufy
-DTSTAMP:20261226T142442Z
+DTSTAMP:20261226T152120Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:2027 New Year Party
 LOCATION:16 Rue de l'Abbaye 06300 Nice\, 16 rue de l'Abbaye\, 06300 Nice
 DESCRIPTION:Bulldog Pompei is opening exceptionally from 10 pm to 6 am 
  to roll into 2027\, with a live DJ set.\nInfo : https://beehiveevents.app/
- fr/evenements/nice\nVia Teufy @teufy_official
-URL:https://beehiveevents.app/fr/evenements/nice
+ fr/evenements/nice/decembre-2026\nVia Teufy @teufy_official
+URL:https://beehiveevents.app/fr/evenements/nice/decembre-2026
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
