@@ -112,10 +112,11 @@ export async function reviserLegende(pub, corrections, { config, ia = iaEquipe(c
   const { nettoyerLegende } = await import('./captions.mjs');
   let r;
   try {
-    r = await ia('revision', { system: "Tu es le rédacteur des légendes Instagram de Teufy (agenda des soirées de la Côte d'Azur). Tu appliques les corrections exigées par le comité marketing. Règles absolues : n'invente rien, n'ajoute aucune date, heure, prix, lieu, artiste ni style qui ne soit pas déjà dans la légende ; retire ce que le comité dit non sourcé ; pas d'emoji ; pas de fausse rareté ; garde les hashtags existants avec leur # ; garde les mentions @ des soirées que tu gardes, et retire la mention d'une soirée que tu retires. Réponds en français.",
+    r = await ia('revision', { system: "Tu es le rédacteur des légendes Instagram de Teufy (agenda des soirées de la Côte d'Azur). Tu appliques les corrections exigées par le comité marketing. Règles absolues : tutoiement (jamais « vous »), n'invente rien, n'ajoute aucune date, heure, prix, lieu, artiste ni style qui ne soit pas déjà dans la légende ; retire ce que le comité dit non sourcé ; pas d'emoji ; pas de fausse rareté ; garde les hashtags existants avec leur # ; garde les mentions @ des soirées que tu gardes, et retire la mention d'une soirée que tu retires. Réponds en français.",
       prompt: `Légende actuelle :\n${pub.legende}\n\nCorrections exigées par le comité :\n${corrections.map((c, i) => `${i + 1}. ${c}`).join('\n')}\n\nRéécris la légende complète en appliquant ces corrections.`, schema: SCHEMA_REVISION });
   } catch { return null; }
-  const legende = reparerRevision(pub.legende, nettoyerLegende(String(r?.legende || '')));
+  const { tutoyer } = await import('./filtre-agenda.mjs');
+  const legende = reparerRevision(pub.legende, tutoyer(nettoyerLegende(String(r?.legende || ''))));
   if (!revisionSure(pub.legende, legende) || legende === pub.legende) return null;
   return legende;
 }

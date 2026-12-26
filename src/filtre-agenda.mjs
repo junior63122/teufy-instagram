@@ -1419,7 +1419,9 @@ export function memeSujet(a, b, frequents = new Set()) {
 const FIN_GABARIT = /\s*[:–—-]\s*(?:(?:tout )?ce qu.(?:il|on) (?:faut|doit) savoir|ce que (?:vous devez|tu dois|l.on|on) (?:savoir|sait)|ce qu.il faut retenir|(?:toutes )?les infos(?: pratiques)?|infos pratiques|le guide complet)\s*[.!]?\s*$/i;
 const VOUS_TU = [[/\bRéservez\b/g, 'Réserve'], [/\bréservez\b/g, 'réserve'], [/\bDécouvrez\b/g, 'Découvre'], [/\bdécouvrez\b/g, 'découvre'], [/\bVenez\b/g, 'Viens'], [/\bvenez\b/g, 'viens'],
   [/\bProfitez\b/g, 'Profite'], [/\bprofitez\b/g, 'profite'], [/\bPréparez-vous\b/g, 'Prépare-toi'], [/\bpréparez-vous\b/g, 'prépare-toi'], [/\bNe manquez pas\b/g, 'Ne rate pas'], [/\bne manquez pas\b/g, 'ne rate pas'],
-  [/\bvos\b/g, 'tes'], [/\bVos\b/g, 'Tes']];
+  [/\bRetrouvez\b/g, 'Retrouve'], [/\bretrouvez\b/g, 'retrouve'], [/\bvos\b/g, 'tes'], [/\bVos\b/g, 'Tes']];
+// 26/12/2026 : la légende du réel du samedi, réécrite par le comité, disait « découvrez » (Teufy tutoie toujours).
+export const tutoyer = (t) => VOUS_TU.reduce((x, [re, v]) => x.replace(re, v), String(t ?? ''));
 export const sansSoldOut = (s) => String(s ?? '').replace(/\bsold[ -]?out\b/gi, (m) => (m[0] === 'S' ? 'Complet' : 'complet'));
 export function titreActuFactuel(t) {
   let x = sansSoldOut(String(t ?? '').trim().replace(/(\S)\s+sold[ -]?out\b/i, '$1 : complet').replace(/(^|\s)à (Palais|Théâtre|Zénith|Stade) /g, '$1au $2 ')).replace(FIN_GABARIT, '');
