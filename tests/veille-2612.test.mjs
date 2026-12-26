@@ -32,5 +32,5 @@ test('26/12 : même adresse, même nuit, titre court contenu dans l\'autre = une
 
 test('26/12 : page Ce soir = pastille : l\'after de 5 h du lendemain (même nuit) reste visible dans la liste', () => {
   const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
-  assert.match(app, /const ok = \(c\.dataset\.jour === auj \|\| c\.dataset\.jour === jPlus\(1\) && deCeSoir\(c\)\) && maintenant < finC\(c\)/);
+  assert.match(app, /const ok = \(c\.dataset\.jour === auj \|\| deCeSoir\(c\)\) && maintenant < finC\(c\)/);
 });
