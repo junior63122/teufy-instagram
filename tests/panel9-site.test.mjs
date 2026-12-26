@@ -72,7 +72,7 @@ test('panel9 : /nouvel-an/ : les soirées du thème hors Côte d\'Azur sont list
   assert.match(site, /pageSelection\(\{ \.\.\.c, sel, soirees: soireesSelection\(sel, soirees, sl, now\), ailleurs: \[\]/); // panel tour 21 : zone seulement
   const sel = P.SELECTIONS.find((x) => x.slug === 'nouvel-an');
   const html = P.pageSelection({ lang: 'fr', t: TXT.fr, tr: (x) => x, base: '', compte: '@teufy_official', T: {}, chemin: 'nouvel-an/', maj: '', sel, soirees: [S()], ailleurs: [S({ id: 'ipn-2026-12-31', nom: 'IPN', ville: 'Aix-en-Provence', zone: 'france' })] });
-  assert.match(html, /selection-ailleurs"><h2>Ailleurs en France · 1 soirée à venir<\/h2>[\s\S]*IPN/);
+  assert.match(html, /selection-ailleurs"><h2>Ailleurs en France[\s\u00a0]: 1 soirée à venir<\/h2>[\s\S]*IPN/);
 });
 
 test('panel9 : lien vers la page du club : libellé honnête, simple lien après le bouton principal', () => {

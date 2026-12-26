@@ -51,7 +51,7 @@ test('panel23 2 : pages d\'agenda : la 1re carte affichée a une vraie affiche d
   assert.equal(uneEnTete([['2026-12-10', [jdt], null], ['2026-12-11', [brod], null]], { actif: false }).une, null, 'agenda général : ordre des heures');
   // Page rendue : bloc « À l'affiche · <sa date> » en tête, puis jeudi, puis vendredi ; jamais deux jours sous un même titre.
   const ag = P.agenda([jdt, brod, brod2], { t, base: '', lang: 'fr', filtreStyle: false, afficheDabord: true, ouvrirSurAffiche: true });
-  assert.match(ag, /<section class="jour jour-une" data-jour="2026-12-11"><h2>À l&#39;affiche · Vendredi 11 décembre<\/h2>/);
+  assert.match(ag, /<section class="jour jour-une" data-jour="2026-12-11"><h2>À l&#39;affiche : Vendredi 11 décembre<\/h2>/);
   const premiere = ag.slice(ag.indexOf('<article'), ag.indexOf('</article>'));
   assert.match(premiere, /data-id="brodinski-2026-12-11"[^>]*data-visuel="1"/);
   assert.ok(ag.indexOf('data-jour="2026-12-10"><h2>Jeudi 10 décembre') < ag.indexOf('data-jour="2026-12-11"><h2>Vendredi 11 décembre'));
@@ -74,7 +74,7 @@ test('panel23 4 : pages en anglais : une seule écriture des heures (« 4 am »,
   assert.equal(heureAnglaise('04:00'), '4 am'); assert.equal(heureAnglaise('18:00'), '6 pm'); assert.equal(heureAnglaise('18:30'), '6:30 pm');
   assert.equal(heureAnglaise('00:00'), 'midnight'); assert.equal(heureAnglaise('24:00'), 'midnight'); assert.equal(heureAnglaise('12:00'), '12 pm');
   assert.equal(horairesLangue('lun–dim 05:00–22:00', 'en'), 'mon–sun 5 am–10 pm');
-  assert.equal(horairesLangue('mar–jeu 17h30–3h · ven 17h30–4h', 'en'), 'tue–thu 5:30 pm–3 am · fri 5:30 pm–4 am');
+  assert.equal(horairesLangue('mar–jeu 17h30–3h · ven 17h30–4h', 'en'), 'tue–thu 5:30 pm–3 am, fri 5:30 pm–4 am');
   assert.equal(horairesLangue('lun–dim 05:00–22:00', 'it'), 'lun–dom 05:00–22:00', 'les autres langues gardent 24 h');
   assert.equal(horairesLangue('lun–dim 05:00–22:00', 'fr'), 'lun–dim 05:00–22:00');
   // Heures des soirées : la carte anglaise écrit « 8 pm », jamais « 20:00 ».

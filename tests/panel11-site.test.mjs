@@ -97,7 +97,7 @@ test('panel11 4b : « non précisé » dans les infos pratiques, accès fauteuil
   assert.ok(!tete.includes(TXT.fr.ncTitre.replace(/'/g, '&#39;')), 'plus de « Non précisé » au premier écran');
   const iNc = m.indexOf('class="y-note nc-pratique"');
   assert.ok(iNc > m.indexOf('</header>'), 'mention « non précisé » plus bas, dans les infos pratiques');
-  assert.match(m, /nc-pratique"><span class="nc-ligne">Âge minimum[\s\u00a0]: non précisé · Heure de fin[\s\u00a0]: non précisée<\/span>/); // panel tour 15 : formulation naturelle
+  assert.match(m, /nc-pratique"><span class="nc-ligne">Âge minimum[\s\u00a0]: non précisé<br>Heure de fin[\s\u00a0]: non précisée<\/span>/); // panel tour 15 : formulation naturelle
   for (const l of LANGUES) assert.ok(fiche(S(), { lang: l }).includes('class="y-note nc-pratique"'), l);
   assert.match(css, /\.y-note\.nc-pratique\{font-size:0\.9375rem/);
   // Gratuit sur une billetterie : panel tour 12, « Réserver (gratuit) » à la place de « Billets », sur la fiche et sur la carte.

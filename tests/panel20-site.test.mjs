@@ -48,7 +48,7 @@ test('panel20 2 : jamais deux jours sous un même titre ; /after/ téléphone : 
   assert.doesNotMatch(ag, /jours-ouverture|et vendredi/);
   assert.match(ag, /<section class="jour" data-jour="2026-12-10"><h2>Jeudi 10 décembre<\/h2>/);
   // Panel tour 23 : Brodinski (affiche) passe en tête dans son bloc « À l'affiche · Vendredi 11 décembre » ; le jeudi garde son titre.
-  assert.match(ag, /<section class="jour jour-une" data-jour="2026-12-11"><h2>À l&#39;affiche · Vendredi 11 décembre<\/h2>/);
+  assert.match(ag, /<section class="jour jour-une" data-jour="2026-12-11"><h2>À l&#39;affiche : Vendredi 11 décembre<\/h2>/);
   assert.ok(ag.indexOf('brodinski-2026-12-11') < ag.indexOf('je-dis-techno-2026-12-10'), 'la 1re carte a une affiche');
   // /after/ : une seule affiche dans l'en-tête (collage-1) tient dans son cadre sur téléphone (hauteur, pas la largeur de l'écran).
   const r = regles('.hero.sans-photo .collage.collage-1 img');
@@ -154,5 +154,5 @@ test('panel20 9 : kit presse : captures aussi en JPG (fichiers, zip, liens)', ()
   for (const n of ['accueil', 'fiche', 'agenda', 'ordinateur']) { assert.ok(l.includes(`captures/teufy-capture-${n}.jpg`), n); assert.ok(l.includes(`captures/teufy-capture-${n}.webp`), n); }
   const k = kitPresse({ lang: 'fr', base: '../', T: {} });
   assert.match(k, /<figure><a href="\.\.\/site\/img\/presse\/capture-accueil\.jpg" download="teufy-capture-accueil\.jpg"><img src="\.\.\/site\/img\/presse\/capture-accueil\.webp"/);
-  assert.match(k, /<p class="kit-formats"><a href="\.\.\/site\/img\/presse\/capture-fiche\.jpg" download="teufy-capture-fiche\.jpg">JPG<\/a> · <a href="\.\.\/site\/img\/presse\/capture-fiche\.webp" download="teufy-capture-fiche\.webp">WebP<\/a><\/p>/);
+  assert.match(k, /<p class="kit-formats"><a href="\.\.\/site\/img\/presse\/capture-fiche\.jpg" download="teufy-capture-fiche\.jpg">JPG<\/a>, <a href="\.\.\/site\/img\/presse\/capture-fiche\.webp" download="teufy-capture-fiche\.webp">WebP<\/a><\/p>/);
 });

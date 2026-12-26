@@ -43,7 +43,7 @@ test('panel18 1 : accueil sans soirée ce soir : la phrase titre le bloc (plus d
 });
 
 test('panel18 2 : bandeau Noël sur une ligne, « Couper la neige » à côté (plus par-dessus), texte court quand il est étroit', () => {
-  assert.match(site, /<a class="bandeau-saison bandeau-sa" href="\$\{accueil\}\$\{SA\.slug\}\/"><b>\$\{esc\(SA\.nom\[lang\] \|\| SA\.nom\.fr\)\}<\/b><span class="bs-suite"><span class="bs-sep" aria-hidden="true">·<\/span>\$\{esc\(t\.toutes\)\}<\/span><span class="bs-fleche" aria-hidden="true">→<\/span><\/a>/);
+  assert.match(site, /<a class="bandeau-saison bandeau-sa" href="\$\{accueil\}\$\{SA\.slug\}\/"><b>\$\{esc\(SA\.nom\[lang\] \|\| SA\.nom\.fr\)\}<\/b><span class="bs-suite">\$\{esc\(t\.toutes\)\}<\/span><span class="bs-fleche" aria-hidden="true">→<\/span><\/a>/);
   assert.doesNotMatch(site, /<\/b> · \$\{esc\(t\.toutes\)\}/, 'plus d\'espace avant le point');
   assert.match(css, /\.bandeau-saison\.bandeau-sa\{white-space:nowrap;line-height:1\.5\}/, 'une seule ligne, interligne proportionnel');
   assert.match(css, /\.bandeau-zone>\.arret-decor\{position:static;inset:auto;transform:none;flex:none;min-height:32px/, 'bouton à côté, cible de 32 px');
@@ -105,8 +105,8 @@ test('panel18 6 : /manger-tard/ sur ordinateur : les 3 adresses qui ferment le p
   assert.match(h, /^<nav class="hero-prochaines hero-tard" aria-label="Ferment le plus tard"><p class="hp-titre">Ferment le plus <em>tard<\/em><\/p>/);
   assert.ok(h.indexOf('<b>B</b>') < h.indexOf('<b>C</b>') && h.indexOf('<b>C</b>') < h.indexOf('<b>A</b>'), 'les plus tardives d\'abord');
   assert.match(h, /href="#tard-b"/);
-  assert.match(h, /jusqu&#39;à 5 h · selon les jours/, 'heure variable dite');
-  assert.match(h, /Pizzeria · Nice<\/small><small class="tard-hp-h">jusqu&#39;à 4 h<\/small>/);
+  assert.match(h, /jusqu&#39;à 5 h, selon les jours/, 'heure variable dite');
+  assert.match(h, /Pizzeria à Nice<\/small><small class="tard-hp-h">jusqu&#39;à 4 h<\/small>/);
   assert.equal(blocFermentTard(L.slice(0, 2)), '', 'moins de 3 adresses : rien');
   P.tardifs(L);
   try {
@@ -154,14 +154,14 @@ test('panel18 9 : fiche sans organisateur : « Organisateur non précisé · C\'
   const s = S({ nom: 'Roots Reggae', jour: '2026-12-12' });
   assert.equal(sansOrganisateur(s), true);
   const h = lienOrganisateur({ t, base: '../../', lang: 'fr', s });
-  assert.match(h, /<p class="y-note orga-lien orga-inconnu"><b>Organisateur non précisé<\/b> · <a href="\.\.\/\.\.\/partenaires\/\?soiree=Roots\+Reggae&amp;date=2026-12-12[^"]*#contact">C&#39;est toi \? Corrige la fiche<\/a><\/p>/);
+  assert.match(h, /<p class="y-note orga-lien orga-inconnu"><b>Organisateur non précisé<\/b>[\s\u00a0]: <a href="\.\.\/\.\.\/partenaires\/\?soiree=Roots\+Reggae&amp;date=2026-12-12[^"]*#contact">C&#39;est toi \? Corrige la fiche<\/a><\/p>/);
   const avec = lienOrganisateur({ t, base: '../../', lang: 'fr', s: S({ organisateur: 'Reggae Lovers 06' }) });
   assert.doesNotMatch(avec, /non précisé/); assert.match(avec, /Tu organises cette soirée \?/);
   assert.equal(sansOrganisateur(S({ instagram: 'reggaelovers06' })), false);
   assert.equal(sansOrganisateur(S({ billetterieOrga: { url: 'https://exemple.fr/billets' } })), false, 'règle organisateurNonPrecise du lot données');
   // Sur la fiche.
   const f = P.pageSoiree({ lang: 'fr', t, tr, base: '../../', compte: '@teufy_official', T: { email: 'contact@exemple.fr' }, chemin: `soiree/${s.id}/`, s, soirees: [s], maj: '', lieux: [] });
-  assert.match(f, /Organisateur non précisé<\/b> · <a href="[^"]*partenaires\/\?soiree=Roots/);
+  assert.match(f, /Organisateur non précisé<\/b>[\s\u00a0]: <a href="[^"]*partenaires\/\?soiree=Roots/);
 });
 
 test('panel18 3 bis : /noel/ « Ailleurs en France » : cartes compactes (plus de grand billet pleine largeur au titre répété)', () => {

@@ -117,11 +117,11 @@ test('panel21 8 : texte agrandi à 200 % : plus de mot coupé au milieu ; petite
   const apres21 = css.slice(css.indexOf('.grille,.jour.jour-court{align-items:start}'));
   assert.doesNotMatch(apres21, /overflow-wrap:anywhere/);
   assert.ok(regles('.pas-ce-soir.pcs-accueil .pcs-lieux .fiche-lieu.lieu-mini').some((d) => /flex:0 0 max\(44%,9rem\)/.test(d)));
-  assert.equal(lieuVignette('Théâtre Minotaure · Béziers', { ville: 'Béziers' }), '<span dir="auto" data-ville="Béziers">Théâtre Minotaure · Béziers</span>');
+  assert.equal(lieuVignette('Théâtre Minotaure à Béziers', { ville: 'Béziers' }), '<span dir="auto" data-ville="Béziers">Théâtre Minotaure à Béziers</span>');
   assert.equal(lieuVignette('Nice', { ville: 'Nice' }), '<span dir="auto">Nice</span>');
   assert.match(css, /@container vt \(max-width:170px\)\{\.vtypo \.vt-lieu span\[data-ville\]\{font-size:0!important\}\.vtypo \.vt-lieu span\[data-ville\]::before\{content:attr\(data-ville\);font-size:\.75rem\}\}/);
   P.vignetteTexte(true);
-  try { assert.match(P.carte(S({ lieu: 'Théâtre Minotaure', ville: 'Béziers' }), { t, base: '', lang: 'fr' }), /<span dir="auto" data-ville="Béziers">Théâtre Minotaure · Béziers<\/span>/); } finally { P.vignetteTexte(false); }
+  try { assert.match(P.carte(S({ lieu: 'Théâtre Minotaure', ville: 'Béziers' }), { t, base: '', lang: 'fr' }), /<span dir="auto" data-ville="Béziers">Théâtre Minotaure à Béziers<\/span>/); } finally { P.vignetteTexte(false); }
 });
 
 test('panel21 9 : recherche « le six » : la boîte « Le Six » passe avant les lieux de Six-Fours', () => {

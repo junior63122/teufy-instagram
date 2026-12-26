@@ -78,7 +78,7 @@ test('panel24 4 : « Corrige la fiche » présélectionne « Corriger une fiche 
   const s = { nom: 'Char Bell', jour: '2026-12-11', ville: 'Beaulieu-sur-Mer', organisateur: '', instagram: '', offres: [] };
   assert.match(lienContactSoiree(s, { base: '../../', motif: 'fiche' }), /(?:\?|&amp;)motif=fiche#contact/);
   assert.doesNotMatch(lienContactSoiree(s, { motif: '<x>' }), /motif=/);
-  assert.match(lienOrganisateur({ t, s }), /Organisateur non précisé<\/b> · <a href="[^"]*motif=fiche[^"]*">C&#39;est toi \? Corrige la fiche/);
+  assert.match(lienOrganisateur({ t, s }), /Organisateur non précisé<\/b>[\s\u00a0]: <a href="[^"]*motif=fiche[^"]*">C&#39;est toi \? Corrige la fiche/);
   // Le formulaire choisit le motif par sa clé (plus par sa position) ; le message commence par le motif.
   assert.match(app, /\[\.\.\.m\.options\]\.find\(\(x\) => x\.dataset\.cle === cle\)/);
   assert.doesNotMatch(app, /options\[4\]/);
@@ -130,7 +130,7 @@ test('panel24 7 : /clubs-bars/ : un lieu sans photo validée ni logo a une carte
   const h = P.carteLieu(lieu, { t, tr, base: '../', lang: 'fr' });
   assert.match(h, /class="fiche-lieu lieu-sans-visuel"/);
   assert.doesNotMatch(h, /banniere-neutre|lieu-icone/);
-  assert.match(h, /<p class="genre">Club · Monaco<\/p>/);
+  assert.match(h, /<p class="genre">Club à Monaco<\/p>/);
   const avecLogo = P.carteLieu({ ...lieu, photo: 'site/partenaires/x.webp' }, { t, tr, base: '../', lang: 'fr' });
   assert.doesNotMatch(avecLogo, /lieu-sans-visuel/);
   assert.match(avecLogo, /class="fiche-banniere"/);

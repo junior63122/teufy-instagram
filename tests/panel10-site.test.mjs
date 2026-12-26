@@ -96,7 +96,7 @@ test('panel10 5 : filtre rapide → soirées au premier écran ; « Plus de filt
   assert.equal(genresCarte('Techno · Hard Bounce · Hard Techno'), 'Techno · Hard Bounce');
   assert.equal(genresCarte('Techno · Trance · Progressive'), 'Techno · Trance · Progressive');
   assert.equal(genresCarte('Hard Techno Industrielle Très Longue Étiquette'), 'Hard Techno Industrielle Très Longue Étiquette'); // jamais vide
-  assert.match(P.carte(S({ genres: 'Techno · Hard Bounce · Hard Techno' }), { t: TXT.fr, base: '', lang: 'fr' }), /<p class="genre">Techno · Hard Bounce<\/p>/);
+  assert.match(P.carte(S({ genres: 'Techno · Hard Bounce · Hard Techno' }), { t: TXT.fr, base: '', lang: 'fr' }), /<p class="genre">Techno, Hard Bounce<\/p>/);
 });
 
 test('panel10 6 : minuit écrit d\'une seule façon (00h00 et 23h59 → « minuit »)', () => {

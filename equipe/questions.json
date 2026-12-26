@@ -1897,7 +1897,9 @@
     ],
     "par": "Rayan Gomez (Direction marketing)",
     "le": "2026-12-26"
-   }
+   },
+   "applique_le": "2026-12-26",
+   "application": "Version 2.12.11 : mots en français (« Club à Nice », « à 23h00 », « Agenda de Nice », « Comparer 2 prix »), virgule ailleurs et dans les autres langues, retours à la ligne dans le pied de page ; accueil de 93 « · » visibles à 1 (nom officiel d'une soirée). Gardés : titres d'onglet « … · Teufy », compteurs réécrits par app.js et puces de type de lieu de /clubs-bars/ (défilement au clavier en arabe), index de recherche."
   }
  ]
 }

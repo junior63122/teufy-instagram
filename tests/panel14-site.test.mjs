@@ -42,8 +42,8 @@ test('panel14 2 : fiche sans affiche ni photo : « billet » compact (date, heur
     assert.match(m, /<div class="affiche-fiche fiche-billet fb-corail" aria-hidden="true">/);
     assert.match(m, /<span class="fb-jour">samedi<\/span><span class="fb-num">12<\/span><span class="fb-mois">décembre<\/span><span class="fb-h">[^<]*20h30<\/span>/);
     // Panel tour 32 : sur la fiche, le billet ne répète plus le nom ni les styles écrits juste au-dessus (en-tête) ; ailleurs, inchangé.
-    assert.match(m, /<span class="fb-corps"><span class="fb-lieu"><span dir="auto">Le Dix-Huit · Nice<\/span>/);
-    assert.match(ficheBillet(s, { t }), /<span class="fb-styles" dir="auto">House · Électro<\/span><span class="fb-nom" dir="auto">Ben Carter<\/span><span class="fb-lieu"><span dir="auto">Le Dix-Huit · Nice<\/span>/);
+    assert.match(m, /<span class="fb-corps"><span class="fb-lieu"><span dir="auto">Le Dix-Huit à Nice<\/span>/);
+    assert.match(ficheBillet(s, { t }), /<span class="fb-styles" dir="auto">House, Électro<\/span><span class="fb-nom" dir="auto">Ben Carter<\/span><span class="fb-lieu"><span dir="auto">Le Dix-Huit à Nice<\/span>/);
     assert.doesNotMatch(m.slice(m.indexOf('fiche-grille')), /class="vignette vignette-typo/, 'plus le bloc typographique sur la fiche');
     assert.match(m, /class="envoie-affiche"/, '« Tu as l\'affiche ? Envoie-la » reste');
     assert.doesNotMatch(ficheBillet(s, { t }), /<img/, 'aucune image inventée');
@@ -54,7 +54,7 @@ test('panel14 2 : fiche sans affiche ni photo : « billet » compact (date, heur
 test('panel14 3 : manger tard et restaurants en liste compacte ; « Manger en sortant » seulement s\'il répond à la recherche ou si le lieu est un vrai after', () => {
   const c = P.carteTardive({ nom: 'Royal Food', type: 'manger-tard', categorie: 'Snack', ville: 'Nice', horaires: 'lun-dim 18h-5h', source: 'https://www.openstreetmap.org/', adresse: '6 route de Turin' }, tr, 0, 'fr');
   assert.doesNotMatch(c, /tard-bandeau|fiche-banniere/);
-  assert.match(c, /Snack · Nice<\/p><h3>Royal Food<\/h3>/);
+  assert.match(c, /Snack à Nice<\/p><h3>Royal Food<\/h3>/);
   const r = P.pageSorties({ lang: 'fr', t, tr, base: '../', compte: '@teufy_official', T: {}, chemin: 'restaurants/', maj: '', cleS: 'restaurants', partenaires: [{ nom: 'Resto Test', categorie: 'restaurant', ville: 'Nice', fichier: 'site/img/logo.png', instagram: 'resto_test' }] });
   const main = r.slice(r.indexOf('<main'));
   assert.doesNotMatch(main, /class="fiche-banniere"/, 'plus de logo sur fond flou');

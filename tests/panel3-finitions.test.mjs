@@ -135,7 +135,7 @@ test('panel3 finitions : Plages Électroniques, Mont Boron et toutes les idées 
     assert.ok(v && v !== x && !/\b(les|sur|une|jusqu)\b/.test(v), `${l} : ${v}`);
     if (l === 'zh') assert.match(v, /[㐀-鿿]/); if (l === 'ar') assert.match(v, /[؀-ۿ]/);
   }
-  assert.equal(villesFestival('Toulon et Nice'), 'Toulon · Nice');
+  assert.equal(villesFestival('Toulon et Nice'), 'Toulon, Nice');
   assert.equal(villesFestival('La Seyne / Toulon'), 'La Seyne / Toulon');
   assert.equal(villesFestival('Antibes Juan-les-Pins'), 'Antibes Juan-les-Pins');
 });

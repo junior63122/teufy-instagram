@@ -56,7 +56,7 @@ test('F-08 : « consommation obligatoire » suit le prix de La Posada', () => {
   const e = champsVerifies({ name: 'La Posada Mexicaine – Fiesta Latina au Quartier du Poulpe', start: '2026-12-19T18:00:00.000Z', price: 0, url: 'https://www.eventbrite.com/e/la-posada-mexicaine-fiesta-latina-au-quartier-du-poulpe-tickets-2006834997500' });
   assert.equal(e.prix_condition, 'consommation obligatoire');
   const t = { gratuit: 'Gratuit', locale: 'fr-FR', des: (x) => `dès ${x}` };
-  assert.equal(prixAvecCondition({ prix: 0, prixCondition: 'consommation obligatoire' }, t), 'Gratuit · consommation obligatoire');
+  assert.equal(prixAvecCondition({ prix: 0, prixCondition: 'consommation obligatoire' }, t), 'Gratuit, consommation obligatoire');
   assert.equal(prixAvecCondition({ prix: 0, prixCondition: '' }, t), 'Gratuit');
 });
 
@@ -72,6 +72,6 @@ test('F-10 : le prix de Stella Peel cite nice.fr, la page où il est écrit', ()
   const e = champsVerifies({ name: 'Stella Peel, Tessina & Old Ships', start: '2026-12-19T19:30:00.000Z', url: 'https://nouvelle-vague.com/evenement/stella-peel-tessina-old-ships/' });
   assert.equal(e._verifie_sur.url, 'https://www.nice.fr/agenda/stella-peel-tessina-old-ships/20261219-2030/');
   const h = sourceVerifiee({ url: 'https://nouvelle-vague.com/evenement/stella-peel-tessina-old-ships/', verifieSur: { url: e._verifie_sur.url, champs: e._verifie_sur.champs } });
-  assert.match(h, /^Prix relevé sur <a href="https:\/\/www\.nice\.fr\/agenda\/stella-peel-tessina-old-ships\/20261219-2030\/"[^>]*>nice\.fr<\/a> · $/);
+  assert.match(h, /^Prix relevé sur <a href="https:\/\/www\.nice\.fr\/agenda\/stella-peel-tessina-old-ships\/20261219-2030\/"[^>]*>nice\.fr<\/a>\. $/);
   assert.equal(sourceVerifiee({ url: 'https://www.nice.fr/x', verifieSur: { url: 'https://www.nice.fr/y', champs: ['price'] } }), '', 'même site : rien à ajouter');
 });

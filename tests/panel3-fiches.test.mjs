@@ -116,7 +116,7 @@ test('« Ta nuit complète » : pas de « verre ailleurs » sur la fiche d\'une 
 });
 
 test('« Pour rentrer » : la station de taxis la plus proche quand on la connaît, sinon le conseil général', () => {
-  assert.match(P.yAller({ ...S, proches: { taxi: { nom: 'Taxis Riquier', m: 120 } } }, t, 'Le Club Test'), /Pour rentrer : la station de taxis la plus proche est Taxis Riquier \(120 m · 2 min à pied\)/);
+  assert.match(P.yAller({ ...S, proches: { taxi: { nom: 'Taxis Riquier', m: 120 } } }, t, 'Le Club Test'), /Pour rentrer : la station de taxis la plus proche est Taxis Riquier \(120 m, 2 min à pied\)/);
   assert.match(P.yAller(S, t, 'Le Club Test'), new RegExp(t.rentrer.replace(/'/g, '&#39;').slice(0, 20)));
 });
 
@@ -159,7 +159,7 @@ test('heure inconnue : aucune heure affichée (fiche, partage, compte à rebours
   assert.doesNotMatch(P.carte(s, { t, base: '', lang: 'fr' }), /18h00/);
   assert.deepEqual(datesIcs(s, Date.parse(s.debut), (x) => x), ['DTSTART;VALUE=DATE:20261231', 'DTEND;VALUE=DATE:20270101']);
   // Heure connue : inchangé.
-  assert.match(main(fiche({ ...S })), /Samedi 12 décembre · 23h00/);
+  assert.match(main(fiche({ ...S })), /Samedi 12 décembre à 23h00/);
 });
 
 test('ancienne adresse d\'une fiche retirée : même ville et même nuit, sinon page Nouvel an (31/12), sinon agenda', async () => {

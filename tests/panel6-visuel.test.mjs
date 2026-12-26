@@ -21,7 +21,7 @@ test('panel6 : petite vignette des listes = date courte + style + lieu (6 langue
     for (const l of LANGUES) {
       const v = P.vignette(S, '', TXT[l], l);
       assert.match(v, /<span class="vt-court">[^<]*31[^<]*<\/span>/, `${l} : date courte`);
-      assert.match(v, /class="vt-lieu"><span dir="auto"(?: data-ville="[^"]*")?>Magnolia Café · Nice/, `${l} : lieu`); // panel tour 21
+      assert.match(v, /class="vt-lieu"><span dir="auto"(?: data-ville="[^"]*")?>Magnolia Café(?: à |, |، |，)Nice/, `${l} : lieu`); // panel tour 21
       assert.match(v, /<span class="vt-echo">(<span>[^<]+<\/span>){3}<\/span><span class="vt-style"/, `${l} : le style répété remplit le haut`);
       assert.doesNotMatch(v, /[\p{Extended_Pictographic}]/u, `${l} : pas d'emoji`);
     }
@@ -67,7 +67,7 @@ test('panel6 : /manger-tard/ : bandeaux dans la DA (nuit ou crème, pictogramme 
   assert.ok(regles('.fiche-tard .tard-ico svg').some((d) => /color:var\(--corail\)/.test(d)), 'pictogramme corail, petit, dans la ligne du type');
   const c = P.carteTardive({ nom: 'Snack Test', type: 'manger-tard', categorie: 'Snack', ville: 'Nice', horaires: 'lun-dim 18h-5h', source: 'https://www.openstreetmap.org/', adresse: '1 rue Test' }, (x) => x, 0, 'fr');
   assert.doesNotMatch(c, /class="tard-bandeau"/);
-  assert.match(c, /<p class="genre tard-genre"><span class="tard-ico" aria-hidden="true"><svg[^]*?<\/svg><\/span>Snack · Nice<\/p><h3>Snack Test<\/h3>/);
+  assert.match(c, /<p class="genre tard-genre"><span class="tard-ico" aria-hidden="true"><svg[^]*?<\/svg><\/span>Snack à Nice<\/p><h3>Snack Test<\/h3>/);
 });
 
 test('panel6 : styles traduits sur la carte texte, la vignette photo et la page artiste (plus de « Électro » en anglais)', () => {
@@ -79,6 +79,6 @@ test('panel6 : styles traduits sur la carte texte, la vignette photo et la page 
     assert.match(P.vignette(e, '', TXT.fr, 'fr'), /<span class="vt-style" dir="auto">Électro<\/span>/);
   } finally { P.vignetteTexte(false); }
   const site = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
-  assert.match(site, /<small>\$\{esc\(genresLangue\(/, 'vignette photo');
+  assert.match(site, /<small>\$\{esc\(genresTexte\(genresLangue\(/, 'vignette photo');
   assert.match(site, /a\.styles\.map\(\(x\) => `<span class="puce">\$\{esc\(genresLangue\(x, lang\)\)\}/, 'puces de la page artiste');
 });

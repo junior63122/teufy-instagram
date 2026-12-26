@@ -72,7 +72,7 @@ test('panel15 3 : jamais un nom coupé : « … sur le » garde le lieu ; la vig
   assert.equal(nomVignette(s), 'La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez');
   assert.equal(nomCourtCarte(S({ nom: 'Techno Night High Club', lieu: 'High Club' })), 'Techno Night', 'le lieu reste retiré quand la phrase est entière');
   assert.equal(vtLieu(S({ lieu: 'Espace Indigo – Grimaldi Forum', ville: 'Monaco' })), 'Monaco');
-  assert.equal(vtLieu(S({ lieu: 'Magnolia Café', ville: 'Nice' })), 'Magnolia Café · Nice');
+  assert.equal(vtLieu(S({ lieu: 'Magnolia Café', ville: 'Nice' })), 'Magnolia Café à Nice');
   assert.equal(vtLieu(S({ lieu: 'Le Monaco Club', ville: 'Monaco' })), 'Le Monaco Club');
   assert.equal(vtLieu(S({ lieu: 'Quai Charles de Gaulle', ville: '' })), 'Quai Charles de Gaulle');
   P.vignetteTexte(true);
@@ -128,7 +128,7 @@ test('panel15 7 : même libellé sur la carte et la fiche pour une publication I
 
 test('panel15 8 : « Âge minimum : non précisé » au lieu de « Non précisé par l\'organisateur : âge minimum. »', () => {
   const h = P.infosPratiques(S(), { t, lang: 'fr' });
-  assert.match(h, /<span class="nc-ligne">Âge minimum : non précisé · Heure de fin : non précisée<\/span>/);
+  assert.match(h, /<span class="nc-ligne">Âge minimum : non précisé<br>Heure de fin : non précisée<\/span>/);
   assert.doesNotMatch(h, /Non précisé par l/);
   for (const l of LANGUES) { assert.ok(NC_PRATIQUE[l].age && NC_PRATIQUE[l].fin, l); assert.ok(P.infosPratiques(S(), { t: TXT[l], lang: l }).includes(NC_PRATIQUE[l].age.replace(/'/g, '&#39;')), l); }
 });

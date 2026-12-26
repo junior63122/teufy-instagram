@@ -123,7 +123,7 @@ test('panel23 2 : « ouvert tard », « ce soir » : seulement les lieux ouverts
   assert.equal(it.ceSoir, true);
   const r = A.lieuxPourIntention(INDEX, it, 'bar ouvert tard cannes', 8, st);
   assert.deepEqual(r.lieux.map((x) => x.n), ['Bar Tard', 'Bar Tôt', 'Bar Inconnu'], 'fermé retiré, le plus tardif d\'abord, inconnu en dernier');
-  assert.equal(A.texteStatutLieu(r.statuts.get(INDEX[1]), TXT.fr.js, 'fr'), 'Ouvert maintenant · jusqu\'à 2h30');
+  assert.equal(A.texteStatutLieu(r.statuts.get(INDEX[1]), TXT.fr.js, 'fr'), 'Ouvert maintenant jusqu\'à 2h30');
   assert.equal(r.statuts.get(INDEX[3]).cls, '', 'sans horaires : rien de deviné');
   assert.match(app, /texteCouche\('sansHoraire', L\)/, 'sans horaire connu : on le dit');
   // Sans « ce soir / ouvert / tard », aucune coupe (« boîte de nuit nice » n'est pas « ouvert ce soir »).

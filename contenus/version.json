@@ -2,6 +2,15 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.12.11",
+   "date": "2026-12-26",
+   "titre": "Textes sans point médian",
+   "public": [
+    "Les infos des cartes, des lieux et du pied de page se lisent comme des phrases (« Club à Nice », « samedi à 23h00 »), sans petit point entre les mots."
+   ],
+   "notes": "Décision du comité du 26/12/2026 (personnages simulés, question « separateur-point-median », option 3) : helpers VIRG, DEUXP, aVille, typeVille, genresTexte (src/site.mjs). Français : « Club à Nice », « au Cannet », « à 23h00 » (avecHeure, heureCollee), « Agenda de Nice » / « d'Antibes » (villeEtiquette), « Agenda de la Côte d'Azur », « Comparer 2 prix » (comparerN, 6 langues), « Ouvert maintenant jusqu'à 2h », « Code promo offert par », « Valable … jusqu'au » ; autres langues : virgule (« ، » en arabe, « ， » en chinois). Virgule : genres des cartes, vignettes et fiches, lieux (vtLieu, ficheBillet), horaires affichés (horairesLangue : « Jeu–Sam 23h–5h, Ven… »), styles des lieux, transports, festivals, actus, artistes, prix + condition, noms courts des cartes (nomCourtCarte : « Mansory Muzik, Tech-House » ; nomDiapo coupe aussi à la virgule). Deux-points : « À l'affiche : », « Entrée gratuite : N », « Organisateur non précisé : C'est toi ? ». Pied de page : retours à la ligne, virgule après « Teufy », liens séparés par un simple espace (les virgules flottaient entre des liens de 44 px). Bandeau saison sans séparateur. Accueil : 93 « · » visibles à 1 (nom officiel d'une soirée). Restent : titres d'onglet « … · Teufy » (exception écrite), compteurs réécrits par app.js (« En ce moment · N », puces de villes de /clubs-bars/, puces de type de lieu : retirer le « · » y cassait le défilement au clavier en arabe, scénario tester-scenarios), index de recherche (format lu par app.js), séparateur aria-hidden de l'accès fauteuil, noms officiels des soirées. Tests : tests/separateur-2612.test.mjs, tests adaptés au nouveau texte."
+  },
+  {
    "numero": "2.12.10",
    "date": "2026-12-26",
    "titre": "Agenda revérifié",

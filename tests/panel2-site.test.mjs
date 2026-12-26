@@ -25,8 +25,8 @@ test('nom court des cartes : on ne coupe pas « Saint-Tropez » ni « Le Dix-Hui
   assert.equal(nomCourtCarte({ nom: 'Nouvel An à Saint-Tropez' }), 'Nouvel An à Saint-Tropez');
   assert.equal(nomCourtCarte({ nom: 'Ben Carter au Dix-Huit', lieu: '' }), 'Ben Carter au Dix-Huit');
   assert.equal(nomCourtCarte({ nom: 'Ben Carter - Le Dix-Huit', lieu: 'Le Dix-Huit' }), 'Ben Carter');
-  assert.equal(nomCourtCarte({ nom: 'Hard Night | Frigo 16' }), 'Hard Night · Frigo 16');
-  assert.equal(nomCourtCarte({ nom: 'Afro Vibes @ Le Seven' }), 'Afro Vibes · Le Seven');
+  assert.equal(nomCourtCarte({ nom: 'Hard Night | Frigo 16' }), 'Hard Night, Frigo 16');
+  assert.equal(nomCourtCarte({ nom: 'Afro Vibes @ Le Seven' }), 'Afro Vibes, Le Seven');
 });
 
 test('abonnés : arrondi par défaut, au dixième de l\'unité compacte (chinois 1,4万, jamais gonflé)', () => {

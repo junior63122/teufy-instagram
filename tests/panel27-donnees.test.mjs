@@ -70,8 +70,8 @@ test('panel27 6 : descriptions de lieux sans alcool mis en avant ; plus de prix 
   const infos = JSON.parse(readFileSync(path.join(ROOT, 'contenus/partenaires-infos.json'), 'utf8'));
   for (const v of Object.values(infos)) if (v?.nom === 'Up Town Bar' && v.fiche) assert.doesNotMatch(`${v.fiche.description} ${v.fiche.date_raison}`, /gin|spritz|cocktail/i);
   for (const v of Object.values(infos)) if (v?.nom === 'Le Kosma' && v.fiche) assert.match(v.fiche.description, /techno/i);
-  assert.match(musiqueLieu({ styles: 'Musique live · Disco' }, { stylesSoirees: ['techno'] }), /Musique live · Disco · Techno \(d'après ses soirées\)/);
-  assert.equal(musiqueLieu({ styles: 'Techno · House' }, { stylesSoirees: ['techno'] }), 'Techno · House');
+  assert.match(musiqueLieu({ styles: 'Musique live · Disco' }, { stylesSoirees: ['techno'] }), /Musique live, Disco, Techno \(d'après ses soirées\)/);
+  assert.equal(musiqueLieu({ styles: 'Techno · House' }, { stylesSoirees: ['techno'] }), 'Techno, House');
 });
 
 test('panel27 7 : /soirees-gratuites/ ouvre sur les soirées gratuites, puis les petits prix sous leur titre', () => {

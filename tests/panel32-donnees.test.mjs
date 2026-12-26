@@ -125,7 +125,7 @@ test('panel32 5b : arabe et chinois : villes des filtres et des titres de /clubs
   }
   for (const l of ['zh', 'ar']) for (const [k, v] of Object.entries(VILLES_LOCALES[l])) assert.doesNotMatch(v, /[a-z]/i, `${l} ${k}`);
   const src = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
-  assert.equal((src.match(/>\$\{esc\(villeLangue\(v, t, lang\)\)\}( · \$\{nb\(v\)\}| <small>|<\/button>)/g) || []).length, 3, 'puces de villes de /ce-soir/ et /manger-tard/');
+  assert.equal((src.match(/>\$\{esc\(villeLangue\(v, t, lang\)\)\}( <b>\$\{nb\(v\)\}<\/b>| <small>|<\/button>)/g) || []).length, 3, 'puces de villes de /ce-soir/ et /manger-tard/');
   assert.equal(villeLangue('Nice', TXT.fr, 'fr'), 'Nice');
 });
 

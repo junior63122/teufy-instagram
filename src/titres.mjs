@@ -23,7 +23,7 @@ export function titreFrais(candidats, historique, n = FENETRE_TITRES) {
 // coupé à la dernière séparation avant 42 caractères ; première lettre en capitale.
 export function nomDiapo(e, nomVignette) {
   let n = String(nomVignette({ nom: e.name || '', lieu: e.venue || '' }) || e.name || '').trim();
-  if (n.length > 42) { const k = Math.max(n.lastIndexOf(' · ', 42), n.lastIndexOf(' - ', 42), n.lastIndexOf(' : ', 42)); if (k >= 10) n = n.slice(0, k).trim(); }
+  if (n.length > 42) { const k = Math.max(n.lastIndexOf(' · ', 42), n.lastIndexOf(', ', 42) /* 26/12 : nomCourtCarte sépare par une virgule */, n.lastIndexOf(' - ', 42), n.lastIndexOf(' : ', 42)); if (k >= 10) n = n.slice(0, k).trim(); }
   return n.charAt(0).toUpperCase() + n.slice(1);
 }
 
