@@ -1,14 +1,22 @@
 {
-  "jour": "2026-12-25",
+  "jour": "2026-12-26",
   "plan": [
     {
-      "type": "coeur",
+      "type": "soirees",
       "cles": [
-        "c-Nouvel An : Je Dis Techno + After"
+        "La Mescla",
+        "Black Code - Dress In Black - Oma Club",
+        "X-Mas Party By Nightcore"
       ],
       "frames": [
         {
-          "image": "2026-12-25-coeur.jpg"
+          "image": "2026-12-26-soirees-0.jpg"
+        },
+        {
+          "image": "2026-12-26-soirees-1.jpg"
+        },
+        {
+          "image": "2026-12-26-soirees-2.jpg"
         }
       ]
     }
