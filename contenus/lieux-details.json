@@ -2326,5 +2326,54 @@
  "nao-saint-tropez": {
   "le": "2026-12-24T00:17:05.115Z",
   "vide": true
+ },
+ "noto-saint-tropez": {
+  "le": "2026-12-25T23:59:28.960Z",
+  "styles": "Live · DJ",
+  "dress_code": "Smart and Elegant",
+  "horaires": "Lun–Dim 19h30–3h",
+  "prix_verre": "",
+  "entree": "",
+  "age_min": "18 ans",
+  "sources": [
+   "https://www.noto-sttropez.com",
+   "https://en.noto-sttropez.com",
+   "https://nox-agency.com/fr/saint-tropez/noto",
+   "https://nox-agency.com/de/saint-tropez/noto"
+  ]
+ },
+ "raspoutine-saint-tropez": {
+  "le": "2026-12-25T23:59:28.960Z",
+  "styles": "Deep house· électro· house· dance hits",
+  "dress_code": "tenue formelle : costume pour hommes, robe chic pour femmes",
+  "horaires": "Lun–Dim 23h–3h (en saison)",
+  "prix_verre": "bière 12–15 € · cocktail 18–25 € · soft 6–8 €",
+  "entree": "30–40 €",
+  "age_min": "18 ans",
+  "sources": [
+   "https://sttropezconciergerie.com/nightclubs/raspoutine",
+   "https://joinpearl.co/bars/saint-tropez/raspoutine-saint-tropez",
+   "https://cotedazurfrance.com/offers/raspoutine-saint-tropez-en-6599666",
+   "https://alotea.com/saint-tropez/nightclubs/raspoutine"
+  ]
+ },
+ "sky-bar-saint-tropez": {
+  "le": "2026-12-25T23:59:28.960Z",
+  "styles": "",
+  "dress_code": "",
+  "horaires": "",
+  "prix_verre": "",
+  "entree": "",
+  "age_min": "",
+  "sources": [
+   "https://www.sainttropeztourisme.com/fr/fiche/sky-bar-7374740",
+   "https://www.byblos.com/skybar",
+   "https://www.byblos.com/en/skybar",
+   "https://www.byblos.com/it/skybar"
+  ]
+ },
+ "monkeys-bar-saint-laurent-du-var": {
+  "le": "2026-12-25T23:59:28.960Z",
+  "vide": true
  }
 }

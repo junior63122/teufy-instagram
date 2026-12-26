@@ -1791,6 +1791,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -1798,6 +1803,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -2813,7 +2819,22 @@
    "score": 0,
    "sources": [
     "https://cotedazurfrance.fr/offres/noto-saint-tropez-fr-4219553/"
-   ]
+   ],
+   "details": {
+    "le": "2026-12-25T23:59:28.960Z",
+    "styles": "Live · DJ",
+    "dress_code": "Smart and Elegant",
+    "horaires": "Lun–Dim 19h30–3h",
+    "prix_verre": "",
+    "entree": "",
+    "age_min": "18 ans",
+    "sources": [
+     "https://www.noto-sttropez.com",
+     "https://en.noto-sttropez.com",
+     "https://nox-agency.com/fr/saint-tropez/noto",
+     "https://nox-agency.com/de/saint-tropez/noto"
+    ]
+   }
   },
   {
    "nom": "Raspoutine",
@@ -2832,7 +2853,22 @@
    "score": 0,
    "sources": [
     "https://cotedazurfrance.fr/offres/raspoutine-saint-tropez-fr-6599666/"
-   ]
+   ],
+   "details": {
+    "le": "2026-12-25T23:59:28.960Z",
+    "styles": "Deep house· électro· house· dance hits",
+    "dress_code": "tenue formelle : costume pour hommes, robe chic pour femmes",
+    "horaires": "Lun–Dim 23h–3h (en saison)",
+    "prix_verre": "bière 12–15 € · cocktail 18–25 € · soft 6–8 €",
+    "entree": "30–40 €",
+    "age_min": "18 ans",
+    "sources": [
+     "https://sttropezconciergerie.com/nightclubs/raspoutine",
+     "https://joinpearl.co/bars/saint-tropez/raspoutine-saint-tropez",
+     "https://cotedazurfrance.com/offers/raspoutine-saint-tropez-en-6599666",
+     "https://alotea.com/saint-tropez/nightclubs/raspoutine"
+    ]
+   }
   },
   {
    "nom": "Sky Bar",
@@ -2848,7 +2884,22 @@
    "soirs": [],
    "insta": null,
    "slug": "sky-bar-saint-tropez",
-   "score": 0
+   "score": 0,
+   "details": {
+    "le": "2026-12-25T23:59:28.960Z",
+    "styles": "",
+    "dress_code": "",
+    "horaires": "",
+    "prix_verre": "",
+    "entree": "",
+    "age_min": "",
+    "sources": [
+     "https://www.sainttropeztourisme.com/fr/fiche/sky-bar-7374740",
+     "https://www.byblos.com/skybar",
+     "https://www.byblos.com/en/skybar",
+     "https://www.byblos.com/it/skybar"
+    ]
+   }
   },
   {
    "nom": "Tahiti Beach",
@@ -4100,6 +4151,11 @@
      "nom": "Morrison's Irish Pub & Morrison's Lounge",
      "ville": "Cannes",
      "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
+    },
+    {
+     "nom": "Morrison's Irish Pub & Morrison's Lounge",
+     "ville": "Cannes",
+     "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
     }
    ],
    "noms": [
@@ -4107,6 +4163,7 @@
     "Morrison's Irish Pub & Morrison's Lounge"
    ],
    "alias": [
+    "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
@@ -4966,6 +5023,11 @@
      "nom": "O'Sullivans By The Beach",
      "ville": "Mandelieu-la-Napoule",
      "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
+    },
+    {
+     "nom": "O'Sullivans By The Beach",
+     "ville": "Mandelieu-la-Napoule",
+     "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
     }
    ],
    "noms": [
@@ -4973,6 +5035,7 @@
     "O'Sullivans By The Beach"
    ],
    "alias": [
+    "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
@@ -5795,6 +5858,11 @@
      "nom": "Jimmy’z",
      "ville": "Monaco",
      "slug": "jimmy-z-monaco"
+    },
+    {
+     "nom": "Jimmy’z",
+     "ville": "Monaco",
+     "slug": "jimmy-z-monaco"
     }
    ],
    "noms": [
@@ -5802,6 +5870,7 @@
     "Jimmy’z"
    ],
    "alias": [
+    "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
@@ -6958,6 +7027,11 @@
      "nom": "Hôtel La Reine Jane – Rooftop",
      "ville": "Hyères",
      "slug": "hotel-la-reine-jane-rooftop-hyeres"
+    },
+    {
+     "nom": "Hôtel La Reine Jane – Rooftop",
+     "ville": "Hyères",
+     "slug": "hotel-la-reine-jane-rooftop-hyeres"
     }
    ],
    "noms": [
@@ -6965,6 +7039,7 @@
     "Hôtel La Reine Jane – Rooftop"
    ],
    "alias": [
+    "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
