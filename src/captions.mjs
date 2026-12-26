@@ -4,7 +4,7 @@
 // les versions qui font le plus réagir reviennent plus souvent.
 // L'app Teufy n'est pas encore sortie : on pousse à s'abonner au compte, pas à télécharger.
 import { comptesConfirmes } from './comptes.mjs';
-import { jourCourt, jourNum, moisCourt, heure, plage } from './dates.mjs';
+import { jourCourt, jourNum, moisCourt, heure, heureSi, plage } from './dates.mjs';
 import { styleLabel, sansStyleNonVerifie } from './genres.mjs';
 
 // Tirage déterministe : même date → même texte (aperçu = publication réelle).
@@ -71,7 +71,7 @@ const ligne = (e, avecMois = false) => {
   // 10/12/2026 (directeur : « n'invente jamais de données ») : l'accroche écrite par la recherche web n'est reprise que si la fiche a été lue.
   // Décision du comité du 19/12/2026 (« prix-sur-place ») : jamais un prix « sur place » dans la légende, seulement sur la fiche du site.
   const plus = [sansPrixSurPlace(sansStyleNonVerifie(String(e.accroche || '').replace(/\b23[h:]59\b/g, 'minuit'), e)), tags].filter(Boolean).join(' ');
-  return `→ ${jourCourt(e.start)} ${jourNum(e.start)}${avecMois ? ` ${moisCourt(e.start)}` : ''} · ${e.name}${style ? ` (${style})` : ''}${lieu ? ` · ${lieu}` : ''} · ${heure(e.start)}${p}${plus ? `\n   ${plus}` : ''}`;
+  return `→ ${jourCourt(e.start)} ${jourNum(e.start)}${avecMois ? ` ${moisCourt(e.start)}` : ''} · ${e.name}${style ? ` (${style})` : ''}${lieu ? ` · ${lieu}` : ''}${heureSi(e) ? ` · ${heureSi(e)}` : ''}${p}${plus ? `\n   ${plus}` : ''}`;
 };
 // Le mois n'est ajouté que si les dates s'étalent sur plus de 9 jours.
 const liste = (events, n = 12) => {

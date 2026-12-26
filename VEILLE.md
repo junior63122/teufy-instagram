@@ -4,6 +4,13 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 26/12/2026
+
+- CI « Contrôle qualité du site » en échec depuis le 25/12 au soir (5 passages) : la partie fixe de l'accueil pesait 115 055 o pour un budget de 113 864 o. Cause : les listes par soirée (fins des soirées dans le menu, répétées 4 fois ; pastille « Ce soir » en millisecondes) grossissent avec l'agenda (153 soirées à venir). Réparé sans relever le budget : `data-fins` en écarts de minutes, pastille en minutes, `data-notif` entre apostrophes, 3 jours au lieu de 4 → 113 658 o (reconstruction locale). Tests : `tests/poids-accueil-2612.test.mjs`, deux tests adaptés au nouveau format (même comportement vérifié).
+- Post du 25/12 (« Où sortir ce week-end ») : « Live Music » des Folies d'Edmonde montré deux fois (l'agenda Beehive donnait l'adresse comme lieu) et « minuit » affiché pour une soirée sans heure (lue à 23 h 59). Réparé : même numéro et même rue = même lieu, titre court contenu dans l'autre = même soirée (`fusionnerMemeNuit`) ; aucune heure affichée pour une soirée sans heure (`heureSi`, diapos, légende, rendu, motion). Test : `tests/veille-2612.test.mjs`.
+- Resté ouvert : heure du Twiga (Solly Smith) affichée 20 h, l'affiche officielle dit « from 00:30 » ; source Instagram illisible pour les robots, non tranché.
+- Technique : relevé du 25/12 à 12 h 16, rien de nouveau (Instagram v26, v27 sortie ; 0 faille npm). Soirées des 7 prochains jours : 121 (Nice 48, Monaco 11, Toulon 9, Cannes 9). Drive : rien de nouveau. Comité (simulé) : décision techno-debut-janvier appliquée hier soir, rien en attente.
+
 ## 25/12/2026
 
 - Technique : dernier relevé du robot le 24/12 à 12 h 30 (celui du 25 tourne vers 12 h 20, retard habituel de GitHub, pas un échec). API Instagram v26 (v27 sortie, v26 reste valable), 0 faille npm (racine et studio), Gemini 3.8 Flash ouvert, modèles Groq utilisés ouverts (les listes de préférence de `src/llm.mjs` sont filtrées sur les modèles ouverts), actions GitHub à jour, Node 22 (fin de vie avril 2027).

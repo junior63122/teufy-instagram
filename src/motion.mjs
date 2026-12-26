@@ -6,7 +6,7 @@ import { chromium } from 'playwright';
 import { mkdir, rm } from 'node:fs/promises';
 import { spawn } from 'node:child_process';
 import path from 'node:path';
-import { heure } from './dates.mjs';
+import { heure, heureSi } from './dates.mjs';
 import { genresList, styleLabel } from './genres.mjs';
 import { pickMusic } from './reel.mjs';
 import { parler, bruitages, mixer } from './audio.mjs';
@@ -145,7 +145,7 @@ export function sceneAccroche(th, { titre, sous, photo, duree = 2.1, voix }) {
 export function sceneSoiree(th, { e, n, haut, bas, milieu, duree = 2.0, voix }) {
   const g = genresList(e);
   const titreBas = g.length ? g.join(', ') : styleLabel(e) || e.venue || e.name;
-  const info = [e.venue !== titreBas ? e.venue : null, heure(e.start), prix(e), e.instagram?.[0] ? `@${e.instagram[0]}` : null].filter(Boolean).join(' · ');
+  const info = [e.venue !== titreBas ? e.venue : null, heureSi(e), prix(e), e.instagram?.[0] ? `@${e.instagram[0]}` : null].filter(Boolean).join(' · ');
   const h1 = 460, h2 = 1180; // bandeau haut 0-460, affiche 460-1180, bandeau bas 1180-1920 (texte en haut du bandeau)
   return { duree, voix, sfx: [['impact', 0.12, 0.8], ['pop', 0.32, 0.7]], html: page(th, duree, `<div class="scene">
   <div style="position:absolute;left:0;right:0;top:0;height:${h1}px;overflow:hidden;animation:${A('haut', SPR.snappy, 0)}">${fond(th, haut, th.techno)}

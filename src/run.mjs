@@ -1501,7 +1501,7 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, alter
   const STUDIO = path.join(ROOT, 'studio');
   if (!existsSync(path.join(STUDIO, 'node_modules'))) spawnSync('npm', ['ci', '--no-audit', '--no-fund'], { cwd: STUDIO, stdio: 'inherit' });
   if (chosen.filter((e) => e.image).length < 2) throw new Error('Moins de 2 soirées avec affiche officielle : pas de carrousel.');
-      const { heure } = await import('./dates.mjs');
+      const { heure, heureSi } = await import('./dates.mjs');
       const { genresList } = await import('./genres.mjs');
       const jourC = (d) => new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'short', day: 'numeric', month: 'short' }).format(new Date(Date.parse(d) - 5 * 3600e3)).replace(/^./, (c) => c.toUpperCase());
       // Contrôle qualité des affiches (12/11/2026, sans IA) : seulement des affiches dont on est sûr qu'elles annoncent
@@ -1557,7 +1557,7 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, alter
         : `du ${fmt(dts[0], { day: 'numeric', ...(fmt(dts[0], { month: 'long' }) === fmt(dts.at(-1), { month: 'long' }) ? {} : { month: 'long' }) })} au ${fmt(dts.at(-1), { day: 'numeric', month: 'long' })}`) : '';
       // 21/12/2026 : prix des diapos par prixDiapo (src/site.mjs) : « prix sur la billetterie » seulement s'il y a une billetterie.
       const entree = { photo: cheminCouv(edition === 'tekno' || edition === 'techno' ? ['lasers', 'dj', 'foule', 'danse'] : ['danse', 'foule', 'dj', 'rire', 'terrasse', 'plage', 'lasers']), sous, titre, titreFlash, rubrique, question, lieu: (villes.length === 1 ? villes[0] : "CÔTE D'AZUR").toUpperCase(), pied: villes.slice(0, 3).map((v) => v.replace(/-du-.*$/i, '')).join(' · ').toUpperCase(),
-        soirees: avecImage.map((e, i) => ({ id: `${i}-${hash(e.name)}`, vedette: vedettes(avecImage).includes(e), nom: nomDiapo(e, nomVignette), genre: (genresList(e).slice(0, 2).join(' & ') || 'soirée').toLowerCase(), jour: jourC(e.start), debut: e.start, heures: `dès ${heure(e.start)}`, // « dès minuit » pour 23h59 (voir dates.mjs)
+        soirees: avecImage.map((e, i) => ({ id: `${i}-${hash(e.name)}`, vedette: vedettes(avecImage).includes(e), nom: nomDiapo(e, nomVignette), genre: (genresList(e).slice(0, 2).join(' & ') || 'soirée').toLowerCase(), jour: jourC(e.start), debut: e.start, heures: heureSi(e) ? `dès ${heureSi(e)}` : '', // « dès minuit » pour 23h59 (voir dates.mjs)
           prix: prixDiapo(e), lieu: [e.venue, e.city && !String(e.venue || '').toLowerCase().includes(String(e.city).toLowerCase().split(/[\s-]/)[0]) ? e.city : ''].filter(Boolean).join(' · '), image: e.image })) };
       const fe = path.join(ROOT, 'out', `carrousel-${id}.json`);
       await mkdir(path.dirname(fe), { recursive: true });

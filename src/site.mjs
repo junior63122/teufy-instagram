@@ -1534,7 +1534,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   // 12/12/2026 (contrôle terrain : pastille 16, page 17) : une soirée qui commence avant 6 h compte aussi pour la nuit de la veille
   // (after), comme sur la page Ce soir ; [début, fin] quand la fin est connue (spectacle, fin publiée).
   for (const x of soirees) if (x.zone !== 'occitanie' && x.zone !== 'france' && duSoir(x)) for (const j of new Set([x.jour, nuitDe(x)])) (NOTIF.soirs[j] ||= []).push(finAffichage(x) ? [Math.round(Date.parse(x.debut) / 6e4), Math.round(finAffichage(x) / 6e4)] : Math.round(Date.parse(x.debut) / 6e4)); // minutes (26/12/2026, poids de l'accueil)
-  NOTIF.soirs = Object.fromEntries(Object.entries(NOTIF.soirs).sort().filter(([j]) => j >= cle(new Date(now.getTime() - 864e5).toISOString())).slice(0, 4));
+  NOTIF.soirs = Object.fromEntries(Object.entries(NOTIF.soirs).sort().filter(([j]) => j >= cle(new Date(now.getTime() - 864e5).toISOString())).slice(0, 3)); // veille, jour, lendemain (26/12/2026 : le site est reconstruit chaque heure)
   const compte = config.compte || '@teufy_official';
   const T = { ...TEUFY, ...(config.site || {}) };
   // Nombre total de partenaires annoncé : « plus de 200 » partout (décision du directeur du 08/12/2026, source de vérité),

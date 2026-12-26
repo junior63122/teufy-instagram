@@ -7,7 +7,7 @@
 import { chromium } from 'playwright';
 import { mkdir } from 'node:fs/promises';
 import path from 'node:path';
-import { heure } from './dates.mjs';
+import { heure, heureSi } from './dates.mjs';
 import { genresList, styleLabel } from './genres.mjs';
 
 // Typo française : espace insécable avant ? ! : ; et à l'intérieur des guillemets.
@@ -105,7 +105,7 @@ function soiree(th, w, h, { e, haut, bas, milieu = { url: '', photo: false } }) 
   const genres = genresList(e);
   // En bas : les styles musicaux ; à défaut, le lieu (le nom est déjà sur l'affiche ou au milieu).
   const titreBas = genres.length ? genres.join(', ') : styleLabel(e) || e.venue || e.name;
-  const info = [titreBas === e.venue ? null : e.venue, e.name !== titreBas ? e.name : null, heure(e.start), prix(e), e.instagram?.[0] ? `@${e.instagram[0]}` : null].filter(Boolean).join(' · ');
+  const info = [titreBas === e.venue ? null : e.venue, e.name !== titreBas ? e.name : null, heureSi(e), prix(e), e.instagram?.[0] ? `@${e.instagram[0]}` : null].filter(Boolean).join(' · ');
   return page(th, w, h, `
   ${photo(haut, `left:0;right:0;top:0;height:${bh}px`, { nb: th.techno, voile: 'rgba(0,0,0,.28)' })}
   <div class="bande haut"><span class="large d">${esc(dateCourte(e.start))}</span>${logo(th, Math.round(bh * 0.36))}<span class="large fit v">${esc(ville(e))}</span></div>
@@ -211,7 +211,7 @@ export function afficheProgramme({ th, titre, sous, events, photos }) {
   const lignes = liste.map((e) => {
     const g = genresList(e).slice(0, 2).join(', ') || styleLabel(e) || '';
     return `<li>${e.image ? `<span class="vig" style="${bg(e.image)}"></span>` : '<span class="vig vide"></span>'}
-      <span class="d">${esc(dateCourte(e.start))}<small>${esc(heure(e.start))}</small></span>
+      <span class="d">${esc(dateCourte(e.start))}<small>${esc(heureSi(e))}</small></span>
       <span class="n">${esc(e.name)}<small>${esc([e.venue, ville(e), g].filter(Boolean).join(' · '))}</small></span></li>`;
   }).join('');
   return [page(th, 1080, 1350, `

@@ -103,7 +103,11 @@ export function estJourneeHorsSujet(e) {
 const MOTS_VIDES = new Set(['soiree', 'party', 'night', 'club', 'nice', 'cannes', 'monaco', 'toulon', 'antibes', 'high', 'pass', 'fast', 'live', 'showcase', 'with', 'avec', 'the', 'les', 'des', 'and', 'presente', 'presents', 'edition', 'special', 'speciale', 'tickets', 'billets']);
 const mots = (s) => new Set(sansAccent(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 4 && !MOTS_VIDES.has(w)));
 const lieuCle = (e) => sansAccent(e.venue || e.lieu || '').replace(/[^a-z0-9]+/g, ' ').trim();
-const memeLieu = (a, b) => { const x = lieuCle(a), y = lieuCle(b); return !!x && !!y && (x === y || x.startsWith(y) || y.startsWith(x)); };
+// 26/12/2026 (carrousel du 25/12 : « Live Music » des Folies d'Edmonde deux fois, l'agenda Beehive donnant l'adresse comme lieu) :
+// même numéro et même rue (adresse, ou lieu qui est une adresse) = même lieu.
+const rueCle = (x) => (sansAccent(x || '').replace(/[^a-z0-9]+/g, ' ').match(/\b\d+ (?:bis |ter )?(?:rue|avenue|av|boulevard|bd|quai|place|chemin|route|cours|allee|impasse|promenade) [a-z ]+?(?= \d{5}\b| [a-z]+ nice\b|$)/) || [''])[0].replace(/ (vieux|nice|cannes|monaco|antibes|toulon)$/, '').trim();
+const ruesDe = (e) => new Set([rueCle(e.address), rueCle(e.venue || e.lieu)].filter(Boolean));
+const memeLieu = (a, b) => { const x = lieuCle(a), y = lieuCle(b); if (x && y && (x === y || x.startsWith(y) || y.startsWith(x))) return true; const r = ruesDe(b); return [...ruesDe(a)].some((k) => r.has(k)); };
 const nuit = (e) => { const t = Date.parse(e.start); return t ? new Date(t - 6 * 3600e3).toISOString().slice(0, 10) : ''; };
 // Panel tour 17 : une soirée saisie par l'équipe (evenements-manuels.json, source relue) passe toujours devant, comme dans fusionner
 // (src/recherche.mjs) : le réveillon du Twiga relu sur sa publication perdait son nom et sa date face à la recherche web (confiance 0,8).
@@ -113,12 +117,14 @@ const nuit = (e) => { const t = Date.parse(e.start); return t ? new Date(t - 6 *
 const rang = (e) => (e.manuel ? -1 : /^(?:allevents|infoconcert)/i.test(String(e.source || '')) || /allevents\.in|infoconcert\.com/i.test(e.url || '') ? 2 : /instagram\.com/.test(e.url || '') || e.source === 'web' ? 1 : 0); // équipe, billetterie, puis agrégateur
 
 /** 4. Même lieu, même nuit, mêmes mots du titre (2 au moins) ou même lien : une seule soirée. */
+// 26/12/2026 : titre court entièrement contenu dans l'autre (« Live Music » / « Live Music aux Folies d'Edmonde »), même lieu, même nuit.
+const inclus = (a, b) => a.size >= 1 && [...a].every((w) => b.has(w));
 export function fusionnerMemeNuit(events) {
   const tri = [...events].sort((a, b) => rang(a) - rang(b));
   const gardes = [];
   for (const e of tri) {
     const m = mots(e.name);
-    const double = gardes.find((g) => nuit(g) === nuit(e) && memeLieu(g, e) && ((e.url && (e.url === g.url || e.url === g.billet || e.billet === g.url)) || [...mots(g.name)].filter((w) => m.has(w)).length >= 2));
+    const double = gardes.find((g) => nuit(g) === nuit(e) && memeLieu(g, e) && ((e.url && (e.url === g.url || e.url === g.billet || e.billet === g.url)) || [...mots(g.name)].filter((w) => m.has(w)).length >= 2 || inclus(m, mots(g.name)) || inclus(mots(g.name), m)));
     if (!double) { gardes.push(e); continue; }
     // Panel tour 17 : le prix laissé vide par l'équipe n'est jamais complété par la recherche web (« 100 € » sans source pour le Twiga).
     // Panel tour 18 : règle généralisée (toute source, pas seulement la recherche web ; heure de fin jamais sans heure de début).
