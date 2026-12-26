@@ -1976,8 +1976,8 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     return a ? { nom: a.textContent.trim(), url: a.getAttribute('href'), quand: [c.querySelector('.quand-long')?.textContent.trim(), c.querySelector('.ville-tag')?.textContent.trim()].filter(Boolean).join(' · ') } : null; };
   const listeSoir = qs('.ce-soir-liste');
   if (listeSoir) {
-    const restantes = [...listeSoir.querySelectorAll('.carte')].filter((c) => { const ok = c.dataset.jour === auj && maintenant < finC(c); c.hidden = !ok; return ok; });
-    // Panel tour 27 : une soirée qui commence entre minuit et 6 h (La Spicy, jeudi 0 h) fait partie de ce soir, comme dans la recherche.
+    const restantes = [...listeSoir.querySelectorAll('.carte')].filter((c) => { const ok = (c.dataset.jour === auj || c.dataset.jour === jPlus(1) && deCeSoir(c)) && maintenant < finC(c); c.hidden = !ok; return ok; });
+    // Panel 27, 26/12 : de minuit à 6 h = ce soir, comme la pastille.
     for (const c of qsa('#sugg-source .carte')) if (c.dataset.jour === jPlus(1) && deCeSoir(c) && maintenant < finC(c) && !listeSoir.querySelector(`.carte[data-id="${CSS.escape(c.dataset.id || '')}"]`)) { const k = c.cloneNode(true); k.hidden = false; listeSoir.append(k); restantes.push(k); }
     // jamais « · 0 soirées » (panel tour 2)
     const n = qs('[data-compte-soir]'); if (n) n.textContent = restantes.length ? `· ${nb(restantes.length)}` : '';
