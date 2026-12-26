@@ -587,7 +587,8 @@
    "problemes": [],
    "facebook": [
     "Facebook pret-2026-12-26-reel-samedi-suite|2026-12-26 : relais désactivé (désactivé (config facebook.actif))"
-   ]
+   ],
+   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
   }
  ]
 }
