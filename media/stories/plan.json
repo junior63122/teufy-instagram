@@ -2,24 +2,13 @@
   "jour": "2026-12-26",
   "plan": [
     {
-      "type": "pret-baldesfous-rappel",
-      "cles": [
-        "pret-baldesfous-rappel"
-      ],
-      "frames": [
-        {
-          "image": "2026-12-26-pret-baldesfous-rappel-1.jpg"
-        }
-      ]
-    },
-    {
-      "type": "repost",
+      "type": "question",
       "cles": [
         "q-faim-secret"
       ],
       "frames": [
         {
-          "image": "2026-12-26-repost.jpg"
+          "image": "2026-12-26-question.jpg"
         }
       ]
     }
