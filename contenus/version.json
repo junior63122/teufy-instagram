@@ -2,6 +2,15 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.12.09",
+   "date": "2026-12-26",
+   "titre": "Gestes plus doux",
+   "public": [
+    "Les questions fréquentes s'ouvrent en douceur, le choix d'une ville glisse d'un bouton à l'autre et le bouton du code promo confirme qu'il est copié. Rien ne bouge si ton téléphone demande moins d'animations."
+   ],
+   "notes": "Skills du fondateur du 26/12/2026 (transitions-dev, transitions-polish, design-ux-animation-anti-ia, fixing-motion-performance, presentation-produit-facon-apple) : FAQ et Infos pratiques en accordéon (::details-content, interpolate-size, 250 ms) avec « + » à droite ; pastille des sélecteurs à choix unique (villes, rubriques de Ce soir) qui glisse vers le choix voisin (WAAPI, transform et largeur d'un petit élément) ; compteur « N soirées » en fondu 150 ms ; champ en défaut des formulaires pros qui tremble (400 ms) ; code promo copié : bouton corail avec coche 1,6 s ; recherche de l'accueil qui s'élargit au focus sur ordinateur ; coins continus corner-shape superellipse(1.4) avec repli border-radius ; apparitions plus courtes (600 ms, 24 px) et cascade des cartes à 60 ms. Tout coupé avec prefers-reduced-motion. CSS morte retirée (.orga-visuel, .tard-ville). View Transitions et élément partagé (affiche) déjà en place, inchangés."
+  },
+  {
    "numero": "2.12.08",
    "date": "2026-12-26",
    "titre": "Noms et horaires plus nets",

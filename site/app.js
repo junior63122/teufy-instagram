@@ -3417,7 +3417,8 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     const lien = ev.target.closest('[data-lien]');
     if (lien) { ev.preventDefault(); try { await navigator.clipboard.writeText(lien.dataset.lien); toast(T.lienCopie); } catch { toast(lien.dataset.lien); } return; }
     const code = ev.target.closest('[data-copier]');
-    if (code) { try { await navigator.clipboard.writeText(code.dataset.copier); toast(T.codeCopie); } catch { toast(code.dataset.copier); } }
+    // 26/12/2026 (skills du fondateur) : le bouton se transforme 1,6 s (fond corail, coche), seulement si la copie a vraiment réussi.
+    if (code) { try { await navigator.clipboard.writeText(code.dataset.copier); toast(T.codeCopie); code.classList.add('copie'); clearTimeout(code.copieT); code.copieT = setTimeout(() => code.classList.remove('copie'), 1600); } catch { toast(code.dataset.copier); } }
   });
   const haut = qs('.haut');
   haut?.addEventListener('click', () => scrollTo({ top: 0, behavior: reduit ? 'auto' : 'smooth' }));
@@ -3972,6 +3973,43 @@ qsa('.abonnement').forEach((a) => {
   if (apple) a.querySelector('.abo-aide-apple')?.removeAttribute('hidden');
 });
 
+
+// 26/12/2026 (skills du fondateur) : pastille qui glisse vers le choix voisin (villes, rubriques), compteur « N soirées » en fondu,
+// champ en défaut qui tremble (formulaires pros). Rien si l'utilisateur réduit les animations.
+(() => { try {
+  const calme = () => matchMedia('(prefers-reduced-motion: reduce)').matches, o = { duration: 250, easing: 'cubic-bezier(.22,1,.36,1)' };
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest?.('.puce'), g = b?.closest('.filtre-villes,.jc-villes,.jc-rubriques'), de = g?.querySelector('.puce.actif');
+    if (!de || de === b || calme() || !g.animate) return;
+    const x0 = de.offsetLeft, y0 = de.offsetTop, w0 = de.offsetWidth;
+    requestAnimationFrame(() => {
+      const l = [...g.querySelectorAll('.puce')], vers = g.querySelector('.puce.actif');
+      if (!vers || !de.isConnected || Math.abs(l.indexOf(vers) - l.indexOf(de)) !== 1) return;
+      vers.style.transition = de.style.transition = 'none';
+      const fond = getComputedStyle(vers).backgroundColor, cA = getComputedStyle(vers).color, cI = getComputedStyle(de).color;
+      vers.style.transition = de.style.transition = '';
+      const p = document.createElement('span'), w = vers.offsetWidth; p.className = 'puce-glisse';
+      Object.assign(p.style, { left: `${vers.offsetLeft}px`, top: `${vers.offsetTop}px`, width: `${w}px`, height: `${vers.offsetHeight}px`, backgroundColor: fond });
+      de.classList.add('glisse-de'); vers.classList.add('glisse-vers'); g.classList.add('glisse'); g.append(p);
+      const a = p.animate([{ transform: `translate(${x0 - vers.offsetLeft}px,${y0 - vers.offsetTop}px)`, width: `${w0}px` }, { transform: 'none', width: `${w}px` }], o);
+      vers.animate([{ color: cI }, { color: cI, offset: 0.5 }, { color: cA }], o); de.animate([{ color: cA }, { color: cI, offset: 0.5 }, { color: cI }], o);
+      a.onfinish = a.oncancel = () => { p.remove(); g.classList.remove('glisse'); de.classList.remove('glisse-de'); vers.classList.remove('glisse-vers'); };
+    });
+  }, true);
+  const mo = window.MutationObserver && new MutationObserver((l) => l.forEach((m) => {
+    const n = (m.target.nodeType === 1 ? m.target : m.target.parentElement)?.closest?.('.nb-res'), t = n?.textContent;
+    if (!n || n.dataset.vu === t) return;
+    if (n.dataset.vu && t && !calme()) n.animate?.([{ opacity: 0, filter: 'blur(2px)' }, { opacity: 1, filter: 'none' }], { duration: 150 });
+    n.dataset.vu = t;
+  }));
+  document.querySelectorAll('.nb-res').forEach((n) => { n.dataset.vu = n.textContent; mo?.observe(n, { childList: true, characterData: true, subtree: true }); });
+  document.addEventListener('click', (e) => {
+    const f = e.target.closest?.('.form-contact [data-envoi]')?.closest('.form-contact'), r = f?.querySelector('.retour-form');
+    if (r) requestAnimationFrame(() => { if (r.hidden || r.classList.contains('ok') || calme()) return;
+      const c = f.contains(document.activeElement) && document.activeElement.matches('input,select,textarea') ? document.activeElement : r;
+      c.animate?.([0, -8, 8, -6, 6, 0].map((x) => ({ transform: `translateX(${x}px)` })), { duration: 400 }); });
+  }, true);
+} catch {} })();
 // Mesure d'audience (22/11/2026, demande du directeur : « les données d'utilisation ») : GoatCounter, sans cookie, sans
 // identifiant, sans script extérieur (un simple signal image vers teufy.goatcounter.com) : pages vues, provenance, taille d'écran,
 // et clics sur « Billets ». Seulement sur teufyparty.com (jamais en test ni en local), jamais pour un robot.

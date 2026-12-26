@@ -148,6 +148,9 @@ test('panel31 7 : poids : site/app.js ne grossit pas (tour 31 : 432 717 octets, 
   const min = app.split('\n').filter((l) => !/^\s*\/\//.test(l)).map((l) => l.trim()).filter(Boolean).join('\n');
   // 19/12/2026 : plafond relevé à 433 100 octets (corrections du contrôle terrain : favoris en ligne et renommés, compteurs, recherche).
   // 21/12/2026 : plafond relevé à 433 400 octets (+ 300) : panneau « week-end » jamais vide (samedi, dimanche, plus rien d'ici dimanche).
-  assert.ok(Buffer.byteLength(app) <= 433400, `app.js : ${Buffer.byteLength(app)} octets`);
-  assert.ok(Buffer.byteLength(min) <= 315476, `app.min.js : ${Buffer.byteLength(min)} octets`);
+  // 26/12/2026 : plafonds relevés à 436 900 et 316 900 octets (+ 3 500 et + 2 650 au plus) : micro-interactions demandées par le fondateur
+  // (application de ses skills : pastille de sélecteur qui glisse, compteur en fondu, champ qui tremble, code promo qui se transforme).
+  // Budget de outils/tester-site.cjs inchangé (319 736 octets minifiés).
+  assert.ok(Buffer.byteLength(app) <= 436900, `app.js : ${Buffer.byteLength(app)} octets`);
+  assert.ok(Buffer.byteLength(min) <= 316900, `app.min.js : ${Buffer.byteLength(min)} octets`);
 });

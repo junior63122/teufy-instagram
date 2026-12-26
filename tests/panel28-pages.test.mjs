@@ -113,5 +113,7 @@ test('panel28 7 : poids : plus de CSS morte, règles de survol hors de la feuill
   }
   assert.ok(cleRegle);
   assert.match(css, /@media\(max-width:759px\)\{\.cartes-texte:has\(>\.carte-texte\.festival\)\{padding-bottom:8px\}\.bloc-large:has\(>\.cartes-texte:last-child>\.carte-texte\.festival\)\+\.bloc-large\{margin-top:40px\}\}/);
-  assert.ok(brut.length < 280_000, `style.css ${brut.length}`);
+  // 26/12/2026 : plafond relevé à 282 000 caractères (+ 2 000) pour les micro-interactions demandées par le fondateur (application de ses
+  // skills), après retrait de la CSS morte de .orga-visuel et .tard-ville (aucune page ni aucun script ne les produit).
+  assert.ok(brut.length < 282_000, `style.css ${brut.length}`);
 });

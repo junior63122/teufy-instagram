@@ -669,17 +669,11 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 .lieu-actions svg{width:17px;height:17px;flex:none}
 .js .reveal .fiche-lieu{opacity:0;translate:0 26px;transition:opacity .6s,translate .6s var(--doux),transform .35s var(--doux),border-color .3s;transition-delay:calc(var(--i,0) * 80ms),calc(var(--i,0) * 80ms),0s,0s}
 .js .reveal.vu .fiche-lieu{opacity:1;translate:0 0}
-.orga-visuel{display:none}
 @media(min-width:980px){
   .orga{display:grid;grid-template-columns:minmax(0,1fr) 440px;align-items:center;gap:40px;padding-inline-end:56px}
   .orga .hero-texte{grid-column:1;grid-row:1}
-  .orga-visuel{display:block;position:relative;grid-column:2;grid-row:1;height:380px}
-  .orga-visuel img{position:absolute;top:50%;left:50%;width:190px;aspect-ratio:4/5;object-fit:cover;border-radius:16px;box-shadow:0 24px 50px #000a;border:3px solid #ffffff1f;transform:translate(calc(-50% + (var(--i) - 1) * 120px),calc(-50% + (var(--i) - 1) * 14px)) rotate(calc((var(--i) - 1) * 8deg));transition:transform .5s var(--doux)}
-  .orga-visuel img:nth-child(2){z-index:2;width:210px}
-  .orga:hover .orga-visuel img{transform:translate(calc(-50% + (var(--i) - 1) * 140px),calc(-50% + (var(--i) - 1) * 14px)) rotate(calc((var(--i) - 1) * 11deg))}
   .orga-puce{position:absolute;z-index:3;white-space:nowrap;background:var(--creme);color:var(--nuit);font-weight:800;font-size:0.875rem;padding:8px 14px;border-radius:999px;box-shadow:0 10px 24px #0007;animation:flotte-puce 5s ease-in-out infinite alternate;animation-delay:calc(var(--i) * -1.6s)}
   .orga-puce:nth-of-type(1){top:6%;left:0}.orga-puce:nth-of-type(2){bottom:8%;right:-10px;background:var(--corail)}.orga-puce:nth-of-type(3){bottom:-2%;left:10%}
-  [dir=rtl] .orga-visuel img{left:auto;right:50%}
 }
 @keyframes flotte-puce{to{translate:0 -8px}}
 @media(prefers-reduced-motion:reduce){.orga-puce{animation:none}}
@@ -1793,16 +1787,11 @@ a.retour:hover{border-color:var(--corail)}
 .fiche-tard{overflow:hidden;padding:0}
 .fiche-tard .fiche-corps{padding:16px 18px 18px}
 .tard-bandeau{position:relative;display:flex;align-items:center}
-.tard-ville{position:absolute;left:12px;bottom:10px;display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:#0b0b0fcc;font-weight:800;font-size:0.8125rem}
-.tard-ville svg{width:13px;height:13px}
 /* 08/12/2026 (panel tour 6 : « bandes vertes, orange, jaunes avec icône, hors DA ») : bandeau dans la DA. Nuit pour les snacks,
    pizzerias et bars, crème pour les boulangeries et cafés ; pictogramme corail au trait dans une pastille, ville à droite. */
 .fiche-tard .tard-bandeau{height:72px;justify-content:flex-start;gap:12px;padding-inline:16px;color:var(--corail);background:radial-gradient(120% 160% at 100% 0%,#ff5a3c33,transparent 62%),var(--nuit);border-bottom:1px solid #ff5a3c40}
 .fiche-tard.cat-croissant .tard-bandeau,.fiche-tard.cat-tasse .tard-bandeau{background:radial-gradient(120% 160% at 100% 0%,#ff5a3c2e,transparent 62%),var(--creme);color:#d93d20;border-bottom-color:#0b0b0f26}
 .fiche-tard .tard-bandeau>svg{width:44px;height:44px;padding:9px;border-radius:50%;opacity:1;filter:none;background:#ff5a3c1f;box-shadow:inset 0 0 0 1.5px #ff5a3c8c}
-.fiche-tard .tard-ville{left:auto;bottom:auto;inset-inline-end:14px;top:50%;translate:0 -50%;background:#0b0b0fcc;color:var(--creme)}
-.fiche-tard.cat-croissant .tard-ville,.fiche-tard.cat-tasse .tard-ville{background:var(--nuit)}
-.fiche-tard .tard-ville svg{color:var(--corail);width:13px;height:13px}
 .tard-adresse{opacity:.8;font-size:0.875rem;margin:0 0 4px}
 .fiche-tard .lieu-statut{font-size:0.9375rem}
 .je-cherche .jc-villes{margin:0;width:100%;align-items:center}
@@ -3026,3 +3015,36 @@ p.retour{display:block;text-align:center;background:none;border:0;padding-inline
   .grille:has(> .carte-suggestion) > .carte > .affiche{flex:1 0 auto}
   .grille:has(> .carte-suggestion) > .carte > .infos{flex-grow:0}
 }
+
+/* 26/12/2026 (skills du fondateur : transitions, animation, présentation) : micro-interactions sobres, coupées si l'utilisateur
+   réduit les animations ; sélecteurs distincts de ceux du 1er écran (feuille critique inchangée). Coins continus, rayons inchangés. */
+@supports(corner-shape:superellipse(1.4)){.carte,.carte-texte,.faq details,.lieu-pratique,.hero-prochaines,details.filtre>.groupe,.langues div,.nav-groupe>div,.code,.code-promo,.fiche-affiche,.fiche-lieu,.actu,.pro,.offres a,.form-contact,.form-contact input,.form-contact textarea,.mini-carte,.filtres.feuille{corner-shape:superellipse(1.4)}}
+/* FAQ : « + » à droite et ouverture qui se déroule. */
+.faq details>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.faq details>summary::-webkit-details-marker{display:none}
+.faq details>summary::after{content:"+";flex:none;font-size:1.375rem;line-height:1;font-weight:700;color:var(--corail);transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.faq details[open]>summary::after{transform:rotate(45deg)}
+@media(prefers-reduced-motion:no-preference){@supports(interpolate-size:allow-keywords){
+  .faq details,.lieu-pratique{interpolate-size:allow-keywords}
+  .faq details::details-content,.lieu-pratique::details-content{block-size:0;overflow-y:clip;transition:block-size .25s cubic-bezier(.22,1,.36,1),content-visibility .25s allow-discrete}
+  .faq details[open]::details-content,.lieu-pratique[open]::details-content{block-size:auto}
+}}
+/* Sélecteurs à choix unique : pastille qui glisse (app.js). Compteurs en chiffres de même largeur. */
+.filtre-villes,.jc-villes,.jc-rubriques{position:relative;isolation:isolate}
+.puce-glisse{position:absolute;z-index:-1;border-radius:999px;pointer-events:none}
+.glisse .glisse-de,.glisse .glisse-vers{background-color:transparent!important;border-color:transparent!important;transition:none!important}
+[data-compte],.nb-res,.nb-nav{font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:no-preference){
+  /* recherche de l'accueil qui s'élargit (ordinateur) ; apparitions plus courtes, cascade plus serrée */
+  @media(min-width:980px){.hero-recherche{transition:max-width .25s cubic-bezier(.22,1,.36,1)}.hero-recherche:focus-within{max-width:min(720px,100%)}}
+  .js .reveal:not(.vu){transform:translateY(24px)}
+  .js .reveal{transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1)}
+  .js .carte.entre{animation-duration:.5s;animation-timing-function:cubic-bezier(.22,1,.36,1);animation-delay:calc(var(--i,0) * 60ms)}
+}
+/* Code promo copié : le bouton se transforme 1,6 s (corail, coche). */
+button.code{position:relative;transition:background-color .25s}
+button.code span{display:inline-block;transition:opacity .15s,filter .15s}
+button.code::after{content:"";position:absolute;inset-inline-end:26px;top:50%;width:6px;height:12px;border:solid var(--nuit);border-width:0 2.5px 2.5px 0;opacity:0;transform:translateY(-60%) rotate(45deg) scale(.6);transition:opacity .15s,transform .25s cubic-bezier(.34,1.36,.64,1)}
+button.code.copie{background:var(--corail)}
+button.code.copie span{opacity:0;filter:blur(2px)}
+button.code.copie::after{opacity:1;transform:translateY(-60%) rotate(45deg) scale(1)}
