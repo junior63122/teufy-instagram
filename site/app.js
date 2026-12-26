@@ -3800,15 +3800,15 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       }
     }
   } catch {}
-  // terrain 12/12 (à 2 h, « 75 soirées à venir » pour 68) : compteurs moins les soirées finies (data-fins, minutes)
-  qsa('[data-fins]').forEach((el) => { const b = el.dataset.nbAvenir || el.textContent.trim(), n = b - el.dataset.fins.split(',').filter((x) => x * 6e4 <= maintenant).length;
+  // terrain 12/12 (à 2 h, « 75 soirées à venir » pour 68) : compteurs moins les soirées finies (data-fins)
+  qsa('[data-fins]').forEach((el) => { let p = 0; const b = el.dataset.nbAvenir || el.textContent.trim(), n = b - el.dataset.fins.split(',').filter((x) => (p += +x) * 6e4 <= maintenant).length;
     if (n < b) { el.textContent = el.textContent.replace(b, n); el.hidden = n < 1; el.ariaLabel &&= el.ariaLabel.replace(b, n); } });
   // Pastilles « Ce soir » (nombre de soirées de ce soir) et « Actus » (actus pas encore lues sur cet appareil).
   try {
     const N = JSON.parse(qs('.onglets')?.dataset.notif || '{}');
     // Seulement les soirées de ce soir pas encore finies, comme la page Ce soir (28/11/2026 : 21 affiché à 2 h pour 13 en cours).
     // terrain 12/12 : [début, fin] quand la fin est connue ; l'after avant 6 h est rangé la veille (src/site.mjs)
-    const S = (N.soirs || {})[auj]; const nSoir = Array.isArray(S) ? S.filter((t) => maintenant < (t[1] ?? t + DUREE)).length : (S || 0);
+    const S = (N.soirs || {})[auj]; const nSoir = Array.isArray(S) ? S.filter((t) => maintenant < (t[1] ?? t + DUREE / 6e4) * 6e4).length : (S || 0);
     const pastille = (el, n, cls) => { if (!el || el.querySelector(`.${cls}`)) return; const b = mk('b'); b.className = `nb-notif ${cls}`; b.textContent = n > 99 ? '99+' : n; b.setAttribute('aria-label', n); el.append(b); };
     if (nSoir) {
       qsa('.nb-soir').forEach((b) => { b.textContent = nSoir > 99 ? '99+' : nSoir; b.hidden = false; });

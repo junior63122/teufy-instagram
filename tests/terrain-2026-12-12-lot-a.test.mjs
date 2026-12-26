@@ -103,8 +103,8 @@ test('9. Pastille « Ce soir » : même règle que la page (l\'after du lendemai
   assert.equal(nuitDe({ jour: '2026-12-12', debut: '2026-12-12T21:00:00Z' }), '2026-12-12');
   assert.equal(nuitDe({ jour: '2026-12-13', debut: '2026-12-12T23:00:00Z', heureInconnue: true }), '2026-12-13');
   assert.match(site, /for \(const j of new Set\(\[x\.jour, nuitDe\(x\)\]\)\) \(NOTIF\.soirs\[j\] \|\|= \[\]\)/);
-  // la pastille lit [début, fin] quand la fin est connue
-  assert.match(app, /S\.filter\(\(t\) => maintenant < \(t\[1\] \?\? t \+ DUREE\)\)/);
+  // la pastille lit [début, fin] quand la fin est connue (en minutes depuis le 26/12/2026)
+  assert.match(app, /S\.filter\(\(t\) => maintenant < \(t\[1\] \?\? t \+ DUREE \/ 6e4\) \* 6e4\)/);
   const sc = lireF('outils/tester-scenarios.cjs');
   assert.doesNotMatch(sc, /#ce-soir \.carte/, 'le scénario ne lit plus un bloc retiré de l\'accueil');
 });
@@ -157,11 +157,12 @@ test('15. Compteurs de l\'accueil et du menu recalculés à l\'heure du visiteur
   const l = [{ debut: '2026-12-12T19:00:00Z' }, { debut: '2026-12-12T19:30:00Z', lieu: 'Théâtre Denis' }, { debut: '2026-12-20T21:00:00Z' }];
   const f = finsProches(l, now).split(',').map(Number);
   assert.equal(f.length, 2); // la soirée du 20 n'est pas concernée
-  const finies = (t) => f.filter((x) => x * 6e4 <= t).length; // même calcul que la page
+  // 26/12/2026 : écarts successifs (1re valeur absolue), additionnés par la page.
+  const finies = (t) => { let p = 0; return f.filter((x) => (p += +x) * 6e4 <= t).length; }; // même calcul que la page
   assert.equal(finies(Date.parse('2026-12-12T22:00:00Z')), 0);
   assert.equal(finies(Date.parse('2026-12-12T23:00:00Z')), 1);
   assert.equal(finies(Date.parse('2026-12-13T02:00:00Z')), 2);
-  assert.match(app, /el\.dataset\.fins\.split\(','\)\.filter\(\(x\) => x \* 6e4 <= maintenant\)\.length/);
+  assert.match(app, /let p = 0; .*el\.dataset\.fins\.split\(','\)\.filter\(\(x\) => \(p \+= \+x\) \* 6e4 <= maintenant\)\.length/);
   assert.match(site, /<p data-nb-avenir="\$\{soirees\.length\}"/);
   assert.match(site, /<small class="nb-nav"\$\{attrFins\(d\)\}/);
 });

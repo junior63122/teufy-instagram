@@ -896,8 +896,10 @@ let NAV_FINS = {}; // fins (minutes depuis 1970, séparées par des virgules) de
 // Fins (ms → minutes) des soirées d'une liste qui se terminent avant t + 48 h : fin publiée ou de spectacle (finAffichage), sinon début + 6 h
 // (même durée que le navigateur). Chaîne vide si aucune.
 export function finsProches(liste = [], t = Date.now()) {
-  return (liste || []).map((x) => finAffichage(x) ?? Date.parse(x.debut) + 6 * 3600e3).filter((f) => Number.isFinite(f) && f < t + 48 * 3600e3).map((f) => Math.round(f / 6e4)).sort((a, b) => a - b).join(',');
+  return (liste || []).map((x) => finAffichage(x) ?? Date.parse(x.debut) + 6 * 3600e3).filter((f) => Number.isFinite(f) && f < t + 48 * 3600e3).map((f) => Math.round(f / 6e4)).sort((a, b) => a - b).map((f, i, l) => (i ? f - l[i - 1] : f)).join(',');
 }
+// 26/12/2026 (budget de la partie fixe de l'accueil dépassé de 1 191 o par ces listes, répétées dans le menu) : écarts successifs
+// en minutes (la 1re valeur est absolue), additionnés par site/app.js ; les fins restent triées.
 const attrFins = (d) => (NAV_FINS[d] ? ` data-fins="${NAV_FINS[d]}"` : '');
 let AVANTAGES = []; // offres partenaires en cours (page Avantages, menu, fiches des lieux)
 // Données d'OpenStreetMap relevées sans IA par outils/nuit-tardive.mjs (robot « Lieux ») : plus de recherche Gemini.
@@ -1531,7 +1533,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   // 28/11/2026 (contrôle terrain) : l'heure de début de chaque soirée, pour que la pastille ne compte que celles pas encore finies.
   // 12/12/2026 (contrôle terrain : pastille 16, page 17) : une soirée qui commence avant 6 h compte aussi pour la nuit de la veille
   // (after), comme sur la page Ce soir ; [début, fin] quand la fin est connue (spectacle, fin publiée).
-  for (const x of soirees) if (x.zone !== 'occitanie' && x.zone !== 'france' && duSoir(x)) for (const j of new Set([x.jour, nuitDe(x)])) (NOTIF.soirs[j] ||= []).push(finAffichage(x) ? [Date.parse(x.debut), finAffichage(x)] : Date.parse(x.debut));
+  for (const x of soirees) if (x.zone !== 'occitanie' && x.zone !== 'france' && duSoir(x)) for (const j of new Set([x.jour, nuitDe(x)])) (NOTIF.soirs[j] ||= []).push(finAffichage(x) ? [Math.round(Date.parse(x.debut) / 6e4), Math.round(finAffichage(x) / 6e4)] : Math.round(Date.parse(x.debut) / 6e4)); // minutes (26/12/2026, poids de l'accueil)
   NOTIF.soirs = Object.fromEntries(Object.entries(NOTIF.soirs).sort().filter(([j]) => j >= cle(new Date(now.getTime() - 864e5).toISOString())).slice(0, 4));
   const compte = config.compte || '@teufy_official';
   const T = { ...TEUFY, ...(config.site || {}) };
@@ -3507,7 +3509,7 @@ ${(() => { const L = LIB_NAV[lang] || LIB_NAV.fr; const ico = (k) => `<svg viewB
     <section class="menu-groupe menu-langue"><h2>${esc(t.langue)}</h2><div>${LANGUES.map((l) => `<a href="${base}${pre(l)}${chemin}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${esc(TXT[l].nom)}</a>`).join('')}</div></section>
   </div>
 </div>
-<nav class="onglets" aria-label="${esc(L.raccourcis)}" data-notif="${esc(JSON.stringify(NOTIF))}">
+<nav class="onglets" aria-label="${esc(L.raccourcis)}" data-notif='${JSON.stringify(NOTIF).replace(/&/g, '&amp;').replace(/'/g, '&#39;').replace(/</g, '&lt;')}'>
   <a href="${ici}#agenda"${chemin === '' ? ' aria-current="page"' : ''}>${ico('agenda')}<span>${esc(L.agenda)}</span></a>
   <a href="${chemin === 'ce-soir/' ? '#top' : `${accueil}ce-soir/`}"${chemin === 'ce-soir/' ? ' aria-current="page"' : ''}>${ico('soir')}<span>${esc(t.js.ceSoir)}</span><b class="nb-fav nb-soir" hidden></b></a>
   <a href="${ici}#recherche" data-chercher>${ico('chercher')}<span>${esc(L.chercher)}</span></a>
