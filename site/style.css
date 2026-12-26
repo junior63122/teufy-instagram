@@ -1035,7 +1035,7 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 .lieu-pratique{border-radius:14px;background:#ffffff08;border:1px solid #ffffff12}
 .lieu-pratique summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;font-weight:800;font-size:0.875rem}
 .lieu-pratique summary::-webkit-details-marker{display:none}
-.lieu-pratique summary::after{content:"+";font-size:1.25rem;line-height:1;color:var(--corail);transition:transform .25s var(--doux)}
+.lieu-pratique summary::after{content:"+" / "";font-size:1.25rem;line-height:1;color:var(--corail);transition:transform .25s var(--doux)}
 .lieu-pratique[open] summary::after{transform:rotate(45deg)}
 .lieu-pratique summary span{margin-inline-start:auto;font-size:0.8125rem;letter-spacing:2px;opacity:.8}
 .lieu-pratique .lieu-infos{margin:0 8px 8px;border:0;background:transparent;padding:4px 6px}
@@ -2965,7 +2965,7 @@ p.retour{display:block;text-align:center;background:none;border:0;padding-inline
 /* 4. Bilan Premium : tableau modèle replié. */
 .bilan-modele>summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #ffffff40;font-weight:800;cursor:pointer;list-style:none}
 .bilan-modele>summary::-webkit-details-marker{display:none}
-.bilan-modele>summary::after{content:"+";color:var(--corail);font-size:1.25rem;line-height:1}
+.bilan-modele>summary::after{content:"+" / "";color:var(--corail);font-size:1.25rem;line-height:1}
 .bilan-modele[open]>summary::after{content:"−"}
 .bilan-modele[open]>summary{margin-bottom:12px}
 /* 5. Contraste forcé : « SAMEDI » plus mangé par le « 12 ». Après Entrée (téléphone) : réponse à barre + 4 px (70 + marge),
@@ -3022,7 +3022,7 @@ p.retour{display:block;text-align:center;background:none;border:0;padding-inline
 /* FAQ : « + » à droite et ouverture qui se déroule. */
 .faq details>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .faq details>summary::-webkit-details-marker{display:none}
-.faq details>summary::after{content:"+";flex:none;font-size:1.375rem;line-height:1;font-weight:700;color:var(--corail);transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.faq details>summary::after{content:"+" / "";flex:none;font-size:1.375rem;line-height:1;font-weight:700;color:var(--corail);transition:transform .25s cubic-bezier(.22,1,.36,1)}
 .faq details[open]>summary::after{transform:rotate(45deg)}
 @media(prefers-reduced-motion:no-preference){@supports(interpolate-size:allow-keywords){
   .faq details,.lieu-pratique{interpolate-size:allow-keywords}
@@ -3035,8 +3035,7 @@ p.retour{display:block;text-align:center;background:none;border:0;padding-inline
 .glisse .glisse-de,.glisse .glisse-vers{background-color:transparent!important;border-color:transparent!important;transition:none!important}
 [data-compte],.nb-res,.nb-nav{font-variant-numeric:tabular-nums}
 @media(prefers-reduced-motion:no-preference){
-  /* recherche de l'accueil qui s'élargit (ordinateur) ; apparitions plus courtes, cascade plus serrée */
-  @media(min-width:980px){.hero-recherche{transition:max-width .25s cubic-bezier(.22,1,.36,1)}.hero-recherche:focus-within{max-width:min(720px,100%)}}
+  /* apparitions plus courtes, cascade plus serrée */
   .js .reveal:not(.vu){transform:translateY(24px)}
   .js .reveal{transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1)}
   .js .carte.entre{animation-duration:.5s;animation-timing-function:cubic-bezier(.22,1,.36,1);animation-delay:calc(var(--i,0) * 60ms)}

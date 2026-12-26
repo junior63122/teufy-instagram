@@ -3981,6 +3981,7 @@ qsa('.abonnement').forEach((a) => {
   document.addEventListener('click', (e) => {
     const b = e.target.closest?.('.puce'), g = b?.closest('.filtre-villes,.jc-villes,.jc-rubriques'), de = g?.querySelector('.puce.actif');
     if (!de || de === b || calme() || !g.animate) return;
+    g._g?.cancel();
     const x0 = de.offsetLeft, y0 = de.offsetTop, w0 = de.offsetWidth;
     requestAnimationFrame(() => {
       const l = [...g.querySelectorAll('.puce')], vers = g.querySelector('.puce.actif');
@@ -3993,7 +3994,7 @@ qsa('.abonnement').forEach((a) => {
       de.classList.add('glisse-de'); vers.classList.add('glisse-vers'); g.classList.add('glisse'); g.append(p);
       const a = p.animate([{ transform: `translate(${x0 - vers.offsetLeft}px,${y0 - vers.offsetTop}px)`, width: `${w0}px` }, { transform: 'none', width: `${w}px` }], o);
       vers.animate([{ color: cI }, { color: cI, offset: 0.5 }, { color: cA }], o); de.animate([{ color: cA }, { color: cI, offset: 0.5 }, { color: cI }], o);
-      a.onfinish = a.oncancel = () => { p.remove(); g.classList.remove('glisse'); de.classList.remove('glisse-de'); vers.classList.remove('glisse-vers'); };
+      g._g = a; a.onfinish = a.oncancel = () => { if (g._g === a) g._g = null; p.remove(); g.classList.remove('glisse'); de.classList.remove('glisse-de'); vers.classList.remove('glisse-vers'); };
     });
   }, true);
   const mo = window.MutationObserver && new MutationObserver((l) => l.forEach((m) => {
