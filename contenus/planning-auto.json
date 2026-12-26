@@ -1,17 +1,6 @@
 {
   "extras": [
     {
-      "date": "2026-12-18",
-      "type": "pret",
-      "variante": "2026-12-20-bal-feerique-noel",
-      "heure_utc": 17,
-      "raison": "Remarque du directeur le 16/12/2026 : pas de post pour le Bal des Fous de Noël (27/12, Palais des Festivals). Post dédié le dimanche 20/12, une semaine avant, à la place du post libre ; passe devant le comité. Contrôle du 18/12 au soir : avancé au vendredi 18/12 (aucun post possible ce jour : le carrousel du vendredi et ses secours n'avaient que 1 ou 2 affiches officielles vérifiées sur 3), le dimanche 20/12 reçoit le post libre.",
-      "cree_le": "2026-12-16T19:20:38.374Z",
-      "premier": true,
-      "remplace": "post",
-      "deplace_le": "2026-12-18T19:45:00Z"
-    },
-    {
       "date": "2026-12-19",
       "type": "incontournables",
       "variante": "commercial",
@@ -130,6 +119,6 @@
     }
   ],
   "_note": "Écrit par le robot (src/reactif.mjs) : suites programmées après un engouement, jours déplacés selon les résultats, journal des changements.",
-  "dernier_controle": "2026-12-25T21:10:13.784Z",
+  "dernier_controle": "2026-12-26T02:30:05.000Z",
   "dernier_replanning": "2026-12-22T01:20:15.024Z"
 }
