@@ -2,18 +2,6 @@
  "_note": "Auto-contrôle des publications (src/run.mjs controle), à chaque passage horaire. Le plus récent en dernier.",
  "jours": [
   {
-   "jour": "2026-11-27",
-   "le": "2026-11-27T22:07:59.480Z",
-   "ok": [
-    "incontournables-commercial : en ligne et conforme (https://www.instagram.com/reel/DgQPAM0q6e-/)",
-    "story soirees : 3 image(s) en ligne",
-    "story offre : 1 image(s) en ligne",
-    "story question : 1 image(s) en ligne",
-    "story coeur : 1 image(s) en ligne"
-   ],
-   "problemes": []
-  },
-  {
    "jour": "2026-11-28",
    "le": "2026-11-28T22:07:53.385Z",
    "ok": [
@@ -596,6 +584,21 @@
     "Facebook pret-2026-12-26-reel-samedi-suite|2026-12-26 : relais désactivé (désactivé (config facebook.actif))"
    ],
    "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+  },
+  {
+   "jour": "2026-12-27",
+   "le": "2026-12-26T23:38:24.207Z",
+   "passages": [
+    "23:38"
+   ],
+   "ok": [
+    "libre : pas encore publié (repris au prochain passage)",
+    "Facebook pret-2026-12-26-reel-samedi-suite|2026-12-26 : relais désactivé (désactivé (config facebook.actif))"
+   ],
+   "problemes": [],
+   "facebook": [
+    "Facebook pret-2026-12-26-reel-samedi-suite|2026-12-26 : relais désactivé (désactivé (config facebook.actif))"
+   ]
   }
  ]
 }
