@@ -33,7 +33,7 @@
         "garecroisette"
       ],
       "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/DhSnpeZmsAK/",
+      "url_verifiee": "https://www.instagram.com/reel/DhYQ-swNr9K/",
       "lien_verifie": "https://www.instagram.com/p/DhSnpeZmsAK/",
       "age_min": 18,
       "offres": [],
@@ -84,7 +84,7 @@
       "offres_cherchees": true,
       "lien_verifie": "https://shotgun.live/fr/organizers/club-sonore",
       "styles_web": true,
-      "url_verifiee": "https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12",
+      "url_verifiee": "https://shotgun.live/events/aztek-clubsonore-playachica-31decembre",
       "offres_verifiees": [
         "https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12"
       ],
@@ -5158,48 +5158,6 @@
     {
       "source": "web",
       "source_site": "Shotgun",
-      "name": "Tantrüm Altitude X Aura - Auron",
-      "start": "2026-12-26T12:00:00.000Z",
-      "venue": "Aura",
-      "city": "Auron",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/tantrum-altitude-x-aura-auron",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_1920,fl_lossy,f_webp,q_auto:good/production/artworks/Affiche_Auron_danse_et_neige_fce5dc.png",
-      "price": 11,
-      "tags": [
-        "house",
-        "tech house",
-        "afro house"
-      ],
-      "description": "Le collectif Tantrum monte en station et prend d'assaut la terrasse du restaurant d'altitude Aura sur le plateau de Chastellares. Viens profiter d'un brunch festif et d'une session clubbing open air les pieds dans la neige. Les DJs Adore et Loumy s'occupent du son avec des sets house, tech house et afro house percutants. Le rendez-vous commence a 13h et le ticket demarre a 11 euros.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.7,
-      "buzz_raison": "Format apres-ski festif tres recherche pendant les vacances scolaires a la montagne.",
-      "accroche": "Apres-ski festif et gros son house sur le front de neige a Auron.",
-      "instagram": [
-        "tantrum.ofc",
-        "aura_auron"
-      ],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/tantrum-altitude-x-aura-auron",
-          "prix": 0
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/events/tantrum-altitude-x-aura-auron",
-      "lien_verifie": "https://shotgun.live/fr/events/tantrum-altitude-x-aura-auron",
-      "offres_verifiees": [
-        "https://shotgun.live/events/tantrum-altitude-x-aura-auron"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
       "name": "Arrava Winter Opening",
       "start": "2026-12-27T13:00:00.000Z",
       "venue": "Station d'Auron",
@@ -9153,7 +9111,9 @@
       "instagram": [
         "ledixhuit_nice"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/Dhau0ntIq46/",
+      "lien_verifie": "https://www.instagram.com/p/Dhau0ntIq46/"
     },
     {
       "source": "web",
@@ -9174,7 +9134,9 @@
       "accroche": "Soirée hebdomadaire chaque samedi avec DJ Kenzo.",
       "instagram": [
         "bulldogpompeipub"
-      ]
+      ],
+      "url_verifiee": "https://www.instagram.com/p/DhXehMOIoUQ/",
+      "lien_verifie": "https://www.instagram.com/p/DhXehMOIoUQ/"
     },
     {
       "source": "web",
@@ -9199,9 +9161,11 @@
       "instagram": [
         "uptown.nice"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/reel/Dha65TJssmr/",
+      "lien_verifie": "https://www.instagram.com/reel/Dha65TJssmr/"
     }
   ],
-  "maj_instagram": "2026-12-26T13:16:08.421Z",
-  "echec_web": "2026-12-26T07:18:40.473Z"
+  "maj_instagram": "2026-12-26T21:16:13.968Z",
+  "echec_web": "2026-12-26T21:16:13.968Z"
 }
