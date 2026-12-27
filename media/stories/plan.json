@@ -2,13 +2,17 @@
   "jour": "2026-12-27",
   "plan": [
     {
-      "type": "pret-baldesfous-jour-j",
+      "type": "soirees",
       "cles": [
-        "pret-baldesfous-jour-j"
+        "Rewind - Old School Night",
+        "E.N.S.E.M.B.L.E."
       ],
       "frames": [
         {
-          "image": "2026-12-27-pret-baldesfous-jour-j-1.jpg"
+          "image": "2026-12-27-soirees-0.jpg"
+        },
+        {
+          "image": "2026-12-27-soirees-1.jpg"
         }
       ]
     }
