@@ -5,7 +5,7 @@
 // L'app Teufy n'est pas encore sortie : on pousse à s'abonner au compte, pas à télécharger.
 import { comptesConfirmes } from './comptes.mjs';
 import { jourCourt, jourNum, moisCourt, heure, heureSi, plage } from './dates.mjs';
-import { styleLabel, sansStyleNonVerifie } from './genres.mjs';
+import { styleLabel, sansStyleNonVerifie, vueStyles } from './genres.mjs';
 
 // Tirage déterministe : même date → même texte (aperçu = publication réelle).
 export function rng(seedStr) {
@@ -44,12 +44,17 @@ export function hashtags(ch, genre = 'general', { events = [], sansLieux = false
   // Pertinence avant tout : hashtags locaux des villes des soirées montrées, et styles réellement à l'affiche.
   const sl = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
   const villes = [...new Set(events.map((e) => sl(e.city)).filter(Boolean))];
-  const styles = [...new Set(events.flatMap((e) => (e.tags || []).map(sl)).filter(Boolean))];
+  // 27/12/2026 (comité, « 8 sorties qu'on valide », refusé 36 fois) : #dancehall sur des soirées de la recherche web dont les
+  // étiquettes (écrites par l'IA de recherche) ne sont pas sur la fiche. Seuls les styles de la fiche comptent (vueStyles).
+  const styles = [...new Set(events.flatMap((e) => (vueStyles(e).tags || []).map(sl)).filter(Boolean))];
   const styleTenu = (t) => !/afro|shatta|amapiano|dancehall|afrobeat|house|techno|rave/.test(t) || styles.some((x) => t.includes(x.slice(0, 5)) || x.includes(t.slice(1, 6)));
   // 21/12/2026 : un hashtag local porteur d'un style (#technocotedazur) passe aussi par le filtre des styles.
-  const localOk = (villes.length ? local.filter((t) => villes.some((v) => t.includes(v.slice(0, 5))) || /cotedazur|frenchriviera|riviera|nightlifecotedazur/.test(t)) : local).filter((t) => !styles.length || styleTenu(t));
-  const styleOk = styles.length ? style.filter(styleTenu) : style;
-  const l = ch.pickMany(`hashtags-local`, localOk.length >= 2 ? localOk : local.filter((t) => !styles.length || styleTenu(t)), 2, scoreHashtag);
+  // 27/12/2026 : des soirées montrées sans aucun style sur leur fiche ne donnent plus aucun hashtag de style (#shatta, #technonice) ;
+  // le filtre ne s'efface que pour un post sans soirée (débat, appel aux organisateurs).
+  const filtre = styles.length > 0 || events.length > 0;
+  const localOk = (villes.length ? local.filter((t) => villes.some((v) => t.includes(v.slice(0, 5))) || /cotedazur|frenchriviera|riviera|nightlifecotedazur/.test(t)) : local).filter((t) => !filtre || styleTenu(t));
+  const styleOk = filtre ? style.filter(styleTenu) : style;
+  const l = ch.pickMany(`hashtags-local`, localOk.length >= 2 ? localOk : local.filter((t) => !filtre || styleTenu(t)), 2, scoreHashtag);
   // 21/12/2026 (comité, « 8 soirées à ne pas rater ») : quand trop peu de hashtags passaient le filtre des styles, le repli
   // reprenait toute la liste, styles absents compris (#dancehall sans aucune soirée dancehall). Le repli complète maintenant
   // avec les hashtags généraux, jamais avec un style qui n'est pas à l'affiche.
@@ -60,6 +65,18 @@ export function hashtags(ch, genre = 'general', { events = [], sansLieux = false
 
 /** Phrase qui donne un prix « sur place » / « à l'entrée » (décision du comité du 19/12/2026) : retirée de l'accroche du post. */
 export const sansPrixSurPlace = (x) => String(x || '').split(/(?<=[.!?])\s+/).filter((p) => !(/\d\s*(?:€|euros?\b)/i.test(p) && /sur place|on site|[àa] l['’]entr[ée]e|at the door/i.test(p))).join(' ').trim();
+// 27/12/2026 (comité, « 8 sorties qu'on valide », refusé 36 fois de suite) : l'accroche écrite par la recherche web venait d'une
+// autre fiche de la même soirée, fusionnée ensuite (« réveillon géant sur la Promenade des Anglais avec 2 salles », « face à la mer
+// au Twiga ») ; la fiche que le comité lit ne le dit pas, et la révision ne pouvait rien corriger. Une accroche n'est reprise que si
+// chacun de ses mots porteurs est écrit sur la fiche (nom, lieu, ville, artistes, organisateur, description) : sinon rien.
+const MOTS_VIDES = new Set(['avec', 'pour', 'dans', 'sans', 'chez', 'sous', 'plus', 'tout', 'toute', 'tous', 'toutes', 'cette', 'celle', 'ceux', 'leur', 'leurs', 'notre', 'votre', 'entre', 'depuis', 'apres', 'avant', 'aussi', 'encore', 'comme', 'mais', 'donc', 'elle', 'elles', 'nous', 'vous', 'soiree', 'soirees', 'nuit', 'nuits', 'grande', 'grand', 'bonne', 'belle', 'ambiance']);
+const sansAccents = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+export function accrocheSourcee(texte, e = {}) {
+  const t = String(texte || '').trim(); if (!t) return false;
+  const fiche = ` ${sansAccents([e.name, e.venue, e.city, e.organisateur, e.address, ...(e.artistes || []), e.description].filter(Boolean).join(' ')).replace(/[^a-z0-9]+/g, ' ')} `;
+  const mots = sansAccents(t).replace(/[^a-z0-9]+/g, ' ').split(' ').filter((m) => m.length >= 4 && !MOTS_VIDES.has(m) && !/^\d+$/.test(m));
+  return mots.every((m) => fiche.includes(` ${m.slice(0, Math.min(m.length, 5))}`));
+}
 // Une ligne d'info par soirée : date, nom, styles, lieu, prix.
 const ligne = (e, avecMois = false) => {
   const sa = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -70,7 +87,7 @@ const ligne = (e, avecMois = false) => {
   const tags = comptesConfirmes(e).slice(0, 2).map((h) => `@${h}`).join(' '); // comptes vérifiés seulement, jamais deux fois le même
   // 10/12/2026 (directeur : « n'invente jamais de données ») : l'accroche écrite par la recherche web n'est reprise que si la fiche a été lue.
   // Décision du comité du 19/12/2026 (« prix-sur-place ») : jamais un prix « sur place » dans la légende, seulement sur la fiche du site.
-  const plus = [sansPrixSurPlace(sansStyleNonVerifie(String(e.accroche || '').replace(/\b23[h:]59\b/g, 'minuit'), e)), tags].filter(Boolean).join(' ');
+  const plus = [accrocheSourcee(e.accroche, e) ? sansPrixSurPlace(sansStyleNonVerifie(String(e.accroche || '').replace(/\b23[h:]59\b/g, 'minuit'), e)) : '', tags].filter(Boolean).join(' ');
   return `→ ${jourCourt(e.start)} ${jourNum(e.start)}${avecMois ? ` ${moisCourt(e.start)}` : ''} · ${e.name}${style ? ` (${style})` : ''}${lieu ? ` · ${lieu}` : ''}${heureSi(e) ? ` · ${heureSi(e)}` : ''}${p}${plus ? `\n   ${plus}` : ''}`;
 };
 // Le mois n'est ajouté que si les dates s'étalent sur plus de 9 jours.
@@ -158,7 +175,9 @@ export function captionIncontournables({ variante, events, from, to, ch, r, peri
       `${Lmaj}, la Côte d'Azur ne dort pas.\nNice, Cannes, Monaco… des ambiances, des styles, des vibes pour tous.`,
       `Plusieurs dates, plusieurs ambiances.\nDu rooftop au club, voilà nos coups de cœur ${Lc}.`,
       `Certaines soirées se racontent pendant des semaines.\nCelles-là en font partie.`,
-      `Afro, house, shatta, électro…\n${Lmaj}, il y en a pour toutes les envies.`,
+      // 27/12/2026 (comité) : « shatta » et « électro » annoncés sans aucune soirée de ce style sur sa fiche.
+      ...(['afro', 'house', 'shatta', 'electro'].every((st) => events.some((e) => (vueStyles(e).tags || []).some((x) => sansAccents(x).includes(st))))
+        ? [`Afro, house, shatta, électro…\n${Lmaj}, il y en a pour toutes les envies.`] : []),
     ])]);
   const question = nouvelAn ? ch.pick('question-nouvel-an', ['Tu passes le Nouvel An où ?', 'Le 31, on fait laquelle ?', 'Envoie-le au groupe : c\'est laquelle pour le 31 ?']) : ch.pick(`question-${variante}`, techno
     ? ['Tu seras à laquelle ?', 'On se retrouve où ?', 'Laquelle t\'attire le plus ?']
@@ -170,8 +189,11 @@ export function captionIncontournables({ variante, events, from, to, ch, r, peri
   // nombre de soirées ; au-delà de 4, la liste le dit (« et ailleurs sur la Côte ») au lieu d'en taire une.
   const villes = villesParNombre(events);
   const motsCles = villes.length ? `📍 Soirées ${tekno ? 'techno underground ' : techno ? 'techno ' : ''}à ${listeVilles(villes)} ${Lc}` : '';
-  const star = [...events].filter((e) => typeof e.buzz === 'number' && e.buzz >= 0.7).sort((a, b) => b.buzz - a.buzz)[0];
-  const coeur = star ? `🔥 La plus attendue : ${star.name}${sansStyleNonVerifie(star.buzz_raison, star) ? `, ${sansStyleNonVerifie(star.buzz_raison, star).replace(/\.$/, '').replace(/^\p{Lu}(?=\p{Ll})/u, (c) => c.toLowerCase())}` : ''}.` : '';
+  // 27/12/2026 (comité) : « La plus attendue » est une promesse de popularité (note de l'IA de recherche), absente des fiches, et
+  // la raison venait parfois d'une autre fiche (« gros risque de sold out ») : coup de cœur de la rédaction, raison seulement si la fiche la dit.
+  const star0 = [...events].filter((e) => typeof e.buzz === 'number' && e.buzz >= 0.7).sort((a, b) => b.buzz - a.buzz)[0];
+  const star = star0 && { ...star0, buzz_raison: accrocheSourcee(star0.buzz_raison, star0) ? star0.buzz_raison : '' };
+  const coeur = star ? `🔥 Notre coup de cœur : ${star.name}${sansStyleNonVerifie(star.buzz_raison, star) ? `, ${sansStyleNonVerifie(star.buzz_raison, star).replace(/\.$/, '').replace(/^\p{Lu}(?=\p{Ll})/u, (c) => c.toLowerCase())}` : ''}.` : '';
   return clip(`${intro}\n${motsCles}\n\n${coeur ? `${coeur}\n\n` : ''}${liste(events)}\n\n${question} Enregistre le post pour ne pas oublier. ${suivre}\n\n${ch.pick('site', SITE)}\n\n${hashtags(ch, tekno ? 'techno' : variante, { events })}`);
 }
 
