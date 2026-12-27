@@ -1,238 +1,762 @@
 {
   "id": "libre",
-  "type": "bonplan",
-  "variante": "petits-prix",
-  "date": "2026-12-23",
+  "type": "incontournables",
+  "variante": "commercial",
+  "date": "2026-12-27",
   "images": [
     "carrousel-00.jpg",
     "carrousel-01.jpg",
     "carrousel-02.jpg",
     "carrousel-03.jpg",
-    "carrousel-04.jpg"
+    "carrousel-04.jpg",
+    "carrousel-05.jpg",
+    "carrousel-06.jpg",
+    "carrousel-07.jpg",
+    "carrousel-08.jpg",
+    "carrousel-09.jpg"
   ],
-  "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Petits prix et entrées gratuites\n\n→ Nuit du vendredi 25 au samedi 26 décembre · High Club Nice – Noël · High Club, Nice · 00h00 · gratuit\nEntrée gratuite jusqu'au petit matin @highclubnice\n→ Sam 26 · Christmas Party — concours du plus beau Père Noël · SPORT'N BEER – Bar & restaurant NICE · 18h00 · gratuit\n→ Jeu 31 · Dire au revoir à 2026 en musique / Réveillon au Jardin Bonaparte · Jardin Bonaparte, Saint-Raphaël · 18h30 · gratuit\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, ce qu'il vous faut : tout est sur teufyparty.com\n\n#TeufyParty #cotedazurnightlife #nightlife",
-  "titre": "Sortir pour 10 € max",
+  "legende": "Le 31 approche et le groupe pose toujours la même question : on le passe où ? Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui doit encore décider.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule et Cannes du 31 décembre au 2 janvier\n\n- La plus attendue : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le nouvel an des Frenchy · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\nCélèbre le réveillon du 31 décembre dans les salons VIP de l'Allianz Riviera. @frenchy_prod @aperodesfrenchy\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\nLe réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes. @highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\nSaint-Sylvestre face à la mer au Twiga avec DJ Francis Key. @twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTu sors où du 31 décembre au 2 janvier ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Toutes les soirées de la Côte, par ville, style et prix : teufyparty.com\n\n#TeufyParty #monaco #sortircannes #afrohouse #dancehall",
   "soirees": [
     {
       "source": "web",
-      "source_site": "Instagram",
-      "name": "High Club Nice – Noël",
-      "start": "2026-12-25T23:00:00.000Z",
-      "venue": "High Club",
-      "city": "Nice",
+      "source_site": "Instagram (playachica_official)",
+      "name": "NYE Party – AZTEK & CLUB SONORE",
+      "start": "2026-12-31T18:00:00.000Z",
+      "venue": "Playa Chica",
+      "city": "Mandelieu-la-Napoule",
       "address": "",
-      "url": "https://www.instagram.com/p/DhPw6AzN1u9/",
-      "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/966321142_18119468222607553_3765247348939772486_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=d5noHkpXawcQ7kNvwENU9qm&_nc_oc=Ado9E5AwjY87Z7bv38y4_YiURzKvnOaW6L6yYV1PBMFDkBqnkH_3qx1TA16-9rfY6WY&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TZT4Zs22olPbFo3uHj4QcQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWD2vARLcMFf3yrROGICdhxXiPqPv4R0ICvzmDvTV49iQ&oe=6B305746",
-      "price": 0,
+      "url": "https://shotgun.live/events/aztek-clubsonore-playachica-31decembre",
+      "image": "evenements/auto/8a2951c34ce6.jpg",
+      "price": 50,
       "tags": [
+        "Afro House",
+        "Tech House",
+        "afro house",
+        "tech house",
         "house",
-        "techno"
+        "House"
       ],
-      "description": "High Club Nice vous ouvre ses portes pour un Noël sans limite. Entrée gratuite, musique house et techno jusqu’au petit matin. Pas de dress code, juste l’envie de danser.",
-      "public_cible": 0.8,
-      "confiance": 0.7,
-      "buzz": 0.6,
-      "buzz_raison": "Entrée gratuite + club réputé",
-      "accroche": "Entrée gratuite toute la nuit, ambiance club à l’effervescence",
+      "description": "Le 31 décembre, Playa Chica te donne rendez‑vous pour une soirée NYE inoubliable. De 19h à 22h, profite d’un dîner de réveillon signé par le chef, puis de 22h à 2h, laisse‑toi emporter par l’Afro House et le Tech House d’AZTEK en collab avec Club Sonore. Dress‑code chic & élégant, réservations obligatoires au +33 4 92 19 74 32. Lieu en bord de mer à Mandelieu‑la‑Napoule, ambiance festive et vue sur la Méditerranée pour bien commencer 2027.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.87,
+      "buzz_raison": "NYE, têtes d’affiche reconnues (AZTEK, Club Sonore), événement unique, risque de sold‑out, soirée week‑end.",
+      "accroche": "NYE 2027 à Playa Chica : Afro House & Tech House avec AZTEK & CLUB SONORE, dîner chic et dancefloor jusqu’à 2h du mat’ !",
       "instagram": [
-        "highclubnice"
+        "playachica_official",
+        "aztekofc",
+        "clubsonore_frenchriviera"
       ],
+      "par_le_lieu": true,
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12",
+          "prix": 50
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://shotgun.live/events/aztek-clubsonore-playachica-31decembre",
       "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/DhPw6AzN1u9/",
-      "lien_verifie": "https://www.instagram.com/p/DhPw6AzN1u9/",
+      "url_verifiee": "https://shotgun.live/events/aztek-clubsonore-playachica-31decembre",
+      "offres_verifiees": [
+        "https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12"
+      ],
+      "sources_sites": [
+        "Instagram (playachica_official)",
+        "Shotgun"
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/2225FF9D-1678-49BD-AE9C-3254DDF3FC2B_acg0cz.png"
+      ],
+      "organisateur": "CLUB SONORE",
       "billetterie_organisateur": {
-        "url": "https://xceed.me/fr/nice/venue/high-club",
-        "compte": "highclubnice"
+        "url": "https://shotgun.live/fr/organizers/club-sonore",
+        "compte": ""
       },
+      "_lien_retire": [],
       "contact_lieu": {
-        "instagram": "highclubnice"
+        "instagram": "clubsonore_frenchriviera"
       },
       "_relecture": {
         "statut": "source_illisible",
         "par": "Théo Vasseur (Relecteur)",
-        "le": "2026-12-22T12:50:11.978Z"
+        "le": "2026-12-26T11:47:48.655Z"
       },
-      "enrichi": true,
-      "verifie": true
+      "enrichi": true
     },
     {
-      "source": "source-auto",
-      "name": "Christmas Party — concours du plus beau Père Noël",
-      "start": "2026-12-26T17:00:00.000Z",
-      "end": null,
-      "venue": "SPORT'N BEER – Bar & restaurant NICE",
+      "source": "web",
+      "source_site": "Weezevent",
+      "name": "Le nouvel an des Frenchy",
+      "start": "2026-12-31T18:30:00.000Z",
+      "venue": "Salons VIP Est – Stade Allianz Riviera",
       "city": "Nice",
-      "address": "45 Rue Emmanuel Grout, 06200 Nice, France Nice",
-      "url": "https://lupop.fr/sortir/nice/evenement/christmas-party-concours-du-plus-beau-pere-noel-",
-      "image": "evenements/auto/74bef3a8c181.jpg",
-      "price": 0,
-      "tags": [],
-      "description": "Le samedi 26 décembre, viens prolonger la magie de Noël au Sport’N Beer ! Enfile ton plus beau costume de Père Noël et participe à notre concours : un cadeau attend le ou la gagnante ! Viens profiter d’une soirée festive et partager un moment convivial avec nous. 📅 Samedi 26 décembre, dès 18 h 📍 Sport’N Beer — 45…",
-      "popularite": null,
-      "disponibilite": "en_vente",
-      "source_site": "lupop.fr",
-      "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing",
+      "address": "06200",
+      "url": "https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice",
+      "image": "evenements/auto/27e42dccf388.jpg",
+      "price": null,
+      "tags": [
+        "chanson française",
+        "pop",
+        "hits francophones",
+        "Chanson festive",
+        "Pop française",
+        "Hits généralistes",
+        "Open format",
+        "chanson francaise",
+        "variete",
+        "club hits"
+      ],
+      "description": "L'apéro des Frenchy s'installe dans les espaces lounge du stade Allianz Riviera pour le Nouvel An. Au programme: DJ set festif dédié aux classiques français et tubes populaires, karaoké en live, photobox et compte à rebours de minuit sous les strass et paillettes. Rendez-vous de 19h30 à 01h30 pour fêter le passage à 2027 dans un cadre atypique.",
+      "public_cible": 0.8,
       "confiance": 0.85,
-      "_lieu_source": "SPORT'N BEER - Bar & restaurant NICE",
+      "buzz": 0.75,
+      "buzz_raison": "Soirée du Nouvel An dans les salons VIP du grand stade Allianz Riviera.",
+      "accroche": "Célèbre le réveillon du 31 décembre dans les salons VIP de l'Allianz Riviera.",
+      "instagram": [
+        "frenchy_prod",
+        "aperodesfrenchy",
+        "allianzriviera"
+      ],
+      "offres": [
+        {
+          "plateforme": "my.weezevent.com",
+          "url": "https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice",
+      "styles_web": true,
+      "organisateur": "Frenchy Prod",
+      "sources_sites": [
+        "https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice",
+        "https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/",
+        "AllEvents"
+      ],
+      "_note": "Panel tour 14 (09/12/2026) : page Weezevent de la soirée relevée sur la fiche de l'Office de Tourisme Nice Côte d'Azur (https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/), qui cite l'organisateur Frenchy Prod (@frenchy_prod) ; page Weezevent lue le 09/12 : 31/12 de 19h30 à 1h30, salons VIP Est de l'Allianz Riviera. Prix non repris (paliers early bird / plein / dernière minute, palier en cours non vérifié).",
+      "images_autres": [
+        "https://wzeweb-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2587835.jpg",
+        "https://cdn-az.allevents.in/events1/banners/36a4ab40edea8f3e8b6139ba44661629b3d5100989cc21cf3b28ea11f9d3b516-rimg-w1200-h676-dc480808-gmir?v=1795484780",
+        "https://weezevent-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2587835.jpg"
+      ],
+      "_titre_source": "Le nouvel an des Frenchy @ Salons VIP Stade Allianz Riviera",
+      "end": "2027-01-01T00:30:00.000Z",
+      "_fin_du_texte": true,
+      "contact_lieu": {
+        "instagram": "allianzriviera"
+      },
       "_relecture": {
-        "statut": "source_illisible",
+        "statut": "confirmee",
         "par": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-        "le": "2026-12-23T12:25:39.840Z"
+        "le": "2026-12-25T07:19:29.898Z"
       },
       "enrichi": true,
       "verifie": true
     },
     {
       "source": "web",
-      "source_site": "ville-saintraphael.fr",
-      "name": "Dire au revoir à 2026 en musique / Réveillon au Jardin Bonaparte",
-      "start": "2026-12-31T17:30:00.000Z",
-      "venue": "Jardin Bonaparte",
-      "city": "Saint-Raphaël",
+      "source_site": "Shotgun.live",
+      "name": "Cerrone X Jimmy'Z MC - New Year's Eve",
+      "start": "2026-12-31T21:00:00.000Z",
+      "venue": "Jimmy’z",
+      "city": "Monaco",
       "address": "",
-      "url": "https://www.ville-saintraphael.fr/culture-sport-loisirs/agenda/detail/dire-au-revoir-a-2026-en-musique",
-      "image": "evenements/auto/5b30f1200f28.jpg",
-      "price": 0,
+      "url": "https://shotgun.live/fr/events/cerrone-x-jimmy-z-mc-new-year-s-eve",
+      "image": "evenements/auto/66139d72cd56.jpg",
+      "price": 55,
       "tags": [
-        "électro",
+        "House",
+        "Disco House",
+        "Afro House",
+        "disco",
+        "french touch",
         "house",
-        "électro pop",
-        "clubbing"
+        "afro house",
+        "Disco",
+        "nu-disco",
+        "dance",
+        "electro",
+        "Classic House",
+        "French Touch"
       ],
-      "description": "Rends-toi au Jardin Bonaparte pour clore l'année les pieds au-dessus du vieux port de Saint-Raphaël. Dès 18h30, un warm-up musical assuré par un DJ set et des artistes live fait monter l'ambiance face à la mer. Le feu d'artifice officiel est tiré dans la baie à 19h30 pour lancer le réveillon. L'accès est totalement gratuit, idéal pour démarrer la soirée avant de rejoindre les clubs.",
-      "public_cible": 0.7,
-      "confiance": 0.9,
-      "buzz": 0.65,
-      "buzz_raison": "Open air gratuit avec vue panoramique et feu d'artifice le soir du 31 décembre.",
-      "accroche": "Warm-up DJ électro et feu d'artifice face à la mer à Saint-Raphaël.",
+      "description": "Pour basculer en 2027, le Jimmy'z Monte-Carlo s'associe au collectif house TANTRÜM pour une nuit clubbing d'exception. En tête d'affiche, retrouve le pionnier mondial du disco et de la French Touch Cerrone pour un live DJ set exclusif jusqu'au petit matin. Prépare-toi à un mix percutant entre disco, house et afro house dans l'un des clubs les plus réputés du Rocher. Début de la soirée dès 22h00, préventes à partir de 55 € sur Shotgun et tenue chic de rigueur.",
+      "public_cible": 0.75,
+      "confiance": 0.95,
+      "buzz": 0.9,
+      "buzz_raison": "Présence de la légende mondiale Cerrone dans le club le plus VIP de Monaco.",
+      "accroche": "La légende Cerrone aux platines du Jimmy'Z pour un réveillon disco house.",
       "instagram": [
-        "villesaintraphael"
+        "jimmyzmc",
+        "cerroneofficial",
+        "montecarlosbm"
       ],
       "offres": [
         {
-          "plateforme": "ville-saintraphael.fr",
-          "url": "https://www.ville-saintraphael.fr/culture-sport-loisirs/agenda/detail/dire-au-revoir-a-2026-en-musique",
-          "prix": 0
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/cerrone-x-jimmy-z-mc-new-year-s-eve",
+          "prix": 55
+        },
+        {
+          "plateforme": "montecarlosbm.com",
+          "url": "https://www.montecarlosbm.com/fr/agenda/le-jimmyz-monte-carlo-fete-le-nouvel-an",
+          "prix": 55
         }
       ],
       "sources_sites": [
-        "ville-saintraphael.fr",
-        "Ville de Saint-Raphaël",
-        null
+        "Shotgun.live",
+        "Shotgun",
+        "montecarlosbm.com"
       ],
       "images_autres": [
-        "https://www.ville-saintraphael.fr/fileadmin/_processed_/1/9/csm_Noel_Programme_b3e418089e.jpg",
-        "https://cdn-az.allevents.in/events9/banners/4abc06649f2ccbc2455aed781d5ca53068b3033100f14a929237bc4f348dc88f-rimg-w1200-h628-dc3878c8-gmir?v=1797957432"
+        "https://assets.shotgun.live/image/upload/production/artworks/B2_CERRONE_NYE_e3f11u.png",
+        "https://assets.shotgun.live/image/upload/c_limit,ar_16:9,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/B2_CERRONE_NYE_e3f11u.png",
+        "https://asset.montecarlosbm.com/styles/hero_desktop_wide_responsive_webp/s3/media/image/A7407671.jpg.webp",
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/DC56A1DB-CEA2-4D49-97CF-C06DB6306AAA_xd4wh9.jpg"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://shotgun.live/events/cerrone-x-jimmy-z-mc-new-year-s-eve",
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/fr/events/cerrone-x-jimmy-z-mc-new-year-s-eve",
+      "offres_verifiees": [
+        "https://www.montecarlosbm.com/fr/agenda/le-jimmyz-monte-carlo-fete-le-nouvel-an",
+        "https://shotgun.live/fr/events/cerrone-x-jimmy-z-mc-new-year-s-eve"
+      ],
+      "_prix_cites": [
+        55
+      ],
+      "_cite_shotgun": true,
+      "_lieu_source": "Jimmy'z Monte-Carlo",
+      "artistes": [
+        "Cerrone"
+      ],
+      "_artistes_du_titre": true,
+      "contact_lieu": {
+        "site": "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo"
+      },
+      "_relecture": {
+        "statut": "source_illisible",
+        "par": "Yanis Boudjema (Relecteur)",
+        "le": "2026-12-26T07:17:30.579Z"
+      }
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun.live",
+      "name": "NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V",
+      "start": "2026-12-31T21:00:00.000Z",
+      "venue": "Glass Club Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://shotgun.live/fr/events/nye-ambre-ballester-b2b-ugo-yves-b-sensoria-nico-v",
+      "image": "evenements/auto/d6c8edefefb3.jpg",
+      "price": 15.99,
+      "tags": [
+        "House",
+        "Tech House",
+        "Melodic House & Techno",
+        "deep house",
+        "tech house",
+        "house",
+        "melodic techno",
+        "Deep House",
+        "Melodic Techno",
+        "melodic house",
+        "techno"
+      ],
+      "description": "",
+      "public_cible": 0.88,
+      "confiance": 0.95,
+      "buzz": 0.85,
+      "buzz_raison": "Club underground prisé des puristes house à Cannes avec fête jusqu'à 06h.",
+      "accroche": "Réveillon house et tech house pointu dans le club underground du Carré d'Or.",
+      "instagram": [
+        "glassclubcannes",
+        "ambreballester",
+        "ugo_puccinelli"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/nye-ambre-ballester-b2b-ugo-yves-b-sensoria-nico-v",
+          "prix": 15.99
+        }
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/c_limit,w_1200,h_630,f_jpg,q_auto:good/production/artworks/12_9_g0yq5a.png",
+        "https://assets.shotgun.live/image/upload/production/artworks/12_9_g0yq5a.png",
+        "https://assets.shotgun.live/image/upload/c_limit,w_1200,h_630,f_jpg,q_auto:good/production/artworks/IMG_7888_qbmx4r.jpg"
+      ],
+      "sources_sites": [
+        "Shotgun.live",
+        "Shotgun"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://shotgun.live/events/nye-see-you-in-2027-ambre-ballester-b2b-ugo-puccinelli",
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/fr/events/nye-ambre-ballester-b2b-ugo-yves-b-sensoria-nico-v",
+      "offres_verifiees": [
+        "https://shotgun.live/fr/events/nye-ambre-ballester-b2b-ugo-yves-b-sensoria-nico-v"
+      ],
+      "_prix_cites": [
+        25
+      ],
+      "_titre_source": "NYE | Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V - Glass Club",
+      "_description_retiree": "accents perdus",
+      "contact_lieu": {
+        "instagram": "glass_club_cannes"
+      },
+      "_relecture": {
+        "statut": "source_illisible",
+        "par": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+        "le": "2026-12-26T07:17:30.579Z"
+      }
+    },
+    {
+      "source": "xceed",
+      "name": "NEW YEAR HIGH CLUB",
+      "start": "2026-12-31T22:00:00.000Z",
+      "end": "2027-01-01T05:00:00.000Z",
+      "venue": "High Club",
+      "city": "Nice",
+      "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
+      "url": "https://xceed.me/fr/nice/event/new-year-high-club/252036",
+      "image": "evenements/auto/da7df237e32b.jpg",
+      "price": 40,
+      "tags": [
+        "électro",
+        "edm",
+        "hip-hop",
+        "reggaeton",
+        "Clubbing",
+        "Généraliste",
+        "Hip-Hop",
+        "House",
+        "Reggaeton",
+        "Shatta",
+        "clubbing",
+        "house",
+        "latino",
+        "club",
+        "electro",
+        "techno",
+        "afro",
+        "dance",
+        "Électro",
+        "Open format",
+        "Urban",
+        "Electro",
+        "Hip‑Hop",
+        "Club Hits"
+      ],
+      "description": "La soirée pour accueillir 2027. Ouverture à 23h / Opening at 11pm. Tickets 40€ en ligne.",
+      "popularite": null,
+      "disponibilite": "en_vente",
+      "vente_debut": "2026-11-11T15:49:00+01:00",
+      "organisateur": "High Club",
+      "source_site": "Xceed",
+      "public_cible": 0.98,
+      "confiance": 0.95,
+      "buzz": 0.9,
+      "buzz_raison": "Club incontournable de la Promenade des Anglais, 2 salles et gros risque de sold out.",
+      "accroche": "Le réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes.",
+      "instagram": [
+        "highclubnice",
+        "highclub"
+      ],
+      "age_min": 18,
+      "offres": [],
+      "images_autres": [
+        "https://images.xceed.me/events/banners/new-year-fast-pass-high-club-nice-xceed-square-5be0.png",
+        "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaq7wMnsIIv4hYMUeF1bXtlowZWadQPK7AiSVT"
+      ],
+      "sources_sites": [
+        "Xceed",
+        "highclub.fr",
+        "Teufy",
+        "instagram"
+      ],
+      "lien_verifie": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club--149721",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "via_veille": true,
+      "_nettoye": "08/12/2026 (panel tour 2) : texte, offres et comptes d'autres soirées (The Place, Le Mas d'Hiver, Magnolia Café, Fréjus) retirés après une fusion sur le seul titre. 08/12/2026 (panel tour 3) : highclubnice.com n'existe pas (DNS NXDOMAIN) : lien, prix (25 €) et heure (18h00) venus de cette page inventée retirés ; image retirée (page niteapp, pas une image). Soirée confirmée par le post Instagram du club du 03/12/2026 (« The biggest Party to welcome 2027, Thursday December 31th, Tickets and Tables booking online => Bio »), sans heure ni prix.",
+      "url_verifiee": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club--148674",
+      "styles_web": true,
+      "sources": [
+        "xceed",
+        "web"
+      ],
+      "_prix_cites": [
+        40
+      ],
+      "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+      "_lieu_source": "45 Promenade des Anglais, Nice",
+      "_titre_source": "New Year 2027 @ High Club",
+      "doublons": [
+        "https://beehiveevents.app/fr/evenements/nice/decembre-2026"
+      ],
+      "_lien_retire": [
+        "offres"
+      ],
+      "contact_lieu": {
+        "instagram": "highclubnice"
+      },
+      "_relecture": {
+        "statut": "confirmee",
+        "par": "Yanis Boudjema (Relecteur)",
+        "le": "2026-12-26T07:17:30.579Z"
+      }
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "NYE 2027 – Spécial Guest « Davy »",
+      "start": "2026-12-31T22:30:00.000Z",
+      "venue": "OMA",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/fr/events/nye-2027-special-guest-davy-oma-club-31-12",
+      "image": "evenements/auto/3d3afbe11e8f.jpg",
+      "price": 14.69,
+      "tags": [
+        "hip-hop",
+        "rap",
+        "afro house",
+        "house",
+        "rnb",
+        "hip hop",
+        "Hip-Hop",
+        "Afro House",
+        "Rap",
+        "Commercial House"
+      ],
+      "description": "Célèbre l'arrivée de la nouvelle année au cœur de Nice à l'OMA Club en compagnie du DJ guest Davy et des résidents. Attends-toi à une avalanche de cotillons, de confettis et à une sélection tranchante de hits hip-hop, rap et afro house. La soirée débute à 23h30 pour se poursuivre jusqu'à 05h30 avec un gros show lumières. Les billets démarrent à 14,69 € en prévente réservée aux 18 ans et plus.",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.85,
+      "buzz_raison": "Clubbing du Nouvel An très prisé des jeunes fêtards niçois.",
+      "accroche": "Fête le passage à 2027 avec le guest Davy et des gros bangers hip-hop et house.",
+      "instagram": [
+        "omaclubnice",
+        "davy_off",
+        "oma_club_"
+      ],
+      "age_min": 18,
+      "offres": [],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/v1797269918/production/artworks/C50ECB4E-DE28-4C3C-A779-53710666BEC2_p7bdnh.png",
+        "https://assets.shotgun.live/image/upload/v1796049999/production/artworks/CC5D2D49-D25D-4BA2-831A-7D8935EE8D57_i99pzr.png",
+        "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/C50ECB4E-DE28-4C3C-A779-53710666BEC2_p7bdnh.png"
       ],
       "styles_web": true,
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "url_verifiee": "https://www.ville-saintraphael.fr/culture-sport-loisirs/agenda/detail/dire-au-revoir-a-2026-en-musique",
-      "lien_verifie": "https://www.ville-saintraphael.fr/culture-sport-loisirs/agenda/detail/dire-au-revoir-a-2026-en-musique",
-      "_tags_retires": [
-        "pop"
+      "url_verifiee": "https://shotgun.live/fr/events/nye-2027-special-guest-davy-oma-club-31-12",
+      "lien_verifie": "https://shotgun.live/events/new-years-eve-gatsby-edition-oma-club-31-12",
+      "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+      "_lien_retire": [
+        "offres"
       ],
+      "sources_sites": [
+        "Shotgun",
+        "lupop.fr"
+      ],
+      "_prix_cites": [
+        14.69
+      ],
+      "_lieu_source": "OMA CLUB",
+      "_titre_source": "NYE 2027 - Spécial Guest « Davy » - OMA Club",
+      "end": "2027-01-01T04:30:00.000Z",
+      "_fin_du_texte": true,
       "_relecture": {
         "statut": "source_illisible",
         "par": "Mélissa Ferrand (Relectrice)",
-        "le": "2026-12-21T07:17:48.098Z"
+        "le": "2026-12-26T07:17:30.579Z"
+      }
+    },
+    {
+      "source": "xceed",
+      "name": "NEW YEAR'S EVE 2026",
+      "start": "2027-01-01T00:00:00.000Z",
+      "end": "2027-01-01T04:00:00.000Z",
+      "venue": "Twiga",
+      "city": "Monaco",
+      "address": "10 Avenue Princesse Grace Grimaldi Forum - 2nd Floor, 98000, Monaco Monaco",
+      "url": "https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955",
+      "image": "evenements/auto/363a39f57a10.jpg",
+      "price": 150,
+      "tags": [],
+      "description": "31 décembre 2026 – À partir de 1h00 Célébrez le réveillon du Nouvel An au Twiga Monte Carlo avec un DJ set exceptionnel de Francis Key. L’accès est réservé aux personnes âgées de 18 ans et plus. Une tenue chic et élégante est exigée. Les clients sont invités à adopter une tenue raffinée et soignée. Les vêtements de sport, les jeans déchirés et les casquettes ne sont pas autorisés.",
+      "popularite": null,
+      "disponibilite": "en_vente",
+      "vente_debut": "2026-12-03T17:37:00+01:00",
+      "organisateur": "Twiga Monte Carlo",
+      "artistes": [
+        "Francis Key"
+      ],
+      "sources": [
+        "xceed",
+        "allevents"
+      ],
+      "_nuit_corrigee": true,
+      "source_site": "Xceed.me",
+      "public_cible": 0.8,
+      "confiance": 0.9,
+      "buzz": 0.8,
+      "buzz_raison": "Lieu jet-set très fréquenté par les jeunes de Monaco pour la Saint-Sylvestre.",
+      "accroche": "Saint-Sylvestre face à la mer au Twiga avec DJ Francis Key.",
+      "instagram": [
+        "twigamontecarlo",
+        "franciskeyofficial"
+      ],
+      "via_veille": true,
+      "lien_verifie": "https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955",
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "twigaworld.com",
+          "url": "https://twigaworld.com/montecarlo/",
+          "prix": null
+        }
+      ],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com",
+        "twigaworld.com"
+      ],
+      "url_verifiee": "https://twigaworld.com/montecarlo/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "images_autres": [
+        "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938275917_18661646944026487_1433676274228944674_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3VybGdlbi5DMyJ9&_nc_ohc=yfvVd3Nijm8Q7kNvwGWBEOM&_nc_oc=Adoc_Ta9zzVh6BUUCOT3e7nceA7mH3Q_CtLKxlCTGLUTurzWrfkbqycHdmrvcv71ktY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Vn9EgnhMt9gPR52_5-prIQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVkbhuce7RiXScnr-Kb8Z2QPOOMmm5PJQOJcMWPsBQHcw&oe=6B191359",
+        "https://twigaworld.com/wp-content/uploads/2026/12/MARCO-COCCIA-6.png",
+        "https://images.xceed.me/events/banners/new-years-eve-2026-4-monaco-xceed-square-c5ee.png?w=1920&h=1080&ar=16:9&fm=auto"
+      ],
+      "offres_verifiees": [
+        "https://twigaworld.com/montecarlo/"
+      ],
+      "_prix_cites": [
+        100
+      ],
+      "doublons": [
+        "https://twigaworld.com/montecarlo/"
+      ],
+      "_lieu_source": "Twiga Monte Carlo",
+      "_lien_retire": [],
+      "age_min": 18,
+      "contact_lieu": {
+        "site": "https://www.twigamontecarlo.com/"
+      },
+      "_relecture": {
+        "statut": "confirmee",
+        "par": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+        "le": "2026-12-26T11:47:48.655Z"
+      },
+      "enrichi": true,
+      "verifie": true
+    },
+    {
+      "source": "xceed",
+      "name": "LE CRIME TICKETS HIGH CLUB",
+      "start": "2027-01-02T22:59:00.000Z",
+      "end": "2027-01-03T04:00:00.000Z",
+      "venue": "High Club",
+      "city": "Nice",
+      "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
+      "url": "https://xceed.me/fr/nice/event/le-crime-tickets-high-club/257350",
+      "image": "evenements/auto/63d631e7935d.jpg",
+      "price": 25,
+      "tags": [
+        "hip-hop",
+        "urbain",
+        "clubbing",
+        "reggaeton",
+        "Rap",
+        "Trap",
+        "Hip-Hop",
+        "Clubbing"
+      ],
+      "description": "Samedi 02 Janvier @ High club - NICE. Ticket 20/25€.",
+      "popularite": null,
+      "disponibilite": "en_vente",
+      "vente_debut": "2026-12-19T17:48:31+01:00",
+      "organisateur": "High Club",
+      "source_site": "Xceed",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.75,
+      "buzz_raison": "Premier grand samedi soir de l'année 2027 dans le plus gros club niçois.",
+      "accroche": "",
+      "instagram": [
+        "highclubnice"
+      ],
+      "age_min": 18,
+      "offres": [
+        {
+          "plateforme": "xceed.me",
+          "url": "https://xceed.me/fr/nice/event/le-crime-tickets-high-club--149020",
+          "prix": 25
+        }
+      ],
+      "images_autres": [
+        "https://images.xceed.me/events/banners/le-crime-tickets-high-club-nice-xceed-square-8987.png",
+        "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCapwYD28uXiArgxGlVLQ6BCvNIyqPnE2sMdzoW"
+      ],
+      "url_verifiee": "https://xceed.me/fr/nice/event/le-crime-tickets-high-club--149020",
+      "lien_verifie": "https://xceed.me/fr/nice/event/le-crime-tickets-high-club--149020",
+      "styles_web": true,
+      "sources": [
+        "xceed",
+        "web"
+      ],
+      "_prix_cites": [
+        25,
+        30
+      ],
+      "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+      "doublons": [
+        "https://beehiveevents.app/fr/evenements/nice",
+        "https://www.instagram.com/reel/DhI44RCNMPz/"
+      ],
+      "par_le_lieu": true,
+      "via_veille": true,
+      "sources_sites": [
+        "Instagram highclubnice",
+        "instagram.com"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "_nuit_corrigee": true,
+      "contact_lieu": {
+        "instagram": "highclubnice"
+      },
+      "_relecture": {
+        "statut": "confirmee",
+        "par": "Yanis Boudjema (Relecteur)",
+        "le": "2026-12-27T07:16:59.128Z"
       }
     }
   ],
+  "titre": "8 sorties qu'on valide",
   "tags": [
     [],
     [
+      "playachica_official",
+      "clubsonore_frenchriviera"
+    ],
+    [
+      "frenchy_prod",
+      "aperodesfrenchy",
+      "allianzriviera"
+    ],
+    [
+      "jimmyzmc",
+      "cerroneofficial"
+    ],
+    [
+      "glass_club_cannes"
+    ],
+    [
       "highclubnice"
     ],
-    [],
-    []
+    [
+      "oma_club_"
+    ],
+    [
+      "twigamontecarlo"
+    ],
+    [
+      "highclubnice"
+    ]
   ],
   "collabs": [
-    "highclubnice"
+    "cerroneofficial",
+    "twigamontecarlo",
+    "jimmyzmc"
   ],
-  "heure_utc": 19,
-  "photo": "vraies/foule-13",
+  "heure_utc": 16,
+  "photo": "vraies/foule-16",
   "ia": false,
   "mise": "affiche",
   "choix": {
+    "post-libre": "weekend",
     "creneau": "16",
-    "seuil-qualite": 0.65,
-    "titre-bonplan": "1daiz3p",
+    "seuil-qualite": 0.7,
+    "mise-couverture": "bas",
+    "intro-commercial": "nohxj3",
+    "question-commercial": "qsvvv1",
     "suivre": "tgkzd2",
-    "intro-petits-prix": "ehrl9o",
-    "fin-petits-prix": "1cprfgr",
-    "site": "v0kxs6",
+    "site": "1mt90u2",
     "hashtags-local": [
-      "#cotedazurnightlife",
-      "#vieuxnice"
+      "#monaco",
+      "#sortircannes"
     ],
-    "hashtags-general": [
-      "#nightlife",
-      "#technomusic"
+    "hashtags-commercial": [
+      "#afrohouse",
+      "#dancehall"
     ]
   },
   "features": [
-    "genre:techno",
-    "source:web",
-    "lieu:high-club",
-    "ville:nice",
-    "prix:gratuit",
-    "horaire:nuit",
     "genre:commercial",
-    "source:source-auto",
-    "lieu:sport-n-beer-bar-restaurant-nice",
-    "ville:nice",
-    "prix:gratuit",
+    "source:web",
+    "lieu:playa-chica",
+    "ville:mandelieu-la-napoule",
+    "prix:cher",
     "horaire:jour",
     "genre:commercial",
     "source:web",
-    "lieu:jardin-bonaparte",
-    "ville:saint-raphael",
-    "prix:gratuit",
-    "horaire:jour"
+    "lieu:salons-vip-est-stade-allianz-riviera",
+    "ville:nice",
+    "prix:inconnu",
+    "horaire:jour",
+    "genre:commercial",
+    "source:web",
+    "lieu:jimmy-z",
+    "ville:monaco",
+    "prix:cher",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:web",
+    "lieu:glass-club-cannes",
+    "ville:cannes",
+    "prix:moyen",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:xceed",
+    "lieu:high-club",
+    "ville:nice",
+    "prix:cher",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:web",
+    "lieu:oma",
+    "ville:nice",
+    "prix:moyen",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:xceed",
+    "lieu:twiga",
+    "ville:monaco",
+    "prix:cher",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:xceed",
+    "lieu:high-club",
+    "ville:nice",
+    "prix:moyen",
+    "horaire:nuit"
   ],
-  "nb_images": 5,
+  "nb_images": 10,
   "story": "story.jpg",
   "a_tester": [],
   "comite": {
-    "decision": "valide",
-    "motif": "La légende actuelle ne contient plus de fait absent de la fiche : dates, heures, lieux et gratuité reprennent les champs des trois soirées, le style techno et l'ambiance club ont été retirés, et la ligne de tag-bait n'y figure plus. La rédaction en chef a validé. Les relectures encore en source_illisible et l'absence de visuel ne sont pas des motifs de refus bloquants ici, mais ils doivent être traités avant publication.",
-    "votes": {
-      "publier": 0,
-      "corriger": 1,
-      "refuser": 7
-    },
-    "le": "2026-12-23T13:38:08.683Z",
-    "choix": [
-      {
-        "id": "libre",
-        "titre": "Afrochella Mountain à Isola 2000",
-        "decision": "refuse",
-        "voix": -0.583
-      },
-      {
-        "id": "choix2",
-        "titre": "Sortir pour 10 € max",
-        "decision": "valide",
-        "voix": -0.813
-      },
-      {
-        "id": "choix3",
-        "titre": "Ça tape fort du 25 décembre au 10 janvier",
-        "decision": "refuse",
-        "voix": -0.625
-      }
-    ]
-  },
-  "corrections_appliquees": [
-    "Aligner styles_sur_la_fiche et styles_confirmes_par_la_source sur la description du High Club (house et techno y figurent) avant toute republication, pour que la fiche interne ne contredise pas la légende.",
-    "Ne pas reprendre la description tronquée du Sport'N Beer (« 45… ») comme source d'adresse : vérifier l'adresse complète avant publication.",
-    "Finir les relectures des trois soirées pour que le statut passe de source_illisible à relu, même si cela ne bloque pas cette version.",
-    "Envisager de retirer « Tag la personne qui dit toujours que c'est trop cher » : la ligne fait du tag-bait et ne sert pas la voix de Teufy, même si elle ne porte aucun fait faux.",
-    "Retirer « musique house et techno » de la légende du High Club, ou ne garder que « entrée gratuite jusqu'au petit matin » tant que styles_sur_la_fiche reste vide et styles_confirmes_par_la_source à false.",
-    "Finir les relectures des trois soirées (date, heure, lieu, prix, styles, artistes) pour sortir du statut source_illisible avant republication.",
-    "Vérifier l'adresse complète du Sport'N Beer, la description de la fiche étant tronquée (« 45… »).",
-    "Vérifier que le High Club n'est pas déjà apparu dans un post petits-prix des 17 ou 21 décembre, pour respecter la règle des 10 jours."
-  ],
-  "prepare_le": "2026-12-23T13:44:22.317Z"
+    "decision": "en_attente",
+    "motif": "candidat : le comité examine tous les posts préparés puis choisit"
+  }
 }
