@@ -490,5 +490,252 @@
     "quentin-rolland"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "libre--choix8",
+   "titre": "8 sorties qu'on valide",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plusieurs dates, plusieurs ambiances.\nDu rooftop au club, voilà nos coups de cœur du 31 décembre au 2 janvier.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule et Cannes du 31 décembre au 2 janvier\n\n- La plus attendue : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le nouvel an des Frenchy · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\nCélèbre le réveillon du 31 décembre dans les salons VIP de l'Allianz Riviera. @frenchy_prod @aperodesfrenchy\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\nLe réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes. @highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\nSaint-Sylvestre face à la mer au Twiga avec DJ Francis Key. @twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Suis le compte : chaque semaine, les soirées à ne pas rater.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\nEnvoie-le à ton binôme de soirée.\n\n#TeufyParty #soireecotedazur #cannesbynight #nouvelan2027 #toulonbynight"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Hashtag #toulonbynight : Toulon n'apparaît dans aucune soirée du post (Nice, Monaco, Mandelieu-la-Napoule, Cannes uniquement), fait non sourcé. ; Introduction « Du rooftop au club » : le rooftop n'apparaît dans aucune fiche de soirée, promesse d'ambiance non sourcée. ; Soirée 5 (NEW YEAR HIGH CLUB) : « réveillon géant », « Promenade des Anglais » et « 2 salles ouvertes » ne figurent pas dans la fiche (qui dit seulement « La soirée pour accueillir 2027 », ouverture 23h, tickets 40 €). ; Soirée 7 (NEW YEAR'S EVE 2026, Twiga) : « face à la mer » n'est pas dans la fiche, ambiance non sourcée. ; Soirée 8 (LE CRIME TICKETS HIGH CLUB) : la légende indique « minuit » alors que la fiche indique 23:59 comme heure de début.",
+  "le": "2026-12-27T13:16:13.546Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 7,
+   "refuser": 1
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Hashtag #toulonbynight : Toulon n'apparaît dans aucune soirée du post (Nice, Monaco, Mandelieu-la-Napoule, Cannes uniquement), fait non sourcé.",
+    "Introduction « Du rooftop au club » : le rooftop n'apparaît dans aucune fiche de soirée, promesse d'ambiance non sourcée.",
+    "Soirée 5 (NEW YEAR HIGH CLUB) : « réveillon géant », « Promenade des Anglais » et « 2 salles ouvertes » ne figurent pas dans la fiche (qui dit seulement « La soirée pour accueillir 2027 », ouverture 23h, tickets 40 €).",
+    "Soirée 7 (NEW YEAR'S EVE 2026, Twiga) : « face à la mer » n'est pas dans la fiche, ambiance non sourcée.",
+    "Soirée 8 (LE CRIME TICKETS HIGH CLUB) : la légende indique « minuit » alors que la fiche indique 23:59 comme heure de début."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit plusieurs faits absents des fiches de soirée : « Du rooftop au club » (aucun rooftop sur les fiches), « Promenade des Anglais » et « 2 salles ouvertes » pour le High Club (la fiche dit seulement ouverture à 23h et tickets 40 € en ligne), « face à la mer » pour le Twiga, et « gratuit ou techno » alors qu'aucune soirée n'est gratuite et qu'aucun style n'est confirmé. Le hashtag #toulonbynight cite une ville absente de toute fiche. Le Twiga est daté « Jeu 31 · 01h00 » alors que la fiche indique 1h00 le vendredi 1er janvier, et LE CRIME TICKETS HIGH CLUB est annoncé « minuit » alors que la fiche indique 23:59. Enfin, plusieurs soirées ont déjà été publiées le 19 et le 20 décembre, moins de 10 jours avant ce post, ce qui viole la règle de repost.",
+   "corrections": [
+    "Retirer « Du rooftop au club » de l'accroche et remplacer par une phrase qui tient la période réelle (du 31 décembre au 2 janvier) sans ambiance non sourcée.",
+    "Retirer « gratuit ou techno » et l'accroche « Ce soir, ce week-end » ; ne citer aucun style absent des fiches (styles_sur_la_fiche vides).",
+    "Retirer « Promenade des Anglais » et « 2 salles ouvertes » de la soirée High Club (NEW YEAR HIGH CLUB) ; ne garder que ouverture 23h et tickets 40 €.",
+    "Retirer « face à la mer » de la soirée Twiga ; ne garder que la description de la fiche (DJ set de Francis Key, 18 ans et plus, tenue chic).",
+    "Retirer le hashtag #toulonbynight ; ne garder que les hashtags de zones couvertes (Nice, Monaco, Mandelieu-la-Napoule, Cannes).",
+    "Corriger la date du Twiga : vendredi 1 janvier à 01h00 (et non « Jeu 31 · 01h00 »).",
+    "Corriger l'heure de LE CRIME TICKETS HIGH CLUB : 23h59 selon la fiche, et le prix 20/25 € (fourchette de la fiche) au lieu de 25 € fixes.",
+    "Présenter le prix de Jimmy'z comme préventes à partir de 55 € (et non un tarif fixe), conformément à la fiche.",
+    "Retirer des soirées déjà publiées le 19 et le 20 décembre, ou attendre 10 jours après leur dernier passage, avant de les republier.",
+    "Fournir de vraies affiches officielles en couverture (lumineuses, sans nom seul sur une photo d'ambiance) et refaire la vérification des faits avant nouvelle soumission."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Blocage sur les faits : la légende ajoute des éléments absents des fiches de soirée. « Du rooftop au club » n'apparaît dans aucune fiche. Pour le NEW YEAR HIGH CLUB, « Promenade des Anglais » et « 2 salles ouvertes » ne figurent pas dans la fiche, qui indique seulement ouverture à 23h et tickets 40 € en ligne. « Face à la mer » pour le Twiga n'est pas sourcé. « Gratuit ou techno » promet une gratuité et un style qu'aucune fiche ne confirme (styles_sur_la_fiche vides, aucune soirée gratuite). Le hashtag #toulonbynight cite une ville absente de toute soirée. Le Twiga est daté « Jeu 31 » alors que la fiche indique 1h00 le vendredi 1er janvier, et LE CRIME TICKETS HIGH CLUB est annoncé à minuit alors que la fiche indique 23h59 et un prix de 20/25 €. Enfin, des soirées du 31 décembre ont déjà été publiées les 19 et 20 décembre, soit moins de 10 jours avant, ce qui viole la règle de repost. La rédaction en chef a refusé ce post pour ces motifs, et la majorité du comité a voté corriger, ce qui confirme que les corrections sont nécessaires avant toute publication.",
+   "corrections": [
+    "Retirer « Du rooftop au club » de l'accroche et la remplacer par une phrase qui tient la période réelle (du 31 décembre au 2 janvier), sans ambiance non sourcée.",
+    "Retirer « gratuit ou techno » et l'accroche « Ce soir, ce week-end » ; ne citer aucun style absent des fiches.",
+    "Retirer « Promenade des Anglais » et « 2 salles ouvertes » de la soirée NEW YEAR HIGH CLUB ; ne garder que ouverture à 23h et tickets 40 €.",
+    "Retirer « face à la mer » de la soirée Twiga ; ne garder que la description de la fiche (DJ set de Francis Key, 18 ans et plus, tenue chic).",
+    "Retirer le hashtag #toulonbynight ; ne garder que les hashtags des zones couvertes (Nice, Monaco, Mandelieu-la-Napoule, Cannes).",
+    "Corriger la date du Twiga : vendredi 1 janvier à 01h00, et non « Jeu 31 · 01h00 ».",
+    "Corriger LE CRIME TICKETS HIGH CLUB : 23h59 selon la fiche, et prix 20/25 € (fourchette de la fiche) au lieu de 25 € fixes.",
+    "Présenter le prix de Jimmy'z comme « préventes à partir de 55 € », conformément à la fiche, et non comme un tarif fixe.",
+    "Retirer des soirées déjà publiées les 19 et 20 décembre, ou attendre 10 jours après leur dernier passage, avant de les republier.",
+    "Fournir de vraies affiches officielles en couverture (lumineuses, sans nom seul sur une photo d'ambiance) et refaire la vérification des faits avant nouvelle soumission."
+   ]
+  },
+  "avis": [
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le format est bon et le test des 15 000 fonctionne sur le papier : 8 soirées, plusieurs villes, des tags vérifiés et un angle « coups de cœur » qui donne envie. Mais la légende sort de la fiche à plusieurs endroits, et la règle du directeur est non négociable : rien d'inventé. La soirée n°5 (NEW YEAR HIGH CLUB) annonce « Promenade des Anglais » et « 2 salles ouvertes », qui ne figurent pas dans sa fiche (« Ouverture à 23h, tickets 40 € en ligne »). Ça doit sortir.",
+     "La promesse du titre et de la fin de légende n'est pas tenue : « gratuit ou techno » ne correspond à aucune soirée de la liste (aucune gratuite, aucun style confirmé, styles_sur_la_fiche vides). Le hashtag #toulonbynight n'a rien à faire dans un post sur Nice, Monaco, Mandelieu et Cannes : ça fait amateur et ça brouille la géographie qu'on vend. La soirée n°8 est écrite « minuit » alors que la fiche indique 23:59, et son prix (25 €) est une fourchette 20/25 € dans la description : il faut choisir ce qui est vérifiable ou l'écrire tel quel.",
+     "Risque principal : on republie des soirées déjà présentes dans le post du 19/12 (« Ton 31 décembre sur la Côte »), soit moins de 10 jours après, ce qui viole la règle de repost. Le résultat de ce post était faible (518 de portée, 1 enregistrement), donc on n'a aucune raison de le recycler tel quel. Et une info inventée repérée par un abonné ou un organisateur, c'est la crédibilité de Teufy qui prend, pas celle du robot."
+    ],
+    "risque": "Publier une légende avec des détails absents de la fiche (salle, « Promenade des Anglais », « gratuit ou techno ») et une soirée repostée trop tôt : c'est une violation directe des règles du directeur et une atteinte à la confiance des organisateurs et des abonnés.",
+    "amelioration": "Supprimer de la légende tout ce qui n'est pas dans la fiche (« Promenade des Anglais », « 2 salles ouvertes », « gratuit ou techno »), retirer #toulonbynight, aligner la soirée n°8 sur 23:59 et le prix sur la valeur confirmée, puis vérifier dans le suivi que ces soirées n'ont pas déjà été publiées depuis le 16/12 ; si oui, décaler ce post ou le remplacer par un angle différent, par exemple « Le classement de la Saint-Sylvestre » avec une vraie affiche par soirée en visuel."
+   },
+   {
+    "id": "ilyes-sow",
+    "nom": "Ilyes Sow",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende contient des détails absents des fiches : « Du rooftop au club » (aucun rooftop dans les fiches), « avec 2 salles ouvertes » et « Promenade des Anglais » pour le High Club, « face à la mer » pour le Twiga. Ça viole la règle de non-invention, et pour le High Club la fiche dit seulement « Ouverture à 23h » et « Tickets 40€ en ligne ».",
+     "Le post annonce « ce week-end, gratuit ou techno » alors qu'aucune fiche ne mentionne de style (styles_sur_la_fiche vide partout) et qu'aucune soirée n'est gratuite. Le hashtag #toulonbynight sort de notre zone Côte d'Azur. L'heure de LE CRIME est écrite « minuit » alors que la fiche indique 23:59, et le prix de Jimmy'z est présenté comme un tarif fixe alors que la fiche dit « préventes à partir de 55 € ».",
+     "Le 31 décembre a déjà été poussé les 19 et 20 décembre (« Ton 31 décembre sur la Côte », « Ça tape fort du 31 décembre au 16 janvier »). On est en dessous des 10 jours de délai entre deux passages d'une même soirée, et les posts commerciaux récents plafonnent à 163-179 de portée, sans partage. Le titre « 8 sorties qu'on valide » ne dit ni le genre ni le prix, donc il ne tient pas une promesse précise."
+    ],
+    "risque": "Publier une info inventée (rooftop, 2 salles, style techno, entrée gratuite, face à la mer) sur un compte qui parle à 15 000 jeunes de la Côte : si un client se déplace pour une promesse fausse, c'est la crédibilité de Teufy qui prend, et la règle du directeur est non négociable. Le risque secondaire est la répétition du 31 décembre dans un délai trop court, qui lasse la même audience.",
+    "amelioration": "Ne garder dans la légende que ce qui est dans les fiches : retirer rooftop, 2 salles, Promenade des Anglais, face à la mer, techno et gratuit. Remplacer #toulonbynight par un hashtag Côte d'Azur, écrire « 23h59 » pour LE CRIME, et écrire « dès 55 € » pour Jimmy'z. Changer le titre en quelque chose de précis (« 8 réveillons sur la Côte, de 15,99 € à 150 € »). Vérifier la répétition avec les posts du 19 et 20 décembre et décaler ou remplacer les soirées déjà passées. Montrer les vraies affiches officielles en visuel et ne pas faire d'alcool mis en avant."
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La règle 'aucune information inventée' est enfreinte : la légende ajoute 'sur la Promenade des Anglais avec 2 salles ouvertes' pour High Club alors que la fiche dit seulement 'Ouverture à 23h, tickets 40€ en ligne'. Le 'rooftop' de l'accroche et le 'face à la mer' du Twiga ne figurent pas non plus dans les fiches, et le hashtag #toulonbynight sort de la zone Côte d'Azur.",
+     "L'accroche 'Ce soir, ce week-end, gratuit ou techno' suggère une soirée gratuite et un style techno qui n'existent dans aucune fiche (styles_sur_la_fiche vide, aucune soirée gratuite). Un style absent de la fiche ne doit pas apparaître, et la promesse ne tient pas.",
+     "Plusieurs soirées du 31 décembre ont déjà été postées en 'incontournables' les 19, 20, 24 et 25 décembre. Sans vérifier les posts précédents, on risque de republier les mêmes soirées avant les 10 jours minimum, et le format commercial tourne déjà en boucle."
+    ],
+    "risque": "Publier tel quel expose Teufy à une info fausse sur une soirée (Promenade des Anglais, 2 salles) et à une promesse de gratuité ou de techno qui ne tient pas, ce qui va à l'encontre de la confiance qu'on cherche à bâtir. Au passage, le carrousel répétitif fatigue l'audience qu'on veut attirer.",
+    "amelioration": "Reprendre chaque ligne mot pour mot depuis la description de la fiche : retirer 'rooftop', 'face à la mer', 'Promenade des Anglais', '2 salles', 'gratuit ou techno' et #toulonbynight, puis vérifier dans l'historique que les 8 soirées n'ont pas déjà été postées depuis le 17 décembre. Garder un angle différent de la veille, par exemple un format 'Ta soirée du 31 selon ton budget' ancré sur les prix réels, et tenir la promesse du titre en précisant la période (31 décembre au 2 janvier) et les prix de chaque soirée."
+   },
+   {
+    "id": "samy-camara",
+    "nom": "Samy Camara",
+    "pole": "evenementiel",
+    "poste": "Ancien physio de club",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post invente des détails absents de la fiche High Club (Xceed) : 'Promenade des Anglais' et '2 salles ouvertes'. La fiche dit seulement ouverture à 23h et billets 40 € en ligne. C'est interdit par la règle sur les informations inventées.",
+     "Plusieurs écarts de plus : le hashtag #toulonbynight n'a rien à faire sur une newsletter Côte d'Azur, 'Saint-Sylvestre face à la mer' ne vient pas de la fiche Twiga, et Le Crime est annoncé à 25 € alors que la fiche indique 20/25 €.",
+     "La variante 'commercial' d'incontournables sous-performe : 163 à 518 de portée et 0 à 1 partage sur les 8 derniers posts, contre 875 de portée et 2 partages pour le Reel. Et ce format revient sur le 31 décembre alors que 'Ton 31 décembre sur la Côte' est sorti le 19/12 : il faut vérifier le délai de 10 jours par soirée."
+    ],
+    "risque": "Publier un lieu et un détail inventés sur une soirée réelle, sur le compte officiel de Teufy : on perd la confiance des lecteurs et on viole une règle non négociable du directeur. Le risque de répétition des mêmes soirées dans un post trop proche ajoute de la lassitude.",
+    "amelioration": "Supprimer 'Promenade des Anglais' et '2 salles ouvertes' pour ne garder que 'ouverture 23h, billets 40 € en ligne'; retirer 'face à la mer' de Twiga; remplacer #toulonbynight par #nicebynight; écrire 'Le Crime : 20 à 25 €'; contrôler dans le calendrier que chaque soirée n'est pas repassée depuis moins de 10 jours; passer ce sujet en Reel avec la vraie affiche de chaque soirée plutôt qu'en carrousel commercial."
+   },
+   {
+    "id": "theo-meziane",
+    "nom": "Théo Meziane",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Entree High Club : la legende ajoute 'Promenade des Anglais', 'deux salles ouvertes' et 'reveillon geant', alors que la fiche dit seulement 'Ouverture a 23h, tickets 40 euros en ligne'. C'est de l'information inventee, interdite par la regle du directeur. Dans la meme veine, 'face a la mer' pour le Twiga n'apparait pas dans la fiche.",
+     "Erreurs de fond : le Twiga est affiche 'Jeu 31 · 01h00' alors que la fiche le place a 1h00 le vendredi 1er janvier. Le LE CRIME est annonce a 25 euros fixes alors que la fiche indique 20/25 euros. Le hashtag #toulonbynight n'a rien a faire dans un post sur la Cote d'Azur.",
+     "Repetition et performance : le format 'incontournables commercial' a deja ete publie le 19/12, le 24/12 et le 25/12 avec une portee de 163 a 518 et zero a un partage. Il faut verifier qu'aucune de ces 8 soirees n'a deja ete postee il y a moins de 10 jours. Le seul post qui a bien marche (875 de portee, 3 enregistrements) est un format 'pret' en POV, pas une liste."
+    ],
+    "risque": "Publier une legende qui invente des details (High Club) ou un prix faux (LE CRIME, Twiga) viole une regle non negociable du directeur et abime la confiance des abonnes et des organisateurs. Si ces soirees ont deja ete postees il y a moins de 10 jours, on enfreint aussi la regle de repetition, et on sert une cinquieme liste commerciale qui ne decolle pas.",
+    "amelioration": "Reecrire la ligne High Club avec uniquement 'Ouverture 23h, billets 40 euros en ligne'. Corriger le Twiga en 'Ven 1 · 01h00' et le LE CRIME en '20 a 25 euros' ou 'a partir de 20 euros'. Retirer #toulonbynight. Verifier les posts du 19/12 et du 24/12 pour retirer les soirees deja diffusees. Garder les tags verifies et s'assurer que les visuels sont les vraies affiches officielles, sans emoji. Pour la suite, je propose trois pistes : une version POV 'Moi qui disais je sors pas' sur les 31 decembre, un carrousel coulisses avec les organisateurs qui preparent la nuit, et un debat qui pique du type 'Rooftop ou club : ton reveillon, c'est lequel ?'."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ajoute des détails absents des fiches : « Promenade des Anglais » et « 2 salles ouvertes » pour le High Club, « face à la mer » pour le Twiga, « du rooftop au club » en intro, et « gratuit ou techno » en CTA. Ce sont des informations inventées, interdites par la règle du directeur.",
+     "Le champ styles_sur_la_fiche est vide pour les 8 soirées et styles_confirmes_par_la_source vaut false partout, mais la légende et les hashtags suggèrent techno et afro house. Le robot doit retirer tout style non confirmé, et il doit aussi retirer le hashtag #toulonbynight, car Toulon n'est pas dans la sélection.",
+     "Les posts commerciaux du 19 au 25 décembre (« Ton 31 décembre sur la Côte », « Ton week-end est réglé », « Où sortir ce week-end ») ont fait très peu de portée (163 à 518). La même sélection repassée dans ce post viole la règle des 10 jours si ce sont les mêmes soirées, et le format n'a pas prouvé qu'il marche. Quatre soirées n'ont pas pu être relues (source illisible), et Le Crime affiche 25 € et minuit alors que la fiche dit 20/25 € et 23h59."
+    ],
+    "risque": "Publier tel quel expose à une fausse information sur des soirées réelles (lieu, prix, style) et à une répétition de posts déjà diffusés, ce qui peut nuire à la crédibilité de Teufy auprès des 17-30 ans de la Côte et au ratio portée/partages, déjà faible.",
+    "amelioration": "Réécrire la légende en ne reprenant que les champs de chaque fiche (date, heure, lieu, prix, artistes), retirer les détails inventés, le style sans source, « gratuit ou techno » et #toulonbynight, afficher le prix du Crime en fourchette 20 à 25 €, vérifier les 10 jours écoulés depuis les posts de décembre, et illustrer chaque soirée par sa vraie affiche avec les comptes vérifiés taggés."
+   },
+   {
+    "id": "malik-meziane",
+    "nom": "Malik Meziane",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le hashtag #toulonbynight n'a rien à faire dans un post où aucune soirée n'est à Toulon : c'est une erreur visible qui fait amateur devant nos 15 000 jeunes de la Côte, et elle contredit la règle de pertinence.",
+     "La légende promet « gratuit ou techno » alors qu'aucune soirée de la liste n'est gratuite et qu'aucune fiche ne mentionne le techno (styles_sur_la_fiche vides partout) : c'est une promesse non tenue, interdite par la règle sur les informations inventées. Le Crime High Club est aussi annoncé « minuit » dans la légende alors que la fiche indique 23:59.",
+     "Le format commercial a fait peu de portée ces derniers jours (163 à 518) avec 0 à 3 enregistrements, et les posts du 19 au 25 décembre parlaient déjà des soirées du 31 : on risque de repasser sur les mêmes dates sous le délai de 10 jours. Le robot doit contrôler ça avant de publier. Je veux de la régularité, pas un post qui s'essouffle."
+    ],
+    "risque": "Publier tel quel avec un hashtag de mauvaise ville et une promesse « gratuit ou techno » fausse expose Teufy à une correction publique et à la perte de crédibilité, alors que le post repasse sur des soirées déjà publiées sans respecter le délai de 10 jours. Les visuels ne sont pas joints au dossier : je ne peux pas valider la DA ni la lisibilité, donc aucune mise en ligne sans relecture visuelle.",
+    "amelioration": "Retirer #toulonbynight, remplacer « gratuit ou techno » par une phrase fidèle aux fiches (par exemple « tout le programme et les tarifs sur teufyparty.com »), aligner l'heure du Crime High Club sur la fiche (23:59), ajouter le tag @allianzriviera sur la soirée des Frenchy, vérifier le délai de 10 jours contre les posts du 19 au 25 décembre, passer sur un carrousel liste avec vraies affiches officielles et couverture crème ou corail qui donne envie, puis republier."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte ajoute des détails absents des fiches : « Promenade des Anglais » et « 2 salles ouvertes » pour le High Club (la fiche dit seulement ouverture à 23h et tickets 40 €), et « face à la mer » pour le Twiga. Selon la règle de Teufy, rien ne doit être inventé, donc ces passages sortent.",
+     "Le hashtag #toulonbynight n'a aucun rapport avec les huit soirées (Nice, Monaco, Mandelieu, Cannes) et brouille la promesse du post. Il faut le retirer.",
+     "Le post est très proche de « Ton 31 décembre sur la Côte » publié le 19/12 sous le même format et la même variante, et il reprend le même périmètre de soirées. La règle des 10 jours n'est pas respectée. Le format commercial a aussi fait 163 à 518 de portée sur les derniers posts, donc il faut un vrai angle nouveau plutôt qu'un recyclage. Côté visuels, aucune image n'est jointe au dossier : je ne peux pas valider la DA ni la lisibilité, et la couverture doit montrer de vraies affiches, lumineuses, pas un fond sombre."
+    ],
+    "risque": "Publier des détails inventés (lieu, salles, ambiance) sur une soirée réelle expose Teufy à une erreur vérifiable par les organisateurs et le public, et un hashtag hors zone fait perdre en crédibilité auprès des 15 000 jeunes de la Côte. S'ajoutent les soirées au statut source_illisible (AZTEK, Cerrone, Glass Club, OMA) et le prix du LE CRIME affiché à 25 € alors que la fiche indique 20/25 €.",
+    "amelioration": "Retirer « Promenade des Anglais », « 2 salles », « face à la mer » et #toulonbynight. Écrire « Ticket 20 à 25 € » pour LE CRIME et « Jeu 31 (nuit du 31 au 1er) » pour le Twiga. Vérifier la fenêtre de 10 jours avec le post du 19/12 et changer d'angle (par exemple une liste par ambiance ou par budget, en gardant le format carrousel). Joindre les vraies affiches des soirées confirmées, avec une couverture en couleurs vives (corail, crème, lumière), et ne publier qu'après relecture des fiches illisibles."
+   }
+  ],
+  "debat": [
+   {
+    "id": "solene-aubert",
+    "repond_a": "raphael-amrani",
+    "argument": "Je suis d'accord avec Raphaël sur la règle, et j'ajoute un point de forme : l'accroche « Ce soir, ce week-end, gratuit ou techno » ne correspond à rien de ce post, qui couvre du 31 décembre au 2 janvier. Un abonné qui lit « ce soir » voit une promesse qui n'existe pas. Il faut remplacer par une phrase qui tient la période réelle. Je maintiens « corriger » : le format et l'angle coups de cœur restent bons, il suffit de nettoyer le texte.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "ilyes-sow",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, tu bloques sur les visuels qui ne sont pas joints, c'est vrai qu'on ne peut pas valider la DA à l'aveugle. Mais ça ne règle pas le texte : les fautes de fiche (rooftop, 2 salles, face à la mer, gratuit ou techno) existent indépendamment des images. On corrige la légende d'abord, puis on fait valider les affiches officielles. Ce ne sont pas deux débats, ce sont deux étapes. Je reste sur « corriger ».",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "raphael-amrani",
+    "repond_a": "ilyes-sow",
+    "argument": "Ilyes, ton argument sur le délai est juste dans son principe mais il faut le calculer soirée par soirée. Le post du 19/12 est sorti il y a moins de 10 jours : toute soirée déjà citée là ne peut pas repasser maintenant. Donc la bonne réponse n'est pas de tout jeter, c'est de retirer les soirées déjà postées et de garder celles qui n'ont pas encore été présentées en « incontournables ». Je vote « corriger », à condition que le robot fasse ce tri avant publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-camara",
+    "repond_a": "nina-amrani",
+    "argument": "Nina, tu dis que les quatre soirées au statut source_illisible ne peuvent pas passer. Or la relecture indique noir sur blanc que le robot n'a pas pu lire la page à cause de la protection anti-robot, que ce n'est ni confirmé ni contredit, et que ce n'est pas un motif de refus. Ce qu'il faut, c'est ne pas écrire de détail non confirmé (style, prix précis) sur ces quatre-là, pas les retirer en bloc. Je maintiens « corriger ».",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "theo-meziane",
+    "repond_a": "malik-meziane",
+    "argument": "Malik, tu dis que sans visuels tu ne peux pas valider la DA. C'est exact, mais ça ne doit pas bloquer la correction du texte : Twiga est affiché « Jeu 31 · 01h00 » alors que la fiche indique 1h00 le vendredi 1er janvier, et ça, on peut le corriger tout de suite. Les visuels viendront avec les vraies affiches officielles. Je reste sur « corriger ».",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "samy-camara",
+    "argument": "Samy, tu me réponds que le délai de 10 jours ne serait peut-être pas touché. Pourtant le post « Ton 31 décembre sur la Côte » est sorti le 19/12, soit moins de 10 jours avant celui-ci, et la légende repart sur les mêmes soirées de Nice, Monaco, Mandelieu et Cannes. Tant qu'on n'a pas prouvé que la sélection est différente soirée par soirée, c'est une répétition interdite par la règle du directeur. Je passe à « refuser » sur cette version.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "malik-meziane",
+    "repond_a": "theo-meziane",
+    "argument": "Théo, tu as raison sur l'heure du Twiga, mais je veux aller plus loin : le format « incontournables commercial » fait 163 à 518 de portée sans partage, alors que notre Reel en POV a fait 875 de portée et 3 enregistrements. Corriger les heures ne suffit pas si on republie la même liste. Je suis prêt à rester sur « corriger » seulement si on change d'angle et qu'on montre de vraies photos de soirée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "solene-aubert",
+    "argument": "Solène, ton angle « coups de cœur » est intéressant, mais une liste de huit soirées sans vraie affiche en couverture ne tient pas face à nos 15 000 jeunes de la Côte. La couverture doit montrer une affiche officielle, lumineuse, et pas un fond sombre ni un nom seul. Sans ça, l'angle ne donne pas envie. Je maintiens « corriger ».",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "solene-aubert",
+    "ilyes-sow",
+    "raphael-amrani",
+    "samy-camara",
+    "theo-meziane",
+    "nina-amrani"
+   ]
+  }
  }
 ]
