@@ -8316,6 +8316,31 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DhaobAqHoXE/",
       "lien_verifie": "https://www.instagram.com/p/DhaobAqHoXE/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Shen Yun – Spectacle",
+      "start": "2027-02-02T19:30:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.nikaia.fr",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Culture",
+        "Spectacle"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Voyage unique au cœur de la Chine antique du 2 au 6 février.",
+      "instagram": [
+        "palaisnikaia"
+      ],
+      "styles_web": true
     }
   ]
 }
