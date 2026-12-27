@@ -3785,13 +3785,13 @@
    "fiche_trouvee": false
   },
   "https://facebook.com/events/1157920890251618#2026-12-29": {
-   "nom": "Afro Love Kizomba - 4 ans du Monkeys",
+   "nom": "Afro Love Kizomba - 3 ans du Monkeys",
    "jour": "2026-12-29",
    "url": "https://www.facebook.com/events/1157920890251618/",
    "lieu": "Monkeys, Saint-Laurent-du-Var",
-   "relu_le": "2026-12-24T07:17:42.523Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
+   "relu_le": "2026-12-27T11:55:56.748Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
    "manquants": [
     "heure",
     "prix",
@@ -3835,9 +3835,9 @@
    "jour": "2027-01-03",
    "url": "https://beehiveevents.app/fr/evenements/nice",
    "lieu": "16 rue Benoit Bunico, Vieux Nice",
-   "relu_le": "2026-12-24T07:17:42.523Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
+   "relu_le": "2026-12-27T11:55:56.748Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
    "manquants": [
     "heure",
     "prix"
@@ -4560,6 +4560,27 @@
     "styles": "source_illisible",
     "artistes": "source_illisible"
    }
+  },
+  "https://explorenicecotedazur.com/en/event/le-nouvel-an-de-ginger-misstik-x-pamelas-restaurant#2026-12-31": {
+   "nom": "Le Nouvel An de Ginger & Misstik x Pamela’s Restaurant",
+   "jour": "2026-12-31",
+   "url": "https://www.explorenicecotedazur.com/en/event/le-nouvel-an-de-ginger-misstik-x-pamelas-restaurant/",
+   "lieu": "Pamela's, Nice",
+   "relu_le": "2026-12-27T11:55:56.748Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "absent_de_la_source",
+    "lieu": "confirme",
+    "prix": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
   }
  },
  "actus": {
@@ -5897,31 +5918,61 @@
     "date": "source_illisible",
     "lieu": "source_illisible"
    }
+  },
+  "actu|2026-12|rock symphony 2028 au palais nikaïa nice": {
+   "titre": "Rock Symphony 2028 au Palais Nikaïa : le grand mélange rock‑orchestral",
+   "source": "https://www.instagram.com/p/DhZ4HC0HVMs/",
+   "relu_le": "2026-12-27T11:55:56.748Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "soiree_dans_agenda": "absent_de_l_agenda",
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "nom": "source_illisible",
+    "date": "source_illisible",
+    "lieu": "source_illisible"
+   }
+  },
+  "actu|2026-12|journée de l an 2027 à l up town nice soirée double espace": {
+   "titre": "Up Town Nice lance sa soirée du Nouvel An 2027 : cocktails, DJ set et entrée à 10 €",
+   "source": "https://www.instagram.com/reel/Dha65TJssmr/",
+   "relu_le": "2026-12-27T11:55:56.748Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "soiree_dans_agenda": "absent_de_l_agenda",
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "nom": "source_illisible",
+    "date": "source_illisible",
+    "lieu": "source_illisible"
+   }
   }
  },
- "tour": 931,
+ "tour": 936,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-27T07:16:59.128Z",
+ "maj": "2026-12-27T11:55:56.748Z",
  "resume": {
-  "soirees_a_venir": 123,
-  "relues_ce_passage": 15,
+  "soirees_a_venir": 124,
+  "relues_ce_passage": 3,
   "soirees": {
    "source_illisible": 167,
-   "confirmee": 37,
+   "confirmee": 38,
    "non_confirmee": 2,
    "contredite": 2,
    "corrigee": 1
   },
   "actus": {
-   "source_illisible": 83,
+   "source_illisible": 85,
    "non_confirmee": 3,
    "confirmee": 1
   },
   "manquants": {
-   "affiche": 35,
+   "affiche": 36,
    "billetterie": 39,
-   "prix": 47,
-   "heure": 21
+   "prix": 49,
+   "heure": 22
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -5950,7 +6001,7 @@
    ]
   },
   {
-   "nom": "Afro Love Kizomba - 4 ans du Monkeys",
+   "nom": "Afro Love Kizomba - 3 ans du Monkeys",
    "jour": "2026-12-29",
    "lieu": "Monkeys, Saint-Laurent-du-Var",
    "manque": [
@@ -6052,6 +6103,16 @@
    ]
   },
   {
+   "nom": "Nameless LIVE",
+   "jour": "2026-12-31",
+   "lieu": "O'Sullivan Mandelieu, Nice",
+   "manque": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
    "nom": "NEW YEAR'S EVE - La compil' Hits 90s 2000s",
    "jour": "2026-12-31",
    "lieu": "Hyatt Regency Palais de la Méditerranée, Nice",
@@ -6089,7 +6150,7 @@
   {
    "nom": "New Year’s Eve at DIVA",
    "jour": "2026-12-31",
-   "lieu": "La Diva, Nice",
+   "lieu": "DIVA, Nice",
    "manque": [
     "prix",
     "affiche",
@@ -6174,6 +6235,14 @@
    ]
   },
   {
+   "nom": "Le Nouvel An de Ginger & Misstik x Pamela’s Restaurant",
+   "jour": "2026-12-31",
+   "lieu": "Pamela's, Nice",
+   "manque": [
+    "affiche"
+   ]
+  },
+  {
    "nom": "Réveillon et DJ set Place du Casino",
    "jour": "2026-12-31",
    "lieu": "Place du Casino, Monaco",
@@ -6196,15 +6265,6 @@
    "lieu": "Le Bal Pop', Toulon",
    "manque": [
     "affiche"
-   ]
-  },
-  {
-   "nom": "Uptown Nice New Year's Eve",
-   "jour": "2026-12-31",
-   "lieu": "Town – Up Town & Down Town, Nice",
-   "manque": [
-    "affiche",
-    "billetterie"
    ]
   },
   {
@@ -6281,7 +6341,7 @@
   {
    "nom": "Réveillon Live & DJ",
    "jour": "2026-12-31",
-   "lieu": "Les folies d'Edmonde, Vieux Nice",
+   "lieu": "16 rue Benoit Bunico, Vieux Nice",
    "manque": [
     "heure",
     "prix"
@@ -6291,6 +6351,15 @@
    "nom": "Soirée du 31 décembre au BDA Bar",
    "jour": "2026-12-31",
    "lieu": "13 Rue Cassini 06300 Nice, Nice",
+   "manque": [
+    "heure",
+    "prix"
+   ]
+  },
+  {
+   "nom": "Eiffel Follie's - Soirée du Réveillon",
+   "jour": "2026-12-31",
+   "lieu": "45 A boulevard du Jardin Exotique, Monaco",
    "manque": [
     "heure",
     "prix"
@@ -6464,7 +6533,7 @@
   {
    "nom": "Dernière soirée avant fermeture",
    "jour": "2027-01-03",
-   "lieu": "Les folies d'Edmonde, Vieux Nice",
+   "lieu": "16 rue Benoit Bunico, Vieux Nice",
    "manque": [
     "heure",
     "prix"

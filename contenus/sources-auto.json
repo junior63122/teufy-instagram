@@ -1255,7 +1255,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T07:16:31.640Z",
+   "teste_le": "2026-12-27T11:55:21.360Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2843,7 +2843,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T07:16:31.640Z",
+   "teste_le": "2026-12-27T11:55:21.360Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2897,7 +2897,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T07:16:31.640Z",
+   "teste_le": "2026-12-27T11:55:21.360Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -3666,7 +3666,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-24T07:17:05.628Z",
+   "teste_le": "2026-12-27T11:55:21.360Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -4519,7 +4519,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T07:16:31.640Z",
+   "teste_le": "2026-12-27T11:55:21.360Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4878,7 +4878,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-24T07:17:05.628Z",
+   "teste_le": "2026-12-27T11:55:21.360Z",
    "soirees": 0,
    "raison": "page illisible ou refusée (HTTP 418)",
    "statut": "a_retester",
@@ -5512,7 +5512,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T07:16:31.640Z",
+   "teste_le": "2026-12-27T11:55:21.360Z",
    "soirees": 5,
    "raison": "5 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -5929,7 +5929,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T07:16:31.640Z",
+   "teste_le": "2026-12-27T11:55:21.360Z",
    "soirees": 3,
    "raison": "3 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -5989,7 +5989,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T07:16:31.640Z",
+   "teste_le": "2026-12-27T11:55:21.360Z",
    "soirees": 9,
    "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
@@ -6040,7 +6040,7 @@
     "poste": "Chef de pôle ingénieurs sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T07:16:31.640Z",
+   "teste_le": "2026-12-27T11:55:21.360Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6066,7 +6066,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T07:16:31.640Z",
+   "teste_le": "2026-12-27T11:55:21.360Z",
    "soirees": 7,
    "raison": "7 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6847,11 +6847,20 @@
    "rejetees": 4,
    "a_retester": 0,
    "soirees_en_plus": 34
+  },
+  {
+   "le": "2026-12-27T11:55:21.360Z",
+   "testes": 11,
+   "nouvelles": 0,
+   "activees": 0,
+   "rejetees": 0,
+   "a_retester": 2,
+   "soirees_en_plus": 34
   }
  ],
  "tour": 292,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-27T07:16:31.640Z",
+ "maj": "2026-12-27T11:55:21.360Z",
  "resume": {
   "actives": 9,
   "rejetees": 274,
