@@ -1,72 +1,10 @@
 {
-  "maj": "2026-12-25T00:12:12.429Z",
-  "du": "2026-12-25",
-  "au": "2027-02-08",
+  "maj": "2026-12-27T07:18:07.278Z",
+  "du": "2026-12-27",
+  "au": "2027-02-10",
   "nb_bruts": 0,
-  "recherches_abouties": "2/24",
+  "recherches_abouties": "2/12",
   "evenements": [
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "After Christmas Party",
-      "start": "2026-12-26T19:00:00.000Z",
-      "venue": "Barracuda",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DhaP9hIq9U4/",
-      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958884121_17967750072250848_2743111108637575265_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vQ5PRSsEw9cQ7kNvwFzDR2w&_nc_oc=AdrsL039EyJlD8Ce5PszTSvUpg0DE2hI_q3nKaA0PHXPc4Nauj1ojtMFyPrQzBB-CDo&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yX0CimzqK1_CKt4PcGw8Kg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVIdtARPUHBZdWbccDJihPqDlKqO48KPDL832R2DHY4aQ&oe=6B2EE4F2",
-      "price": 8,
-      "tags": [
-        "house",
-        "techno",
-        "pop",
-        "electro"
-      ],
-      "description": "Le Barracuda te propose son after Christmas Party le 26 début décembre. Happy‑hour de 20 h à 22 h : un verre acheté, le deuxième offert sur bières, planteurs et softs, et tous les cocktails à 8 €. L’ambiance pirate et festive se poursuit jusqu’à 2 h du matin dans le Carré d’Or à Cannes. Dress code libre, entrée gratuite, pré‑réservation non obligatoire.",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "buzz": 0.6,
-      "buzz_raison": "Première soirée post‑Noël, happy‑hour attractif, lieu connu du public local.",
-      "accroche": "Après Noël, le Barracuda te sert un after festif avec happy‑hour et cocktails à 8 € !",
-      "instagram": [
-        "barracuda.cannes",
-        "trafalbarnice"
-      ],
-      "styles_web": true,
-      "via_veille": true,
-      "offres": [],
-      "images_autres": [
-        "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958884121_17967750072250848_2743111108637575265_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vQ5PRSsEw9cQ7kNvwHQwmqh&_nc_oc=AdqAZtsV61ImQgOBJ8D99S33V2DULdqazrdJeXDW_qoSPtj0wenxIGBkSbLht8u2yA8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ka5GfvfO6jHU2DZJhiaosw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVwkBCCz0pXCWLDOgBnXrf70UN7tm6qVTqBrDvnGnA83w&oe=6B2F1D32"
-      ],
-      "url_verifiee": "https://www.instagram.com/p/DhLcZV9lEak/",
-      "lien_verifie": "https://www.instagram.com/p/DhLcZV9lEak/",
-      "sources_sites": [
-        "Instagram",
-        "instagram.com"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "After Noël",
-      "start": "2026-12-26T19:00:00.000Z",
-      "venue": "Traf’ Bar",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/reel/Dha_coKOnPu/",
-      "image": "",
-      "price": 0,
-      "tags": [],
-      "description": "Le Traf’ Bar à Nice te donne rendez‑vous le 26 décembre de 20 h à 2 h 30 pour son after de Noël. Happy‑hour de 20 h à 22 h, ambiance festive et musique électro pour danser jusqu’au petit matin. Lieu en plein Vieux Nice, entrée libre, pas de pré‑vente nécessaire. Dress code décontracté, soirée réservée aux majeurs.",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "buzz": 0.5,
-      "buzz_raison": "Soirée récurrente, bonne visibilité locale, pas de tête d’affiche mais happy‑hour attractif.",
-      "accroche": "Le Traf’ rouvre ses portes pour un after de Noël jusqu’à 2 h 30 !",
-      "instagram": [
-        "trafalbarnice"
-      ]
-    },
     {
       "source": "web",
       "source_site": "Instagram",
@@ -100,43 +38,6 @@
       "sources_sites": [
         "Instagram",
         "instagram.com"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "La Mescla",
-      "start": "2026-12-26T19:00:00.000Z",
-      "venue": "Gare Maritime de Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DhYQ-swNr9K/",
-      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/963003989_18039758411854803_1081448726362970669_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XShuQ2_uUsYQ7kNvwEegyEd&_nc_oc=AdoCGzDJMkp-3gN1A_Dd4963bYxYzgVj9bWGffQdnb5wLFvzLrLeOMmR6zcMQ0shZhc&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=eSjYvsq3zIfFWnQD0UVF2g&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVnwaeNhdJh4wTvLAc0kLNZl-gZgL1pcgttu6iGJVBVuQ&oe=6B32062B",
-      "price": 0,
-      "tags": [
-        "amapiano",
-        "shatta",
-        "zouk",
-        "dancehall",
-        "bouyon"
-      ],
-      "description": "Ce samedi 26 décembre, la Mescla prend le contrôle de la Gare Maritime de Cannes pour une nuit endiablée. Au programme des sons afro‑latins et caribéens – amapiano, shatta, zouk, dancehall et bouyon – qui feront vibrer la piste de 20h à 2h. L'entrée est libre, alors viens danser sans te ruiner et profite d'une ambiance festive sous les lumières du port. Dress code décontracté, âge minimum 18 ans. Pas de billetterie, juste le plaisir de la danse.",
-      "public_cible": 1,
-      "confiance": 0.9,
-      "buzz": 0.7,
-      "buzz_raison": "Première soirée de fin d'année à la Gare Maritime, line‑up varié, entrée libre, post Instagram avec 128 likes.",
-      "accroche": "La Mescla débarque à la Gare Maritime de Cannes : Amapiano, shatta, zouk, dancehall et bouyon jusqu'à 2h, entrée libre.",
-      "instagram": [
-        "garecroisette"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/reel/DhYQ-swNr9K/",
-      "lien_verifie": "https://www.instagram.com/p/DhSnpeZmsAK/",
-      "age_min": 18,
-      "offres": [],
-      "sources_sites": [
-        "Instagram",
-        "instagram.com/garecroisette"
       ]
     },
     {
@@ -663,7 +564,10 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DhP65VWkRWQ/",
-      "lien_verifie": "https://www.instagram.com/p/DhP65VWkRWQ/"
+      "lien_verifie": "https://www.instagram.com/p/DhP65VWkRWQ/",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -697,88 +601,9 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/reel/DhQhWu1PpBU/",
-      "lien_verifie": "https://www.instagram.com/reel/DhQhWu1PpBU/"
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "X-Mas Party By Nightcore",
-      "start": "2026-12-26T20:00:00.000Z",
-      "venue": "L'Antre Bar Electro Bar à Cocktails",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/x-mas-party-by-nightcore",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,ar_16:9,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/1000049117_qswcsd.jpg",
-      "price": 11,
-      "tags": [
-        "Hard Bounce",
-        "Hard Groove",
-        "Hard Techno",
-        "hard bounce",
-        "hard groove",
-        "hard techno",
-        "techno",
-        "Techno",
-        "Xmas",
-        "Hard",
-        "hardstyle",
-        "Electronic",
-        "hardgroove",
-        "hardbounce",
-        "bouncy",
-        "hardtechno",
-        "Hardgroove",
-        "Hardbounce",
-        "Bouncy",
-        "Hardtechno"
-      ],
-      "description": "Le 26 décembre, L'antre à Nice ouvre ses portes pour une nuit techno de 21h à 02h30. Le line‑up est annoncé en story, avec des stands sur place pour se rafraîchir. La billetterie se trouve dans la bio du compte Instagram, alors réserve vite. Ambiance underground, son lourd et dancefloor plein, parfait pour les 18‑30 ans qui veulent finir l'année en mode électro. Dress code libre, entrée à partir de 0 €, vérifie la billetterie avant de venir.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.65,
-      "buzz_raison": "Soirée underground alternative du week-end de Noël dans le Vieux-Nice.",
-      "accroche": "Session hard groove et hard techno dans le Vieux-Nice avec le collectif Nightcore.",
-      "instagram": [
-        "lantretechno",
-        "nightcoremusic",
-        "nightcore_musicoff"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/x-mas-party-by-nightcore",
-          "prix": 11
-        }
-      ],
-      "sources_sites": [
-        "shotgun.live",
-        "Shotgun.live",
-        "Shotgun",
-        "instagram.com",
-        "Instagram"
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/PHOTO-2026-12-01-19-41-27_gykdw3.jpg",
-        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/1000049117_qswcsd.jpg",
-        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/1000049117_qswcsd.jpg",
-        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958132239_17918289744659506_2218065383411206263_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=o-dNrxspykAQ7kNvwGsI5fO&_nc_oc=AdoFg0SbWvpPO68JGvBWYIlgCoBNrT_KB8-M2Hctr9Q1VMgyO_H9Zld43pex2eFmFmU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=f8wbFh3HoiGriSmiKzjPwA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXfiDh3pBgpM64K6NBIjuyYtcUX5uABFJMOVzmrC9pQJg&oe=6B2444C6",
-        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958132239_17918289744659506_2218065383411206263_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QNg2io-xt_gQ7kNvwG5Praf&_nc_oc=Adq18D5XrDxNbO2MyYVU1ZlfnRSGz-q3jMtreMbMz0Rd9mYf2_zYqXnH_eibd3kh5-Q&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=qbKXsFfS8FZZXRHv1LDmMg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVoWyoCKaecqD5bJHBQKI8AEfpEsTJKim6HAxSVVvRmaA&oe=6B24ED86",
-        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901748_17944876140407529_3506685388050160457_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GyaG9hW6cCUQ7kNvwFKmuql&_nc_oc=AdqDcMlwUDm_jYsGrnNf9w6gIL79npfQgmxGy8ZtIsG5tPWrsnIZID4UcbKpT2OsqZ0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TcYQSEok18_MhpDAVJjXAg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUBtu6t1ehXq-k3lUf_l-LHZDClsOEZKmLM4BlzsZeyJQ&oe=6B2F4639",
-        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901748_17944876140407529_3506685388050160457_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GyaG9hW6cCUQ7kNvwFKmuql&_nc_oc=AdqDcMlwUDm_jYsGrnNf9w6gIL79npfQgmxGy8ZtIsG5tPWrsnIZID4UcbKpT2OsqZ0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1IzXgiGRvrzV9aoqIiMPMg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWZLGwzuzzacbp63NwYtba8JjrEpVRF2MlBGc1fItxqYw&oe=6B2F4639",
-        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958901748_17944876140407529_3506685388050160457_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RK8JgZmP2NsQ7kNvwEQYSBq&_nc_oc=Adpkc59kp9bYUTDXGrClXao97ELui4oE-pMycH5kXwjIUYvHEIfNCjRWGQCtG1xyzGk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=13acM5IcwUr3jE1rD-jpUw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVdH0WTGpetCevsCRsQ-6tkcbR-On6QSvRrUW9b-wlJzQ&oe=6B302739",
-        "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/970393317_17920201434659506_6726410940871698570_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=wEYJ2niGPgsQ7kNvwEHV72X&_nc_oc=AdoL7SY4jCbmmvZ4N6svA4hJd9vlmOECIpfyqlmBmrabiPPi6gdvAeL4Ylak_s-kB9k&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=5wND7BGjTcNAYxtJvvUCbQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVEzTPnjSch7o9Ry3HNW1rMRPlayS1yER_UblYOvD5EQg&oe=6B3163A4"
-      ],
-      "styles_web": true,
-      "via_veille": true,
-      "url_verifiee": "https://shotgun.live/events/x-mas-party-by-nightcore",
-      "lien_verifie": "https://www.instagram.com/reel/DgsodC2R8oA/",
+      "lien_verifie": "https://www.instagram.com/reel/DhQhWu1PpBU/",
       "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "offres_verifiees": [
-        "https://shotgun.live/fr/events",
-        "https://shotgun.live/events/x-mas-party-by-nightcore"
-      ],
-      "age_min": 18
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -911,7 +736,9 @@
       ],
       "images_autres": [
         "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/952458216_17960840697315069_1186091819051998691_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=eVJ3oGgYiI4Q7kNvwE95i2w&_nc_oc=AdoM8pg_ZNd3LbYfrJLLXPfmCxzSyYkcoVUioOcQh0IRM-ATsZYuw9yBMFGlxuVSc1w&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sWyUthxWmFCMCCSFRYrA-Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXb4Fjr-e_3wok2v6PsBZXt_jpombBr7LtSM5x1L8daJA&oe=6B309939"
-      ]
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -942,7 +769,9 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/reel/DhOBPkeBupP/",
       "lien_verifie": "https://www.nikaia.fr",
-      "offres": []
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -971,7 +800,9 @@
       "offres": [],
       "images_autres": [
         "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/958331278_18456319372131431_8040482937958640279_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZCmBpcUxEgUQ7kNvwGQj-tp&_nc_oc=Adrr17qrsDTxeHWLxyRDpsKwjofPXQQ7tGIK98W9CBJwzEqCIX9CeuHujOPvYrZNU_g&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=KlSVzvn1yJ-vWQFV-zhn0A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQU5LwgSU7t0lst8J6moYFxOIZXQcDU0ZEmTaPnicxUN3A&oe=6B2EDB7F"
-      ]
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -996,176 +827,10 @@
         "www.nikaia"
       ],
       "url_verifiee": "https://www.nikaia.fr",
-      "lien_verifie": "https://www.nikaia.fr"
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Kaaris · Live Showcase Exclusif",
-      "start": "2026-12-26T22:30:00.000Z",
-      "venue": "Sky Club – Casino de Beaulieu",
-      "city": "Beaulieu-sur-Mer",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/kaaris-live-showcase-sky-club-casino-de-beaulieu",
-      "image": "https://assets.shotgun.live/image/upload/production/artworks/1E1D3EA5-B08C-48E1-8FF6-B726859D983F_sggbj1.png",
-      "price": 32,
-      "tags": [
-        "Rap",
-        "Trap",
-        "Hip Hop",
-        "rap",
-        "trap",
-        "hip-hop",
-        "Hip-Hop",
-        "Rap français",
-        "rap français"
-      ],
-      "description": "Viens vivre un showcase exclusif de Kaaris, figure emblématique de la trap et du rap français, au Sky Club du casino de Beaulieu-sur-Mer. Au programme de cette édition spéciale fêtes : les plus gros classiques de l'artiste en live, accompagnés par les DJs résidents. Ambiance clubbing VIP, service voiturier et dress code soigné. Début des hostilités à 23h30 avec des places dès 26 euros.",
-      "public_cible": 0.98,
-      "confiance": 0.98,
-      "buzz": 0.95,
-      "buzz_raison": "Showcase d'un pilier du rap français dans un cadre club exclusif.",
-      "accroche": "Le boss de la trap Kaaris en showcase live exclusif au Sky Club.",
-      "instagram": [
-        "kaarisofficiel1",
-        "casinodebeaulieu",
-        "skyclubcotedazur"
-      ],
-      "age_min": 18,
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/kaaris-live-showcase-sky-club-casino-de-beaulieu",
-          "prix": 26
-        }
-      ],
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun"
-      ],
-      "images_autres": [
-        "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/87/b7/f3/87b7f318-9711-881f-5e96-e0457c5cac3e/file_cropped.png/2100x2100bb.webp",
-        "https://assets.shotgun.live/image/upload/production/artworks/1E1D3EA5-B08C-48E1-8FF6-B726859D983F_sggbj1.png",
-        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/1E1D3EA5-B08C-48E1-8FF6-B726859D983F_sggbj1.png"
-      ],
-      "styles_web": true,
+      "lien_verifie": "https://www.nikaia.fr",
+      "offres": [],
       "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/events/kaaris-live-showcase-sky-club-casino-de-beaulieu",
-      "lien_verifie": "https://shotgun.live/fr/events/kaaris-live-showcase-sky-club-casino-de-beaulieu"
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Merry Switch'mas - Devine La Line Up Pour Gagner Ta Place",
-      "start": "2026-12-26T22:30:00.000Z",
-      "venue": "Switch Club",
-      "city": "Roquebrune-sur-Argens",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/merry-switch-mas-devine-la-line-up-pour-gagner-ta-place",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_1920,fl_lossy,f_webp,q_auto:good/production/artworks/SHOTGUN_1_m12pgs.png",
-      "price": 12.99,
-      "tags": [
-        "hard techno",
-        "hard trance",
-        "industrial",
-        "gabber",
-        "bounce",
-        "Hard Techno",
-        "Hard Trance",
-        "Industrial",
-        "Gabber",
-        "Bounce",
-        "Industrial Techno",
-        "industrial techno"
-      ],
-      "description": "Prépare-toi pour une célébration de Noël totalement décalée en format rave warehouse à 360 degrés. Au programme : scénographie immersive avec Père Noël géant, grande tablée festive et photocall dès l'entrée. Le line-up réunit les résidents des collectifs Switch et Sud Spicious dans une série de B2B secrets. Enfile ton pull de Noël le plus hideux pour tenter de remporter ta place pour le réveillon. Rendez-vous de 23h30 à 05h30 à Roquebrune-sur-Argens dès 12,99 €.",
-      "public_cible": 0.95,
-      "confiance": 0.98,
-      "buzz": 0.75,
-      "buzz_raison": "Concept décalé de rave de Noël 360 avec concours et pass réveillon à gagner.",
-      "accroche": "Père Noël géant, rave 360 et concours du pull le plus moche au Switch Club.",
-      "instagram": [
-        "sud_spicious",
-        "switchclubnice",
-        "boticka_dj"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/merry-switch-mas-devine-la-line-up-pour-gagner-ta-place",
-          "prix": 0
-        }
-      ],
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun"
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/production/artworks/SHOTGUN_1_m12pgs.png",
-        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/SHOTGUN_4_ami7jb.png"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/events/merry-switch-mas-devine-la-line-up-pour-gagner-ta-place",
-      "lien_verifie": "https://shotgun.live/fr/events",
-      "offres_verifiees": [
-        "https://shotgun.live/fr/events/merry-switch-mas-devine-la-line-up-pour-gagner-ta-place"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun.live",
-      "name": "Black Code - Dress In Black - Oma Club",
-      "start": "2026-12-26T22:55:00.000Z",
-      "venue": "OMA CLUB",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/black-code-dress-in-black-oma-club-26-12",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/PHOTO-2026-12-01-19-41-27_gykdw3.jpg",
-      "price": 14.3,
-      "tags": [
-        "House",
-        "Hip Hop",
-        "Afro House",
-        "house",
-        "hip-hop",
-        "afro house",
-        "Hip-Hop"
-      ],
-      "description": "L'OMA Club lance sa soirée concept Black Code en plein centre-ville de Nice. Aux platines, DJ Karl Zen K assure la sélection entre house, hip-hop et afro house pour faire vibrer le dancefloor. La règle du jeu est simple : viens entièrement habillé en noir pour profiter des avantages réservés aux clubbers. Rendez-vous le samedi 26 décembre dès 23h55 avec des entrées régulières à 14,30 euros incluant une conso.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.65,
-      "buzz_raison": "Concept vestimentaire thématique dans un club prisé du centre niçois.",
-      "accroche": "Sortie stylée tout en noir avec gros sons house et hip-hop à l'OMA.",
-      "instagram": [
-        "omaofficialclub",
-        "omaclubnice",
-        "oma_club_"
-      ],
-      "age_min": 18,
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/black-code-dress-in-black-oma-club-26-12",
-          "prix": 14.3
-        }
-      ],
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun"
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/5B605F02-AA55-4FE3-9847-F863AD5EC2DD_mjlgyc.png",
-        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/7_mai_2026_%C3%A0_21_38_39_q1gmns.png"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/events/black-code-dress-in-black-oma-club-26-12",
-      "lien_verifie": "https://shotgun.live/fr/events/black-code-dress-in-black-oma-club-26-12"
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -2563,57 +2228,6 @@
     {
       "source": "web",
       "source_site": "shotgun.live",
-      "name": "Dj Set - Nico Pac",
-      "start": "2026-12-26T19:30:00.000Z",
-      "venue": "Mama Shelter Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/dj-set-nico-pac",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,ar_16:9,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/WhatsApp-Image-2026-02-25-at-10.33.18_ppxsne.webp",
-      "price": 0,
-      "tags": [
-        "Soul",
-        "Funk",
-        "R&B",
-        "Groove",
-        "soul",
-        "funk",
-        "disco house",
-        "deep house",
-        "rnb",
-        "house",
-        "R&B old school",
-        "House"
-      ],
-      "description": "Rends-toi au Mama Shelter Nice sur le boulevard de Riquier pour un afterwork musical le samedi soir. Nico Pac prend les commandes des platines avec une sélection chaleureuse mêlant soul, funk, disco house et deep house. L'événement se déroule de 20h30 à minuit avec accès totalement libre. C'est le spot idéal pour siroter un cocktail signature et lancer ton samedi soir entre amis.",
-      "public_cible": 0.8,
-      "confiance": 0.95,
-      "buzz": 0.55,
-      "buzz_raison": "Entrée gratuite dans un lieu branché du quartier Riquier un samedi soir.",
-      "accroche": "Groove, funk et R&B old school en entrée libre au Mama Shelter Nice.",
-      "instagram": [
-        "mamashelternice",
-        "nicopac_dj"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/dj-set-nico-pac",
-          "prix": 0
-        }
-      ],
-      "sources_sites": [
-        "shotgun.live",
-        "Shotgun"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/dj-set-nico-pac",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
       "name": "Mansory Muzik - Tech-House / Techno",
       "start": "2026-12-27T04:00:00.000Z",
       "venue": "L'Antre Bar Electro Bar à Cocktails",
@@ -2965,47 +2579,6 @@
     },
     {
       "source": "web",
-      "source_site": "bizouk.com",
-      "name": "Xmas After Christmas",
-      "start": "2026-12-26T19:00:00.000Z",
-      "venue": "Le Skipper",
-      "city": "Saint-Mandrier-sur-Mer",
-      "address": "",
-      "url": "https://bizouk.com/events/details/xmas-after-christmas/136088",
-      "image": "https://thumb.bizouk.com/t/width=800,height=1067,fit=scale-down/events/images/13/60/88/136088_c2da7fe01cc864e3ae5a5968f0b628c2.png?v=2",
-      "price": 20.99,
-      "tags": [
-        "zouk",
-        "kompa",
-        "afro-caribéen"
-      ],
-      "description": "Envie de prolonger les fêtes au bord de l'eau ? Direction Le Skipper à Saint-Mandrier pour la Xmas After Christmas. Aux platines, DJ Feeling et DJ Toys envoient le meilleur des sons zouk, kompa et afro-caribéens pour danser jusqu'à 3h du matin. Une formule repas avec couscous marocain est proposée dès 20,99 euros sur réservation. Pense à bloquer ta prévente sur Bizouk pour assurer ta soirée festive en bord de mer.",
-      "public_cible": 0.7,
-      "confiance": 0.95,
-      "buzz": 0.55,
-      "buzz_raison": "Duo local DJ Feeling et DJ Toys pour un after-Christmas caribéen en bord de mer.",
-      "accroche": "Prolonge Noël au bord de l'eau avec DJ Feeling et DJ Toys aux sons caribéens et zouk !",
-      "instagram": [
-        "culturecaraibes83"
-      ],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "bizouk.com",
-          "url": "https://www.bizouk.com/events/details/xmas-after-christmas/136088",
-          "prix": 20
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://bizouk.com/events/details/xmas-after-christmas/136088",
-      "lien_verifie": "https://bizouk.com/events/details/xmas-after-christmas/136088",
-      "offres_verifiees": [
-        "https://www.bizouk.com/events/details/xmas-after-christmas/136088"
-      ]
-    },
-    {
-      "source": "web",
       "source_site": "provence-alpes-cotedazur.com",
       "name": "Réveillon de la Saint Sylvestre",
       "start": "2026-12-31T15:30:00.000Z",
@@ -3033,44 +2606,6 @@
       "offres": [],
       "billetterie_cherchee": true,
       "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Error 404 X Velvet By Mathias D. & Bloody",
-      "start": "2026-12-26T22:30:00.000Z",
-      "venue": "Inda House",
-      "city": "Carqueiranne",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/error-404-x-velvet-by-mathias-d-bloody-26-12-26",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/SAM_26-12_INDA-CHRISTMAS-HOUSE_shotgun-1920x1080_ktxlme.png",
-      "price": 5.99,
-      "tags": [
-        "house",
-        "deep house",
-        "tech house"
-      ],
-      "description": "L'Inda House à Carqueiranne fête Noël avec son édition INDA Christmas House le samedi 26 décembre de 23h30 à 05h00. La soirée fusionne deux résidences phares, Velvet et Error 404. Côté platines, retrouve Mathias D., DJ et producteur tech-house reconnu, accompagné de Bloody. Les billets d'entrée démarrent à seulement 5,99 euros sur Shotgun pour faire le plein de house et de tech-house.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.65,
-      "buzz_raison": "Co-production entre deux collectifs locaux et tarif d'entrée très attractif.",
-      "accroche": "Mathias D. et Bloody aux platines pour une nuit house et tech house sous les 6 euros.",
-      "instagram": [
-        "indahouse_concept",
-        "error404_events",
-        "mathias_d_music"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/error-404-x-velvet-by-mathias-d-bloody-26-12-26",
-          "prix": 5.99
-        }
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://shotgun.live/fr/events/error-404-x-velvet-by-mathias-d-bloody-26-12-26",
-      "lien_verifie": "https://shotgun.live/fr/events/error-404-x-velvet-by-mathias-d-bloody-26-12-26"
     },
     {
       "source": "web",
@@ -3324,7 +2859,9 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://shotgun.live/fr/events/la-mescla-2027-le-31-en-lieu-secret-la-garde-83",
-      "lien_verifie": "https://shotgun.live/fr/events/la-mescla-2027-le-31-en-lieu-secret-la-garde-83"
+      "lien_verifie": "https://shotgun.live/fr/events/la-mescla-2027-le-31-en-lieu-secret-la-garde-83",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3367,7 +2904,9 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://shotgun.live/fr/events/gatsby-night-reveillon",
-      "lien_verifie": "https://shotgun.live/fr/events/gatsby-night-reveillon"
+      "lien_verifie": "https://shotgun.live/fr/events/gatsby-night-reveillon",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3703,49 +3242,6 @@
       "lien_verifie": "https://shotgun.live/fr/events/local-presente-phase",
       "images_autres": [
         "https://assets.shotgun.live/image/upload/c_limit,ar_16:9,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/033277bd-d24a-466f-8235-1b8e50d88a3b_njcexg.jpg"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "highclub.fr",
-      "name": "Christmas Party",
-      "start": "2026-12-26T22:59:00.000Z",
-      "venue": "High Club",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.highclub.fr/events/",
-      "image": "https://www.highclub.fr/wp-content/uploads/2022/08/193A6968-192B-40EE-9DF0-53122D721470.jpg",
-      "price": 0,
-      "tags": [
-        "Généraliste",
-        "Hip-Hop",
-        "House",
-        "Reggaeton",
-        "Shatta",
-        "electro",
-        "techno"
-      ],
-      "description": "Le plus grand complexe de nuit nicois t'accueille pour sa grande Christmas Party sur la Prom'. Les DJs residents prennent les platines des deux salles pour mixer sons clubbing, hip-hop, reggaeton et shatta. Les portes ouvrent a 23h59 pour une nuit festive jusqu'au petit matin. N'oublie pas ta carte d'identite a l'entree car l'acces est reserve aux majeurs.",
-      "public_cible": 0.9,
-      "confiance": 0.85,
-      "buzz": 0.6,
-      "buzz_raison": "Rendez-vous de Noël dans le plus grand club de la Promenade des Anglais.",
-      "accroche": "Fête Noël en grand format sur la Promenade des Anglais dans les deux salles du High !",
-      "instagram": [
-        "highclubnice"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.highclub.fr/events/",
-      "lien_verifie": "https://www.highclub.fr/events/",
-      "via_veille": true,
-      "age_min": 18,
-      "offres": [],
-      "sources_sites": [
-        "highclub.fr",
-        "instagram.com"
-      ],
-      "images_autres": [
-        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/966321142_18119468222607553_3765247348939772486_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=d5noHkpXawcQ7kNvwEoO9lq&_nc_oc=Adrm1bjyYxAELIkSHjwJUiAm72EXeri57lUnsZMBIykAb7cFgmJDu-9LwVStTxifaUc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Y3tikOEAnaUQR0KmK8829Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUyrVOu_mljTjonwAPw7XEUz-KyEMgGaehVCAfqgIZGEw&oe=6B308F86"
       ]
     },
     {
@@ -5603,71 +5099,6 @@
     },
     {
       "source": "web",
-      "source_site": "instagram.com",
-      "name": "SHATTA – Noël aux couleurs des Caraïbes",
-      "start": "2026-12-26T21:00:00.000Z",
-      "venue": "116 Av. de Digne",
-      "city": "La Garde",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhLOw-NDdNQ/",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/966321385_18131222539917771_734801546170338931_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lZQ5xCi9bIkQ7kNvwHjeQVX&_nc_oc=Adra62BtAihtEHZP0IkgDCDjiDm8U2cXRhn1_lfreRzRogAsxLJlQQ5uyfZYAjQyKso&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=2TWnwKm-4uNjRj7zNQqfIw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW32RwpxQksT2GXxjhuD5hUhu5IDI1Gsbvlze9gHouQjQ&oe=6B2ED1DC",
-      "price": null,
-      "tags": [
-        "shatta",
-        "dancehall",
-        "afro house"
-      ],
-      "description": "Le samedi 26 décembre, le Naho Club propose une soirée SHATTA aux couleurs de Noël, mêlant dancehall, shatta et afro house. Line‑up : delviinleak qui fait vibrer la piste. Lieu : 116 Av. de Digne, La Garde, ouvert jusqu’à 2 h. Dress code : tenues tropicales ou festives, ambiance chaleureuse et décorations de Noël. Réservations au 06 61 42 26 51, entrée libre mais place limitée, arrive tôt pour profiter de la vibe caribéenne.",
-      "public_cible": 0.92,
-      "confiance": 0.9,
-      "buzz": 0.68,
-      "buzz_raison": "Première soirée shatta de la saison, line‑up unique, date de week‑end, forte visibilité Instagram.",
-      "accroche": "Fête les îles le 26 dec avec du shatta, du dancehall et delviinleak aux platines !",
-      "instagram": [
-        "naho_club"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/DhLOw-NDdNQ/",
-      "lien_verifie": "https://www.instagram.com/p/DhLOw-NDdNQ/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "name": "After Christmas Party – Trafalbar Nice",
-      "start": "2026-12-26T19:00:00.000Z",
-      "venue": "3 Rue Barillerie",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhLeG_PlChm/",
-      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958273771_18172042507471955_3185741576892597522_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=g0encTGm8bYQ7kNvwGD4Xt0&_nc_oc=AdrIImXz3gZ3jPCrU5U1JFycHJZjtuK8l26EXSneIczdAW8lVuPBvd_vyCwHiKNfC_4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=jZR9rLdYOEOvmnrPw3ilcw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVinauUeiSKHlyjMnprPV4KPZ_tjv8ZgOeIW_r5RC06Gg&oe=6B2EF257",
-      "price": null,
-      "tags": [
-        "house",
-        "techno",
-        "pop",
-        "electro"
-      ],
-      "description": "Le 26 décembre, le Trafalbar de Nice ouvre ses portes de 20 h à 2h30 pour une after‑Christmas Party. Happy hour 20‑22 h (1 acheté = 1 offert) et tous les planteurs à 10 €. Lieu : 3 Rue Barillerie, Vieux Nice. Dress code : soirée décontractée, ambiance électro/house. Entrée libre, boissons à prix promo, idéal pour prolonger les festivités de fin d’année.",
-      "public_cible": 0.87,
-      "confiance": 0.9,
-      "buzz": 0.53,
-      "buzz_raison": "Événement local avec promos boissons, visibilité Instagram moyenne, date de week‑end.",
-      "accroche": "Nice garde la fête jusqu’au 2 h 30 avec l’After Christmas Party du Trafalbar !",
-      "instagram": [
-        "trafalbarnice",
-        "barracuda.cannes"
-      ],
-      "styles_web": true,
-      "via_veille": true,
-      "offres": [],
-      "images_autres": [
-        "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958273771_18172042507471955_3185741576892597522_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=g0encTGm8bYQ7kNvwHgKcFO&_nc_oc=AdqQKZ9nwTURwJeZdf-aYRqL8SAQt-js-HVPWBiM4ww6u7juDa0SXyig6JNgiLtYwx4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=BoMZLjv7qg-_vkAoDN5_SA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUkMwKPxs4W358P09gLNaEo-1DjVru3GZLqyQqgyHnAwQ&oe=6B2F2A97"
-      ],
-      "url_verifiee": "https://www.instagram.com/p/DhLeG_PlChm/",
-      "lien_verifie": "https://www.instagram.com/p/DhLeG_PlChm/"
-    },
-    {
-      "source": "web",
       "source_site": "ticketmaster.fr",
       "name": "SUZANE – MILLENIUM TOUR",
       "start": "2027-01-17T18:00:00.000Z",
@@ -5769,48 +5200,6 @@
       ],
       "offres_verifiees": [
         "https://www.montecarlosbm.com/fr/agenda/la-rascasse-celebre-le-nouvel-an"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "Solly Smith au Twiga Monte-Carlo",
-      "start": "2026-12-26T19:00:00.000Z",
-      "venue": "Twiga Monte-Carlo",
-      "city": "Monaco",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhNL1ATAM-w/",
-      "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958155385_18669207145026487_5718232629501365322_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Hj8QmpAIK8AQ7kNvwGP51Lu&_nc_oc=Adqk0GEnR0WJ7CnvO96S6oLOssOjimYRGhxcSOF1uBGfCqF8J1Ms7qdrv62iqGFiPRY&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=lJSZTOmYfdUADj1jyo7BWg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXIy6OnIJPgHOGzqwYhiRomgPCfRtDP2wJa6Fdg-Nu52g&oe=6B2EDF18",
-      "price": null,
-      "tags": [
-        "clubbing",
-        "house",
-        "electro",
-        "dinner‑party"
-      ],
-      "description": "Le Twiga Monte-Carlo t'invite à poursuivre les célébrations festives entre dîner et dancefloor le samedi 26 décembre. Solly Smith sera derrière les platines pour enflammer le club monégasque tout au long de la nuit. Rendez-vous au Grimaldi Forum à Monaco pour prolonger l'ambiance des fêtes en musique.",
-      "public_cible": 0.65,
-      "confiance": 0.8,
-      "buzz": 0.55,
-      "buzz_raison": "Lieu réputé de la vie nocturne monégasque avec Solly Smith aux platines le week-end de Noël.",
-      "accroche": "Prolonge les festivités de Noël au Twiga Monte-Carlo sur le set de Solly Smith.",
-      "instagram": [
-        "twigamontecarlo",
-        "solly_smith"
-      ],
-      "styles_web": true,
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://www.instagram.com/p/DhNL1ATAM-w/",
-      "lien_verifie": "https://www.instagram.com/p/DhNL1ATAM-w/",
-      "via_veille": true,
-      "sources_sites": [
-        "Instagram",
-        "instagram.com"
-      ],
-      "images_autres": [
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958155385_18669207145026487_5718232629501365322_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Hj8QmpAIK8AQ7kNvwG6aexS&_nc_oc=Adq3Tfu53mN0Wk-ksMOk7cTx2baogBsrXBU2Q_pt8kZverZd2rAh8qW7YmkQjxjPKUc&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-gAAqaWuiV9IlpvYM8dOGQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVWdf4tnT_Yk2PnXASvu875iyDfq13LwJM0VWlTEx43KQ&oe=6B2F87D8"
       ]
     },
     {
@@ -6225,58 +5614,6 @@
       "offres_cherchees": true,
       "url_verifiee": "https://shotgun.live/fr/events",
       "lien_verifie": "https://shotgun.live/fr/events"
-    },
-    {
-      "source": "web",
-      "source_site": "Estérel Côte d'Azur / Ville de Fréjus",
-      "name": "Fréjus White Winter Party",
-      "start": "2026-12-26T18:00:00.000Z",
-      "venue": "Place Formigé",
-      "city": "Fréjus",
-      "address": "",
-      "url": "https://www.frejus.fr/fete-manifestation/frejus-white-winter-party/",
-      "image": "https://cdn-az.allevents.in/events2/banners/147360f0253d98a908d20c13b340ce9e9216c8f85b34dca156569ea1a511cb6d-rimg-w640-h960-dcc81818-gmir?v=1795632657",
-      "price": 0,
-      "tags": [
-        "clubbing",
-        "électro",
-        "open format",
-        "Généraliste",
-        "Open format",
-        "Hits festifs",
-        "Electro pop"
-      ],
-      "description": "Viens prolonger l'ambiance des fêtes en plein air sur la Place Formigé avec la White Winter Party. Au programme : DJ set festif sous les illuminations, chalets gourmands pour boire un verre et grignoter entre potes, le tout avec un dress code blanc suggéré. C'est en accès libre de 19h00 à minuit en plein centre historique de Fréjus. Le bon plan idéal et gratuit pour lancer ton samedi soir.",
-      "public_cible": 0.75,
-      "confiance": 0.85,
-      "buzz": 0.6,
-      "buzz_raison": "Grand rassemblement dancefloor hivernal gratuit au centre de Fréjus.",
-      "accroche": "Dancefloor en plein air et DJ set festif en plein cœur historique de Fréjus.",
-      "instagram": [
-        "villedefrejus",
-        "esterelcotedazur",
-        "frejustourisme"
-      ],
-      "offres": [
-        {
-          "plateforme": "frejus.fr",
-          "url": "https://www.frejus.fr/fete-manifestation/frejus-white-winter-party/",
-          "prix": 0
-        }
-      ],
-      "sources_sites": [
-        "Estérel Côte d'Azur / Ville de Fréjus",
-        "AllEvents"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.frejus.fr/fete-manifestation/frejus-white-winter-party/",
-      "lien_verifie": "https://www.esterel-cotedazur.com/",
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "offres_verifiees": [
-        "https://www.frejus.fr/fete-manifestation/frejus-white-winter-party/"
-      ],
-      "correction": "21/12/2026 : début corrigé à 19 h (heure de Paris), comme l'affiche officielle (19H00 - 0H00) et le texte de la fiche (« de 19h00 à minuit ») ; la fiche indiquait 18 h."
     },
     {
       "source": "web",
@@ -8416,33 +7753,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Soirée Noël La Diva 26 déc.",
-      "start": "2026-12-26T19:00:00.000Z",
-      "venue": "La Diva, Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhDBzHQtzUU/",
-      "image": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/966320497_17983131414150926_1934895403131476919_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iBHIN9x8jz8Q7kNvwH7RIOw&_nc_oc=AdqpfqALIe28kNKF5hjiVKBKMqhWucMw4u9Yd7r2DY3QNZXZ8pAKiMBf-Fwegm8cl4A&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1S5mcMI_mxTsaLrGJbKMgA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQX_67yCc4H4T3bYzDyOFXPOSm930J7RtydEzYMHvnsA4A&oe=6B2B8BEE",
-      "price": 35,
-      "tags": [
-        "pop",
-        "electro"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Cocktail, dîner et live le 26 déc. à La Diva",
-      "instagram": [
-        "diva__restaurant"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/DhDBzHQtzUU/",
-      "lien_verifie": "https://www.instagram.com/p/DhDBzHQtzUU/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Offre de billets cadeaux 2027",
       "start": "2026-12-31T23:00:00.000Z",
       "venue": "Nice",
@@ -8461,34 +7771,6 @@
       ],
       "url_verifiee": "https://panda-events.com",
       "lien_verifie": "https://panda-events.com"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Technoël – Deuxième édition",
-      "start": "2026-12-26T19:00:00.000Z",
-      "venue": "L’Antre, Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhIXV4rDbQn/",
-      "image": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/966321311_18106361516655466_3211301918997006065_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=MzqMiBFo4msQ7kNvwErb8E6&_nc_oc=AdpAYKsMpiZoJ1k7z32GZQ_9mbt_ELaQv0JPzOXSXvfkLI4WXooxIs-gvyj2uPKZ_mo&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=O5dMN347kSf68nMpXSTrSQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVX5gxIxIO1xkHT6tPy8PXm1CJw8cEnAZo4S1shP_gzTw&oe=6B2D4892",
-      "price": null,
-      "tags": [
-        "Techno",
-        "Hardgroove",
-        "Bounce"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Deuxième soirée Technoël à l’Antre, tickets gratuits, déguisement prioritaire.",
-      "instagram": [
-        "prostcrastination"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/DhIXV4rDbQn/",
-      "lien_verifie": "https://www.instagram.com/p/DhIXV4rDbQn/"
     },
     {
       "source": "web",
@@ -8983,33 +8265,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Technoël 2",
-      "start": "2026-12-26T19:00:00.000Z",
-      "venue": "Dieze Warehouse, Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhYSLfSjehm/",
-      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/966321051_18107077955655466_5166335280244587505_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0XGltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2SQ7ULwSinEQ7kNvwH1Ajbr&_nc_oc=AdrV82JY6Qk04yZp2eCH2SgqeqPNf68ZnENGd7PmA2eQVaUfOEanpgqBufECHiF7BY8&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com",
-      "price": null,
-      "tags": [
-        "techno",
-        "festif"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Technoël 2 : soirée techno gratuite et déguisée le 26 déc. à Nice",
-      "instagram": [
-        "prostcrastination"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/DhYSLfSjehm/",
-      "lien_verifie": "https://www.instagram.com/p/DhYSLfSjehm/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Roman Doduik – Les Plages du Rire",
       "start": "2027-01-22T19:00:00.000Z",
       "venue": "Le Dix‑Huit — 18 boulevard Carabacel, Nice",
@@ -9037,29 +8292,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Saturday Night Fever",
-      "start": "2026-12-26T21:00:00.000Z",
-      "venue": "Bulldog Pompei, Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhXehMOIoUQ/",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/985193414_18221689684369532_967243461647958795_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vYGAOfdZ2e8Q7kNvwFt2pOj&_nc_oc=AdpKA_PoxwEOPe_jCktHeA6F2TQi45p25mD_-rJC4rSqtxkzf7rjPVm6_c_CUDJ8pJ4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=lnKFT3fH9r6VNs156R8ioQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW-4Z5wh1elAcr4UGRDBfjiRq_0BeTAyKTwhou1uTDKcg&oe=6B35BC25",
-      "price": null,
-      "tags": [],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Soirée hebdomadaire chaque samedi avec DJ Kenzo.",
-      "instagram": [
-        "bulldogpompeipub"
-      ],
-      "url_verifiee": "https://www.instagram.com/p/DhXehMOIoUQ/",
-      "lien_verifie": "https://www.instagram.com/p/DhXehMOIoUQ/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Girls Only Shatta Land",
       "start": "2027-01-02T19:00:00.000Z",
       "venue": "La Nuit",
@@ -9081,9 +8313,35 @@
         "bringue_party",
         "la.nuit.paris"
       ],
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhaobAqHoXE/",
+      "lien_verifie": "https://www.instagram.com/p/DhaobAqHoXE/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Shen Yun – Spectacle",
+      "start": "2027-02-02T19:30:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.nikaia.fr",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Culture",
+        "Spectacle"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Voyage unique au cœur de la Chine antique du 2 au 6 février.",
+      "instagram": [
+        "palaisnikaia"
+      ],
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-26T23:42:40.633Z",
-  "echec_web": "2026-12-26T21:16:13.968Z"
+  "maj_instagram": "2026-12-27T08:18:38.861Z"
 }

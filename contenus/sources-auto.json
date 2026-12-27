@@ -1255,7 +1255,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-26T11:47:20.841Z",
+   "teste_le": "2026-12-27T07:16:31.640Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2843,7 +2843,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-26T11:47:20.841Z",
+   "teste_le": "2026-12-27T07:16:31.640Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2897,7 +2897,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-26T11:47:20.841Z",
+   "teste_le": "2026-12-27T07:16:31.640Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4519,7 +4519,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-26T11:47:20.841Z",
+   "teste_le": "2026-12-27T07:16:31.640Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -5512,26 +5512,11 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-26T11:47:20.841Z",
-   "soirees": 8,
-   "raison": "8 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-27T07:16:31.640Z",
+   "soirees": 5,
+   "raison": "5 soirée(s) future(s) dans la zone",
    "statut": "active",
    "exemples": [
-    {
-     "nom": "X-mas party by Nightcore",
-     "debut": "2026-12-26T20:00:00.000Z",
-     "lieu": "Nightcore music, Nice"
-    },
-    {
-     "nom": "BLACK CODE - DRESS IN BLACK - OMA CLUB - 26.12",
-     "debut": "2026-12-26T22:55:00.000Z",
-     "lieu": "Oma Club, Nice"
-    },
-    {
-     "nom": "MANSORY MUZIK - Tech-House / Techno",
-     "debut": "2026-12-27T04:00:00.000Z",
-     "lieu": "L'Antre, Nice"
-    },
     {
      "nom": "AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 31.12",
      "debut": "2026-12-31T18:00:00.000Z",
@@ -5541,9 +5526,24 @@
      "nom": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
      "debut": "2026-12-31T21:00:00.000Z",
      "lieu": "Les Nuits Insolentes, Nice"
+    },
+    {
+     "nom": "31 · THE OTHER SIDE · NEW YEAR’S EVE · SKY CLUB",
+     "debut": "2026-12-31T22:00:00.000Z",
+     "lieu": "Casino de Beaulieu, Beaulieu-sur-Mer"
+    },
+    {
+     "nom": "Nouvel An : Je Dis Techno + After",
+     "debut": "2026-12-31T22:00:00.000Z",
+     "lieu": "Je Dis Techno, Nice"
+    },
+    {
+     "nom": "NYE 2027 - SPÉCIAL GUEST « DAVY »- OMA CLUB - 31.12",
+     "debut": "2026-12-31T22:30:00.000Z",
+     "lieu": "Oma Club, Nice"
     }
    ],
-   "soirees_publiees": 8,
+   "soirees_publiees": 5,
    "activee_le": "2026-12-22"
   },
   {
@@ -5929,26 +5929,11 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-26T11:47:20.841Z",
-   "soirees": 6,
-   "raison": "6 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-27T07:16:31.640Z",
+   "soirees": 3,
+   "raison": "3 soirée(s) future(s) dans la zone",
    "statut": "active",
    "exemples": [
-    {
-     "nom": "X-mas party by Nightcore",
-     "debut": "2026-12-26T20:00:00.000Z",
-     "lieu": "Nightcore music, Nice"
-    },
-    {
-     "nom": "BLACK CODE - DRESS IN BLACK - OMA CLUB - 26.12",
-     "debut": "2026-12-26T22:55:00.000Z",
-     "lieu": "Oma Club, Nice"
-    },
-    {
-     "nom": "MANSORY MUZIK - Tech-House / Techno",
-     "debut": "2026-12-27T04:00:00.000Z",
-     "lieu": "L'Antre, Nice"
-    },
     {
      "nom": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
      "debut": "2026-12-31T21:00:00.000Z",
@@ -5958,9 +5943,14 @@
      "nom": "Nouvel An : Je Dis Techno + After",
      "debut": "2026-12-31T22:00:00.000Z",
      "lieu": "Je Dis Techno, Nice"
+    },
+    {
+     "nom": "NYE 2027 - SPÉCIAL GUEST « DAVY »- OMA CLUB - 31.12",
+     "debut": "2026-12-31T22:30:00.000Z",
+     "lieu": "Oma Club, Nice"
     }
    ],
-   "soirees_publiees": 6,
+   "soirees_publiees": 3,
    "activee_le": "2026-12-23"
   },
   {
@@ -5999,9 +5989,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-26T11:47:20.841Z",
-   "soirees": 13,
-   "raison": "13 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-27T07:16:31.640Z",
+   "soirees": 9,
+   "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
@@ -6010,32 +6000,32 @@
    "statut": "active",
    "exemples": [
     {
-     "nom": "Concert : What elle's",
-     "debut": "2026-12-26T22:59:00.000Z",
-     "lieu": "Port Hercule – quai Albert Ier, Monaco"
+     "nom": "Nouvel An : Je Dis Techno + After",
+     "debut": "2026-12-31T22:59:00.000Z",
+     "lieu": "8 Rue Sacha-Guitry, Nice"
     },
     {
-     "nom": "The Serial Band",
-     "debut": "2026-12-26T22:59:00.000Z",
-     "lieu": "15 Rue Auguste Gal, Nice"
+     "nom": "New Year 2027 · High Club",
+     "debut": "2026-12-31T22:59:00.000Z",
+     "lieu": "45 Promenade des Anglais, Nice"
     },
     {
-     "nom": "Live Music",
-     "debut": "2026-12-26T22:59:00.000Z",
+     "nom": "Réveillon Live & DJ",
+     "debut": "2026-12-31T22:59:00.000Z",
      "lieu": "16 rue Benoit Bunico, Vieux Nice"
     },
     {
-     "nom": "X-mas party by Nightcore",
-     "debut": "2026-12-26T22:59:00.000Z",
-     "lieu": "22 bis Rue Benoît Bunico, Nice"
+     "nom": "Soirée du 31 décembre au BDA Bar",
+     "debut": "2026-12-31T22:59:00.000Z",
+     "lieu": "13 Rue Cassini 06300 Nice, Nice"
     },
     {
-     "nom": "Saturday Night Fever",
-     "debut": "2026-12-26T22:59:00.000Z",
-     "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice"
+     "nom": "Eiffel Follie's - Soirée du Réveillon",
+     "debut": "2026-12-31T22:59:00.000Z",
+     "lieu": "45 A boulevard du Jardin Exotique, Monaco"
     }
    ],
-   "soirees_publiees": 11,
+   "soirees_publiees": 8,
    "activee_le": "2026-12-23"
   },
   {
@@ -6050,23 +6040,18 @@
     "poste": "Chef de pôle ingénieurs sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-26T11:47:20.841Z",
-   "soirees": 2,
-   "raison": "2 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-27T07:16:31.640Z",
+   "soirees": 1,
+   "raison": "1 soirée(s) future(s) dans la zone",
    "statut": "active",
    "exemples": [
-    {
-     "nom": "Christmas Party — concours du plus beau Père Noël",
-     "debut": "2026-12-26T17:00:00.000Z",
-     "lieu": "SPORT'N BEER – Bar & restaurant NICE, Nice"
-    },
     {
      "nom": "HONEY CLUB - New Year Party",
      "debut": "2026-12-31T22:00:00.000Z",
      "lieu": "Honey Club, Antibes"
     }
    ],
-   "soirees_publiees": 2,
+   "soirees_publiees": 1,
    "activee_le": "2026-12-23"
   },
   {
@@ -6081,13 +6066,13 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-26T11:47:20.841Z",
+   "teste_le": "2026-12-27T07:16:31.640Z",
    "soirees": 7,
    "raison": "7 soirée(s) future(s) dans la zone",
    "statut": "active",
    "exemples": [
     {
-     "nom": "Afro Love Kizomba - 4 ans du Monkeys",
+     "nom": "Afro Love Kizomba - 3 ans du Monkeys",
      "debut": "2026-12-29T22:59:00.000Z",
      "lieu": "Monkeys, Saint-Laurent-du-Var"
     },
@@ -6475,6 +6460,85 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.info83.fr/agenda-des-sorties-dans-le-var-en-decembre-2026",
+   "nom": "Agenda des sorties dans le Var en décembre 2026",
+   "type": "recherche-web",
+   "requete": "agenda soirées Toulon décembre 2026",
+   "trouvee_le": "2026-12-27",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-27T07:16:31.640Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.info83.fr/agenda-des-sorties-dans-le-var-en-decembre-2026"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://83.agendaculturel.fr/theatre/toulon/yves-pujol-parce-que-pujol.html",
+   "nom": "Spectacle Yves Pujol, Parce que Pujol à Toulon le 31/12/2026",
+   "type": "recherche-web",
+   "requete": "agenda soirées Toulon décembre 2026",
+   "trouvee_le": "2026-12-27",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-27T07:16:31.640Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.findglocal.com/FR/Toulon/99033-45",
+   "nom": "Arts & divertissement à Toulon - Page 1",
+   "type": "recherche-web",
+   "requete": "programmation club Toulon DJ",
+   "trouvee_le": "2026-12-27",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-27T07:16:31.640Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.findglocal.com/FR/Toulon/1173932889131770/DJ-Valgora",
+   "nom": "DJ Valgora",
+   "type": "recherche-web",
+   "requete": "programmation club Toulon DJ",
+   "trouvee_le": "2026-12-27",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-27T07:16:31.640Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -6774,14 +6838,23 @@
    "rejetees": 0,
    "a_retester": 1,
    "soirees_en_plus": 45
+  },
+  {
+   "le": "2026-12-27T07:16:31.640Z",
+   "testes": 13,
+   "nouvelles": 4,
+   "activees": 0,
+   "rejetees": 4,
+   "a_retester": 0,
+   "soirees_en_plus": 34
   }
  ],
- "tour": 288,
+ "tour": 292,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-26T11:47:20.841Z",
+ "maj": "2026-12-27T07:16:31.640Z",
  "resume": {
   "actives": 9,
-  "rejetees": 270,
+  "rejetees": 274,
   "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [
