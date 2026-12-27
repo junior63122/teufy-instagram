@@ -4771,47 +4771,6 @@
     },
     {
       "source": "web",
-      "source_site": "Shotgun",
-      "name": "Arrava Winter Opening",
-      "start": "2026-12-27T13:00:00.000Z",
-      "venue": "Station d'Auron",
-      "city": "Auron",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/arrava-winter-opening",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/banni%C3%A8re_shotgun_isazo2.png",
-      "price": 0,
-      "tags": [
-        "deep house",
-        "melodic house",
-        "techno",
-        "Deep House",
-        "Melodic House & Techno"
-      ],
-      "description": "Chausse tes boots et viens fêter l'ouverture de la saison d'hiver en plein air. Le collectif Arrava débarque sur la station d'Auron dès 14h00 pour un après-ski électronique unique face aux cimes enneigées. Au programme, des sonorités deep house et melodic techno envoûtantes pour danser sous le soleil d'altitude. L'accès est totalement gratuit, parfait pour combiner glisse et teuf entre potes.",
-      "public_cible": 0.85,
-      "confiance": 0.9,
-      "buzz": 0.7,
-      "buzz_raison": "Evenement open air gratuit en station de ski pendant les vacances d'hiver.",
-      "accroche": "Opening d'hiver gratuit en plein air au coeur de la station d'Auron.",
-      "instagram": [
-        "arrava_records",
-        "arrava_events"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://shotgun.live/fr/events/arrava-winter-opening",
-      "lien_verifie": "https://shotgun.live/fr/events/arrava-winter-opening",
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/arrava-winter-opening",
-          "prix": 0
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
       "source_site": "Weezevent",
       "name": "NEW YEAR'S EVE - La compil' Hits 90s 2000s @ Palais de la Méditerranée",
       "start": "2026-12-31T19:00:00.000Z",
@@ -8332,5 +8291,5 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-27T18:12:13.852Z"
+  "maj_instagram": "2026-12-27T19:12:16.005Z"
 }
