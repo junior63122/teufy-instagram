@@ -153,7 +153,11 @@ export function captionIncontournables({ variante, events, from, to, ch, r, peri
   const Lc = P.label, Lmaj = Lc.charAt(0).toUpperCase() + Lc.slice(1);
   // 08/12/2026 : « week-end » seulement si les soirées sont bien du week-end (le carrousel du Nouvel An disait « les soirées du week-end »).
   const coherente = (t) => (P.cle === 'semaine' || !/semaine/i.test(t)) && (P.cle === 'mois' || !/\bmois\b/i.test(t)) && (P.cle === 'weekend' || !/week-end/i.test(t)) && introCoherente(t, events);
-  const ajoutees = theme ? [] : (TENDANCES.intros_ajoutees?.[variante] || []).filter(coherente); // proposées par l'analyse hebdomadaire
+  // 27/12/2026 (comité, « 8 sorties qu'on valide ») : « 47 messages dans le groupe », « Du rooftop au club », cocktails, tenue ou
+  // réservation : chiffre ou promesse qu'aucune fiche ne porte, refusés. Une intro ajoutée ne porte ni nombre au-delà d'un jour du mois
+  // ni promesse sur le lieu (alcool, foule, tenue, réservation, rooftop).
+  const sansPromesse = (t) => !/\b(?:3[2-9]|[4-9]\d|\d{3,})\b/.test(t) && !/rooftop|cocktail|bond[ée]|tenue correcte|r[ée]servation conseill|physio/i.test(t);
+  const ajoutees = theme ? [] : (TENDANCES.intros_ajoutees?.[variante] || []).filter((t) => coherente(t) && sansPromesse(t)); // proposées par l'analyse hebdomadaire
   const nouvelAn = theme === 'nouvel-an';
   const intro = nouvelAn ? ch.pick('intro-nouvel-an', [
     'Le 31, tout le monde pose la même question : on le passe où ?\nLes soirées du Nouvel An de la Côte, avec affiche, prix et horaires.',
@@ -173,7 +177,7 @@ export function captionIncontournables({ variante, events, from, to, ch, r, peri
     ]
     : [
       `${Lmaj}, la Côte d'Azur ne dort pas.\nNice, Cannes, Monaco… des ambiances, des styles, des vibes pour tous.`,
-      `Plusieurs dates, plusieurs ambiances.\nDu rooftop au club, voilà nos coups de cœur ${Lc}.`,
+      `Plusieurs dates, plusieurs ambiances.\nVoilà nos coups de cœur ${Lc}.`,
       `Certaines soirées se racontent pendant des semaines.\nCelles-là en font partie.`,
       // 27/12/2026 (comité) : « shatta » et « électro » annoncés sans aucune soirée de ce style sur sa fiche.
       ...(['afro', 'house', 'shatta', 'electro'].every((st) => events.some((e) => (vueStyles(e).tags || []).some((x) => sansAccents(x).includes(st))))

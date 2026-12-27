@@ -29,6 +29,7 @@ test("légende du 27/12 : ni accroche d'une autre fiche, ni « La plus attendue 
     const l = captionIncontournables({ variante: 'commercial', events, from: new Date('2026-12-31'), to: new Date('2027-01-02'), ch, r, periode: { cle: 'autre', label: 'du 31 décembre au 2 janvier' } });
     assert.doesNotMatch(l, /face à la mer|2 salles|géant|Promenade des Anglais|sold out/i, l);
     assert.doesNotMatch(l, /La plus attendue/i, l);
+    assert.doesNotMatch(l, /rooftop|47 messages|cocktail|tenue correcte|r[ée]servation conseill/i, l);
     assert.doesNotMatch(l, /shatta|dancehall|électro/i, l);
     assert.match(l, /Réveillon au OMA avec un invité spécial/);
   }
