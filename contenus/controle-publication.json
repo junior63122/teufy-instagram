@@ -587,7 +587,7 @@
   },
   {
    "jour": "2026-12-27",
-   "le": "2026-12-27T18:35:05.976Z",
+   "le": "2026-12-27T20:02:40.832Z",
    "passages": [
     "09:21",
     "11:31",
@@ -596,6 +596,7 @@
     "15:41",
     "17:11",
     "18:35",
+    "20:02",
     "23:38"
    ],
    "ok": [
@@ -603,14 +604,14 @@
     "story pret-baldesfous-jour-j : 1 image(s) en ligne",
     "story soirees : 2 image(s) en ligne",
     "story offre : 1 image(s) en ligne",
+    "story question : 1 image(s) en ligne",
     "story astuce : 1 image(s) en ligne",
     "Facebook pret-2026-12-26-reel-samedi-suite|2026-12-26 : relais désactivé (désactivé (config facebook.actif))"
    ],
    "problemes": [],
    "facebook": [
     "Facebook pret-2026-12-26-reel-samedi-suite|2026-12-26 : relais désactivé (désactivé (config facebook.actif))"
-   ],
-   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+   ]
   }
  ]
 }
