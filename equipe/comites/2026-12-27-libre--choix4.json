@@ -247,5 +247,249 @@
     "valentin-esposito"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "libre--choix4",
+   "titre": "8 sorties qu'on valide",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "47 messages dans le groupe, toujours aucun plan. On a fait le tri pour toi, de Nice à Monaco.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule et Cannes du 31 décembre au 2 janvier\n\n- La plus attendue : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le nouvel an des Frenchy · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\nCélèbre le réveillon du 31 décembre dans les salons VIP de l'Allianz Riviera. @frenchy_prod @aperodesfrenchy\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\nLe réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes. @highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\nSaint-Sylvestre face à la mer au Twiga avec DJ Francis Key. @twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTu sors où du 31 décembre au 2 janvier ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #oldtownnice #sortiranice #technomusic #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 5 (NEW YEAR HIGH CLUB) : la légende annonce « sur la Promenade des Anglais » et « 2 salles ouvertes », absent de la fiche (la fiche ne mentionne que l'ouverture à 23h et le ticket à 40 €). ; Soirée 5 (NEW YEAR HIGH CLUB) : « réveillon géant » est une promesse d'ambiance absente de la fiche. ; Soirée 7 (NEW YEAR'S EVE 2026, Twiga) : « face à la mer » est une information absente de la fiche. ; Soirée 8 (LE CRIME TICKETS HIGH CLUB) : la légende indique « minuit », alors que la fiche indique 23:59 le samedi 2 janvier. ; Hashtag #technomusic : le style « techno » n'apparaît sur aucune fiche (styles_sur_la_fiche vides), il ne peut pas figurer dans le post. ; « La plus attendue : Cerrone X Jimmy'Z MC » : affirmation de popularité non sourcée par la fiche.",
+  "le": "2026-12-27T11:42:30.925Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 5 (NEW YEAR HIGH CLUB) : la légende annonce « sur la Promenade des Anglais » et « 2 salles ouvertes », absent de la fiche (la fiche ne mentionne que l'ouverture à 23h et le ticket à 40 €).",
+    "Soirée 5 (NEW YEAR HIGH CLUB) : « réveillon géant » est une promesse d'ambiance absente de la fiche.",
+    "Soirée 7 (NEW YEAR'S EVE 2026, Twiga) : « face à la mer » est une information absente de la fiche.",
+    "Soirée 8 (LE CRIME TICKETS HIGH CLUB) : la légende indique « minuit », alors que la fiche indique 23:59 le samedi 2 janvier.",
+    "Hashtag #technomusic : le style « techno » n'apparaît sur aucune fiche (styles_sur_la_fiche vides), il ne peut pas figurer dans le post.",
+    "« La plus attendue : Cerrone X Jimmy'Z MC » : affirmation de popularité non sourcée par la fiche."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit des faits absents des fiches : « Promenade des Anglais » et « 2 salles ouvertes » et « réveillon géant » pour le High Club (fiche : ouverture à 23h, tickets 40 € en ligne), « face à la mer » pour le Twiga, et « minuit » pour Le Crime alors que la fiche indique 23h59. Le hashtag #technomusic affiche un style qui n'est sur aucune fiche (styles_sur_la_fiche vides). Le Crime est annoncé à 25 € fixe alors que la fiche indique 20/25 €. Un seul fait inventé suffit à refuser.",
+   "corrections": [
+    "Retirer « Promenade des Anglais », « 2 salles ouvertes » et « réveillon géant » de la soirée 5 (High Club) et ne garder que ce que dit la fiche : ouverture à 23h, tickets 40 € en ligne.",
+    "Retirer « face à la mer » de la soirée 7 (Twiga).",
+    "Remplacer « minuit » par 23h59 pour Le Crime Tickets High Club (soirée 8) et écrire la fourchette de prix 20/25 € au lieu de 25 €.",
+    "Supprimer le hashtag #technomusic et tout autre style non présent dans styles_sur_la_fiche (y compris #oldtownnice si non sourcé).",
+    "Retirer « La plus attendue » pour Cerrone, non étayé par la fiche, et reformuler le titre « 8 sorties qu'on valide » en un titre que les fiches permettent de tenir.",
+    "Corriger l'horaire du Twiga pour le présenter comme la nuit du 31 décembre au 1er janvier à partir de 1h00, conformément à la fiche.",
+    "Vérifier le délai de 10 jours par rapport aux posts du 19 au 25 décembre (« Ton 31 décembre sur la Côte », « Ton week-end est réglé », « Où sortir ce week-end ») avant toute nouvelle publication.",
+    "Joindre les visuels officiels réels (affiches, vraies photos) à la maquette avant soumission, la DA ne pouvant pas être jugée sans eux."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant : la légende contient des faits absents des fiches, ce que la règle « aucune information inventée » interdit. Pour le High Club (soirée 5), « Promenade des Anglais », « 2 salles ouvertes » et « réveillon géant » ne figurent pas dans la fiche, qui indique seulement ouverture à 23h et tickets à 40 € en ligne. Pour le Twiga (soirée 7), « face à la mer » n'est pas sourcé. Le Crime Tickets (soirée 8) est annoncé « minuit » alors que la fiche indique 23h59, et à 25 € fixe alors que la fiche indique 20/25 €. Le hashtag #technomusic désigne un style absent de toutes les fiches (styles_sur_la_fiche vides). La rédaction en chef a également refusé pour ces mêmes motifs. Un seul fait inventé suffit à bloquer le post.",
+   "corrections": [
+    "Retirer « Promenade des Anglais », « 2 salles ouvertes » et « réveillon géant » de la soirée 5 (High Club) et ne garder que ce que dit la fiche : ouverture à 23h, tickets 40 € en ligne.",
+    "Retirer « face à la mer » de la soirée 7 (Twiga).",
+    "Remplacer « minuit » par 23h59 pour Le Crime Tickets High Club (soirée 8) et écrire la fourchette de prix 20/25 € au lieu de 25 €.",
+    "Supprimer le hashtag #technomusic et tout style non présent dans styles_sur_la_fiche, y compris #oldtownnice s'il n'est pas sourcé, ainsi que « Afro House » et « Tech House » dans le texte tant qu'ils ne sont pas rattachés à la source.",
+    "Retirer « La plus attendue » pour Cerrone, non étayé par la fiche, et reformuler le titre « 8 sorties qu'on valide » en un titre que les fiches permettent de tenir.",
+    "Présenter le Twiga comme la nuit du 31 décembre au 1er janvier à partir de 1h00, conformément à la fiche.",
+    "Vérifier le délai de 10 jours par rapport aux posts du 19 au 25 décembre (« Ton 31 décembre sur la Côte », « Ton week-end est réglé », « Où sortir ce week-end ») avant toute nouvelle publication.",
+    "Joindre les visuels officiels réels (affiches, vraies photos) à la maquette avant soumission, la DA ne pouvant pas être jugée sans eux."
+   ]
+  },
+  "avis": [
+   {
+    "id": "lea-laurent",
+    "nom": "Léa Laurent",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post contient des informations absentes des fiches, ce que la règle du directeur interdit : « 2 salles ouvertes » et « Promenade des Anglais » pour le High Club (fiche : « La soirée pour accueillir 2027. Ouverture à 23h / Opening at 11pm. Tickets 40€ en ligne. »), et « face à la mer » pour le Twiga, alors que la fiche n'en parle pas. Le hashtag #technomusic affiche un style que styles_sur_la_fiche ne confirme pour aucune soirée, donc il doit disparaître.",
+     "Les horaires ne collent pas partout : le Crime est annoncé « minuit » alors que la fiche indique 23:59, et le Twiga est listé au « Jeu 31 · 01h00 » alors que la fiche le situe dans la nuit du 31 au 1er. Dans un post qui promet « jour par jour » et « 8 sorties qu'on valide », une erreur d'horaire se voit tout de suite et détruit la crédibilité du titre.",
+     "Le format commercial a déjà tourné autour des mêmes soirées de fin d'année : « Ton 31 décembre sur la Côte » (19/12), « Ton week-end est réglé » (24/12) et « Où sortir ce week-end » (25/12) ont fait 518, 179 et 163 de portée, avec 0 partage. Rien ne garantit que les soirées reprises ici respectent le délai de 10 jours, et la même liste recyclée risque de ne rien apporter de neuf."
+    ],
+    "risque": "Publier des détails inventés (salles, adresse, « face à la mer ») et un style absent de la fiche expose Teufy à une correction publique par les organisateurs ou les abonnés, et enfreint directement la règle non négociable sur les informations inventées.",
+    "amelioration": "Retirer « 2 salles ouvertes », « Promenade des Anglais », « face à la mer » et #technomusic ; remettre le Crime à 23h59 ; corriger le Twiga en « 1h00, nuit du 31 au 1er » ; vérifier que chaque soirée reprise respecte le délai de 10 jours depuis les posts du 19 au 25 décembre ; et remplacer la liste texte par une vraie affiche ou une vraie photo de foule par soirée, en gardant les comptes vérifiés taggés."
+   },
+   {
+    "id": "mehdi-saidi",
+    "nom": "Mehdi Saidi",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le High Club (n°5) annonce 'Le réveillon géant ... sur la Promenade des Anglais avec 2 salles ouvertes', or la fiche dit seulement 'Ouverture à 23h, tickets 40 € en ligne'. Lieu-détail et 2 salles sont inventés, ce qui viole la règle zéro information inventée.",
+     "Le Crime High Club (n°8) : la fiche indique 'Ticket 20/25 €' et 23h59, mais le post affiche '25 €' et 'minuit'. Prix et heure sont faux ou tronqués, et la promesse du post n'est pas tenue. Aussi, #technomusic n'est porté par aucun champ de style sur les fiches, donc c'est un genre non sourcé dans un post qui se dit fiable.",
+     "Côté performance, le format commercial est en bas du classement sur les derniers jours (163 à 518 de portée, 0 à 1 enregistrement), alors que le reel brut a fait 875 de portée et 3 enregistrements. Le post est correct sur le fond, mais il sort dans la version la plus molle de la DA."
+    ],
+    "risque": "Publier tel quel expose Teufy à une information fausse sur un lieu et un prix, avec des comptes tagués qui peuvent la démentir publiquement. Une seule plainte d'organisateur ou un commentaire 'c'est pas 25 €' suffit à casser la confiance du flux. Risque secondaire : si une soirée de la semaine précédente a déjà tourné en incontournables commercial, le délai de 10 jours n'est pas vérifiable dans le JSON.",
+    "amelioration": "Corriger trois lignes avant publication : High Club = 'Ouverture à 23h, billets 40 € en ligne' (sans Promenade ni 2 salles) ; Le Crime = 'samedi 2 janvier à 23h59, 20 à 25 €' ; retirer #technomusic et ne garder que les styles présents dans les fiches (Afro House et Tech House pour Playa Chica seulement si on les cite comme sur la fiche). Puis tester une version reel POV filmé au téléphone, avec l'affiche officielle en première image, plutôt que le commercial seul."
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ajoute des détails absents des fiches, ce qui viole la règle de non-invention : 'sur la Promenade des Anglais avec 2 salles ouvertes' pour le High Club (la fiche ne dit rien de tout ça) et 'face à la mer' pour le Twiga. Un lecteur qui connaît Nice repère vite ce genre d'erreur, et ça pèse sur la crédibilité de tout le carrousel.",
+     "Le hashtag #technomusic affirme un style qui n'apparaît dans aucune fiche (styles_sur_la_fiche vides partout, styles non confirmés par la source). La règle est claire : un style absent de la fiche ne doit pas apparaître. Le 'Crime Tickets' est aussi affiché à 25 € fixe alors que la fiche indique 20/25 €, et le 'minuit' remplace le 23:59 de la fiche.",
+     "Côté performance, les formats 'incontournables commercial' tournent autour de 160 à 520 de portée avec presque aucun partage, alors que le reel brut 'Moi qui avais dit je sors pas' fait 875 de portée et 2 partages. Ce carrousel de liste à la sauce commerciale risque de reproduire la même courbe plate, et je n'ai pas de quoi vérifier que ces soirées n'ont pas déjà été présentées dans les posts du 19 au 25 décembre (délai de 10 jours)."
+    ],
+    "risque": "Publier des informations inventées ou non confirmées (lieu, style, prix, heure) sur huit soirées d'un coup, avec des comptes tagués, engage la réputation de Teufy et contredit directement le cadre fixé par le directeur. Le risque de répétition de soirées déjà publiées sous 10 jours n'est pas écarté non plus.",
+    "amelioration": "Retirer 'Promenade des Anglais', '2 salles ouvertes' et 'face à la mer', supprimer #technomusic et ne garder que des hashtags sans style (#TeufyParty, #Nice, #Monaco), afficher le Crime Tickets à 20 à 25 € comme dans la fiche et écrire 23h59 à la place de minuit. Vérifier dans l'historique que aucune de ces huit soirées n'est déjà passée dans un post depuis 10 jours, et utiliser les vraies affiches officielles sur les 10 visuels, avec un reel brut filmé en soirée en ouverture pour tirer la portée vers le haut."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le hashtag #technomusic introduit un style absent de la fiche (styles_sur_la_fiche vide, styles non confirmés), ce que la règle du directeur interdit explicitement.",
+     "La légende ajoute des détails absents des fiches : « face à la mer » pour le Twiga, « Promenade des Anglais » et « 2 salles ouvertes » pour le High Club, et « La plus attendue » pour Cerrone, qui n'est étayé par aucune donnée. Le Crime affiche 25 € alors que la fiche indique 20/25 €, et « minuit » ne correspond pas à 23:59.",
+     "Le format incontournables en variante commercial a les plus faibles portées récentes (518, 179, 163), alors que le reel brut a fait 875 de portée et 3 enregistrements. Avec 4 soirées sur 8 dont la source est illisible et une même formule déjà publiée le 19 et le 25 décembre, le risque de répétition et de faible engagement est réel."
+    ],
+    "risque": "Publier une info inventée (lieu, prix, style, « la plus attendue ») ou un style hors fiche (#technomusic) viole les règles non négociables de Teufy et peut induire les jeunes en erreur sur le prix ou le lieu ; le post pourrait aussi repasser sur des soirées déjà mises en avant dans les posts du 19 et du 25 décembre.",
+    "amelioration": "Supprimer #technomusic et les formulations non sourcées (« face à la mer », « Promenade des Anglais », « 2 salles ouvertes », « La plus attendue »), corriger le Crime à 23:59 et 20/25 €, indiquer l'heure exacte du Twiga et ajouter @allianzriviera pour le stade ; vérifier que les 8 soirées ne sont pas déjà passées dans un post depuis 10 jours, et tester plutôt un format reel brut au téléphone, plus performant sur le compte."
+   },
+   {
+    "id": "theo-meziane",
+    "nom": "Théo Meziane",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le High Club (soirée 5) contient des détails absents de la fiche : « Promenade des Anglais », « 2 salles ouvertes » et « réveillon géant ». La fiche indique seulement « Ouverture à 23h » et « Tickets 40€ en ligne ». Ça viole la règle « aucune information inventée » et ça ruine la crédibilité face au test des 15 000 : quelqu'un qui connaît le club repère l'erreur en dix secondes.",
+     "Le hashtag #technomusic s'applique à tout le post alors que styles_sur_la_fiche est vide pour les 8 soirées et que styles_confirmes_par_la_source vaut false partout. Le style ne doit pas apparaître sans source. Même constat pour #oldtownnice, qui n'est nulle part dans les fiches. Le post doit tenir la promesse de sa légende, et là il promet un genre qu'aucune fiche ne confirme.",
+     "Incohérences de date et d'heure : le Twiga (soirée 7) est classé « Jeu 31 » alors que la fiche dit « À partir de 1h00 » le 1er janvier, et « face à la mer » n'est pas dans la fiche. Le Crime (soirée 8) affiche « minuit » alors que la donnée indique 23:59, et « 25 € » sans mentionner la tranche à 20 € de la fiche, ce qui fausse le prix annoncé. Sur un post qui se vend sur « on a fait le tri », ces erreurs se voient."
+    ],
+    "risque": "Une soirée citée avec une info inventée ou un prix mal présenté se fait épingler en commentaires, et le compte perd la confiance de sa cible. Avec 4 soirées dont la source est illisible (1, 3, 4, 6), on n'a pas de preuve fraîche pour ces informations, donc chaque détail non confirmé est un risque d'erreur publique.",
+    "amelioration": "Retirer « Promenade des Anglais », « 2 salles ouvertes », « réveillon géant » et « face à la mer ». Supprimer #technomusic et #oldtownnice. Écrire « Jeu 31 · dans la nuit du 31 au 1er janvier, dès 1h00 » pour le Twiga. Pour le Crime, écrire « Sam 2 · à partir de 23h59 (heure à reconfirmer) » et afficher « 20 € / 25 € ». Ajouter une vérification manuelle des 4 soirées illisibles avant publication, puis republier. Pour aller plus loin : un visuel par soirée avec la vraie affiche, et une variante « comparatif prix » qui rend le tri visible."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post invente des éléments absents des fiches : « Promenade des Anglais » et « 2 salles ouvertes » pour le High Club, « face à la mer » pour le Twiga. La règle du directeur est claire : aucune information inventée, et la fiche du High Club dit seulement « Ouverture à 23h. Tickets 40€ en ligne ».",
+     "Les styles ne sont pas sur les fiches (champ styles_sur_la_fiche vide pour les 8 soirées), mais le post en fait pourtant état : « Afro House et Tech House » dans le texte, et le hashtag #technomusic. Un style absent de la fiche ne doit pas apparaître. Je ne laisse pas passer ça.",
+     "Le format « commercial » plafonne en portée (518, 179, 163 sur les derniers posts) et la légende est trop longue pour un feed qui scrolle vite. Le titre « 8 sorties qu'on valide » tient la promesse, mais le ton « on a fait le tri » ne compense pas un texte qui se lit comme un catalogue."
+    ],
+    "risque": "Publier en l'état expose Teufy à une fausse information sur le lieu et le contenu de soirées (High Club, Twiga) et à une accusation de style non confirmé, le tout sur un compte public. Au-delà du dégât de réputation, c'est le genre d'erreur qui fait fuir les organisateurs partenaires et le public de 17 à 30 ans qui compare les infos. En plus, la Cerrone et les soirées relues « source_illisible » ne sont ni confirmées ni contredites : je les tolère, mais je ne les mets pas en avant comme « la plus attendue » sans source lisible.",
+    "amelioration": "Supprimer les détails non présents dans les fiches (Promenade des Anglais, 2 salles, face à la mer, Afro House, Tech House, #technomusic, #oldtownnice). Corriger le Crime Tickets : fiche à 23:59 et non minuit, et prix 20/25 € à clarifier avant d'annoncer 25 €. Vérifier qu'aucune de ces 8 soirées n'est repassée dans un post des 10 derniers jours. Raccourcir la légende à une ligne par soirée (date, heure, lieu, prix, compte tagué), tester le format « incontournables » en variante non commerciale avec une vraie affiche officielle sur la première image, et retirer « La plus attendue » tant que la fiche ne le confirme pas."
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte invente des détails absents des fiches : pour le High Club, « réveillon géant », « 2 salles ouvertes » et « Promenade des Anglais » ne figurent pas dans la fiche (qui dit seulement ouverture à 23h et billets à 40 €). Le hashtag #technomusic et « Cerrone… la plus attendue » ne sont pas sourcés, et styles_sur_la_fiche est vide partout. Ça viole la règle du directeur, et je ne le laisse pas passer.",
+     "Le titre « 8 sorties qu'on valide » promet une validation que nous n'avons pas : 4 soirées sur 8 (AZTEK/Club Sonore, Cerrone/Jimmy'z, Glass Club, OMA) ont une source illisible, et on ne peut pas confirmer date, lieu ou prix. Le titre doit tenir la promesse, donc il faut le reformuler.",
+     "Incohérences factuelles : Crime Tickets est indiqué « minuit » alors que la fiche dit 23h59, et le prix 25 € est présenté comme unique alors que la fiche dit 20/25 €. Le post tourne aussi autour d'une DA commerciale dont les résultats récents sont faibles (179 et 163 de portée), et le 10 jours de répétition est à vérifier vs le post du 19 décembre « Ton 31 décembre sur la Côte »."
+    ],
+    "risque": "Publier des détails inventés (High Club, style techno) et un titre de validation non vérifié expose Teufy à une erreur factuelle visible par des milliers de jeunes et à une perte de confiance sur l'agenda. En plus, une soirée déjà présente dans le post du 19 décembre pourrait repasser avant les 10 jours requis.",
+    "amelioration": "Retirer les détails non sourcés (réveillon géant, 2 salles, Promenade des Anglais, la plus attendue) et le hashtag #technomusic ; remplacer le titre par une formule factuelle du type « 8 sorties de Nice à Monaco du 31 au 2 janvier » ; aligner Crime Tickets sur 23h59 et 20 à 25 € selon la fiche ; ne garder que les soirées confirmées ou mentionner explicitement celles sans relecture ; vérifier qu'aucune soirée n'a été postée depuis le 19 décembre. Les visuels ne sont pas joints à la demande : il faut des vraies affiches officielles, sans emoji, et une couverture lumineuse, pas une grille sombre, avant tout passage au verdict publier."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post invente des détails absents des fiches : pour le High Club, « Promenade des Anglais » et « 2 salles ouvertes » ne figurent nulle part dans la fiche (« Ouverture à 23h, tickets 40 € en ligne »), et pour le Twiga, « face à la mer » n'est pas dans la fiche. La règle du directeur est non négociable : on ne publie que ce qui vient de la source.",
+     "Le hashtag #technomusic désigne un style qui n'est sur aucune fiche (styles_sur_la_fiche vide partout). Pour Le Crime, la légende dit « minuit » alors que la fiche donne 23h59, et le prix 25 € correspond au haut de la fourchette 20/25 € sans précision. Ce sont des erreurs de précision qui font perdre la confiance d'un public de 17 à 30 ans qui compare les prix.",
+     "Le format commercial sur ce thème a déjà sous-performé (518 de portée sur « Ton 31 décembre sur la Côte », 163 à 179 sur les posts du 24 et 25 décembre). Le format liste fonctionne quand il est précis et fiable ; un post qui se fait reprendre sur un détail faux ou qui recycle les mêmes soirées dans les 10 jours risque de tomber encore plus bas. Aucun visuel n'est joint au dossier : je ne peux pas juger la lisibilité, la DA ni l'envie de la couverture, et je ne valide pas une grille sans vraies affiches ni photos de foule."
+    ],
+    "risque": "Publier en l'état expose Teufy à une correction publique (un lieu ou un prix contesté par l'organisateur) et à une fausse information sur le High Club et le Twiga, avec un test des 15 000 raté en cas de capture d'écran. Risque secondaire : si une de ces soirées a déjà été citée dans le post du 19 ou du 20 décembre, la règle des 10 jours est violée.",
+    "amelioration": "Retirer « Promenade des Anglais », « 2 salles ouvertes », « réveillon géant » et « face à la mer » ; retirer #technomusic ; écrire « 23h59 » pour Le Crime et préciser le prix (20 € ou 25 € selon la fiche) ; vérifier dans les posts des 19 et 20 décembre qu'aucune soirée ne revient avant le 29 décembre ; joindre les visuels (affiches officielles ou vraies photos de foule, couleurs crème et corail, sans emoji ni alcool) et les soumettre à la DA avant publication."
+   }
+  ],
+  "debat": [
+   {
+    "id": "lea-laurent",
+    "repond_a": "amine-santos",
+    "argument": "Amine a raison sur « la plus attendue » : aucune donnée du JSON ne permet de le dire, et la phrase passe pour une affirmation commerciale sans source. Je retire ma réserve sur le ton, mais je maintiens que le lieu et le style du High Club et du Twiga doivent sortir avant toute publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mehdi-saidi",
+    "repond_a": "nina-amrani",
+    "argument": "Nina a raison sur la règle, mais je nuance : la description de la fiche AZTEK cite bien « Afro House » et « Tech House ». Ça ne fait pas un champ de style confirmé (styles_sur_la_fiche reste vide), donc je n'ajouterais pas ces genres au post sans les rattacher explicitement à la source. Le vrai problème reste le High Club et le Crime.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "raphael-amrani",
+    "repond_a": "lea-laurent",
+    "argument": "Léa soulève le risque de recyclage, et c'est le point que je retiens. Mais je refuse qu'on compare directement les portées : « Ton 31 décembre sur la Côte » et ce carrousel partagent les mêmes soirées, donc on doit vérifier le délai de 10 jours avant de dire quoi que ce soit de la rediffusion. Sans cette vérification, je ne valide pas.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "camille-dupuis",
+    "argument": "Camille a raison sur le titre : « 8 sorties qu'on valide » promet une validation que quatre fiches illisibles ne permettent pas. Je propose de le reformuler en « 8 sorties à repérer » ou de ne garder que les soirées dont la source est lisible. Sans ça, la promesse du titre n'est pas tenue.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "theo-meziane",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison de dire qu'aucun visuel n'est joint, et je ne peux pas évaluer la DA sans lui. Mais le problème le plus grave reste textuel : le Twiga est daté « Jeu 31 » alors que la fiche le place après minuit, et le Crime affiche « minuit » au lieu de 23h59. Je demande la correction de ces horaires avant tout visuel.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "mehdi-saidi",
+    "argument": "Mehdi compare le reel « Moi qui avais dit je sors pas » au carrousel commercial, mais ce n'est pas le même format ni la même promesse : un reel brut ne déclare pas de prix ni de style. La comparaison de portée ne prouve pas que le commercial doit être abandonné, elle prouve seulement qu'il faut l'améliorer. Je reste sur le fond : la légende doit être courte et sans détail inventé.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-dupuis",
+    "repond_a": "raphael-amrani",
+    "argument": "Raphaël a raison : il faut vérifier les soirées déjà publiées entre le 19 et le 25 décembre. Je précise que « Ton 31 décembre sur la Côte » est déjà dans le flux, donc la règle des 10 jours doit être contrôlée avant la publication, pas après. Je ne vois aucune raison de retenir ce post sans cette vérification.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "theo-meziane",
+    "argument": "Théo a raison sur le prix du Crime : présenter 25 € comme un tarif unique alors que la fiche donne 20/25 € fausse l'information. Je propose d'écrire la fourchette exacte. Je reste prudente sur la DA : sans visuel réel, je ne valide pas la grille, même corrigée.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "lea-laurent",
+    "mehdi-saidi",
+    "raphael-amrani",
+    "amine-santos",
+    "theo-meziane",
+    "nina-amrani"
+   ]
+  }
  }
 ]

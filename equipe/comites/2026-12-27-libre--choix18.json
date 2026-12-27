@@ -243,5 +243,250 @@
     "dylan-barbier"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "libre--choix18",
+   "titre": "8 sorties qu'on valide",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Le 31 approche et le groupe pose toujours la même question : on le passe où ? Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui doit encore décider.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule et Cannes du 31 décembre au 2 janvier\n\n- La plus attendue : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le nouvel an des Frenchy · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\nCélèbre le réveillon du 31 décembre dans les salons VIP de l'Allianz Riviera. @frenchy_prod @aperodesfrenchy\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\nLe réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes. @highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\nSaint-Sylvestre face à la mer au Twiga avec DJ Francis Key. @twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTu sors où du 31 décembre au 2 janvier ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nouvelancotedazur #sortiranice #shatta #dancehall"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 5 (NEW YEAR HIGH CLUB) : la légende cite « Promenade des Anglais » et « 2 salles ouvertes », absents de la fiche (la fiche ne mentionne que 23h, 40 € en ligne et l'ouverture). ; Soirée 7 (NEW YEAR'S EVE 2026, Twiga) : « face à la mer » est une promesse d'ambiance absente de la fiche. ; Soirée 8 (LE CRIME TICKETS HIGH CLUB) : la légende indique « minuit » alors que la fiche indique samedi 2 janvier à 23:59. ; Global : « La plus attendue » pour Cerrone X Jimmy'Z MC est une promesse non sourcée, absente de toutes les fiches. ; Global : les hashtags #shatta et #dancehall désignent des styles absents de toutes les fiches (styles_sur_la_fiche vides).",
+  "le": "2026-12-27T12:11:09.146Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 5 (NEW YEAR HIGH CLUB) : la légende cite « Promenade des Anglais » et « 2 salles ouvertes », absents de la fiche (la fiche ne mentionne que 23h, 40 € en ligne et l'ouverture).",
+    "Soirée 7 (NEW YEAR'S EVE 2026, Twiga) : « face à la mer » est une promesse d'ambiance absente de la fiche.",
+    "Soirée 8 (LE CRIME TICKETS HIGH CLUB) : la légende indique « minuit » alors que la fiche indique samedi 2 janvier à 23:59.",
+    "Global : « La plus attendue » pour Cerrone X Jimmy'Z MC est une promesse non sourcée, absente de toutes les fiches.",
+    "Global : les hashtags #shatta et #dancehall désignent des styles absents de toutes les fiches (styles_sur_la_fiche vides)."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit plusieurs faits absents de la fiche ou contraires à celle-ci : « Promenade des Anglais » et « 2 salles ouvertes » pour le High Club, « face à la mer » pour le Twiga, « minuit » pour le Crime Tickets alors que la fiche indique 23h59, et un prix de 25 € présenté comme fixe alors que la fiche donne 20/25 €. La ligne Twiga annonce « Jeu 31 · 01h00 », date fausse puisque 1h00 tombe le vendredi 1er janvier. Les hashtags #shatta et #dancehall désignent des styles absents de toutes les fiches, et « La plus attendue » est une promesse non sourcée. Les visuels n'ayant pas été fournis, ils ne peuvent pas être validés non plus.",
+   "corrections": [
+    "Supprimer « Promenade des Anglais » et « 2 salles ouvertes » de la ligne High Club et ne garder que ce que dit la fiche : ouverture à 23h, 40 € en ligne, accueil de 2027.",
+    "Supprimer « face à la mer » de la ligne Twiga.",
+    "Corriger la ligne Twiga : vendredi 1er janvier à 01h00 (ou nuit du 31 décembre au 1er janvier), et non « Jeu 31 · 01h00 ».",
+    "Remplacer « minuit » par 23h59 pour le Crime Tickets High Club, et écrire la fourchette 20 à 25 € comme dans la fiche.",
+    "Retirer les hashtags #shatta et #dancehall, aucun style n'étant confirmé par les fiches.",
+    "Supprimer « La plus attendue » ou le remplacer par une phrase factuelle tirée de la fiche.",
+    "Remplacer le titre « 8 sorties qu'on valide » par un titre qui tient la promesse de la fiche, par exemple les soirées du 31 décembre au 2 janvier avec leurs prix tels qu'ils figurent dans les sources.",
+    "Vérifier que les soirées de ce post ne sont pas déjà passées dans les posts du 19 et du 25 décembre (règle des 10 jours).",
+    "Fournir les affiches officielles ou de vraies photos des soirées pour les visuels, sans illustration ni nom seul sur une photo d'ambiance."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Un fait faux ou absent de la fiche est présent dans la légende, ce qui bloque la publication selon la règle « aucune information inventée ». La ligne High Club ajoute « Promenade des Anglais » et « 2 salles ouvertes », absents de la fiche. La ligne Twiga ajoute « face à la mer » et annonce « Jeu 31 · 01h00 », alors que 1h00 tombe le vendredi 1er janvier. Le Crime Tickets est annoncé « minuit » alors que la fiche indique 23h59, avec un prix de 25 € présenté comme fixe alors que la fiche donne 20 à 25 €. Les hashtags #shatta et #dancehall désignent des styles absents de toutes les fiches, ce que la règle interdit. « La plus attendue » est une promesse non sourcée. Enfin, aucun visuel officiel n'a été fourni, donc la couverture ne peut pas être validée.",
+   "corrections": [
+    "Supprimer « Promenade des Anglais » et « 2 salles ouvertes » de la ligne High Club et ne garder que ce que dit la fiche : ouverture à 23h, 40 € en ligne, accueil de 2027.",
+    "Supprimer « face à la mer » de la ligne Twiga.",
+    "Corriger la ligne Twiga en vendredi 1er janvier à 01h00 (nuit du 31 décembre au 1er janvier), et non « Jeu 31 · 01h00 ».",
+    "Remplacer « minuit » par 23h59 pour le Crime Tickets High Club, et écrire la fourchette 20 à 25 € comme dans la fiche.",
+    "Retirer les hashtags #shatta et #dancehall, aucun style n'étant confirmé par les fiches.",
+    "Supprimer « La plus attendue » ou le remplacer par une phrase factuelle tirée de la fiche.",
+    "Remplacer le titre « 8 sorties qu'on valide » par un titre qui tient la promesse de la fiche, par exemple les soirées du 31 décembre au 2 janvier avec leurs prix tels qu'ils figurent dans les sources.",
+    "Vérifier que les soirées de ce post ne sont pas déjà passées dans les posts du 19 et du 25 décembre (règle des 10 jours).",
+    "Fournir les affiches officielles ou de vraies photos des soirées pour les visuels, sans illustration ni nom seul sur une photo d'ambiance."
+   ]
+  },
+  "avis": [
+   {
+    "id": "quentin-dupuis",
+    "nom": "Quentin Dupuis",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les hashtags #shatta et #dancehall inventent un style absent de toutes les fiches (styles_sur_la_fiche vide partout) : c'est exactement ce que la règle du directeur interdit, et ça décrédibilise le post auprès de ceux qui vérifient.",
+     "La ligne High Club NYE parle de « réveillon géant », de la « Promenade des Anglais » et de « 2 salles ouvertes » : rien de tout ça n'est dans la fiche, qui se limite à l'ouverture à 23h, 40 € en ligne et l'accueil de 2027. On publie du faux, point.",
+     "Le Crime Tickets est annoncé à 25 € alors que la fiche indique 20/25 €. Une fourchette présentée comme un prix fixe, c'est une promesse qui ne tient pas la sienne, et le titre du post promet justement des prix vérifiés."
+    ],
+    "risque": "Publier des infos inventées (styles, détails du High Club, prix du Crime) viole les règles non négociables du directeur et peut créer des litiges avec les organisateurs et des commentaires qui descendent le compte. Il faut aussi vérifier que les soirées n'ont pas déjà été montrées dans les posts du 19, 24 et 25 décembre : si oui, la règle des 10 jours est cassée.",
+    "amelioration": "Supprimer #shatta et #dancehall, remplacer la ligne High Club par les seuls faits de la fiche (ouverture 23h, 40 € en ligne, 2027), afficher le Crime en 20 à 25 € selon la fiche, et contrôler l'historique des posts pour écarter toute soirée republiée avant 10 jours. Les comptes vérifiés sont bien taggés, on garde ça."
+   },
+   {
+    "id": "tom-bertrand",
+    "nom": "Tom Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte invente des infos absentes des fiches : la légende du High Club parle de « Promenade des Anglais » et de « 2 salles ouvertes », et celle du Twiga de « face à la mer ». Aucune de ces mentions ne figure dans les champs source, ce qui viole la règle « aucune information inventée ».",
+     "Les hashtags #shatta et #dancehall indiquent un style qui n'apparaît dans aucune fiche (styles_sur_la_fiche vides, styles non confirmés par la source). Un style absent de la fiche ne doit pas apparaître, et ces tags touchent 15 000 jeunes qui ne vont pas l'accepter comme pertinent.",
+     "Le format commercial fait nettement moins bien que le reel « Moi qui avais dit je sors pas » (875 de portée, 3 enregistrements, 2 partages) : entre 163 et 518 de portée sur les derniers commercial. Les soirées du 31 risquent aussi de repasser en moins de 10 jours après les posts du 19 et du 25 décembre."
+    ],
+    "risque": "Publier un style inventé et des détails de lieu non sourcés sur @teufy_official, c'est exposer Teufy à une contradiction publique par les organisateurs ou les fans, et casser la crédibilité de la marque. Quatre soirées (NYE Party, Cerrone, Glass Club, OMA) ont une relecture « source illisible » : prix et heures non confirmés, à ne pas afficher sans vérification.",
+    "amelioration": "Supprimer « Promenade des Anglais », « 2 salles ouvertes », « face à la mer », ainsi que les hashtags #shatta et #dancehall, puis remplacer par des tags de ville (#Nice #Monaco #Cannes). Vérifier à la main les 4 soirées illisibles avant publication, croiser avec les derniers posts pour éviter le repassage sous 10 jours, et tester ce sujet en format reel avec affiche officielle, puisque c'est lui qui a le mieux marché."
+   },
+   {
+    "id": "lilou-ba",
+    "nom": "Lilou Ba",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les hashtags #shatta et #dancehall inventent un style musical : la fiche ne porte aucun style (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false), et la règle interdit qu'un style absent de la fiche apparaisse.",
+     "Le Crime Tickets High Club est annoncé « minuit » alors que la fiche indique 23h59, et le prix est donné à 25 € sans mentionner la fourchette 20/25 € de la source : l'information ne correspond pas à la fiche.",
+     "Le format incontournables en variante commerciale sous-performe nettement (portée de 163 à 518 et 0 à 1 enregistrement sur les dernières publications) ; un post de 10 visuels et 8 blocs risque de rester sous les 15 000 jeunes du test sans donner envie d'enregistrer."
+    ],
+    "risque": "Publier tel quel fait apparaître un style inventé devant les comptes taggués et la communauté, ce qui contredit directement la règle du directeur et fragilise la crédibilité d'agenda de Teufy ; le doublon éventuel avec les posts du 19 au 25 décembre n'a pas été vérifié au regard de la règle des 10 jours.",
+    "amelioration": "Retirer #shatta et #dancehall et les remplacer par des tags neutres comme #NYE2027 et #CoteDAzur ; aligner le Crime Tickets sur 23h59 et sur le prix 20/25 € ; vérifier que les 8 soirées n'ont pas déjà été publiées depuis le 16 décembre. Idées en plus : un carrousel avant/après qui montre la vraie affiche officielle de chaque soirée au lieu d'un simple nom, un sondage en story « ton 31 c'est où ? » pour déclencher les partages, et un reel de micro-trottoir devant le Twiga ou Jimmy'z pour rendre le post plus vivant."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les hashtags #shatta et #dancehall inventent un style : le champ styles_sur_la_fiche est vide pour les 8 soirées et la règle du directeur interdit tout style absent de la fiche. À retirer avant toute publication.",
+     "La légende ajoute des détails absents des fiches : « 2 salles ouvertes » et « Promenade des Anglais » pour le High Club, « face à la mer » pour le Twiga. Ce sont des informations inventées, interdites par la règle source. Le Crime Tickets est annoncé « minuit » alors que la fiche indique 23h59, et son prix (25 €) ignore la fourchette 20/25 € de la fiche.",
+     "Le post reprend la même formule « incontournables commercial » que le 19 décembre (« Ton 31 décembre sur la Côte ») et ce format a fait 518 de portée, 1 enregistrement et 0 partage, soit le meilleur score de cette série mais un résultat faible. La légende est trop longue pour un carrousel de 10 visuels, et 5 soirées sur 8 n'ont pas de relecture confirmée. Le test des 15 000 jeunes n'est pas franchi tant que le texte promet des détails non sourcés."
+    ],
+    "risque": "Publier tel quel expose Teufy à une information fausse (salles, emplacement, heure du Crime, style affiché en hashtag) alors que la règle du directeur est non négociable, et le recoupement avec les 10 jours de non-répétition n'est pas vérifié pour les soirées déjà passées dans le post du 19 décembre.",
+    "amelioration": "Supprimer #shatta et #dancehall, retirer « 2 salles ouvertes », « Promenade des Anglais », « face à la mer » et « minuit » pour le Crime (écrire 23h59 comme la fiche), aligner le prix du Crime sur la fiche (20 à 25 €), raccourcir la légende à une ligne par soirée (date, heure, lieu, prix, tag), et vérifier que les 8 soirées ne figuraient pas dans le post du 19 décembre avant de publier."
+   },
+   {
+    "id": "clara-belkacem",
+    "nom": "Clara Belkacem",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les hashtags #shatta et #dancehall imposent un style musical qui n'apparaît dans aucune fiche (styles_sur_la_fiche vide partout, styles non confirmés par les sources). C'est exactement ce que la règle interdit : un style absent de la fiche ne doit pas apparaître. Sur une soirée où l'on trouve de la techno, de la house, du disco et du karaoké, ce tag est faux et pourrait décevoir le public.",
+     "La légende ajoute des détails que les fiches ne contiennent pas : « Promenade des Anglais » et « 2 salles ouvertes » pour le High Club, « face à la mer » pour le Twiga. La règle d'aucune information inventée est non négociable, et ces précisions ne sortent pas de la source.",
+     "Le prix du Crime High Club est annoncé à 25 € comme s'il était fixe, alors que la fiche indique « Ticket 20/25€ ». Le titre « 8 sorties qu'on valide » suppose aussi une sélection que rien dans le process ne documente. Le format commercial de la même semaine fait déjà peu (163 à 179 de portée), donc on ne peut pas se permettre un post qui perd en crédibilité."
+    ],
+    "risque": "Publier en l'état, c'est diffuser des informations non vérifiées et un style inventé à une cible de 15 000 jeunes de la Côte. Si un organisateur ou un lecteur relève l'erreur, on perd la confiance sur tout le compte @teufy_official et on sort de la règle du directeur. Il faut aussi vérifier que les soirées ne repassent pas avant 10 jours par rapport aux posts incontournables du 24 et 25 décembre, ce que je ne peux pas confirmer depuis les données.",
+    "amelioration": "Retirer #shatta et #dancehall et remplacer par des tags génériques (#NouvelAnCoteDAzur, #sortiranice). Supprimer « Promenade des Anglais », « 2 salles ouvertes » et « face à la mer ». Écrire le prix du Crime en « 20 à 25 € » ou le sourcer précisément. Vérifier le délai de 10 jours avec les posts précédents. Idées en plus : un carrousel coulisses avec les vraies affiches officielles sur les 8 soirées, un format concours pour le 31 avec un billet à gagner chez un organisateur tagué, et une version « qui sort où le 1er janvier » pour rattraper ceux qui décident tard."
+   },
+   {
+    "id": "quentin-rolland",
+    "nom": "Quentin Rolland",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les hashtags #shatta et #dancehall annoncent des styles absents de la fiche (styles_sur_la_fiche vide, styles non confirmés par la source), ce qui viole la règle non négociable du directeur sur les informations inventées.",
+     "La soirée Twiga est annoncée en « Jeu 31 · 01h00 », alors que 1h00 tombe le vendredi 1er janvier : la date est fausse et le post ne tient pas sa promesse de période (31 décembre au 2 janvier).",
+     "Les deux derniers posts commerciaux ne font que 163 et 179 de portée, avec 0 enregistrement et 0 partage, et le post du 25 décembre (« Où sortir ce week-end ») traite probablement les mêmes soirées : sans vérification, on risque de repasser sous le délai de 10 jours sur des soirées déjà publiées."
+    ],
+    "risque": "Publier tel quel, c'est diffuser deux informations fausses (un style inventé et une date erronée) sur un compte qui doit inspirer confiance, en plus d'un repost possible trop tôt sur les mêmes soirées, pour un format qui peine déjà à toucher.",
+    "amelioration": "Retirer #shatta et #dancehall, ne garder que des hashtags génériques (#TeufyParty #nouvelancotedazur #sortiranice), écrire la soirée Twiga « Ven 1 · 01h00 » (ou la rattacher au 31 avec l'heure de fin), vérifier dans les posts du 25 décembre et des jours précédents que aucune soirée n'a été publiée depuis moins de 10 jours, puis publier."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post invente des styles absents de toutes les fiches (styles_sur_la_fiche vide partout) : les hashtags #shatta et #dancehall ne viennent d'aucune source, ce qui viole la règle « aucune information inventée » du directeur, et le test des 15 000 ne le laisse pas passer.",
+     "Des détails ne figurent pas dans la fiche du High Club : « Promenade des Anglais » et « 2 salles ouvertes » n'apparaissent que dans la légende. Le Twiga est présenté « face à la mer » alors que la fiche ne dit rien de tel. Le Crime est annoncé « minuit » alors que la fiche donne 23h59, et son prix de 25 € est présenté comme fixe alors que la fiche indique 20/25 €. Il faut ramener chaque ligne à ce que dit la source. La formule « La plus attendue » est aussi un jugement de notre part, pas une information.",
+     "La structure tient : huit soirées, tarifs cohérents avec les fiches (50, 55, 15,99, 40, 14,69, 150 €), comptes vérifiés tagués, pas d'emoji, pas de fausse rareté. Le format « 8 sorties qu'on valide » promet ce qu'il livre. En revanche, je ne peux pas juger les visuels : aucune image n'est jointe au dossier, donc je ne peux ni valider la couverture ni confirmer qu'elle donne envie de sortir. Sans affiches réelles, le post reste en suspens."
+    ],
+    "risque": "Publier avec #shatta et #dancehall et des détails non sourcés expose Teufy à une info fausse en public et à une contradiction avec les fiches (Le Crime et le High Club en particulier). Les posts « Ton 31 décembre » du 19 décembre et « Où sortir ce week-end » du 25 décembre sont aussi en format commercial : il faut vérifier qu'aucune soirée ne revient avant 10 jours et que la grille ne tourne pas en boucle.",
+    "amelioration": "Supprimer #shatta et #dancehall, retirer « Promenade des Anglais », « 2 salles », « face à la mer » et « La plus attendue », aligner Le Crime sur 23h59 avec le prix 20/25 €, ajouter @allianzriviera au post du Frenchy, puis joindre les vraies affiches officielles en couverture et dans le carrousel, avec une mise en page en crème et corail qui change d'une slide à l'autre, et vérifier le délai de 10 jours avant publication."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post contient des styles absents de toutes les fiches : les hashtags #shatta et #dancehall n'apparaissent dans aucune source (styles_sur_la_fiche vide partout), ce qui viole la règle « aucune information inventée ». Il faut les retirer.",
+     "La légende affirme « La plus attendue » pour Cerrone X Jimmy'Z MC, sans source qui le confirme. C'est une promesse non vérifiée et une rareté déguisée, à supprimer ou à remplacer par un fait tiré de la fiche. Par ailleurs, Crime Tickets est annoncé « minuit » alors que la fiche indique 23:59, et son prix (25 €) n'est pas précisé comme « dès » alors que la fiche donne une fourchette 20/25 €. Il faut harmoniser ces détails.",
+     "Les résultats récents plaident contre la variante commerciale de ce format : 518, 179 et 163 de portée sur les dernières publications, contre 875 pour le reel « pret » qui a le mieux marché. Le post du 19/12 « Ton 31 décembre sur la Côte » traite le même sujet : si des soirées se recoupent, la règle des 10 jours n'est pas tenue. Je ne peux pas valider les visuels : aucune image n'est jointe à ce que j'ai reçu, donc je ne peux pas juger la couverture ni la lisibilité des 10 vignettes."
+    ],
+    "risque": "Publier avec des hashtags de styles inventés et une promesse « la plus attendue » non sourcée expose Teufy à une correction publique et à une perte de crédibilité auprès du directeur. S'ajoute le risque de répétition des mêmes soirées dans un délai inférieur à 10 jours, alors que la portée de ce format baisse déjà.",
+    "amelioration": "Retirer #shatta et #dancehall, supprimer « La plus attendue », aligner l'heure de Crime Tickets sur la fiche (23:59) et écrire « dès 20 € » ou le prix exact confirmé. Vérifier dans le journal des posts que Jimmy'z, Twiga, Glass Club et Playa Chica n'ont pas été publiés depuis le 16/12. Fournir les 10 visuels avec de vraies affiches et un rythme de couleurs corail et crème pour la couverture ; si la couverture reste terne ou sombre, la renvoyer en correction. Basculer la version vers le format « pret » en reel, qui a le meilleur taux d'enregistrement et de partage."
+   }
+  ],
+  "debat": [
+   {
+    "id": "quentin-dupuis",
+    "repond_a": "tom-bertrand",
+    "argument": "Tom, je suis d'accord sur le fond : les détails du High Club et du Twiga doivent sortir de la légende. Mais la relecture précise que les quatre soirées en « source illisible » ne sont ni confirmées ni contredites, et que ce n'est pas un motif de refus. Je ne bloque donc pas le post sur ce point, je demande qu'on affiche seulement ce qui est dans les fiches et qu'on vérifie les prix et heures de ces quatre soirées avant publication. Pour le format, 518 de portée contre 875 pour le reel, ce n'est pas une raison de changer de format à ce stade, c'est une raison de rendre le texte plus court.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "tom-bertrand",
+    "repond_a": "clara-belkacem",
+    "argument": "Clara, ton point sur le titre « 8 sorties qu'on valide » est juste : rien dans le process ne documente une sélection. Je propose de le remplacer par un titre qui tient la promesse de la fiche, par exemple les huit soirées du 31 décembre au 2 janvier, avec les prix tels qu'ils figurent dans les sources. Sur le 25 € du Crime, il faut écrire la fourchette 20 à 25 € comme la fiche, sinon on ment par arrondi. Tant que ces trois points ne sont pas corrigés, je ne peux pas voter publier.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lilou-ba",
+    "repond_a": "quentin-rolland",
+    "argument": "Quentin, ton erreur sur la date du Twiga est la plus concrète du dossier : écrire « Jeu 31 · 01h00 » alors que 1h00 tombe le vendredi 1er janvier, c'est une date fausse sur une soirée qui a pourtant une heure bien identifiée dans la fiche. Ça casse la promesse de période du titre. Il faut corriger la ligne en vendredi 1er janvier à 01h00 ou, mieux, la présenter dans la nuit du 31 au 1er comme le dit la source. Je ne vais pas l'accepter en l'état.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim, je rejoins ton constat sur les visuels : sans affiches officielles ni vraies photos, on ne peut pas juger si la couverture donne envie. Une grille de dix vignettes qui ne montre pas les soirées réelles tombe dans le piège du nom seul sur une photo d'ambiance. J'ajoute que les mentions « salles VIP » et « Promenade des Anglais » ne doivent pas servir d'habillage visuel non plus. Il faut les affiches des soirées, pas des illustrations, avant tout vote de publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "clara-belkacem",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, je te suis sur « la plus attendue » : c'est une rareté déguisée sans source, et ça ouvre la porte à un reproche d'exagération. Je demande aussi qu'on remplace par une phrase factuelle tirée de la fiche, par exemple le nom de l'artiste en tête d'affiche et le lieu. Pour le délai de 10 jours, il faut vérifier que les soirées du 31 ne sont pas déjà passées dans le post du 19 décembre avant de décider. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "quentin-rolland",
+    "repond_a": "quentin-dupuis",
+    "argument": "Quentin, tu as raison sur le High Club : « réveillon géant », « Promenade des Anglais » et « 2 salles ouvertes » ne viennent pas de la fiche, qui ne parle que de l'ouverture à 23h, de 40 € en ligne et de l'accueil de 2027. On retire tout ce qui n'est pas sourcé. Le hashtag #shatta et #dancehall est aussi à retirer, puisqu'aucune fiche ne porte de style. Je retiens que mon argument sur le Twiga reste valable, donc je ne passe pas à publier.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "lilou-ba",
+    "argument": "Lilou, ton point sur le format est recevable, mais je veux préciser ce que ça veut dire en pratique : un carrousel de dix visuels avec huit blocs de texte ne laisse pas la place aux affiches réelles. Ce n'est pas la variante commerciale qui pose problème, c'est l'empilement. Je propose de garder le format et de réduire le texte à une ligne par soirée, avec affiche officielle et tag vérifié. Ça peut passer le test des 15 000 si les visuels sont bons, donc je reste sur corriger tant que je n'ai pas les images.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "amine-santos",
+    "argument": "Amine, tu as raison de pointer la longueur du texte et l'absence de relecture confirmée pour cinq soirées sur huit. Mais je ne suis pas d'accord pour dire que le test des 15 000 n'est pas franchi par principe : la plupart des détails se règlent par suppression et par correction. Le point bloquant reste le recoupement des soirées avec les posts du 19 et du 25 décembre, qu'il faut vérifier avant toute publication pour respecter la règle des 10 jours. Je garde corriger et je n'accepte pas de passer en publier sans ce contrôle.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "quentin-dupuis",
+    "tom-bertrand",
+    "lilou-ba",
+    "amine-santos",
+    "clara-belkacem",
+    "quentin-rolland"
+   ]
+  }
  }
 ]
