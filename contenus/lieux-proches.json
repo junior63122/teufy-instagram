@@ -14361,5 +14361,62 @@
    "m": 167
   },
   "taxi": null
+ },
+ "43.70329,7.2849": {
+  "le": "2026-12-27T09:18:16.063Z",
+  "parkings": [
+   {
+    "nom": "Parking Arson",
+    "type": "underground",
+    "payant": true,
+    "m": 136
+   },
+   {
+    "nom": "Carrefour Nice TNL",
+    "type": "underground",
+    "payant": true,
+    "m": 239
+   },
+   {
+    "nom": "Parking Jean Bouin",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 572
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Barberis",
+    "type": "bus",
+    "m": 131,
+    "lignes": "30"
+   },
+   {
+    "nom": "Bavastro",
+    "type": "bus",
+    "m": 205,
+    "lignes": ""
+   },
+   {
+    "nom": "République",
+    "type": "tram",
+    "m": 255,
+    "lignes": ""
+   },
+   {
+    "nom": "Garibaldi",
+    "type": "tram",
+    "m": 403,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "",
+   "m": 103
+  },
+  "taxi": {
+   "nom": "Happy Moov",
+   "m": 237
+  }
  }
 }

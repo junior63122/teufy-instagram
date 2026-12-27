@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:le-nouvel-an-de-ginger-et-misstik-x-pamela-s-restaurant-2026-12-31@teuf
+ y
+DTSTAMP:20261227T091912Z
+DTSTART:20261231T190000Z
+DTEND:20270101T003000Z
+SUMMARY:Le Nouvel An de Ginger & Misstik x Pamela’s Restaurant
+LOCATION:Pamela's\, 26 rue Smolett\, 06300 Nice
+DESCRIPTION:التذاكر : https://www.explorenicecotedazur.com/en/event/
+ le-nouvel-an-de-ginger-misstik-x-pamelas-restaurant/\nVia Teufy @teufy_off
+ icial
+URL:https://www.explorenicecotedazur.com/en/event/le-nouvel-an-de-ginger-mi
+ sstik-x-pamelas-restaurant/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Le Nouvel An de Ginger & Misstik x Pamela’s Restau
+ rant
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Le Nouvel An de Ginger & Misstik x Pamela
+ ’s Restaurant
+END:VALARM
+END:VEVENT
+END:VCALENDAR
