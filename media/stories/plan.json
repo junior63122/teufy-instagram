@@ -2,17 +2,24 @@
   "jour": "2026-12-27",
   "plan": [
     {
-      "type": "soirees",
+      "type": "offre",
       "cles": [
-        "Rewind - Old School Night",
-        "E.N.S.E.M.B.L.E."
+        "code-TEUFYxPANDA20"
       ],
       "frames": [
         {
-          "image": "2026-12-27-soirees-0.jpg"
-        },
+          "image": "2026-12-27-offre.jpg"
+        }
+      ]
+    },
+    {
+      "type": "astuce",
+      "cles": [
+        "a-pres-de-moi"
+      ],
+      "frames": [
         {
-          "image": "2026-12-27-soirees-1.jpg"
+          "image": "2026-12-27-astuce.jpg"
         }
       ]
     }
