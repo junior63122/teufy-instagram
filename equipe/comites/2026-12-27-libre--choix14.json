@@ -1,0 +1,247 @@
+[
+ {
+  "post": {
+   "id": "libre--choix14",
+   "titre": "8 sorties qu'on valide",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Le 31 approche, la tenue est prête, le plan non. Une soirée à Nice, une à Cannes, une à Monaco. Ta ville en com, envoie-le au groupe.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule et Cannes du 31 décembre au 2 janvier\n\n- La plus attendue : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le nouvel an des Frenchy · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\nCélèbre le réveillon du 31 décembre dans les salons VIP de l'Allianz Riviera. @frenchy_prod @aperodesfrenchy\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\nLe réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes. @highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\nSaint-Sylvestre face à la mer au Twiga avec DJ Francis Key. @twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Tu cherches autre chose ? Toutes les soirées sont sur teufyparty.com\n\n#TeufyParty #oldtownnice #soireecotedazur #nightclub #afrohouse"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : NEW YEAR HIGH CLUB (n°5) : la légende annonce « le réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes ». La fiche ne mentionne ni « géant », ni la Promenade des Anglais, ni deux salles. Ces faits sont non sourcés et doivent être retirés. ; NEW YEAR'S EVE 2026 (n°7, Twiga) : la légende indique « face à la mer ». Cette ambiance ou ce lieu n'apparaît pas dans la fiche (champ lieu : Twiga, Monaco). Fait non sourcé à retirer. ; LE CRIME TICKETS HIGH CLUB (n°8) : la légende indique « minuit », alors que le champ quand de la fiche est samedi 2 janvier à 23:59. L'heure ne correspond pas à la fiche et doit être alignée sur 23h59 ou la fiche doit être vérifiée.",
+  "le": "2026-12-27T10:48:01.808Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "NEW YEAR HIGH CLUB (n°5) : la légende annonce « le réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes ». La fiche ne mentionne ni « géant », ni la Promenade des Anglais, ni deux salles. Ces faits sont non sourcés et doivent être retirés.",
+    "NEW YEAR'S EVE 2026 (n°7, Twiga) : la légende indique « face à la mer ». Cette ambiance ou ce lieu n'apparaît pas dans la fiche (champ lieu : Twiga, Monaco). Fait non sourcé à retirer.",
+    "LE CRIME TICKETS HIGH CLUB (n°8) : la légende indique « minuit », alors que le champ quand de la fiche est samedi 2 janvier à 23:59. L'heure ne correspond pas à la fiche et doit être alignée sur 23h59 ou la fiche doit être vérifiée."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La legende contient des faits absents des fiches : Promenade des Anglais, 2 salles ouvertes et geant pour le High Club (n°5), face a la mer pour le Twiga (n°7), et l'heure minuit pour le Crime alors que la fiche indique 23h59 (n°8). Le prix 25 € du Crime ne correspond pas a la fourchette 20/25 € de la fiche, et le prix de Cerrone est presente comme fixe alors que la fiche dit preventes a partir de 55 €. Le hashtag #afrohouse et le titre promettant une validation ne reposent sur aucun style confirme par les fiches. Les faits non sources doivent etre retires avant toute nouvelle version.",
+   "corrections": [
+    "Retirer « réveillon géant », « Promenade des Anglais » et « 2 salles ouvertes » de la soirée NEW YEAR HIGH CLUB (n°5) ; ne garder que ouverture à 23h, billets 40 € en ligne et soirée pour accueillir 2027.",
+    "Retirer « face à la mer » de la soirée Twiga (n°7).",
+    "Corriger la soirée LE CRIME TICKETS HIGH CLUB (n°8) : heure 23h59 au lieu de minuit, prix « 20 à 25 € » au lieu de 25 €.",
+    "Écrire Cerrone X Jimmy'Z MC à « préventes à partir de 55 € » au lieu de « 55 € ».",
+    "Retirer le hashtag #afrohouse et toute mention de style absent de styles_sur_la_fiche ; retirer aussi #oldtownnice, non présent dans les fiches.",
+    "Retirer le jugement « La plus attendue » sans donnée à l'appui, ou l'étayer par un chiffre sourcé.",
+    "Ne pas mettre en avant l'apéro (soirée Frenchy) ; retirer le terme apéro du titre et du texte de la soirée.",
+    "Vérifier la règle des 10 jours en croisant la liste des soirées des posts du 19/12 « Ton 31 décembre sur la Côte », du 24/12 et du 25/12 avant toute republication.",
+    "Fournir les vraies affiches officielles et une couverture conforme à la DA (crème, corail), et aligner le nombre d'images (10) sur les 8 soirées.",
+    "Revoir le format commercial, en test sur le format reel qui a le mieux performé, plutôt que de recopier le gabarit actuel."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant sur les faits : la légende ajoute des éléments absents des fiches (« réveillon géant », « Promenade des Anglais » et « 2 salles ouvertes » pour le NEW YEAR HIGH CLUB n°5 ; « face à la mer » pour le Twiga n°7). Le LE CRIME (n°8) annonce « minuit » alors que la fiche indique 23h59, et « 25 € » alors que la fiche donne « Ticket 20/25€ ». Le prix de Cerrone (n°3) est présenté comme fixe alors que la fiche indique des préventes à partir de 55 €. Le hashtag #afrohouse et la mention de l'Afro House reprennent un style absent de styles_sur_la_fiche, ce que la règle du directeur interdit. La rédaction en chef a également refusé. Les soirées sourcées illisibles ne sont pas un motif de refus en soi, et la règle des 10 jours ne peut pas être vérifiée sans la liste des posts précédents.",
+   "corrections": [
+    "Retirer « réveillon géant », « Promenade des Anglais » et « 2 salles ouvertes » de la soirée NEW YEAR HIGH CLUB (n°5) ; ne garder que ouverture à 23h, billets 40 € en ligne et soirée pour accueillir 2027.",
+    "Retirer « face à la mer » de la soirée Twiga (n°7).",
+    "Corriger LE CRIME TICKETS HIGH CLUB (n°8) : heure 23h59 au lieu de minuit, prix « 20 à 25 € » au lieu de 25 €.",
+    "Écrire Cerrone X Jimmy'Z MC avec « préventes à partir de 55 € » au lieu de « 55 € ».",
+    "Retirer le hashtag #afrohouse, la mention de l'Afro House et #oldtownnice, aucun de ces éléments n'étant dans les fiches.",
+    "Retirer « La plus attendue » sans donnée à l'appui, ou l'étayer par un chiffre sourcé.",
+    "Retirer le terme apéro de la mise en avant de la soirée Frenchy (n°2), l'alcool ne doit pas être mis en avant.",
+    "Croiser la liste des soirées des posts du 19/12, 24/12 et 25/12 avant toute republication, pour respecter la règle des 10 jours.",
+    "Fournir les vraies affiches officielles et une couverture conforme à la DA (crème, corail), et aligner le nombre d'images (10) sur les 8 soirées.",
+    "Tester le format reel, qui a le mieux performé, plutôt que de recopier le gabarit commercial dont la portée et les partages sont faibles."
+   ]
+  },
+  "avis": [
+   {
+    "id": "hugo-camara",
+    "nom": "Hugo Camara",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Soirée 8 (LE CRIME TICKETS HIGH CLUB) : le post affiche « minuit » alors que la fiche indique 23:59, et « 25 € » alors que la description donne « Ticket 20/25€ ». Un prix et une heure faux sur une sortie datée du 2 janvier, ça casse la promesse du titre et on se fait remonter ça en commentaire.",
+     "Le hashtag #afrohouse n'est sur aucune fiche : styles_sur_la_fiche est vide partout et styles_confirmes_par_la_source vaut false. La règle du directeur interdit un style absent de la fiche. Le style n'est pas confirmé, donc on le retire ou on le sourcer proprement.",
+     "Risque de répétition : « Ton 31 décembre sur la Côte » est sorti le 19/12 (7 jours avant aujourd'hui) avec le même format incontournables commercial, et « Ton week-end est réglé » / « Où sortir ce week-end » ont tourné le 24 et 25/12. Sans liste des soirées de ces posts, on ne peut pas garantir la règle des 10 jours. Côté perfs, le format commercial plafonne entre 163 et 518 de portée avec 0 à 1 enregistrement : on n'a pas de preuve que ce gabarit marche."
+    ],
+    "risque": "Publier une heure et un prix faux sur la soirée 8 et un style non confirmé, puis découvrir qu'une soirée déjà passée sur le post du 19/12 repasse avant 10 jours : retour négatif en commentaires et crédibilité de Teufy entamée auprès de la communauté et des organisateurs taggés.",
+    "amelioration": "Aligner la soirée 8 sur la fiche (23:59 et tarif confirmé 20 € ou 25 € selon la billetterie), retirer #afrohouse ou le faire confirmer par la source, vérifier la liste des soirées des posts du 19/12 et du 24-25/12 et décaler si chevauchement, puis ajouter de vraies affiches officielles dans les 10 visuels (pas de nom seul sur une photo) et tester une variante format POV ou concours plutôt que le commercial qui ne décolle pas."
+   },
+   {
+    "id": "agathe-dupuis",
+    "nom": "Agathe Dupuis",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le format commercial sous-performe : sur les posts incontournables commercial du 24 au 25 décembre, la portée tombe à 163-179 avec zéro partage, alors que le reel du 19 décembre atteint 875 de portée et 3 enregistrements. On ne peut pas laisser un format qui ne convertit pas tourner sans le changer.",
+     "Plusieurs styles ne sont pas sur les fiches : le champ styles_sur_la_fiche est vide pour les 8 soirées, et le hashtag #afrohouse (appliqué à toute la liste, y compris aux salons Frenchy qui parlent de classiques français) ainsi que #oldtownnice (aucune fiche ne mentionne la vieille ville) sont des informations non sourcées. La règle du directeur est claire : ce qui n'est pas sur la fiche ne passe pas.",
+     "La légende met en avant l'apéro (organisateur @aperodesfrenchy, titre L'apéro des Frenchy) alors que l'alcool ne doit pas être mis en avant, et le texte affirme que Cerrone est la plus attendue sans aucune donnée à l'appui. Le test des 15 000 jeunes marche mal avec une légende qui promet un classement sans chiffres."
+    ],
+    "risque": "Publier tel quel expose le compte à une erreur factuelle (styles et hashtags non confirmés par les fiches) et à une mise en avant de l'alcool, pendant qu'un format en baisse continue de s'user. Il faut aussi vérifier que ces 8 soirées ne sont pas déjà passées dans les posts du 24 et du 25 décembre, faute de quoi on viole la règle des 10 jours.",
+    "amelioration": "Retirer #afrohouse, #oldtownnice et la mention de l'apéro, remplacer la phrase sur Cerrone par un critère vérifiable (prix, heure, genre tiré de la fiche), taguer aussi @allianzriviera pour le Frenchy, et tester sur ce post un visuel en vidéo ou reel au lieu du carrousel commercial, en s'appuyant sur le format qui a le mieux marché (reel samedi, 875 de portée)."
+   },
+   {
+    "id": "malik-benali",
+    "nom": "Malik Benali",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La description du High Club (5e soirée) introduit des éléments absents de la fiche : « Promenade des Anglais », « 2 salles ouvertes » et « géant ». La fiche dit seulement : ouverture à 23h, billets 40 € en ligne, soirée pour accueillir 2027. C'est une invention, et la règle du directeur est non négociable.",
+     "Le Twiga (7e) se voit ajouter « face à la mer », qui n'est pas dans la fiche. Le hashtag #afrohouse et l'idée d'un style sont aussi posés alors qu'aucune fiche ne confirme de style (styles_sur_la_fiche vide, styles_confirmes_par_la_source false). Le test des 15 000 jeunes ne doit pas servir à justifier un style non vérifié.",
+     "Le Crime (8e) affiche 25 € alors que la fiche indique « Ticket 20/25€ ». Il faut écrire « 20 à 25 € » ou « à partir de 20 € », sinon le prix promis n'est pas celui de la source. La partie chiffrée du post est par ailleurs cohérente avec les fiches (50, 55, 15,99, 40, 14,69, 150 €)."
+    ],
+    "risque": "Publier tel quel expose Teufy à une promesse non tenue (lieu et ambiance inventés, prix approximatif, style affiché sans source) sur une vitrine censée être pro. Les lecteurs qui vérifient sur Xceed ou Shotgun y verront l'écart, et la crédibilité de la série « on valide » s'effondre. Le sujet « incontournables commercial » fait déjà peu de portée (179 et 163 sur les deux derniers posts), donc un bad buzz coûterait cher. Il faut aussi vérifier qu'aucune de ces soirées ne repasse avant 10 jours après le post du 19/12.",
+    "amelioration": "Retirer « Promenade des Anglais », « 2 salles ouvertes », « géant » et « face à la mer » de la légende, et ne garder que ce que dit la fiche. Remplacer 25 € par « 20 à 25 € » pour le Crime. Supprimer #afrohouse et ne citer le style que si une source confirmée le donne. Vérifier la liste des soirées du post du 19/12 pour respecter le délai de 10 jours, puis publier avec les visuels officiels plutôt qu'une grille de noms."
+   },
+   {
+    "id": "lucas-mansouri",
+    "nom": "Lucas Mansouri",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 6.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le hashtag #afrohouse n'a aucune base dans les fiches : le champ styles_sur_la_fiche est vide pour les huit soirées, et le style n'apparaît que dans quelques descriptions. Pour la règle du directeur, c'est un style qui ne doit pas figurer, donc je le retire.",
+     "La soirée 8 (LE CRIME TICKETS HIGH CLUB) affiche « minuit » alors que la fiche indique 23:59, et « 25 € » alors que la fiche donne « Ticket 20/25€ ». On ne publie pas un prix ambigu : il faut trancher sur la billetterie ou retirer le prix. Quatre autres soirées (AZTEK, Cerrone, Ambre Ballester, OMA) ont une relecture « source_illisible », donc des infos non vérifiées, même si ce n'est pas un motif de refus.",
+     "Le post du 19/12 « Ton 31 décembre sur la Côte » et les posts du 24 et 25/12 en format incontournables commercial sont récents (7 jours). Si les soirées du 31 décembre y figuraient, la règle des 10 jours n'est pas respectée. Le format commercial a aussi fait peu : 163 à 518 de portée, 0 à 1 enregistrement, contre 875 de portée et 3 enregistrements pour le reel « pret »."
+    ],
+    "risque": "Publier un post avec un hashtag de style non confirmé, un horaire et un prix inexacts, et une soirée déjà passée il y a une semaine : on expose Teufy à un signalement d'organisateur et à une perte de crédibilité auprès des 15 000 jeunes du test, sans compter une répétition visible qui use l'audience.",
+    "amelioration": "Retirer #afrohouse ; passer la soirée 8 à « samedi 2 à 23h59 » et vérifier le prix (25 € ou 20 €) sur la billetterie avant publication ; contrôler que les soirées du 31 déc. ne figurent pas dans les posts du 19, 24 et 25/12, sinon les exclure ; tagger @allianzriviera pour le lieu Salons VIP Est ; et tester ce sujet en reel « pret » avec la vraie affiche de chaque soirée plutôt qu'en carrousel commercial."
+   },
+   {
+    "id": "assia-mercier",
+    "nom": "Assia Mercier",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ajoute des détails absents de la fiche : « Promenade des Anglais » et « 2 salles ouvertes » pour le NEW YEAR HIGH CLUB, « face à la mer » pour le Twiga. La règle du directeur est claire : rien d'inventé, on ne publie que ce qui vient du champ source.",
+     "Le hashtag #afrohouse fait apparaître un style que « styles_sur_la_fiche » ne confirme pour aucune soirée (liste vide, styles_confirmes_par_la_source à false). Un style absent de la fiche ne doit pas apparaître, même en hashtag.",
+     "Le titre « 8 sorties qu'on valide » promet une validation alors que 5 soirées sur 8 ont une relecture « source_illisible ». Et l'entrée LE CRIME écrit « minuit » alors que la fiche indique 23h59 : une heure approximative reste une information inventée."
+    ],
+    "risque": "Une publication avec une information fausse (lieu, heure, style) sur une soirée de réveillon, alors que plusieurs fiches sont illisibles, nous expose à une correction publique et à la perte de crédibilité auprès du public 17-30 ans. Il faut aussi vérifier qu'aucune de ces soirées n'a déjà été mise en avant dans les posts du 19 au 25 décembre (« Ton 31 décembre sur la Côte », « Ton week-end est réglé », « Où sortir ce week-end »), faute de quoi la règle des 10 jours est violée. Enfin, on n'a aucune trace de visuels : sans vraies affiches officielles, le post ne tient pas le test des 15 000.",
+    "amelioration": "Retirer « Promenade des Anglais », « 2 salles », « face à la mer » et le hashtag #afrohouse ; remplacer « minuit » par 23h59 pour LE CRIME ; reformuler le titre en « 8 sorties du 31 au 2 janvier » ou ne garder « qu'on valide » que pour les fiches confirmées ; vérifier l'historique des posts pour écarter les soirées déjà publiées depuis moins de 10 jours ; joindre les affiches officielles des soirées confirmées et tagger les comptes vérifiés comme prévu. Le format commercial fait 163 à 518 de portée sur les derniers posts : un format plus visuel et des affiches réelles feraient plus pour nous que la liste seule."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post affirme des éléments absents de la fiche : « 2 salles ouvertes » et « sur la Promenade des Anglais » pour le High Club (la fiche dit seulement « Ouverture à 23h » et « Tickets 40€ »), et « face à la mer » pour le Twiga. Selon la règle du directeur, rien ne doit être inventé.",
+     "Les styles ne sont pas confirmés : styles_sur_la_fiche est vide partout, la source de Playa Chica est illisible, et le hashtag #afrohouse ainsi que la mention « Afro House » reprennent un style non validé par la fiche, avec un statut de relecture « source_illisible ». Le titre « 8 sorties qu'on valide » ne tient pas non plus une promesse précise de genre ou de prix.",
+     "Plusieurs posts « incontournables commercial » sont sortis les 19, 24 et 25 décembre autour du même 31 décembre. Le risque de repasser sur les mêmes soirées sous le délai de 10 jours est réel, et les résultats récents montrent une portée faible (163 à 518) sans enregistrements ni partages sur ce format."
+    ],
+    "risque": "Publier une légende qui affirme « 2 salles ouvertes », « Promenade des Anglais » ou « face à la mer » sans preuve dans la fiche expose Teufy à une fausse information sur des soirées réelles, et le hashtag afro house peut contredire la fiche des soirées qui n'ont pas de style confirmé. Côté performance, ce format commercial répété finit par saturer l'audience.",
+    "amelioration": "Retirer les détails non sourcés (« 2 salles », « Promenade des Anglais », « face à la mer », « réveillon géant ») et le hashtag #afrohouse, ne garder que date, heure, lieu et prix tirés de la fiche, et vérifier avant publication que aucune soirée n'a déjà été postée depuis le 16 décembre. Renommer le titre en précisant la promesse (par exemple « 8 soirées du 31 au 2 janvier, prix et lieux »), puis tester une variante avant/après sur la Côte pour sortir du format commercial qui plafonne."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post contient des informations absentes des fiches, ce que la règle du directeur interdit : « Promenade des Anglais » et « 2 salles ouvertes » pour le High Club alors que la fiche dit seulement « ouverture à 23h, tickets 40€ » ; « face à la mer » pour le Twiga, qui n'apparaît pas dans sa fiche ; « La plus attendue » pour Cerrone, jugement sans source. Le titre « 8 sorties qu'on valide » promet une validation éditoriale alors que 4 fiches sur 8 ont une relecture illisible et qu'aucune fiche ne confirme de style. Et « Sam 2 · minuit · 25 € » arrondit une fourchette 20/25 € de la fiche sans le dire.",
+     "Les résultats récents montrent un format commercial qui décroche : portée passée de 518 à 179 puis 163, zéro partage depuis le 19 décembre, alors que la variante techno a fait 444 de portée et le reel 875. Reprendre le même format à l'identique sans le faire évoluer ne répond pas à l'objectif de vitalité.",
+     "Le dossier ne contient aucun visuel joint, ni couverture ni affiches officielles. Impossible de juger lisibilité, DA ou rendu pro, donc je ne valide rien sur l'image. Le nombre d'images annoncé (10) ne correspond pas non plus clairement aux 8 soirées."
+    ],
+    "risque": "Publier sous le nom de Teufy des détails inventés sur le High Club et le Twiga (et un 1er janvier présenté comme certain), chez des établissements tagués et vérifiés : une fausse information attribuée à Teufy abîme la confiance du public et des partenaires. Second risque : si l'une de ces soirées figure dans les posts des 10 derniers jours (la publication du 25 décembre « Où sortir ce week-end » en fait partie du flux), la règle des 10 jours n'est pas respectée et rien dans le dossier ne permet de le vérifier.",
+    "amelioration": "Supprimer les phrases non sourcées (Promenade des Anglais, 2 salles, réveillon géant, face à la mer, la plus attendue) et reprendre uniquement le texte de chaque fiche ; afficher la fourchette 20/25 € ou écrire « dès 20 € » si la fiche le permet ; remplacer « 8 sorties qu'on valide » par un titre factuel (« 8 soirées du 31 au 2 janvier »). Vérifier dans l'historique que aucune de ces 8 soirées n'a été postée depuis le 16 décembre. Tester une variante plus vivante (avant/après ou débat sur la soirée préférée) et joindre les vraies affiches officielles avant toute publication."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte ajoute des détails absents des fiches, ce qui viole la règle « aucune information inventée » : « avec 2 salles ouvertes » et « sur la Promenade des Anglais » pour le High Club (la fiche dit seulement ouverture 23h et tickets 40 €), et « face à la mer » pour le Twiga (la fiche ne le dit pas).",
+     "Quatre soirées (Playa Chica, Jimmy'z, Glass Club, OMA) ont une source illisible : artistes, prix et styles ne sont ni confirmés ni contredits, et styles_sur_la_fiche est vide partout. Le hashtag #afrohouse et la mention de l'Afro House ne sont donc pas justifiés par le champ style. Les prix sont aussi mal rendus : Cerrone est à « 55 € » alors que la fiche dit « préventes à partir de 55 € », et le Crime est à « 25 € » alors que la fiche donne 20/25 €.",
+     "Le format commercial sur le 31 décembre est déjà passé plusieurs fois avec une portée faible (163 à 518) et presque zéro partage. Le post du 19/12 « Ton 31 décembre sur la Côte » recouvre probablement les mêmes soirées : il faut vérifier la règle des 10 jours avant de republier."
+    ],
+    "risque": "Publier des détails inventés ou des prix approximatifs sur des soirées dont la source n'a pas pu être relue expose Teufy à une erreur factuelle visible, à une perte de confiance des abonnés et à une violation directe de la règle du directeur. Un doublon avec le post du 19/12 dans les 10 jours est un second risque. Je n'ai pas reçu les visuels du dossier : je ne peux donc ni valider leur lisibilité, ni leur DA, ni confirmer qu'ils ne font pas triste ou trop sombre dans la grille. Je ne valide rien à l'aveugle.",
+    "amelioration": "Retirer « 2 salles », « Promenade des Anglais » et « face à la mer ». Retirer #afrohouse et la mention Afro House tant que le style n'est pas sur la fiche, et garder la mention « Afro House » seulement si la relecture la confirme. Écrire « dès 55 € » pour Cerrone et « 20 à 25 € » pour le Crime. Pour les quatre soirées à source illisible, obtenir une relecture manuelle des artistes, prix et lieux, ou les sortir du carrousel. Vérifier le croisement avec le post du 19/12 et décaler si une soirée revient avant 10 jours. Envoyer les 10 visuels avant publication : je veux de vraies affiches, des couleurs chaudes (corail, crème) et de la lumière, pas de fond sombre ni d'emoji."
+   }
+  ],
+  "debat": [
+   {
+    "id": "hugo-camara",
+    "repond_a": "malik-benali",
+    "argument": "Malik a raison sur le High Club : Promenade des Anglais et 2 salles ne sont pas dans la fiche, je les retire. J'ajoute que le Crime se corrige en 23h59 et 20 à 25 €, sans trancher au hasard. Je reste sur corriger tant qu'on n'a pas croisé les soirées avec le post du 19/12 pour la règle des 10 jours.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "agathe-dupuis",
+    "repond_a": "lucas-mansouri",
+    "argument": "Je suis Lucas sur les 10 jours, mais je pousse plus loin : le format commercial a zéro partage sur quatre posts. Recopier le gabarit du 19/12 avec les mêmes soirées ne tient pas le test. Il faut changer d'angle, pas seulement corriger les fautes.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "malik-benali",
+    "repond_a": "hugo-camara",
+    "argument": "Hugo a raison : sans la liste des soirées des posts du 19, 24 et 25/12, personne ne peut dire que le 31 n'a pas déjà tourné. C'est le point bloquant, avec les prix. Je garde corriger et demande le croisement avant toute nouvelle version.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lucas-mansouri",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim a raison sur les visuels : aucune affiche officielle jointe, et les 10 images annoncées ne collent pas aux 8 soirées. Même sans hashtags inventés, ça ne peut pas partir sans vraies affiches. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "assia-mercier",
+    "repond_a": "nassim-giraud",
+    "argument": "Je retiens le point de Nassim sur La plus attendue : c'est un jugement sans source, et le titre 8 sorties qu'on valide promet une validation qu'on n'a pas. En revanche, je ne suis pas d'accord qu'il faille refuser : des corrections ciblées suffisent. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur Cerrone : la fiche dit préventes à partir de 55 €, pas 55 € fixe. Il faut l'écrire ainsi. Je conteste en revanche l'idée qu'une source illisible empêche de citer la soirée : la relecture précise que ce n'est pas un motif de refus. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "agathe-dupuis",
+    "argument": "Agathe a raison sur la baisse : 518, puis 179, puis 163 sans partage. Mais le reel du 19/12 à 875 de portée et 3 enregistrements montre que le format reel tire mieux, pas que le commercial est mort. Je veux un test sur le reel avant de republier ce gabarit. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "hugo-camara",
+    "argument": "Hugo a raison de dire qu'on ne peut pas garantir la règle des 10 jours. J'y ajoute la DA : je n'ai vu aucun visuel, donc je ne peux pas dire que la grille reste crème et corail et que les affiches sont les vraies. Corriger jusqu'à avoir les affiches et le croisement des soirées.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "hugo-camara",
+    "agathe-dupuis",
+    "malik-benali",
+    "lucas-mansouri",
+    "assia-mercier",
+    "valentin-esposito"
+   ]
+  }
+ }
+]

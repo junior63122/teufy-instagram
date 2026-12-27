@@ -1,0 +1,244 @@
+[
+ {
+  "post": {
+   "id": "libre--choix17",
+   "titre": "8 sorties qu'on valide",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Le 31 approche, une seule question : on le passe où ? Une soirée à Nice, une à Cannes, une à Monaco. Ta ville en com.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte du 31 décembre au 2 janvier\n\n- La plus attendue : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\nRéveillon à l'Auberge TAO : dîner festif + DJ set jusqu’à 2h du matin. @le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\nLe réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes. @highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\nSaint-Sylvestre face à la mer au Twiga avec DJ Francis Key. @twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTu sors où du 31 décembre au 2 janvier ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Toutes les soirées de la Côte, par ville, style et prix : teufyparty.com\n\n#TeufyParty #sortiranice #cotedazurnightlife #afrohouse #housemusic"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 5 (NEW YEAR HIGH CLUB) : « réveillon géant », « Promenade des Anglais » et « 2 salles ouvertes » ne figurent pas dans la fiche (description : « La soirée pour accueillir 2027. Ouverture à 23h. Tickets 40€ en ligne. ») : faits non sourcés. ; Soirée 7 (NEW YEAR'S EVE 2026, Twiga) : « face à la mer » ne figure pas dans la fiche ; la promesse de lieu est inventée. ; Soirée 8 (LE CRIME TICKETS HIGH CLUB) : la légende indique « minuit » alors que la fiche indique samedi 2 janvier à 23:59 ; l'heure n'est pas celle de la fiche. ; Hashtags #afrohouse et #housemusic : le style n'est pas renseigné dans styles_sur_la_fiche (liste vide pour toutes les soirées) ; un style absent de la fiche ne doit pas apparaître.",
+  "le": "2026-12-27T10:54:51.708Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 5 (NEW YEAR HIGH CLUB) : « réveillon géant », « Promenade des Anglais » et « 2 salles ouvertes » ne figurent pas dans la fiche (description : « La soirée pour accueillir 2027. Ouverture à 23h. Tickets 40€ en ligne. ») : faits non sourcés.",
+    "Soirée 7 (NEW YEAR'S EVE 2026, Twiga) : « face à la mer » ne figure pas dans la fiche ; la promesse de lieu est inventée.",
+    "Soirée 8 (LE CRIME TICKETS HIGH CLUB) : la légende indique « minuit » alors que la fiche indique samedi 2 janvier à 23:59 ; l'heure n'est pas celle de la fiche.",
+    "Hashtags #afrohouse et #housemusic : le style n'est pas renseigné dans styles_sur_la_fiche (liste vide pour toutes les soirées) ; un style absent de la fiche ne doit pas apparaître."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit des faits absents des fiches : « Promenade des Anglais » et « 2 salles ouvertes » pour le High Club, « face à la mer » pour le Twiga. Les hashtags #afrohouse et #housemusic attribuent un style que styles_sur_la_fiche ne confirme pas. Le Twiga (01h00 le vendredi 1er janvier) est rangé sous « Jeu 31 », le Crime High Club est annoncé « minuit » alors que la fiche indique samedi 2 janvier à 23:59, et les prix de l'Auberge TAO (25 €) et du Crime (25 €) ne reprennent pas les fourchettes de leurs fiches (25 à 35 €, formule à 120 € ; 20/25 €). Les soirées en source illisible ne sont pas un motif de refus en elles-mêmes, mais les erreurs écrites ci-dessus le sont.",
+   "corrections": [
+    "Retirer « Promenade des Anglais », « 2 salles ouvertes » et « réveillon géant » de la soirée High Club, et s'en tenir à la fiche (Nice, ouverture 23h, billet 40 €).",
+    "Retirer « face à la mer » de la soirée Twiga.",
+    "Retirer les hashtags #afrohouse et #housemusic, ainsi que toute mention de style, tant que le style n'est pas confirmé par la fiche.",
+    "Corriger le Twiga : le début est le vendredi 1er janvier à 01h00, il ne doit pas figurer sous « Jeu 31 ».",
+    "Corriger le Crime High Club : samedi 2 janvier à 23:59 au lieu de « minuit ».",
+    "Reprendre les prix tels qu'ils sont sur les fiches, avec leurs conditions : Auberge TAO 25 à 35 € (soirée seule) et 120 € (prévente dîner plus soirée) ; Crime High Club 20/25 €.",
+    "Vérifier que chaque soirée reprise n'a pas été publiée il y a moins de 10 jours (posts du 19, 24 et 25 décembre), et reformuler le titre si la sélection change.",
+    "Joindre les affiches officielles réelles pour les visuels, sans emoji ni texte seul sur photo d'ambiance."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Blocage sur des faits absents des fiches : la légende ajoute « Promenade des Anglais », « 2 salles ouvertes » et « réveillon géant » pour le High Club, et « face à la mer » pour le Twiga. Les hashtags #afrohouse et #housemusic attribuent un style que styles_sur_la_fiche ne confirme pas (liste vide, styles_confirmes_par_la_source à false). Le Twiga (1er janvier à 01h00) est rangé sous « Jeu 31 », le Crime High Club est annoncé « minuit » alors que la fiche indique samedi 2 janvier à 23:59, et les prix de l'Auberge TAO (25 €) et du Crime (25 €) ne reprennent pas les fourchettes de leurs fiches. La rédaction en chef a aussi refusé. Les soirées en source illisible ne motivent pas le refus à elles seules.",
+   "corrections": [
+    "Retirer « Promenade des Anglais », « 2 salles ouvertes » et « réveillon géant » de la soirée High Club, et s'en tenir à la fiche (Nice, ouverture 23h, billet 40 €).",
+    "Retirer « face à la mer » de la soirée Twiga.",
+    "Retirer les hashtags #afrohouse et #housemusic ainsi que toute mention de style tant que le style n'est pas confirmé par la fiche.",
+    "Corriger le Twiga : début le vendredi 1er janvier à 01h00, à ne pas placer sous « Jeu 31 ».",
+    "Corriger le Crime High Club : samedi 2 janvier à 23:59 au lieu de « minuit ».",
+    "Reprendre les prix tels que les fiches les donnent, avec leurs conditions : Auberge TAO 25 à 35 € (soirée seule) et 120 € (prévente dîner plus soirée) ; Crime High Club 20/25 €.",
+    "Vérifier que chaque soirée reprise n'a pas été publiée il y a moins de 10 jours (posts des 19, 24 et 25 décembre), et reformuler le titre si la sélection change.",
+    "Joindre les affiches officielles réelles pour les visuels, sans emoji ni texte seul sur photo d'ambiance.",
+    "Relire les six soirées en source illisible avant publication et retirer ou signaler celles qui ne sont pas confirmées."
+   ]
+  },
+  "avis": [
+   {
+    "id": "mehdi-saidi",
+    "nom": "Mehdi Saidi",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post reprend le format incontournables en variante commercial, déjà sorti le 19/12 (Ton 31 décembre sur la Côte), puis le 24/12 et le 25/12. Ces trois posts se recoupent probablement sur les mêmes soirées, et l'écart avec celui-ci est inférieur à 10 jours. La règle de non-répétition sur 10 jours n'est pas tenue.",
+     "Les hashtags #afrohouse et #housemusic attribuent un style à l'ensemble du post, alors que styles_sur_la_fiche est vide pour les 8 soirées et que styles_confirmes_par_la_source vaut false partout. Un style absent de la fiche ne doit pas apparaître. Les descriptions de Playa Chica et d'OMA le mentionnent, mais la relecture est illisible et ne le confirme pas.",
+     "La variante commercial sous-performe : 518 de portée au mieux, puis 179 et 163 les deux derniers jours, avec 0 partage. Le reel POV de la semaine a fait 875 de portée et 3 enregistrements. Une liste de 10 visuels pèse moins sur la tendance qu'un format brut et drôle."
+    ],
+    "risque": "Publier tel quel expose à un doublon avec les posts des 19, 24 et 25 décembre, ce qui use l'audience et fait baisser la portée, et à un style affiché sans source, ce qui contredit directement la règle du directeur sur les informations inventées.",
+    "amelioration": "Retirer #afrohouse et #housemusic, ou ne garder un style que s'il figure dans la fiche de la soirée concernée. Vérifier le recoupement avec les trois posts précédents et décaler ou changer d'angle (par exemple un reel POV « où tu finis le 31 » qui renvoie vers les 8 soirées). Corriger l'horaire du Crime Tickets (fiche : 23:59, légende : minuit) et garder les comptes vérifiés taggés."
+   },
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ajoute des détails absents des fiches : « Promenade des Anglais » et « 2 salles ouvertes » pour le High Club, « face à la mer » pour le Twiga, alors que la règle de Teufy interdit toute information inventée. Les prix sont aussi présentés comme fixes alors que les fiches parlent de préventes ou de « à partir de » : 14,69 € pour l'OMA, 55 € pour le Jimmy'z, 25 € pour l'Auberge TAO alors que la fiche donne 25 à 35 € et une formule dîner à 120 €, 25 € pour le Crime alors que la fiche indique 20/25 €. Un titre qui promet « 8 sorties qu'on valide » ne tient pas si les prix et les lieux ne sont pas exacts.",
+     "Les hashtags #afrohouse et #housemusic posent problème : aucun style n'est listé dans styles_sur_la_fiche pour les 8 soirées, et le genre house n'apparaît dans aucune description hormis l'Afro House du Playa Chica et de l'OMA. Le style doit venir de la fiche, pas être ajouté par le robot. Pour le Glass Club, la description et le prix ne sont pas relus (source illisible), et pour le Playa Chica le prix de 50 € n'apparaît dans aucune description.",
+     "Le format commercial plafonne déjà : 163 à 518 de portée sur les derniers posts, 0 à 1 enregistrement. Un post de 10 images qui mélange 8 soirées dont 5 non confirmées, avec une légende trop longue et une phrase bancale (« Ta ville en com. »), ne donnera pas envie de sauvegarder. Le test des 15 000 jeunes décroche sur la crédibilité avant même le contenu."
+    ],
+    "risque": "Publier des prix ou des détails inexacts sur des soirées réelles expose Teufy à des signalements d'organisateurs et à une perte de confiance de l'audience, et un post tagant les comptes officiels avec des infos fausses peut être repris ou dénoncé par eux.",
+    "amelioration": "Retirer tout détail non présent dans la fiche (Promenade des Anglais, 2 salles, face à la mer, styles house), écrire les prix comme la fiche les donne (« à partir de 14,69 € », « 25 à 35 € soirée seule, 120 € dîner + soirée », « 20/25 € »), et ne garder que les soirées dont la source est confirmée ou les relire avant publication (Playa Chica, Glass Club, OMA, Twiga, Jimmy'z). Raccourcir la légende à 2 ou 3 lignes d'accroche et un visuel de la vraie affiche par soirée."
+   },
+   {
+    "id": "laura-nguyen",
+    "nom": "Laura Nguyen",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ajoute des détails absents des fiches : « Promenade des Anglais » et « 2 salles ouvertes » pour le High Club, « face à la mer » pour le Twiga. Ces infos ne viennent pas du champ source et la règle du directeur interdit ce type d'ajout.",
+     "Plusieurs mentions ne collent pas aux fiches : le Twiga à 01h00 est rangé sous « Jeu 31 » alors qu'il commence le 1er janvier, le Crime est à « minuit » alors que la fiche indique 23:59, l'Auberge TAO n'affiche que 25 € alors que la fiche donne 25 à 35 € et une formule dîner à 120 €. Les hashtags #afrohouse et #housemusic reposent sur des styles absents du champ styles_sur_la_fiche, et ce champ est vide pour les 8 soirées.",
+     "Le format commercial tourne mal sur les 8 derniers jours (portée de 163 à 518, 0 à 1 partage) alors que la variante techno a fait 444 de portée. Le post repose sur un angle qui ne convainc pas, et il risque de reprendre des soirées déjà passées dans « Ton 31 décembre sur la Côte » ou « Où sortir ce week-end » sans vérification du délai de 10 jours."
+    ],
+    "risque": "Publier en l'état avec des détails inventés (Promenade des Anglais, face à la mer, 2 salles) et des horaires ou tarifs décalés viole directement la règle sur les informations inventées. Les hashtags de style sans appui sur la fiche ajoutent une seconde violation, et une erreur de date sur le Twiga peut faire venir du monde au mauvais moment.",
+    "amelioration": "Retirer « Promenade des Anglais », « 2 salles » et « face à la mer ». Écrire le Twiga en « Jeu 31 · 01h00 (nuit du 31 au 1er janvier) ». Mettre le Crime à 23:59 ou « 23h59 » et donner la fourchette 20 à 25 € ou ne garder que le prix de la fiche. Donner les tarifs de l'Auberge TAO en entier (25 à 35 € soirée seule, 120 € dîner + soirée). Supprimer #afrohouse et #housemusic tant que les styles ne sont pas confirmés par la source. Vérifier dans les posts des 19 au 25 décembre que chaque soirée a bien 10 jours d'écart. Tester une version techno ou bonplan à la place du format commercial, qui sous-performe nettement."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte de la soirée High Club invente des détails absents de sa fiche : « Promenade des Anglais », « 2 salles ouvertes » et « réveillon géant » ne figurent pas dans la source (Xceed), qui indique seulement l'ouverture à 23h et le billet à 40 €. La règle du directeur sur les informations inventées est donc enfreinte sur une soirée.",
+     "Les hashtags #afrohouse et #housemusic ainsi que la mention de l'« afro house » reposent sur des styles absents de « styles_sur_la_fiche » et non confirmés par la source. Le Twiga « face à la mer » n'est pas non plus dans la fiche. Pour une fiche sans style confirmé, un style affiché viole la règle.",
+     "Cinq soirées sur huit sont en « source_illisible » et la soirée Crime affiche « minuit » alors que la fiche indique 23:59. Par ailleurs, les posts incontournables du 19 au 25 décembre avec ces mêmes soirées de fin d'année risquent de violer la règle des 10 jours, et le format commercial fait peu de portée (163 à 518) : il faut vérifier avant de republier."
+    ],
+    "risque": "Publier une information inventée (lieu, équipement, style) sur un compte Teufy expose le compte à une erreur factuelle visible par des milliers de jeunes et à une correction publique des organisateurs taggés, ce qui abîme la crédibilité de la marque et réduit l'envie de partager ou de réserver.",
+    "amelioration": "Reprendre chaque ligne uniquement depuis le champ description_de_la_fiche et les champs date, heure, lieu et prix : supprimer « Promenade des Anglais », « 2 salles » et « géant » pour High Club, « face à la mer » pour Twiga, et les hashtags afrohouse et housemusic tant que le style n'est pas confirmé. Aligner Crime sur 23:59, indiquer « dès 25 € » pour le Réveillon TAO (fiche : 25 à 35 € la soirée seule), vérifier les dates des posts précédents pour respecter le délai de 10 jours, puis reprendre le format avec une vraie affiche officielle à la place de l'image d'ambiance."
+   },
+   {
+    "id": "karim-torres",
+    "nom": "Karim Torres",
+    "pole": "communication",
+    "poste": "Chef de pôle experts communication",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Des détails sortent de la fiche : la légende place le High Club sur la « Promenade des Anglais » avec « 2 salles ouvertes », alors que la fiche dit seulement Nice, 40 € et ouverture à 23h. Le Twiga est listé sous « Jeu 31 » à 01h00 alors que la soirée commence le vendredi 1er janvier. L'Auberge TAO affiche « 25 € » comme prix fixe alors que la fiche donne 25 à 35 € pour la soirée seule et 120 € en prévente dîner plus soirée.",
+     "Les styles ne sont pas confirmés : styles_sur_la_fiche est vide partout et styles_confirmes_par_la_source vaut false. Pourtant les hashtags #afrohouse et #housemusic sont en pied de post et la légende parle de « la plus attendue » sans source de style. Or la règle est claire : un style absent de la fiche ne doit pas apparaître.",
+     "Six soirées sur huit ont une relecture « source_illisible » : Playa Chica (50 €), Glass Club (15,99 €), Jimmy'z, OMA, et les autres prix ne sont ni confirmés ni contredits. Le robot publierait des prix et des horaires non vérifiés à 15 000 jeunes de la Côte. Même si la relecture dit que ce n'est pas un motif de refus, un mauvais prix publié nous coûte la confiance du public et des partenaires."
+    ],
+    "risque": "Publier en l'état expose Teufy à une info fausse ou inventée (lieu du High Club, prix fixes au lieu de fourchettes, horaire du Twiga) et à des styles musicaux non confirmés, ce qui viole directement les règles non négociables du directeur. Un commentaire du type « c'est pas le prix sur la billetterie » ou une capture de la fiche peut casser la crédibilité du compte sur la période la plus forte de l'année.",
+    "amelioration": "Retirer les hashtags #afrohouse et #housemusic ainsi que toute mention de style non confirmée. Supprimer « Promenade des Anglais » et « 2 salles ouvertes ». Afficher les prix en « dès X € » ou en fourchette selon la fiche (TAO 25 à 35 €, Twiga 150 €, OMA dès 14,69 € en prévente). Déplacer le Twiga au vendredi 1er janvier à 01h00 ou écrire « nuit du 31 au 1er ». Vérifier à la main les prix de Playa Chica et du Glass Club avant publication, ou les retirer. Contrôler aussi que la même soirée ne reprend pas un post publié il y a moins de 10 jours, puisque les posts du 19 au 25 décembre partagent le même format commercial."
+   },
+   {
+    "id": "clement-diallo",
+    "nom": "Clément Diallo",
+    "pole": "polemique",
+    "poste": "Chef de pôle experts polémique",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les hashtags #afrohouse et #housemusic appliquent un style a toute la grille, alors que styles_sur_la_fiche est vide pour les 8 soirees et styles_confirmes_par_la_source vaut false. Seules quelques fiches (NYE Party, Cerrone, OMA) parlent d'afro house, et la regle interdit un style absent de la fiche. Le Glass Club, le High Club, le Twiga et le Bar Ephemere n'ont aucun style sourcé.",
+     "Les prix et horaires ne tiennent pas la promesse du titre. Le Bar Ephemere affiche 25 euros alors que la fiche indique 25-35 euros et une formule prevente a 120 euros. Le Crime High Club affiche 25 euros alors que la fiche indique 20/25 euros. Le Twiga est en 'Jeu 31 · 01h00' alors que la soiree demarre vendredi 1er a 01h00. Six fiches sur huit ont une source illisible, donc rien ne permet de confirmer ces chiffres.",
+     "Risque de repetition : le post du 19/12 'Ton 31 decembre sur la Cote' est dans le meme format et la meme variante (incontournables, commercial), et il a fait 518 de portee pour 1 enregistrement. Si les memes soirees reviennent ici, on sera sous le delai de 10 jours (19/12 au 27/12 = 8 jours)."
+    ],
+    "risque": "Publier des styles non confirmes (#afrohouse #housemusic) et des prix approximatifs ou mal presentes, ce qui va a l'encontre de la regle 'aucune information inventee' et peut faire revenir des soirees trop tot dans le flux.",
+    "amelioration": "Retirer #afrohouse et #housemusic, ou ne garder un style que par soiree quand la fiche le confirme. Afficher le prix exact ou la fourchette (Bar Ephemere 25-35 euros, Crime 20/25 euros). Corriger le Twiga en 'Ven 1 · 01h00'. Verifier les soirees des posts du 19, 24 et 25/12 et decaler la publication au moins a 10 jours pour celles deja montrees, ou ne retenir que les soirees non repostees. Garder l'affiche officielle en visuel et, pour tester un format qui marche mieux chez nous, tourner une version reel brut filmee au telephone."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ajoute des styles absents des fiches (styles_sur_la_fiche vide partout, styles_confirmes_par_la_source à false) : les hashtags #afrohouse et #housemusic, et la mention « Afro House » implicite, violent la règle « un style absent de la fiche ne doit pas apparaître ». Le High Club ajoute aussi « Promenade des Anglais » et « 2 salles ouvertes », qui ne figurent pas dans sa fiche Xceed.",
+     "Les prix sont présentés comme exacts alors que les fiches donnent des fourchettes : Le Crime Tickets affiche « 25 € » alors que la fiche dit « 20/25€ », et le Réveillon du Bar Éphémère affiche « 25 € » alors que la fiche indique 120 € en prévente dîner + soirée et 25 à 35 € pour la soirée seule. Ça ne tient pas la promesse prix du titre et ça fausse l'information.",
+     "Performances commerciales faibles sur les posts « incontournables commercial » (518, 179, 163 de portée, 0 à 1 enregistrement) : le format tient mal sans angle fort, et le texte « Ta ville en com. » n'apporte rien. Le risque de répétition est aussi réel : les posts du 19 et du 24-25 décembre sont du même format et il faut vérifier qu'aucune de ces soirées n'a déjà été publiée il y a moins de 10 jours."
+    ],
+    "risque": "Publier en l'état expose Teufy à diffuser des informations non conformes aux fiches (styles inventés, prix mal bornés, détails du High Club non sourcés), ce qui contrevient aux règles non négociables du directeur. Aucun visuel n'étant joint, je ne peux pas valider la couverture : si elle n'affiche pas de vraies affiches et des couleurs crème ou corail, elle fera terne dans la grille.",
+    "amelioration": "Retirer #afrohouse et #housemusic et toute mention de style non présent dans la fiche ; remplacer les prix par des bornes fidèles (« dès 20 € » pour Le Crime, « dès 25 € » pour le Bar Éphémère avec la précision des formules) ; corriger « minuit » en 23h59 ; supprimer « 2 salles ouvertes » et « Promenade des Anglais » faute de source ; vérifier l'historique des 10 derniers jours pour exclure les soirées déjà publiées ; joindre les visuels (vraies affiches, couverture lumineuse) avant nouvelle relecture."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte ajoute des détails absents des fiches : « 2 salles ouvertes » et « Promenade des Anglais » pour le High Club (la fiche dit seulement Nice, 23h, 40 €), « face à la mer » pour le Twiga. Ça viole la règle zéro information inventée, et c'est exactement le genre de détail qui se fait épingler en commentaire.",
+     "Les hashtags #afrohouse et #housemusic affichent un style alors que styles_sur_la_fiche est vide pour les 8 soirées et que styles_confirmes_par_la_source vaut false. Un style absent de la fiche ne doit pas apparaître. Pour la soirée 1, la fiche décrit de l'Afro House, mais elle n'est pas confirmée par le champ dédié. Aucun visuel n'est joint à ce dossier : impossible de valider la lisibilité, la DA ou la couverture. Pour une appli de soirée, un carrousel de 10 images sans vraies affiches ne donnera pas envie : il faut les affiches officielles, pas un texte seul."
+    ],
+    "risque": "Publier tel quel expose Teufy à une correction publique sur des détails inventés (salles, adresse, face à la mer, style) et à des hashtags de style non confirmés. Le risque est aussi de répétition : le post 'Ton 31 décembre sur la Côte' du 19/12 et les posts du 24 et du 25/12 ont probablement déjà couvert ces soirées, donc la règle des 10 jours entre deux passages est à vérifier. Enfin, six soirées sur huit ont une relecture 'source_illisible' sur date, heure, lieu et prix : ce n'est pas un refus en soi, mais on ne peut pas dire qu'elles sont confirmées.",
+    "amelioration": "Retirer « 2 salles », « Promenade des Anglais » et « face à la mer ». Supprimer #afrohouse et #housemusic, ou les remplacer par des hashtags de ville. Pour la soirée 8, harmoniser l'heure avec la fiche (23h59, pas minuit) et clarifier le prix (20 ou 25 € ?). Pour le Bar Éphémère, afficher la fourchette 25-35 € de la fiche ou dire clairement que 25 € est le tarif soirée seule. Vérifier les soirées déjà passées dans les posts des 19 et 24/12 avant publication. Fournir des vraies affiches officielles pour chaque slide, avec des couleurs (crème, corail) et pas de couverture sombre, puis revalider la note."
+   }
+  ],
+  "debat": [
+   {
+    "id": "mehdi-saidi",
+    "repond_a": "clement-diallo",
+    "argument": "Clément a raison sur le délai : entre le 19 et le 27 décembre, il ne reste que 8 jours, donc la règle des 10 jours est violée si les mêmes soirées reviennent. Mais je nuance le diagnostic. Le vrai problème, c'est que la variante commercial ne décolle pas (518, 179 puis 163 de portée, 0 partage). Je ne veux pas une version repeinte du même post. Je maintiens corriger : il faut retirer les styles non sourcés, vérifier chaque soirée contre le délai et proposer un angle qui donne envie de partager.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "solene-aubert",
+    "repond_a": "laura-nguyen",
+    "argument": "Laura a raison sur le Twiga : la soirée commence le vendredi 1er janvier à 01h00, elle ne peut pas être rangée sous Jeu 31. C'est une erreur de date qui peut faire venir du monde au mauvais moment, et je n'avais pas vu ce point. Je reste sur corriger parce que la légende doit être réécrite : retirer face à la mer, Promenade des Anglais et 2 salles, puis afficher les prix tels que la fiche les donne, en fourchette quand il le faut.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-nguyen",
+    "repond_a": "solene-aubert",
+    "argument": "Solène a raison sur le fond : 14,69 € pour l'OMA, 55 € pour le Jimmy'z ou 25 € pour le Crime présentés comme des prix fixes, alors que les fiches parlent de préventes, de fourchettes ou de 20/25 €. Un titre qui promet 8 sorties qu'on valide ne tient pas si les chiffres sont approximatifs. Je vote corriger : on peut garder la sélection si chaque prix est recopié de la fiche avec sa condition, et si les soirées non relues sont retirées ou signalées.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le visuel : aucune affiche officielle n'est jointe au dossier, et un carrousel de 10 images sans vraies affiches ne peut pas être validé pour la DA ni pour la lisibilité. Sur une grille crème et corail, ça risque de faire terne ou de ressembler à du texte collé. Je maintiens corriger : sans affiches réelles et sans retrait des détails inventés, je ne peux pas laisser passer ce post.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "karim-torres",
+    "repond_a": "samy-garcia",
+    "argument": "Samy a raison sur deux points que j'avais relevés sans les détailler : le Crime affiche 25 € alors que la fiche dit 20/25 €, et le Réveillon du Bar Éphémère affiche 25 € alors que la fiche donne une préivente à 120 € et 25 à 35 € pour la soirée seule. Le High Club ajoute aussi des détails absents de sa fiche. Ce sont des erreurs de prix qui nous coûtent la confiance des organisateurs taggés. Je vote corriger, en attendant une relecture propre des six soirées illisibles.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "clement-diallo",
+    "repond_a": "solene-aubert",
+    "argument": "Solène soulève le bon point : le test des 15 000 jeunes décroche sur la crédibilité avant même le contenu. Un titre qui promet 8 sorties qu'on valide, avec 5 soirées non confirmées et des prix approximatifs, ne tient pas face à quelqu'un qui compare avec la billetterie. Je reste sur corriger : je ne veux pas publier une liste qui se fait démonter en commentaire. Sans relecture complète, la promesse du titre est fausse.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo a raison sur le High Club : « réveillon géant », « Promenade des Anglais » et « 2 salles ouvertes » ne sont pas dans la fiche Xceed, qui ne donne que l'ouverture à 23h et le billet à 40 €. Un détail de lieu inventé sur un compte Teufy est exactement le genre d'erreur qui se fait corriger publiquement par l'organisateur. Je maintiens corriger : il faut une légende qui s'en tient à la fiche, et une couverture faite avec les vraies affiches.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "mehdi-saidi",
+    "argument": "Mehdi a raison de pointer les données : le format commercial plafonne à 518 de portée, puis 179 et 163 avec 0 partage, alors que le reel POV a fait 875 de portée et 3 enregistrements. Une liste de 10 visuels ne remplace pas un angle qui se partage. Je vote corriger et je propose de refaire le visuel autour d'une vraie affiche ou d'une scène d'usage de l'appli, avec une légende courte et sans styles non sourcés.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "mehdi-saidi",
+    "solene-aubert",
+    "laura-nguyen",
+    "enzo-conti",
+    "karim-torres",
+    "clement-diallo"
+   ]
+  }
+ }
+]
