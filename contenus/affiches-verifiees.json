@@ -13370,7 +13370,7 @@
  "v2|328e35e0445c": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-25T02:34:12.057Z",
+  "le": "2026-12-27T08:19:25.780Z",
   "nom": "Tropicalia Amazónico – Réveillon du Nouvel An 2027",
   "lu": {
    "titre": "",
@@ -14684,7 +14684,7 @@
  "v2|c4333ac07196": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-25T02:33:32.360Z",
+  "le": "2026-12-27T08:19:11.558Z",
   "nom": "New Year's Eve Party au Blue Gin",
   "lu": {
    "titre": "",
@@ -14868,7 +14868,7 @@
  "v2|ca21aeadef3a": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-25T02:33:52.142Z",
+  "le": "2026-12-27T08:19:17.692Z",
   "nom": "New Year's Eve Party au Buddha-Bar Monte-Carlo",
   "lu": {
    "titre": "",
@@ -14974,7 +14974,7 @@
  "v2|42bc471c279c": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-25T02:34:31.963Z",
+  "le": "2026-12-27T08:19:45.516Z",
   "nom": "Réveillon et DJ set Place du Casino",
   "lu": {
    "titre": "",
@@ -15499,7 +15499,7 @@
  "v2|477e14761379": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-25T02:34:51.413Z",
+  "le": "2026-12-27T08:20:29.510Z",
   "nom": "Thursday Live Sessions : The Spitfires",
   "lu": {
    "titre": "",
@@ -15610,7 +15610,7 @@
  "v2|b6a2d19559ac": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-25T02:35:10.668Z",
+  "le": "2026-12-27T08:20:49.027Z",
   "nom": "Étienne Daho joue Pop Satori et Eden Symphonique",
   "lu": {
    "titre": "",
@@ -15728,7 +15728,7 @@
  "v2|d0e95912a3db": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-25T02:35:30.585Z",
+  "le": "2026-12-27T08:21:08.956Z",
   "nom": "AKEEM GARRISON – Live Reggae from Jamaica",
   "lu": {
    "titre": "",
@@ -16224,5 +16224,36 @@
    "chica"
   ]
  },
- "og|https://madeinperpignan.com/nouvel-an-festivites-feu-d-artifice-pyrenees-orientales": "https://i0.wp.com/madeinperpignan.com/wp-content/uploads/2024/11/FEUX-D-ARTIFICE-PARC-SPLENDEURS-DE-CHINE-2024-CERET-NIANJING-02-2024-11-12.jpg?fit=1280%2C853&ssl=1"
+ "og|https://madeinperpignan.com/nouvel-an-festivites-feu-d-artifice-pyrenees-orientales": "https://i0.wp.com/madeinperpignan.com/wp-content/uploads/2024/11/FEUX-D-ARTIFICE-PARC-SPLENDEURS-DE-CHINE-2024-CERET-NIANJING-02-2024-11-12.jpg?fit=1280%2C853&ssl=1",
+ "v2|5736a730a172": {
+  "ok": true,
+  "le": "2026-12-27T08:20:06.868Z",
+  "nom": "Eiffel Follie's - Soirée du Réveillon",
+  "lu": {
+   "titre": "EIFFEL FOLLIE'S - SOIREE DU REVEILLON",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "THÉÂTRE DES MUSES"
+  },
+  "commun": [
+   "eiffel",
+   "follie",
+   "reveillon"
+  ]
+ },
+ "v2|7c908a440c9c": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-27T08:21:28.590Z",
+  "nom": "Grande soirée électro Nouvel An",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ }
 }
