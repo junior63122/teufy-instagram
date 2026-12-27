@@ -681,3 +681,21 @@ Aucun point.
 - 2026-12-27 18:19 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre absent 0)
 - 2026-12-27 18:28 UTC · libre « 8 sorties qu'on valide » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-27-libre.json
 - 2026-12-27 18:28 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre absent 0)
+- 2026-12-27 18:40 UTC · libre « 8 sorties qu'on valide » : **absent** (pour 0, à corriger 1, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-27-libre.json
+- 2026-12-27 18:40 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre absent 0.5)
+- 2026-12-27 18:49 UTC · libre « 8 sorties qu'on valide » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-27-libre.json
+- 2026-12-27 18:49 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre absent 0)
+- 2026-12-27 18:58 UTC · libre « 8 sorties qu'on valide » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-27-libre.json
+- 2026-12-27 18:58 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre absent 0)
+- 2026-12-27 19:07 UTC · libre « 8 sorties qu'on valide » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-27-libre.json
+- 2026-12-27 19:07 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre absent 0)
+- 2026-12-27 19:16 UTC · libre « 8 sorties qu'on valide » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-27-libre.json
+- 2026-12-27 19:16 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre absent 0)
+- 2026-12-27 19:25 UTC · libre « 8 sorties qu'on valide » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-27-libre.json
+- 2026-12-27 19:25 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre absent 0)
+- 2026-12-27 19:34 UTC · libre « 8 sorties qu'on valide » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-27-libre.json
+- 2026-12-27 19:34 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre absent 0)
+- 2026-12-27 19:43 UTC · libre « 8 sorties qu'on valide » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-27-libre.json
+- 2026-12-27 19:43 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre absent 0)
+- 2026-12-27 19:52 UTC · libre « 8 sorties qu'on valide » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-27-libre.json
+- 2026-12-27 19:52 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre absent 0)
