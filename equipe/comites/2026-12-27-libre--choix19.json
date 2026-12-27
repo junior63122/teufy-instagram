@@ -736,5 +736,251 @@
     "clement-diallo"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "libre--choix19",
+   "titre": "8 sorties qu'on valide",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Premier samedi de décembre. Le plan est là, la tenue c'est ton problème. Envoie-le à celui qui décide jamais.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte du 31 décembre au 2 janvier\n\n- La plus attendue : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\nRéveillon à l'Auberge TAO : dîner festif + DJ set jusqu’à 2h du matin. @le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\nLe réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes. @highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\nSaint-Sylvestre face à la mer au Twiga avec DJ Francis Key. @twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTu sors où du 31 décembre au 2 janvier ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #monaco #reveilloncotedazur #nightclub #afrobeats"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 5 (NEW YEAR HIGH CLUB, High Club Nice) : « sur la Promenade des Anglais », « 2 salles ouvertes » et « géant » ne figurent pas dans la fiche (description : « La soirée pour accueillir 2027. Ouverture à 23h… Tickets 40€ en ligne. »), information non sourcée. ; Soirée 7 (NEW YEAR'S EVE 2026, Twiga Monaco) : « face à la mer » ne figure pas dans la fiche, promesse d'ambiance non sourcée. ; Soirée 8 (LE CRIME TICKETS HIGH CLUB) : la légende indique « minuit » alors que le champ quand de la fiche indique samedi 2 janvier à 23:59, heure différente. ; Hashtag #afrobeats : ce style n'apparaît dans aucune fiche (les styles cités sont Afro House, Tech House, hip-hop, rap, disco, house), style absent de la fiche.",
+  "le": "2026-12-27T14:58:04.295Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 5 (NEW YEAR HIGH CLUB, High Club Nice) : « sur la Promenade des Anglais », « 2 salles ouvertes » et « géant » ne figurent pas dans la fiche (description : « La soirée pour accueillir 2027. Ouverture à 23h… Tickets 40€ en ligne. »), information non sourcée.",
+    "Soirée 7 (NEW YEAR'S EVE 2026, Twiga Monaco) : « face à la mer » ne figure pas dans la fiche, promesse d'ambiance non sourcée.",
+    "Soirée 8 (LE CRIME TICKETS HIGH CLUB) : la légende indique « minuit » alors que le champ quand de la fiche indique samedi 2 janvier à 23:59, heure différente.",
+    "Hashtag #afrobeats : ce style n'apparaît dans aucune fiche (les styles cités sont Afro House, Tech House, hip-hop, rap, disco, house), style absent de la fiche."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Le post contient des faits écrits absents de la fiche : « Premier samedi de décembre » contredit la période du 31 décembre au 2 janvier ; « Promenade des Anglais » et « 2 salles ouvertes » (High Club) et « géant » ne figurent pas dans la fiche ; « face à la mer » (Twiga) n'est pas sur la fiche ; « minuit » (Crime Tickets) remplace 23:59 de la fiche ; le hashtag #afrobeats cite un style absent de toutes les fiches. Le titre « 8 sorties qu'on valide » promet une validation que la relecture ne soutient pas, et aucun visuel n'est joint pour juger la DA. Les relectures « source_illisible » ne sont pas un motif de refus à elles seules.",
+   "corrections": [
+    "Remplacer « Premier samedi de décembre » par une accroche qui tient la période réelle du 31 décembre au 2 janvier.",
+    "Retirer « Promenade des Anglais », « 2 salles ouvertes » et « géant » du bloc High Club, et s'en tenir à 23h, 40 € et aux tickets en ligne de la fiche.",
+    "Retirer « face à la mer » de la ligne Twiga Monaco ou le reprendre mot pour mot depuis la fiche (aucune mention dans la fiche).",
+    "Remplacer « minuit » par 23:59 pour le Crime Tickets High Club, conformément au champ quand de la fiche.",
+    "Retirer le hashtag #afrobeats, style absent de toutes les fiches, et ne citer que les styles présents dans les descriptions si on les mentionne.",
+    "Retirer « La plus attendue » pour Cerrone X Jimmy'Z MC, formule non soutenue par la fiche.",
+    "Reprendre le prix du Bar Éphémère tel que la fiche le donne (25 à 35 € pour la soirée seule, 120 € en prévente avec dîner) au lieu de « 25 € ».",
+    "Remplacer le titre « 8 sorties qu'on valide » par une formule qui ne promet pas plus que ce qui a été vérifié.",
+    "Vérifier la sélection contre l'historique : le post « Ton 31 décembre sur la Côte » du 19 décembre est à moins de 10 jours.",
+    "Joindre le visuel officiel ou une vraie photo de chaque soirée pour pouvoir juger la DA et la lisibilité avant publication."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Bloquant : le post contient des faits faux ou absents des fiches, ce qui enfreint la règle de Teufy (aucune information inventée). « Premier samedi de décembre » contredit la période réelle du 31 décembre au 2 janvier. « Promenade des Anglais », « 2 salles ouvertes » et « géant » (High Club) ne figurent pas dans la fiche. « Face à la mer » (Twiga) n'y figure pas. « Minuit » (Le Crime Tickets) remplace 23:59 de la fiche. Le hashtag #afrobeats cite un style absent de toutes les fiches (styles_sur_la_fiche vides), ce que la règle interdit même en hashtag. Le titre « 8 sorties qu'on valide » promet une validation que la relecture ne soutient pas, et aucun visuel officiel n'est joint pour juger la DA. Les relectures « source_illisible » ne sont pas un motif de refus à elles seules ; le refus repose uniquement sur les faits écrits ci-dessus, et la rédaction en chef a aussi refusé.",
+   "corrections": [
+    "Remplacer « Premier samedi de décembre » par une accroche qui tient la période réelle, du 31 décembre au 2 janvier.",
+    "Retirer « Promenade des Anglais », « 2 salles ouvertes » et « géant » du bloc High Club, et s'en tenir à 23h, 40 € et aux tickets en ligne de la fiche.",
+    "Retirer « face à la mer » de la ligne Twiga Monaco, ou le reprendre mot pour mot depuis la fiche.",
+    "Remplacer « minuit » par 23:59 pour Le Crime Tickets High Club, conformément au champ quand de la fiche.",
+    "Retirer le hashtag #afrobeats, style absent de toutes les fiches.",
+    "Retirer « La plus attendue » pour Cerrone X Jimmy'Z MC, formule non soutenue par la fiche.",
+    "Reprendre le prix du Bar Éphémère tel que la fiche le donne (25 à 35 € pour la soirée seule, prévente 120 € avec dîner) au lieu de « 25 € ».",
+    "Remplacer le titre « 8 sorties qu'on valide » par une formule qui ne promet pas plus que ce qui a été vérifié.",
+    "Vérifier la sélection contre l'historique : « Ton 31 décembre sur la Côte » est sorti le 19 décembre, soit moins de 10 jours avant la publication prévue.",
+    "Joindre l'affiche officielle ou une vraie photo de chaque soirée pour juger la DA et la lisibilité avant publication."
+   ]
+  },
+  "avis": [
+   {
+    "id": "baptiste-mansouri",
+    "nom": "Baptiste Mansouri",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende commence par « Premier samedi de décembre », alors que le post couvre du 31 décembre au 2 janvier : le titre et l'accroche ne tiennent pas la promesse de période, ce que la règle interdit.",
+     "Des détails absents des fiches sont présents : « Promenade des Anglais » et « 2 salles ouvertes » pour le High Club (fiche : 23h, tickets 40 €, rien d'autre), et le hashtag #afrobeats alors que styles_sur_la_fiche est vide. Un style absent de la fiche ne doit pas apparaître.",
+     "Les portées récentes sont faibles (163 à 518 pour les posts commerciaux, contre 875 pour le reel « Moi qui avais dit »), et le format « 8 sorties » en commercial repart sur une sélection proche des posts du 19 au 25 décembre : risque de repasser sur les mêmes soirées avant les 10 jours requis, à vérifier."
+    ],
+    "risque": "Publier tel quel expose Teufy à une information inventée (High Club) et à un style non confirmé, ce qui viole une règle non négociable du directeur, et à une sélection déjà diffusée il y a moins de 10 jours, sans que le compte gagne en portée.",
+    "amelioration": "Remplacer l'accroche par « Du 31 décembre au 2 janvier, le plan est là » ; retirer « Promenade des Anglais », « 2 salles » et #afrobeats, et ne garder que ce qui est sur les fiches ; afficher la fourchette réelle du Bar Éphémère (25 à 35 € soirée seule, 120 € dîner + soirée) plutôt que 25 € ; vérifier les dates de repassage. Je propose aussi trois pistes : un carrousel « Ton plan du 31 en 3 étapes » avec vraie affiche, un reel de l'appli en usage sur le compte-à-rebours, et un sondage en story interactive « Nice, Monaco ou Biot ? » pour relancer le partage. Pense au budget des visuels avant de lancer."
+   },
+   {
+    "id": "sofiane-blanc",
+    "nom": "Sofiane Blanc",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le hashtag #afrobeats met en avant un style qui n'apparaît dans aucune fiche (styles_sur_la_fiche vide) : c'est une règle non négociable qui est cassée, même en hashtag.",
+     "Le post affirme des détails absents des fiches : « Promenade des Anglais » et « 2 salles ouvertes » pour le NEW YEAR HIGH CLUB, et « la plus attendue » pour Cerrone. La fiche High Club ne parle que de l'ouverture à 23h et des tickets à 40 €.",
+     "L'accroche « Premier samedi de décembre » contredit le titre et le contenu, qui couvrent du 31 décembre au 2 janvier. Un post qui ne tient pas sa promesse de période perd la confiance de l'abonné dès la première ligne."
+    ],
+    "risque": "Publier tel quel expose Teufy à une violation directe des règles du directeur (informations inventées, style hors fiche) et à une image de compte qui raconte n'importe quoi ; avec des résultats déjà faibles sur ce format commercial (163 à 518 de portée), on perdrait aussi la crédibilité du flux.",
+    "amelioration": "Remplacer l'accroche par « Du 31 décembre au 2 janvier, le plan est là » ; supprimer #afrobeats et retirer « Promenade des Anglais », « 2 salles » et « la plus attendue » ; pour le Bar Éphémère, écrire 25 € la soirée seule (formules 25 à 35 €, dîner à 120 € en prévente) pour coller à la fiche ; vérifier que chaque visuel montre une vraie affiche officielle avant publication."
+   },
+   {
+    "id": "inaya-mansouri",
+    "nom": "Inaya Mansouri",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La phrase d'accroche « Premier samedi de décembre » est fausse : toute la sélection porte sur le 31 décembre au 2 janvier, et la légende le dit elle-même juste après. Un post qui ne tient pas la promesse de son propre titre ne passe pas le test des 15 000 jeunes, qui décrochent au premier détail incohérent.",
+     "Le hashtag #afrobeats introduit un style absent de toutes les fiches (styles_sur_la_fiche vide partout). La règle du directeur est claire : un style qui ne figure pas dans la fiche ne doit pas apparaître, et cela vaut aussi pour les hashtags.",
+     "Pour le High Club, la légende annonce « minuit » alors que la fiche indique samedi 2 janvier à 23:59. C'est une heure inventée au mauvais endroit, à corriger avant toute publication."
+    ],
+    "risque": "Publier tel quel expose Teufy à une erreur d'information sur des soirées payantes (heure, style) et à une violation directe de la règle « aucune information inventée ». En plus, la mise en avant de ce format « commercial » est déjà faible dans les résultats récents (163 à 518 de portée), donc une erreur visible gâcherait la seule série qui peut sortir du lot.",
+    "amelioration": "Remplacer l'accroche par « Du 31 décembre au 2 janvier, le plan est là : la tenue, c'est ton problème. Envoie-le à celui qui décide jamais. », retirer #afrobeats, remplacer « minuit » par « 23h59 » pour le Crime Tickets, et vérifier que chaque ligne reprend exactement la date, l'heure, le lieu et le prix de la fiche avant publication."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post invente des informations absentes des fiches : « Saint-Sylvestre face à la mer » pour le Twiga, « la Promenade des Anglais » et « 2 salles ouvertes » pour le High Club, et « La plus attendue » pour Cerrone. Les règles du directeur interdisent toute information non tirée de la fiche, et ces ajouts ne passent pas.",
+     "Le hashtag #afrobeats renvoie à un style que le champ styles_sur_la_fiche ne confirme pour aucune soirée. La description d'OMA parle de hip-hop, rap et afro house, mais ce n'est pas le style du post. L'accroche « Premier samedi de décembre » est fausse : le post couvre du 31 décembre au 2 janvier. Un lecteur qui vérifie y verra une erreur grossière, et le test des 15 000 jeunes échoue sur la crédibilité.",
+     "Côté performance, la variante commerciale d'incontournables plafonne à 163-518 de portée avec presque zéro enregistrement, alors que le reel brut « Moi qui avais dit je sors pas » fait 875 de portée, 3 enregistrements et 2 partages. Ce format institutionnel ne tient pas dans le flux. Le Crime High Club est annoncé à « minuit » alors que la fiche indique 23:59."
+    ],
+    "risque": "Publier tel quel expose Teufy à une accusation de fausse information (lieu, ambiance, style) auprès de clubs taggés et de la billetterie, et une faute de date d'accroche sur une vidéo ou un carrousel de 10 visuels se verra vite. Le risque d'image est plus fort que le gain de portée.",
+    "amelioration": "Retirer « face à la mer », « Promenade des Anglais », « 2 salles », « La plus attendue » et #afrobeats ; remplacer « Premier samedi de décembre » par « Du 31 décembre au 2 janvier » ; mettre « 23h59 » pour le Crime ; garder les comptes taggés tels quels. Pour la mise en page, passer sur un reel brut ou des vraies affiches en crème et corail, avec un titre qui promet la période et le prix, par exemple « Ton 31 décembre sur la Côte à partir de 15 € »."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "L'accroche dit « Premier samedi de décembre » alors que le post couvre du 31 décembre au 2 janvier : c'est une erreur de date visible dès la première ligne, contraire à la règle que le post doit tenir la promesse de son titre et de sa période.",
+     "Le titre « 8 sorties qu'on valide » promet une validation éditoriale, mais 5 fiches sur 8 (Playa Chica, Auberge TAO, Jimmy'z, Glass Club, OMA) ont une relecture « source_illisible » : ni confirmées ni contredites. Je ne peux pas valider ce que personne n'a pu lire. Sans source vérifiée, je ne signe pas « qu'on valide ».",
+     "Plusieurs détails ne viennent pas de la fiche : « 2 salles ouvertes » et « Promenade des Anglais » pour High Club (la fiche n'en parle pas), « face à la mer » pour le Twiga, « La plus attendue » pour Cerrone, et le hashtag #afrobeats alors que styles_sur_la_fiche est vide. Le Crime Tickets est annoncé à « minuit » alors que la fiche indique 23:59. Et le prix de l'Auberge TAO (25 €) omet la fourchette 25 à 35 € et la prévente à 120 €."
+    ],
+    "risque": "Publier des heures, prix et ambiances qui ne sont pas dans la fiche (ou qui la contredisent, comme minuit contre 23:59) expose Teufy à des messages de déception en salle et à une perte de confiance d'une audience de 17 à 30 ans, sur le moment le plus rentable de l'année. Le titre « qu'on valide » aggrave le problème, car il engage notre crédibilité sur des fiches non vérifiées.",
+    "amelioration": "Corriger l'accroche en « Du 31 décembre au 2 janvier » ; passer le Crime Tickets à 23:59 ; retirer « 2 salles », « Promenade des Anglais », « face à la mer », « La plus attendue » et #afrobeats ; afficher la fourchette de prix de l'Auberge TAO ; renommer le titre en « 8 sorties à repérer » tant que les 5 fiches illisibles ne sont pas relues, ou ne publier que les 3 fiches confirmées ; enfin, vérifier qu'il y a bien une vraie affiche officielle par soirée sur les 10 images, sans photo d'ambiance portant seulement un nom."
+   },
+   {
+    "id": "quentin-rolland",
+    "nom": "Quentin Rolland",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte contient des erreurs factuelles : « Premier samedi de décembre » ne correspond à rien, puisque les soirées sont du 31 décembre au 2 janvier, et « la plus attendue » est une formule qu'aucune fiche ne soutient. Dans un post qui doit « faire pro », ce sont exactement les détails qu'un lecteur de 17 à 30 ans relève en premier.",
+     "Le style est mal sourcé : aucune fiche n'a de champ styles_sur_la_fiche, et le hashtag #afrobeats n'apparaît dans aucune source, alors que la règle du directeur interdit un style absent de la fiche. Il faut le retirer ou le limiter à ce qui est écrit dans les descriptions (Afro House chez Playa Chica et à l'OMA).",
+     "Les données ne sont pas cohérentes entre elles : le Crime est à « minuit » dans la légende et à 23:59 dans la fiche, et le Bar Éphémère est affiché à 25 € alors que la fiche indique 25-35 € pour la soirée seule. Six soirées sur huit ont aussi une relecture « source_illisible », donc sans confirmation : on ne peut pas publier ces chiffres comme acquis sans les revérifier."
+    ],
+    "risque": "Publier une date, un prix ou un style faux sur une soirée à 150 € ou 55 € abîme la confiance de la base de Teufy et fait sortir le post du test des 15 000 personnes par la petite porte. Les résultats récents montrent déjà une portée faible sur la variante commerciale (163 à 518), donc chaque erreur visible se paie cher en crédibilité.",
+    "amelioration": "Corriger la légende : supprimer « Premier samedi de décembre » et « la plus attendue », remplacer #afrobeats par un hashtag sourcé, aligner l'heure du Crime sur la fiche (23:59), afficher le prix du Bar Éphémère comme « 25 à 35 € » et indiquer « dîner à partir de 120 € » si on le mentionne. Revérifier les six soirées en statut source_illisible avant publication, puis tester une variante plus courte qui met en avant 3 ou 4 soirées avec affiches réelles plutôt que 8 lignes denses."
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre et l'accroche se contredisent : « Premier samedi de décembre » alors que le post couvre du 31 décembre au 2 janvier, et « 8 sorties » ne tient pas la promesse de période de la légende. Un titre qui ment sur la période ne tient pas le test des 15 000 jeunes.",
+     "Des détails ne viennent pas de la fiche : « 2 salles ouvertes » et « Promenade des Anglais » n'apparaissent pas dans la description du High Club. Le Bar Éphémère affiche 25 € alors que la fiche donne 25-35 € pour la soirée seule et 120 € avec le dîner. Le Crime Tickets passe de 23:59 à « minuit ». Le hashtag #afrobeats n'est sur aucune fiche (les styles relevés sont Afro House et Tech House, et ils ne sont pas confirmés par la source).",
+     "Historique défavorable : les posts commerciaux « incontournables » font 163 à 518 de portée avec 0 partage, et le format est repris à l'identique (« Ton 31 décembre sur la Côte » le 19/12, puis « Ton week-end est réglé » et « Où sortir ce week-end » les 24 et 25/12). Il y a un risque de répétition des mêmes soirées sous 10 jours. Les visuels ne sont pas joints au dossier, donc je ne peux pas juger la DA ni la lisibilité des affiches."
+    ],
+    "risque": "Publier une info inexacte (prix, heure, lieu ou style) sur une soirée dont six fiches sont en « source illisible » : une fausse info sur un réveillon se voit tout de suite, elle détruit la confiance et peut créer un litige avec l'organisateur. Second risque : un post de plus dans la même veine qui plafonne à quelques centaines de vues.",
+    "amelioration": "Corriger le titre en « Du 31 décembre au 2 janvier : 8 sorties qu'on valide » et retirer « Premier samedi de décembre ». Supprimer « 2 salles » et « Promenade des Anglais », afficher 25-35 € pour le Bar Éphémère, mettre 23:59 pour le Crime Tickets et retirer #afrobeats. Joindre les vraies affiches officielles en couverture et ne publier que les soirées dont la fiche est confirmée ou dont la relecture a pu aboutir. Tester une variante non commerciale (teaser avec une affiche réelle et un angle débat, par exemple « Le réveillon à 25 € ou à 150 € : lequel tu choisis ? ») pour sortir du plafond actuel."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ouvre sur « Premier samedi de décembre », alors que le post couvre du 31 décembre au 2 janvier. La promesse du titre et du texte ne tient pas, et la règle est claire : le post doit tenir sa promesse de période.",
+     "Cinq soirées sur huit (Playa Chica, Bar Éphémère, Cerrone/Jimmy'z, Glass Club, OMA) ont une relecture « source_illisible » et aucun style confirmé sur la fiche. Le hashtag #afrobeats n'apparaît dans aucune source vérifiée, c'est un style inventé. Les chiffres de ces soirées ne sont pas confirmés, même si la relecture ne les contredit pas.",
+     "Les derniers résultats montrent une variante commerciale qui plafonne (179 et 163 de portée, zéro partage), alors que le reel du 19 décembre fait 875. Sans visuels joints, je ne peux ni valider la DA ni juger si la couverture donne envie : ce post ne passe pas le test de la grille sans vérification."
+    ],
+    "risque": "Publier une promesse de période fausse et des informations non confirmées (style #afrobeats, horaires et prix repris de fiches illisibles) sur un compte public, avec un visuel non vérifié : perte de crédibilité et risque de répétition de soirée dans les 10 jours sans contrôle possible.",
+    "amelioration": "Remplacer « Premier samedi de décembre » par « Du 31 décembre au 2 janvier », retirer #afrobeats, aligner Twiga sur « à partir de 1h » et Le Crime sur 23h59 tel que la fiche l'indique, mentionner « à partir de » pour les prix variables, joindre les vraies affiches officielles en couleurs (corail, crème) pour la couverture, et faire vérifier les cinq fiches illisibles avant publication."
+   }
+  ],
+  "debat": [
+   {
+    "id": "baptiste-mansouri",
+    "repond_a": "camille-dupuis",
+    "argument": "Camille a raison sur le risque de répétition, et je le chiffre : le post « Ton 31 décembre sur la Côte » est sorti le 19 décembre, soit 7 jours avant la date de publication prévue. Si les soirées de la sélection y figurent, on viole la règle des 10 jours avant même de parler de style. Je demande un contrôle ligne par ligne avec l'historique avant de revoir le format. En attendant, mon vote reste corriger, car on peut reconstruire la sélection sans la jeter.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "sofiane-blanc",
+    "repond_a": "amine-santos",
+    "argument": "Amine a raison de dire que la variante commerciale plafonne, mais je ne suis pas d'accord pour en tirer une conclusion sur le format lui-même. Le problème, ce sont les ajouts qui ne viennent pas de la fiche. Une fois ces ajouts retirés et l'accroche corrigée, le même format peut retrouver de la portée. Je reste sur corriger : on a besoin d'un texte qui tient ses promesses, pas d'un abandon du format.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "inaya-mansouri",
+    "repond_a": "camille-ferrari",
+    "argument": "Camille a raison sur l'accroche et sur les ajouts absents des fiches. Par contre, je ne la suis pas sur le refus implicite lié aux relectures « source_illisible ». La règle du directeur est claire : ce statut n'est pas un motif de refus, puisque la fiche vient de la page officielle relevée par la collecte. Le problème n'est donc pas la source, mais le texte. Je maintiens corriger, en précisant que chaque prix et chaque heure doit être recopié de la fiche, sans arrondi.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "quentin-rolland",
+    "argument": "Quentin a raison sur la cohérence des données. Le Crime est à minuit dans la légende alors que la fiche indique 23:59, et le Bar Éphémère affiche 25 € alors que la fiche donne 25 à 35 € pour la soirée seule. Ces écarts sont exactement ceux qu'un lecteur repère avant d'acheter. Je suis d'accord pour dire que la correction doit passer par une relecture ligne par ligne, et je maintiens corriger sans hésiter.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "inaya-mansouri",
+    "argument": "Inaya a raison sur un point que je n'avais pas assez pesé : la règle du directeur dit que le statut « source_illisible » n'est pas un motif de refus. Je retire donc l'idée d'un refus fondé sur la source. Je reste sur corriger, car le titre « 8 sorties qu'on valide » engage notre validation éditoriale, et il faut au minimum que les détails écrits soient exacts. Je demande aussi qu'on remplace « qu'on valide » par une formule qui ne promet pas plus que ce qu'on a vérifié.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "quentin-rolland",
+    "repond_a": "baptiste-mansouri",
+    "argument": "Baptiste a raison de pointer le risque de repasser sur les mêmes soirées dans les 10 jours. C'est un argument que je n'avais pas utilisé et qui est précis : le 19 décembre est à 7 jours, pas à 10. Je m'accorde avec lui pour dire qu'il faut vérifier la sélection contre l'historique avant de publier. Mon vote reste corriger, car le problème est réparable si la sélection est revue.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-dupuis",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison de dire que le format commercial ne tient pas dans le flux : les derniers résultats (179 et 163 de portée, zéro partage) contrastent avec le reel du 19 décembre à 875. Je rejoins son point sur le #afrobeats, que je n'avais pas formulé aussi clairement. Il faut retirer ce hashtag. Je maintiens corriger, car la question n'est pas d'arrêter la sélection mais de la reconstruire sur des informations exactes, avec un visuel qu'on pourra juger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "sofiane-blanc",
+    "argument": "Sofiane a raison : un hashtag #afrobeats sans fiche qui le confirme reste une violation de la règle, même en hashtag, et je l'ai dit dans mon avis. Je reconnais aussi que l'accroche « Premier samedi de décembre » détruit la confiance dès la première ligne. Je reste sur corriger, car le visuel n'a pas été joint et je ne peux pas juger la DA. Une fois le texte corrigé et l'affiche vérifiée, on pourra reprendre le débat.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "antoine-ouali",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "baptiste-mansouri",
+    "sofiane-blanc",
+    "inaya-mansouri",
+    "amine-santos",
+    "camille-ferrari",
+    "quentin-rolland"
+   ]
+  }
  }
 ]

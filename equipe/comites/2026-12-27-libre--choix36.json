@@ -240,5 +240,138 @@
     "dylan-barbier"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "libre--choix36",
+   "titre": "8 sorties qu'on valide",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule et Cannes du 31 décembre au 2 janvier\n\n- La plus attendue : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le nouvel an des Frenchy · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\nCélèbre le réveillon du 31 décembre dans les salons VIP de l'Allianz Riviera. @frenchy_prod @aperodesfrenchy\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\nLe réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes. @highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\nSaint-Sylvestre face à la mer au Twiga avec DJ Francis Key. @twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTu sors où du 31 décembre au 2 janvier ? Enregistre le post pour ne pas oublier. Abonne-toi pour ne rien rater de ce qui se passe sur la Côte.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #oldtownnice #soireecotedazur #nightlife06 #shatta"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-27T15:32:10.369Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 4,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "yanis-bouzid",
+    "nom": "Yanis Bouzid",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ajoute des détails absents des fiches : « Promenade des Anglais » et « 2 salles ouvertes » pour le High Club, « face à la mer » pour le Twiga, et « la plus attendue » pour Jimmy'z. La règle du directeur est claire : aucune information inventée.",
+     "Le « Plus que quelques jours avant le 31 » et l'injonction « Envoie-le à celui qui n'a toujours pas pris sa prévente » jouent sur l'urgence et la pression à l'achat, ce qui se rapproche de la fausse rareté interdite. Et le #shatta n'a rien à faire là, tout comme #oldtownnice alors qu'aucune soirée n'est dans la Old Town.",
+     "Le post reprend probablement des soirées vues dans les posts du 19 au 25 décembre, sans vérification de la fenêtre de 10 jours. Côté performance, les posts commerciaux récents plafonnent autour de 160 à 520 de portée, et ce format fait moins bien que le reel brut. Le titre « 8 sorties qu'on valide » promet une sélection que la légende ne justifie pas."
+    ],
+    "risque": "Publier tel quel, c'est signer des détails inventés sur des soirées réelles (lieu, ambiance, prix ambigu de 25 € pour le Crime alors que la fiche dit 20/25 €) et risquer qu'un organisateur ou un lecteur relève l'erreur, avec une image de sérieux qui s'effondre face à Shotgun ou Dice.",
+    "amelioration": "Retirer les détails non sourcés (Promenade des Anglais, 2 salles, face à la mer, la plus attendue), remplacer « Plus que quelques jours » par une phrase neutre du type « Le 31 décembre à Nice, Monaco, Mandelieu et Cannes », afficher « 20 à 25 € » pour le Crime, retirer #shatta et #oldtownnice, vérifier qu'aucune soirée ne revient avant 10 jours, et tester le visuel en reel filmé au téléphone plutôt qu'en carrousel commercial."
+   },
+   {
+    "id": "sabrina-giraud",
+    "nom": "Sabrina Giraud",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La legende invente des details absents des fiches : le High Club est annonce avec « 2 salles ouvertes » et « Promenade des Anglais » alors que la fiche ne dit ni l'un ni l'autre, et le Twiga est vendu « face a la mer » sans que la fiche le mentionne. Sur une regle non negociable du directeur, ce n'est pas negociable.",
+     "Le hashtag #shatta met en avant un style qui n'apparait sur aucune fiche (styles_sur_la_fiche vide partout). Mes gouts ne comptent pas ici : la regle dit qu'un style absent de la fiche ne doit pas apparaitre. #oldtownnice n'est pas non plus sourcé.",
+     "Quatre soirees (AZTEK, Cerrone a Monaco, Ambre Ballester, OMA) ont une relecture illisible : pas de refus automatique, mais le post en dit beaucoup trop pour des infos non confirmees. Les resultats recents sont faibles (portee 163 a 518, peu d'enregistrements), et un post « Ton 31 decembre sur la Cote » est deja sorti le 19/12 : risque de repasser sur les memes soirees avant les 10 jours. Le format n'a pas non plus d'ecriture forte : huit soirees, dix visuels, une legende trop longue. Je veux moins de posts mais plus forts."
+    ],
+    "risque": "Publier en l'etat expose Teufy a annoncer des informations inventees (nombre de salles, lieu, ambiance) et un style non confirme, ce qui casse la regle du directeur et la confiance du public, sans compter le risque de doublon avec le post du 19/12.",
+    "amelioration": "Retirer les details non sources (2 salles, Promenade des Anglais, face a la mer) et le hashtag #shatta, ne garder que ce qui vient des fiches (date, heure, lieu, prix, artistes). Limiter le carrousel a 4 ou 5 soirees confirmees (Frenchy, High Club, OMA ou Twiga une fois relues), montrer les vraies affiches officielles, tagger les comptes verifies sans en oublier, puis verifier qu'aucune soiree ne repasse dans un post avant le 29/12."
+   },
+   {
+    "id": "laura-nguyen",
+    "nom": "Laura Nguyen",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le hashtag #shatta introduit un style musical qui n'apparaît dans aucune des fiches des soirées, ce qui viole la règle sur les styles absents de la fiche. A retirer avant publication.",
+     "La soirée LE CRIME TICKETS HIGH CLUB annonce « minuit » et « 25 € » alors que la fiche donne 23h59 et des billets à 20/25 €. Le post doit reprendre les horaires et prix exacts de la fiche, sinon la promesse du post n'est pas tenue.",
+     "Le titre « 8 sorties qu'on valide » suggère une validation de Teufy qui n'est documentée nulle part, et le compte vérifié @allianzriviera n'est pas tagué alors que la soirée du Nouvel An des Frenchy se tient au Stade Allianz Riviera."
+    ],
+    "risque": "Les soirées de ce post (NYE Party, Cerrone, High Club, Twiga, OMA) ont pu déjà être reprises dans les posts « Ton 31 décembre sur la Côte » (19/12), « Ça tape fort du 31 décembre au 16 janvier » (20/12) et « Où sortir ce week-end » (25/12) : sans contrôle, on repasse sous le délai de 10 jours. Et en cas de mauvais horaire ou de faux style, on perd la confiance de la communauté avec une publication qui se contredit.",
+    "amelioration": "Retirer #shatta, aligner la soirée Crime sur 23h59 et 20/25 € (ou 20 € à 25 € selon la fiche), remplacer « qu'on valide » par un titre factuel du type « 8 soirées du 31 décembre au 2 janvier », taguer @allianzriviera sur la soirée des Frenchy, et vérifier dans l'historique des posts des 19 au 25 décembre que ces soirées ne sont pas repassées avant de publier."
+   },
+   {
+    "id": "arthur-nguyen",
+    "nom": "Arthur Nguyen",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le hashtag #shatta apparaît alors qu'aucune fiche ne mentionne ce style (styles_sur_la_fiche vide sur les 8 soirées) : c'est exactement ce que la règle du directeur interdit, et mon goût pour le dancehall ne change rien à ça. Il faut le retirer.",
+     "Quatre soirées sur huit (NYE Party AZTEK, Cerrone x Jimmy'Z, Ambre Ballester au Glass, OMA) ont une relecture en source_illisible : heure, prix et artistes ne sont ni confirmés ni contredits. Et la légende annonce « Plus que quelques jours » sans chiffre précis, une urgence floue qui ressemble à de la fausse rareté. Le post doit dire ce qu'on sait vraiment.",
+     "La variante commerciale sous-performe nettement : 518, 179 et 163 de portée sur les dernières sorties commerciales, avec 0 ou 1 enregistrement, contre 875 de portée et 3 enregistrements pour le reel POV. Et le post du 19 décembre (« Ton 31 décembre sur la Côte ») couvre probablement les mêmes soirées : la règle des 10 jours sans repasser une même soirée risque d'être violée."
+    ],
+    "risque": "Publier en l'état expose Teufy à deux erreurs visibles : un prix ou un horaire faux sur une soirée non relue (Cerrone à 55 €, Twiga à 150 €, Crime annoncé à 25 € alors que la fiche indique 20/25 € et minuit alors que la source donne 23:59), et un hashtag de style inventé qui fait perdre le crédit de la marque auprès des 15 000 jeunes du test. Plus une répétition de sujets à moins de 10 jours.",
+    "amelioration": "Retirer #shatta ; remplacer « Plus que quelques jours avant le 31 » par une accroche datée et exacte (jeudi 31, vendredi 1er et samedi 2 janvier : 8 soirées sur la Côte) ; ne garder en prix et horaires que les soirées confirmées et sortir les quatre sources illisibles ou les vérifier à la main avant publication ; clarifier le prix du Crime (20 ou 25 €) et écrire « minuit » seulement si la fiche le dit ; vérifier qu'aucune de ces soirées n'est sortie depuis le 19 décembre ; et tester plutôt ce sujet en format POV ou « Tu sors où » avec une vraie affiche par soirée, puisque la variante commerciale ne décolle pas."
+   },
+   {
+    "id": "karim-torres",
+    "nom": "Karim Torres",
+    "pole": "communication",
+    "poste": "Chef de pôle experts communication",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "clement-diallo",
+    "nom": "Clément Diallo",
+    "pole": "polemique",
+    "poste": "Chef de pôle experts polémique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "yanis-bouzid",
+    "sabrina-giraud",
+    "laura-nguyen",
+    "arthur-nguyen",
+    "karim-torres",
+    "clement-diallo"
+   ]
+  }
  }
 ]

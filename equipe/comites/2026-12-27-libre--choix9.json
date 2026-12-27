@@ -731,5 +731,248 @@
     "clement-diallo"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "libre--choix9",
+   "titre": "8 sorties qu'on valide",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Une soirée à Nice, une à Cannes, une à Monaco. Le groupe ne tranche pas ? Ta ville en com, la majorité gagne. Tague celui qui vote toujours pour le canap'.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule et Cannes du 31 décembre au 2 janvier\n\n- La plus attendue : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le nouvel an des Frenchy · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\nCélèbre le réveillon du 31 décembre dans les salons VIP de l'Allianz Riviera. @frenchy_prod @aperodesfrenchy\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\nLe réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes. @highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\nSaint-Sylvestre face à la mer au Twiga avec DJ Francis Key. @twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nLaquelle on fait ensemble ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Tu cherches autre chose ? Toutes les soirées sont sur teufyparty.com\n\n#TeufyParty #nice06 #oldtownnice #nightclub #fête"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 5 (NEW YEAR HIGH CLUB, High Club Nice) : « Promenade des Anglais » figure dans la légende mais pas dans la fiche (lieu : High Club, Nice), fait non sourcé. ; Soirée 5 (NEW YEAR HIGH CLUB) : « réveillon géant » et « 2 salles ouvertes » ne figurent pas dans la fiche (description : « La soirée pour accueillir 2027 », ouverture 23h, tickets 40 € en ligne), promesses non sourcées. ; Soirée 7 (NEW YEAR'S EVE 2026, Twiga Monaco) : « face à la mer » n'apparaît pas dans la fiche, promesse de lieu non sourcée. ; Introduction de la légende : « La plus attendue : Cerrone X Jimmy'Z MC » est un jugement non sourcé dans la fiche, à retirer ou à reformuler de façon vérifiable.",
+  "le": "2026-12-27T14:37:39.708Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 5 (NEW YEAR HIGH CLUB, High Club Nice) : « Promenade des Anglais » figure dans la légende mais pas dans la fiche (lieu : High Club, Nice), fait non sourcé.",
+    "Soirée 5 (NEW YEAR HIGH CLUB) : « réveillon géant » et « 2 salles ouvertes » ne figurent pas dans la fiche (description : « La soirée pour accueillir 2027 », ouverture 23h, tickets 40 € en ligne), promesses non sourcées.",
+    "Soirée 7 (NEW YEAR'S EVE 2026, Twiga Monaco) : « face à la mer » n'apparaît pas dans la fiche, promesse de lieu non sourcée.",
+    "Introduction de la légende : « La plus attendue : Cerrone X Jimmy'Z MC » est un jugement non sourcé dans la fiche, à retirer ou à reformuler de façon vérifiable."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende contient des faits absents des fiches : « Promenade des Anglais », « 2 salles ouvertes » et « réveillon géant » pour le High Club, « face à la mer » pour le Twiga, et « La plus attendue » sans base. Le Crime Tickets est annoncé à minuit alors que la fiche indique 23h59, et à 25 € alors que la fiche indique 20/25 €. Le Twiga est classé « Jeu 31 » alors que l'accès commence le vendredi 1er janvier à 1h00. Les visuels ne sont pas fournis, donc la DA et la lisibilité ne peuvent pas être validées. Le vote interne est de 8 corrections et 0 publication.",
+   "corrections": [
+    "Retirer « Promenade des Anglais », « 2 salles ouvertes » et « réveillon géant » de la ligne High Club, et ne garder que ce que dit la fiche : ouverture 23h, billets 40 € en ligne.",
+    "Retirer « face à la mer » de la ligne Twiga, sauf si la fiche le confirme.",
+    "Remplacer « minuit » par 23h59 pour LE CRIME TICKETS HIGH CLUB et afficher la fourchette 20/25 € comme dans la fiche, ou ne pas afficher de prix.",
+    "Indiquer le Twiga au vendredi 1er janvier à 1h00 et non au jeudi 31.",
+    "Retirer « La plus attendue » ou le remplacer par une formulation vérifiable.",
+    "Ajouter les vraies affiches officielles en crème et corail pour les visuels, et les décrire pour vérification.",
+    "Vérifier le recouvrement avec les posts du 19 au 25 décembre pour respecter la règle des 10 jours, et changer d'angle ou de sélection si nécessaire.",
+    "Reformuler le titre « 8 sorties qu'on valide » pour annoncer la période, le genre et la fourchette de prix, en les tenant ligne par ligne."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Blocage sur les faits : la légende contient des informations absentes des fiches sources. Pour le NEW YEAR HIGH CLUB, « Promenade des Anglais », « 2 salles ouvertes » et « réveillon géant » ne figurent pas dans la fiche (ouverture 23h, billets 40 € en ligne). Pour le Twiga, « face à la mer » n'est pas sourcé. « La plus attendue » est un jugement sans base. LE CRIME TICKETS HIGH CLUB est annoncé à minuit et à 25 €, alors que la fiche indique 23h59 et « Ticket 20/25€ ». Le Twiga est classé « Jeu 31 » alors que l'accès commence le vendredi 1er janvier à 1h00. Les visuels ne sont pas joints, donc la DA et la lisibilité ne peuvent pas être validées. La rédaction en chef refuse, et le vote interne est de 8 corrections pour 0 publication. Quatre soirées restent en source illisible : ce n'est pas un motif de refus à elle seule, mais elles ne peuvent pas être présentées comme vérifiées.",
+   "corrections": [
+    "Retirer « Promenade des Anglais », « 2 salles ouvertes » et « réveillon géant » de la ligne High Club, et ne garder que ce que dit la fiche : ouverture 23h, billets 40 € en ligne.",
+    "Retirer « face à la mer » de la ligne Twiga, sauf si la fiche le confirme.",
+    "Remplacer « minuit » par 23h59 pour LE CRIME TICKETS HIGH CLUB et afficher la fourchette 20/25 € telle qu'elle figure dans la fiche, ou ne pas afficher de prix.",
+    "Indiquer le Twiga au vendredi 1er janvier à 1h00 et non au jeudi 31.",
+    "Retirer « La plus attendue » ou le remplacer par une formulation vérifiable.",
+    "Afficher les prix des soirées en source illisible (Playa Chica 50 €, Jimmy'z 55 € en préventes, Glass Club 15,99 €, OMA 14,69 € en prévente 18 ans et plus) avec leur condition, ou les retirer tant que la source n'est pas relue.",
+    "Joindre les vraies affiches officielles en crème et corail pour les visuels, et les décrire pour vérification avant publication.",
+    "Vérifier le recouvrement avec les posts du 19 au 25 décembre pour respecter la règle des 10 jours, et changer d'angle ou de sélection si nécessaire.",
+    "Reformuler le titre « 8 sorties qu'on valide » pour annoncer la période, le genre et la fourchette de prix, et tenir cette promesse ligne par ligne."
+   ]
+  },
+  "avis": [
+   {
+    "id": "quentin-dupuis",
+    "nom": "Quentin Dupuis",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Quatre soirées sur huit (Playa Chica, Jimmy'z, Glass Club, OMA) ont une relecture en statut source_illisible : prix, horaires et lieux ne sont ni confirmés ni contredits, et la légende les affiche pourtant comme des faits (50 €, 55 €, 15,99 €, 14,69 €). Ce n'est pas un motif de refus, mais on ne peut pas les présenter comme vérifiés.",
+     "La légende dit « minuit » pour LE CRIME TICKETS HIGH CLUB alors que la fiche indique 23h59 : c'est une information qui ne colle pas à sa source, et le titre promet des soirées « qu'on valide » donc la fidélité aux fiches compte. La fiche indique aussi « 20/25 € » et le post affiche 25 € sans précision.",
+     "Les résultats récents parlent : le format commercial « incontournables » est tombé à 163-518 de portée avec 0 à 1 enregistrement, alors que le reel « Moi qui avais dit je sors pas » a fait 875 de portée et 3 enregistrements. Ce post reprend exactement la formule qui s'essouffle, et il risque de chevaucher des soirées déjà mises en avant le 19, 24 et 25 décembre (règle des 10 jours à vérifier)."
+    ],
+    "risque": "Publier une légende qui affiche des prix et horaires non vérifiés pour la moitié des soirées, avec une erreur d'heure sur la soirée du 2 janvier : un lecteur qui se déplace sur une information fausse, ou un organisateur qui relève l'erreur, et c'est la crédibilité de Teufy qui prend, sans parler du risque de répétition d'une soirée déjà postée.",
+    "amelioration": "Avant publication : retirer les quatre soirées non confirmées ou les revérifier à la main sur la billetterie, remplacer « minuit » par 23h59 pour LE CRIME (et afficher 20/25 € ou 25 € selon la fiche), ajouter @allianzriviera à la mention du Nouvel An des Frenchy, vérifier dans le journal que aucune de ces soirées n'est repassée depuis moins de 10 jours, puis tester la même sélection en format reel mis en scène avec les vraies affiches plutôt qu'en carrousel commercial."
+   },
+   {
+    "id": "tom-arnaud",
+    "nom": "Tom Arnaud",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le bloc High Club du 31 décembre ajoute « Promenade des Anglais », « 2 salles ouvertes » et « réveillon géant », qui ne figurent pas dans la fiche (fiche : ouverture 23h, billets 40 €, rien d'autre). Règle non négociable : aucune information inventée.",
+     "Le Crime Tickets est annoncé « minuit » alors que la fiche indique 23h59 le samedi 2 janvier, et le Twiga est classé « Jeu 31 » à 01h00 alors que cela tombe le vendredi 1er janvier. Le post ne tient pas la promesse de ses dates et horaires.",
+     "Le titre « 8 sorties qu'on valide » ne dit ni la période ni le genre ni le prix, et la légende repose sur un ton de cliché (« la plus attendue », « Saint-Sylvestre face à la mer » sans source). Les résultats récents des incontournables commerciaux sont faibles (518, 179 et 163 de portée) : il faut un angle plus net, pas plus de superlatifs."
+    ],
+    "risque": "Publier avec un détail inventé (Promenade des Anglais, salles ouvertes, horaires faux) expose Teufy à une fausse information sur des soirées payantes, et les « Ton 31 décembre sur la Côte » du 19 décembre risquent de repasser dans le même post avant le délai de 10 jours.",
+    "amelioration": "Retirer les phrases non sourcées du High Club et du Twiga, remettre les horaires exacts de la fiche (Crime Tickets à 23h59, Twiga à 01h00 le 1er janvier), réécrire le titre avec la période et le prix (par exemple « 8 sorties du 31 décembre au 2 janvier, de 14,69 € à 150 € »), vérifier que aucune de ces soirées n'est déjà passée dans un post des 10 derniers jours, et n'utiliser que les affiches officielles pour les 10 visuels."
+   },
+   {
+    "id": "lilou-ba",
+    "nom": "Lilou Ba",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ajoute des détails absents de la fiche : « Promenade des Anglais » et « 2 salles ouvertes » pour le NEW YEAR HIGH CLUB, « face à la mer » pour le Twiga. La règle du directeur interdit toute information inventée, donc ces mentions doivent sortir.",
+     "Le prix du LE CRIME TICKETS HIGH CLUB est affiché à 25 € alors que la fiche indique « Ticket 20/25€ ». Il faut écrire la fourchette exacte ou ne rien afficher. Le Twiga, lui, est annoncé « Jeu 31 » alors que son accès commence à 1h00, soit le vendredi 1er janvier : l'horaire doit être précisé. Le Twiga réserve aussi son accès aux 18 ans et plus et impose une tenue chic, deux infos utiles qui manquent.",
+     "« La plus attendue » sur Cerrone X Jimmy'Z MC n'est étayé par aucune donnée de la fiche ni de nos résultats. Notre meilleur post récent (« Moi qui avais dit je sors pas », 875 de portée, 3 enregistrements, 2 partages) était un format plus incarné, pas une liste commerciale. Le format commercial ne dépasse pas 518 de portée sur la période."
+    ],
+    "risque": "Publier tel quel expose Teufy à une fausse information publique (lieu, prix, décor) sur 8 soirées, dont 4 ont une source illisible au relecteur. Une seule erreur de prix ou d'heure fait perdre la confiance de la communauté et peut gêner les billetteries partenaires qui sont taguées. Le risque secondaire est la portée : un carrousel de 10 images et une légende très dense, dans un format commercial déjà faible, peut passer inaperçu.",
+    "amelioration": "Retirer « Promenade des Anglais », « 2 salles », « face à la mer » et « la plus attendue », afficher la fourchette 20/25 € pour le Crime, et écrire « vendredi 1er janvier à 1h00 » pour le Twiga. Idées en plus : 1) un avant/après, avec une affiche officielle du réveillon à gauche et la photo du lieu à droite, plutôt qu'une liste ; 2) un vote en story sur la soirée à tagger, en gardant la mention « on tranche ensemble » ; 3) un post séparé pour le Twiga (18+, tenue chic, DJ Francis Key) qui ne s'adresse pas au même public que les soirées à 15 €."
+   },
+   {
+    "id": "justine-bertrand",
+    "nom": "Justine Bertrand",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ajoute des détails absents des fiches : « la plus attendue », « réveillon géant » et « 2 salles ouvertes » pour le High Club, « face à la mer » pour le Twiga. La règle du directeur interdit toute information inventée.",
+     "Les prix sont présentés comme fixes alors que les fiches disent autre chose : Cerrone à 55 € alors que la fiche dit « préventes à partir de 55 € », et Le Crime à 25 € alors que la fiche indique 20/25 €. L'heure « minuit » contredit le 23:59 de la fiche.",
+     "Le format « incontournables commercial » a donné entre 163 et 518 de portée et 0 à 3 enregistrements sur les dernières publications. Les posts du 24 et du 25 décembre étaient du même format pour le même week-end, avec un risque de repasser des soirées dans la fenêtre de 10 jours. Les 10 visuels ne sont pas décrits, donc impossible de vérifier qu'ils montrent les vraies affiches."
+    ],
+    "risque": "Publier un post avec des détails inventés et des prix présentés comme fixes expose Teufy à une erreur factuelle publique, à des plaintes de billetteries et à une perte de confiance. Un doublon de soirées dans les 10 jours et une « Le nouvel an des Frenchy » sans prix affiché peuvent aussi faire perdre de la portée.",
+    "amelioration": "Supprimer « la plus attendue », « réveillon géant », « 2 salles », « face à la mer » et toute formule non présente dans les fiches. Écrire « à partir de 55 € » pour Cerrone, « 20 à 25 € » pour Le Crime et « 23h59 » à la place de minuit. Vérifier dans l'historique qu'aucune de ces 8 soirées n'est passée dans un post des 10 derniers jours, puis joindre des affiches officielles légendées pour chaque visuel."
+   },
+   {
+    "id": "clara-belkacem",
+    "nom": "Clara Belkacem",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post invente des détails absents de la fiche du High Club : « 2 salles ouvertes », « Promenade des Anglais » et « le réveillon géant » n'apparaissent nulle part dans la source, ce qui viole la règle zéro information inventée. Il faut les retirer.",
+     "Cinq soirées sur huit (Playa Chica, Cerrone, Glass Club, OMA, Crime Tickets) ont une source que le robot n'a pas pu relire. La relecture dit que ce n'est pas un motif de refus, mais on ne peut pas affirmer date, heure, prix ou artistes comme acquis dans une légende aussi affirmative. Et « La plus attendue » est un jugement sans base dans les fiches.",
+     "Le Crime Tickets est annoncé « minuit » dans le post alors que la fiche indique 23h59, et le prix 25 € repose sur un « 20/25€ » ambigu. Les posts commerciaux précédents ont fait entre 163 et 518 de portée avec presque zéro enregistrement, donc une légende qui promet sans preuve ne va pas nous sauver."
+    ],
+    "risque": "Publier un post avec des détails inventés (salles, adresse, « plus attendue ») et des prix ou horaires incertains expose Teufy à une erreur vérifiable par les 15 000 jeunes du test, et c'est exactement le genre de chose qui ruine la crédibilité d'un agenda. Il y a aussi le risque de répétition : le post du 19 décembre « Ton 31 décembre sur la Côte » est en même format commercial, et si des soirées du 31 reviennent avant 10 jours, on casse la règle du directeur.",
+    "amelioration": "Ne garder que ce qui est dans les fiches : retirer « 2 salles », « Promenade des Anglais » et « le réveillon géant », aligner Crime Tickets sur 23h59 et confirmer le prix (25 € ou 20 €), puis retirer « La plus attendue » pour le remplacer par un fait vérifié, par exemple le prix d'entrée le plus bas ou le DJ set de Francis Key au Twiga. Vérifier la liste contre le post du 19 décembre et écarter toute soirée déjà passée. Enfin, montrer une vraie affiche officielle sur la première image plutôt que des visuels d'ambiance, et ajouter la mention « Tague celui qui vote pour le canap' » dans un ton plus sec, sans l'apéro en tête d'affiche pour éviter de pousser l'alcool. Trois idées en plus : un carrousel « le même soir, trois villes, trois prix » avec le prix en gros, un concours « choisis ta soirée » avec un ticket offert à la soirée la plus votée (sans demander de collaboration), et une story coulisses avec le relecteur qui confirme chaque info en direct."
+   },
+   {
+    "id": "quentin-rolland",
+    "nom": "Quentin Rolland",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le format commercial sur les 8 dernieres sorties tombe a 163-179 de portee, contre 518 pour le 19/12 : la formule s'essouffle, et ce post ne peut pas compenser seul. Le test des 15 000 passe sur le fond (Cerrone, Twiga, High Club, c'est pro), mais la legende doit etre nette.",
+     "Incoherence factuelle : Le Crime est annonce a minuit dans la legende alors que la fiche et les donnees indiquent samedi 2 a 23:59. Sur une grille qui vend des horaires, ce genre d'erreur tue la confiance. Et 'La plus attendue' est une superlative sans source dans la fiche : je la sors.",
+     "Quatre soirees (NYE Party, Cerrone Jimmy'z, Ambre Ballester Glass Club, NYE 2027 OMA) ont une source illisible a la relecture. Le relecteur dit que ce n'est pas un motif de refus, mais publier heure, prix et lieu non confirmes sur huit lignes, c'est jouer la fiabilite de Teufy. Les comptes sont bien verifies et tagues, c'est propre."
+    ],
+    "risque": "Publier des horaires et prix non confirmes pour quatre soirees, ou repasser une soiree deja presentee dans le post du 19/12 (ecart de 7 jours, sous la regle des 10 jours), avec une legende qui se contredit sur Le Crime.",
+    "amelioration": "Corriger Le Crime en 23h59 (ou verifier l'heure exacte avant publication), retirer La plus attendue, faire relire une seconde fois les quatre fiches illisibles ou les sortir du carrousel, et verifier dans le post du 19/12 qu'aucune de ces huit soirees n'y figure avant de publier."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les visuels ne sont pas joints au message : je ne peux pas juger la lisibilité, la DA ni l'envie de la couverture. Je refuse de valider une grille de dix images sans les voir. Les affiches officielles doivent être en vrai, en crème et corail, avec une couverture lumineuse qui donne envie de sortir, pas une vignette sombre.",
+     "Crime Tickets High Club : la fiche indique « Ticket 20/25€ » et une fin à 05h00 le dimanche, alors que le post annonce 25 € et « minuit ». Le prix et l'heure ne sont pas vérifiés, ça ne tient pas la promesse de prix du post. Il faut trancher sur la source ou retirer la ligne.",
+     "Le post du 19/12 « Ton 31 décembre sur la Côte » (incontournables, variante commercial) couvre très probablement les mêmes soirées. Republier maintenant ces soirées sans rotation viole la règle des 10 jours et lasse l'audience : portée de 163 à 518 et zéro enregistrement sur les derniers commercial. Il faut changer d'angle et de sélection."
+    ],
+    "risque": "Publier en l'état expose Teufy à une info de prix fausse sur la ligne Crime Tickets, à une répétition de soirées non conforme à la règle des 10 jours, et à une couverture sans visuel validé. Quatre soirées (NYE Party, Cerrone, Ambre Ballester, OMA) restent à source illisible : ce n'est pas un refus, mais leurs prix et détails ne sont pas confirmés.",
+    "amelioration": "Joindre les dix visuels pour relecture, corriger ou retirer le prix et l'heure de Crime Tickets selon la fiche, changer l'angle par rapport au post du 19/12 pour ne pas repasser sur les mêmes soirées, et garder les tags vérifiés sur chaque ligne."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ajoute des détails absents des fiches : « 2 salles ouvertes » et « Promenade des Anglais » pour le High Club (fiche : « Ouverture à 23h, tickets 40€ en ligne »), et « face à la mer » pour le Twiga. La règle du directeur est non négociable : aucune information inventée, donc ces mentions doivent sortir.",
+     "Quatre soirées (Playa Chica, Cerrone à Jimmy'z, Glass Club, OMA) ont une source illisible à la relecture. Le robot ne les a ni confirmées ni contredites, ce n'est pas un motif de refus, mais elles restent à vérifier avant publication. Le Sam 2 est annoncé « minuit » alors que la fiche indique 23h59, et « 25 € » alors que la fiche donne 20/25 €. Il faut aligner la légende sur la fiche.",
+     "Le format est bon pour la grille (liste de sorties, tags vérifiés, titre qui tient la promesse : 8 soirées, Nice, Monaco, Mandelieu, Cannes, du 31 au 2). Mais les résultats récents du format incontournables commercial sont faibles (163 à 518 de portée) et la version techno a fait mieux. Je ne vois aucun visuel joint : je ne peux pas juger lisibilité, DA ni couverture. Sans vraies affiches sur la couverture, je ne valide pas la grille."
+    ],
+    "risque": "Publier des détails non vérifiés (salles, emplacement, horaires) tout en nommant des soirées à source illisible expose Teufy à une erreur factuelle publique et à une contestation des organisateurs. Risque annexe : si ces 8 soirées figurent déjà dans le post du 19 décembre, la règle des 10 jours n'est pas respectée.",
+    "amelioration": "Retirer « 2 salles ouvertes », « Promenade des Anglais » et « face à la mer », écrire « 23h59 » pour le Sam 2 et « 20/25 € » ou « à partir de 20 € » selon la fiche, ajouter « à partir de » pour les 55 € de Cerrone. Vérifier les 4 soirées illisibles avant publication, contrôler la date du post du 19 décembre, et fournir les visuels (affiches officielles, pas de nom seul sur photo) pour juger la couverture avant validation."
+   }
+  ],
+  "debat": [
+   {
+    "id": "quentin-dupuis",
+    "repond_a": "tom-arnaud",
+    "argument": "Tom a raison sur les détails inventés, mais je ne suis pas d'accord que le format soit à jeter. Le 19/12, « Ton 31 décembre sur la Côte » a fait 518 de portée avec 1 enregistrement, et ses sorties étaient en partie les mêmes. Le problème n'est pas le format commercial en soi, c'est qu'on le ressert tel quel. Je garde le verdict corriger : retirer les détails non sourcés, aligner Le Crime sur 23h59 et 20/25 €, et vérifier le recouvrement avec le post du 19/12 avant tout autre travail.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "tom-arnaud",
+    "repond_a": "quentin-rolland",
+    "argument": "Quentin, tu dis que « la plus attendue » est une superlative sans source et que tu la sors : je suis d'accord, mais ça ne suffit pas. Le vrai souci de ta note, c'est que tu notes le fond « c'est pro » sans regarder ce qu'il y a dans la légende. Un angle plus net ne vient pas d'un adjectif de moins. Il faut une promesse vérifiable dans le titre, par exemple la période (31 décembre au 2 janvier), le genre et la fourchette de prix, et tenir cette promesse ligne par ligne. Je maintiens corriger : retirer les superlatifs et les détails inventés, puis retravailler le titre « 8 sorties qu'on valide » qui ne dit rien.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lilou-ba",
+    "repond_a": "justine-bertrand",
+    "argument": "Justine, tu écris que les prix sont présentés comme fixes alors que la fiche dit « préventes à partir de 55 € » pour Cerrone. C'est juste, mais je pousse plus loin : le prix du Glass Club (15,99 €) et celui d'OMA (14,69 €) viennent de sources illisibles, donc je ne les vois pas comme des faits. Pour la portée, je reste sur ma position : le meilleur post récent, « Moi qui avais dit je sors pas », a fait 875 de portée et 3 enregistrements en format incarné, pas en liste. Je garde corriger : chaque prix doit porter sa source et sa condition, sinon on sort la ligne.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "justine-bertrand",
+    "repond_a": "clara-belkacem",
+    "argument": "Clara, ton point sur « 20/25 € » est le bon, mais tu n'as pas assez insisté sur la sous-estimation de la scène. Ce n'est pas seulement une légende qui promet sans preuve : on met en avant du techno et de l'afro house alors que la fiche de la soirée du 2 janvier ne mentionne aucun style. Un style absent de la fiche ne doit pas apparaître, donc on doit retirer toute référence de genre sur les lignes où elle n'est pas confirmée. Je garde corriger, mais je demande aussi de vérifier chaque mention musicale avant republication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "clara-belkacem",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim, tu as raison de demander les visuels, et je n'ai pas insisté là-dessus. Sans vraies affiches sur la couverture, on ne peut pas juger si la grille tient la DA crème et corail ou si elle sort en vignette sombre. Je note aussi que tu as signalé un point que j'avais raté : la ligne Crime Tickets. Mais je ne vais pas demander à retirer les soirées sans source claire, parce que la relecture dit que ce n'est pas un motif de refus. Je garde corriger, en précisant : d'abord les visuels officiels en vrai, ensuite les corrections de texte.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "quentin-rolland",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, tu as raison sur la grille : le titre tient la promesse (8 soirées, Nice, Monaco, Mandelieu, Cannes, du 31 au 2), et les tags sont propres. Mais tu écris que la version techno a fait mieux, et ça ne se voit pas dans nos résultats : le 20/12 techno a fait 444 de portée avec 0 enregistrement, et le 19/12 commercial a fait 518 avec 1. Je ne veux pas choisir un format sur ce critère. Pour moi le vrai point est la répétition : si ces 8 soirées sont déjà dans le 19/12, on casse la règle des 10 jours. Je garde corriger, en vérifiant d'abord le recouvrement.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "quentin-dupuis",
+    "argument": "Quentin, tu dis que quatre soirées ont une source illisible, mais tu les listes comme si c'était un problème de prix sans signaler que la relecture dit explicitement que ce n'est pas un motif de refus. Je suis d'accord que les prix ne peuvent pas être présentés comme vérifiés. Mais dans mon métier je demande d'abord à voir l'image : sans visuel validé, ni ta note, ni la mienne, ne peut dire si la grille est lisible. Je maintiens corriger : visuels réels en crème et corail, prix sourcés, et la ligne Crime Tickets alignée sur sa fiche.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "lilou-ba",
+    "argument": "Lilou, je suis d'accord sur la liste des détails inventés et sur le prix du Crime Tickets : il faut écrire 20/25 € ou ne rien afficher. Mais je ne suis pas d'accord que l'accès 18 ans et plus du Twiga et la tenue chic soient des infos « utiles qui manquent » qu'on doit ajouter en urgence : ce sont des éléments de la fiche, donc oui, on peut les ajouter, mais seulement en les sourçant. Je garde corriger : la grille est bonne, mais il faut une légende qui ne dépasse pas la fiche, et des visuels vrais pour valider la couverture.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "quentin-dupuis",
+    "tom-arnaud",
+    "lilou-ba",
+    "justine-bertrand",
+    "clara-belkacem",
+    "quentin-rolland"
+   ]
+  }
  }
 ]

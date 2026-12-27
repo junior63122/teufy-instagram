@@ -7,6 +7,41 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Nouvel An",
+      "start": "2026-12-30T23:00:00.000Z",
+      "venue": "15 Rue des Frères Pradignac, Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dguv5MPhoSL/",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/966321852_18025272524975157_7545589928385651831_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8TIIrRqn20gQ7kNvwHLZ_iX&_nc_oc=AdqFfiKOiUE9GEIqp6JkJ_FNr0BY4hhn1h9XEa_ZDIYw952hesA3Ambxak2DtZVZZ1c&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=0d4V2IG898gy3t7rD3PVeQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQa5nybsJRs15eGfk3TCyCrKTFj0OXMYn81CDUCN1MPpBw&oe=6B36E2F8",
+      "price": null,
+      "tags": [
+        "Fête"
+      ],
+      "description": "Le club Naya te propose une soirée New Year’s Eve au cœur de Cannes. De minuit à 5 h, la piste s’enflamme avec des sets qui font vibrer la French Riviera. Réserve ta table via le lien en bio et prépare-toi à danser jusqu’au petit matin. L’entrée est libre, mais la table est à booker, alors ne tarde pas !",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée Nouvel An au Naya Club, 31 déc. – 1 janv., minuit à 5h",
+      "instagram": [
+        "nayaclubcannes"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/reel/Dguv5MPhoSL/",
+      "lien_verifie": "https://www.instagram.com/reel/Dguv5MPhoSL/",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "buzz": 0.7,
+      "buzz_raison": "Première soirée du Nouvel An du club, forte visibilité Instagram, date clé du week‑end.",
+      "sources_sites": [
+        "instagram.com",
+        "Instagram"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "Journée de l’An 2027 – Town",
       "start": "2026-12-31T19:00:00.000Z",
@@ -7145,35 +7180,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Nouvel An",
-      "start": "2026-12-30T23:00:00.000Z",
-      "venue": "15 Rue des Frères Pradignac, Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/reel/Dguv5MPhoSL/",
-      "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/966321852_18025272524975157_7545589928385651831_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8TIIrRqn20gQ7kNvwFGpClZ&_nc_oc=AdpyZ0OZcOdRlqG12w78gf8G18Xw_kJaR3Qdr0LMv9NKzOm-I5VPwzrzs1KQQfnHZng&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CrSd671kqlPXGJ9nGk-_SQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYQ8y6N5i7qzAvFLFwzaRKP59MmL2XIPAG2lR70N_Vvog&oe=6B36E2F8",
-      "price": null,
-      "tags": [
-        "Fête"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Soirée Nouvel An au Naya Club, 31 déc. – 1 janv., minuit à 5h",
-      "instagram": [
-        "nayaclubcannes"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/reel/Dguv5MPhoSL/",
-      "lien_verifie": "https://www.instagram.com/reel/Dguv5MPhoSL/",
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Ana Godefroy – On s’accroche",
       "start": "2027-01-08T19:00:00.000Z",
       "venue": "Théâtre Lino Ventura",
@@ -8275,5 +8281,5 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-27T15:12:14.658Z"
+  "maj_instagram": "2026-12-27T14:16:46.249Z"
 }

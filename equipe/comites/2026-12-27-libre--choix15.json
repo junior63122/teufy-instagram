@@ -740,5 +740,252 @@
     "dylan-lemoine"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "libre--choix15",
+   "titre": "8 sorties qu'on valide",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Ton groupe hésite encore entre trois endroits. On a fait le tri, de Nice à Monaco. Envoie-leur avant qu'ils proposent de rester au canap'.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte du 31 décembre au 2 janvier\n\n- La plus attendue : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\nRéveillon à l'Auberge TAO : dîner festif + DJ set jusqu’à 2h du matin. @le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\nLe réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes. @highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\nSaint-Sylvestre face à la mer au Twiga avec DJ Francis Key. @twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Toutes les soirées de la Côte, par ville, style et prix : teufyparty.com\n\n#TeufyParty #nice06 #nouvelancotedazur #afrobeats #shatta"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soiree 5 (NEW YEAR HIGH CLUB) : la legende indique 'Promenade des Anglais' et '2 salles ouvertes', absent de la fiche, et 'reveillon geant' est une promesse d'ambiance absente de la fiche. ; Soiree 7 (NEW YEAR'S EVE 2026, Twiga) : la legende indique 'face a la mer', lieu absent de la fiche. ; Soiree 8 (LE CRIME TICKETS HIGH CLUB) : la legende indique 'minuit' alors que la fiche indique samedi 2 janvier a 23:59. ; Hashtags #afrobeats et #shatta : styles absents des fiches (aucune fiche ne mentionne shatta, et afrobeats n'apparait dans aucune fiche, qui parlent d'afro house). ; Legende, soiree Cerrone : 'La plus attendue' est une promesse d'ambiance absente de la fiche.",
+  "le": "2026-12-27T14:50:00.298Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soiree 5 (NEW YEAR HIGH CLUB) : la legende indique 'Promenade des Anglais' et '2 salles ouvertes', absent de la fiche, et 'reveillon geant' est une promesse d'ambiance absente de la fiche.",
+    "Soiree 7 (NEW YEAR'S EVE 2026, Twiga) : la legende indique 'face a la mer', lieu absent de la fiche.",
+    "Soiree 8 (LE CRIME TICKETS HIGH CLUB) : la legende indique 'minuit' alors que la fiche indique samedi 2 janvier a 23:59.",
+    "Hashtags #afrobeats et #shatta : styles absents des fiches (aucune fiche ne mentionne shatta, et afrobeats n'apparait dans aucune fiche, qui parlent d'afro house).",
+    "Legende, soiree Cerrone : 'La plus attendue' est une promesse d'ambiance absente de la fiche."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende contient des faits absents des fiches ou contraires à elles : « 2 salles ouvertes », « Promenade des Anglais » et « réveillon géant » pour le High Club, « face à la mer » pour le Twiga, « minuit » pour le Crime alors que la fiche indique samedi 2 janvier à 23:59, et les prix du Réveillon du Bar Éphémère (25 € au lieu de 25 à 35 € pour la soirée seule, 120 € pour le dîner plus la soirée) et du Crime Tickets (25 € au lieu de 20/25 €). Les hashtags #afrobeats et #shatta citent des styles qu'aucune fiche ne confirme (styles_sur_la_fiche vide). La règle non négociable « aucune information inventée » est donc violée.",
+   "corrections": [
+    "Retirer « 2 salles ouvertes », « Promenade des Anglais » et « réveillon géant » de la description du New Year High Club, ou les sourcer par une fiche qui les confirme.",
+    "Retirer « face à la mer » de la présentation du Twiga.",
+    "Remplacer « minuit » par « samedi 2 janvier à 23h59 » pour le Crime Tickets High Club.",
+    "Afficher le prix du Réveillon du Bar Éphémère comme la fiche le donne : 25 à 35 € pour la soirée seule, 120 € en prévente pour dîner plus soirée.",
+    "Afficher le prix du Crime Tickets comme la fiche le donne : 20/25 €.",
+    "Écrire « à partir de 55 € » (prévente) pour Cerrone X Jimmy'Z MC plutôt qu'un prix fixe.",
+    "Supprimer les hashtags #afrobeats et #shatta, et tout autre style absent des fiches.",
+    "Retirer les jugements sans source « La plus attendue » et « Ta préférée ».",
+    "Vérifier qu'aucune soirée déjà présentée le 19, le 20, le 21, le 22, le 23, le 24 ou le 25 décembre ne revient avant le délai de 10 jours, ou la sortir de la liste.",
+    "Fournir les affiches officielles et les vraies photos avant toute nouvelle soumission, pour juger la DA et la lisibilité des visuels."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Raison bloquante : la légende contient des faits absents des fiches ou contraires à elles, ce qui enfreint la règle non négociable « aucune information inventée ». Pour le New Year High Club : « 2 salles ouvertes », « Promenade des Anglais » et « réveillon géant ». Pour le Twiga : « face à la mer ». Pour le Crime Tickets : « minuit » alors que la fiche indique samedi 2 janvier à 23h59. Les prix ne correspondent pas non plus aux fiches : 25 € pour le Réveillon du Bar Éphémère (fiche : 25 à 35 € pour la soirée seule, 120 € pour dîner et soirée) et 25 € pour le Crime Tickets (fiche : 20/25 €). Les hashtags #afrobeats et #shatta citent des styles qu'aucune fiche ne confirme (styles_sur_la_fiche vide partout). La rédaction en chef a aussi refusé. Ces points ne relèvent pas du goût : ils rendent le post faux sur le fond.",
+   "corrections": [
+    "Retirer « 2 salles ouvertes », « Promenade des Anglais » et « réveillon géant » de la présentation du New Year High Club, ou les sourcer par une fiche qui les confirme.",
+    "Retirer « face à la mer » de la présentation du Twiga.",
+    "Remplacer « minuit » par « samedi 2 janvier à 23h59 » pour le Crime Tickets High Club.",
+    "Afficher le prix du Réveillon du Bar Éphémère tel que la fiche le donne : 25 à 35 € pour la soirée seule, 120 € pour dîner et soirée.",
+    "Afficher le prix du Crime Tickets tel que la fiche le donne : 20/25 €.",
+    "Écrire « à partir de 55 € » (prévente) pour Cerrone X Jimmy'Z MC plutôt qu'un prix fixe.",
+    "Supprimer les hashtags #afrobeats et #shatta, ainsi que tout style absent des fiches.",
+    "Retirer les jugements sans source « La plus attendue » et « Ta préférée ».",
+    "Vérifier qu'aucune soirée déjà présentée les 19, 20, 21, 22, 23, 24 ou 25 décembre ne revient avant le délai de 10 jours, ou la sortir de la liste.",
+    "Obtenir les relectures confirmées (date, prix, artistes) pour les soirées restées en source illisible, et fournir les affiches officielles avant toute nouvelle soumission."
+   ]
+  },
+  "avis": [
+   {
+    "id": "ilyes-sow",
+    "nom": "Ilyes Sow",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le High Club du 31 decembre est enrichi d'elements absents de sa fiche (« réveillon géant », « Promenade des Anglais », « 2 salles ouvertes »). La fiche dit seulement : soirée pour accueillir 2027, ouverture à 23h, tickets 40 € en ligne. Ça enfreint la règle « aucune information inventée » et c'est exactement le genre de détail qu'un fan du High Club viendra vérifier.",
+     "Les hashtags #afrobeats et #shatta affichent des styles que la fiche ne confirme pas. Aucune fiche ne mentionne shatta, et styles_sur_la_fiche est vide partout. Playa Chica et OMA parlent d'afro house, pas d'afrobeats. Un style absent de la fiche ne doit pas apparaître, point.",
+     "Le prix de l'Auberge TAO est affiché à 25 € sans précision, alors que la fiche indique 25 à 35 € pour la soirée seule et 120 € pour le dîner plus la soirée. Le Crime High Club passe à 25 € net alors que la fiche dit 20/25 €. Un prix bas sans la fourchette, c'est de la vente trompeuse, et ça pénalise la confiance sur tout le carrousel."
+    ],
+    "risque": "Publier une légende qui contient des infos inventées ou des prix tronqués, avec 5 soirées sur 8 dont la relecture est « source_illisible » (Playa Chica, TAO, Jimmy'z, Glass Club, OMA). Ça peut se retourner contre nous en commentaires et en signalements, et ça casse la promesse du titre « 8 sorties qu'on valide » : on ne peut pas valider ce qu'on n'a pas pu relire.",
+    "amelioration": "Retirer #afrobeats et #shatta, ne garder que des styles repris mot pour mot des fiches. Retirer les détails du High Club absents de la source. Afficher pour TAO « dès 25 € (soirée seule), dîner en option » et pour le Crime « 20 à 25 € ». Pour les 5 soirées en source illisible, faire vérifier date, heure, lieu et prix sur la page officielle avant publication, ou les sortir du post et garder les 3 confirmées. Puis republier avec un titre qui tient la promesse."
+   },
+   {
+    "id": "assia-lambert",
+    "nom": "Assia Lambert",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post viole une règle non négociable : les hashtags #afrobeats et #shatta reprennent des styles absents de la fiche (styles_sur_la_fiche vide, styles_confirmes_par_la_source false), et la description de la soirée 1 cite l'Afro House alors que la fiche ne confirme aucun style.",
+     "Plusieurs détails ne viennent d'aucune fiche : « 2 salles ouvertes » et « Promenade des Anglais » pour le New Year High Club, « face à la mer » pour le Twiga, « réveillon géant » pour le High Club. Le Crime Tickets est annoncé à 25 € alors que la fiche indique 20/25 €. Le 18+ de l'OMA et du Twiga et le dress-code ne sont pas mentionnés, alors que la fiche les donne.",
+     "Les résultats récents plaident contre le format commercial : les posts « incontournables commercial » plafonnent à 163-518 de portée avec 0 à 1 enregistrement, quand le reel « Moi qui avais dit je sors pas » atteint 875 de portée, 3 enregistrements et 2 partages. Une liste de 8 soirées sans angle narratif ne suffit pas à justifier 10 visuels."
+    ],
+    "risque": "Publier un style ou un détail non présent dans la fiche expose Teufy à une violation directe de la règle du directeur et à une fausse promesse envers le public ; 5 soirées sur 8 n'ont en plus qu'une relecture « source illisible », donc des prix et horaires seulement relevés, pas confirmés. Il faut aussi vérifier que ces mêmes soirées n'ont pas déjà été présentées dans un post des 10 derniers jours.",
+    "amelioration": "Retirer #afrobeats et #shatta, retirer les mentions de style, « 2 salles », « Promenade des Anglais » et « face à la mer », afficher le Crime Tickets à 20 à 25 €, ajouter 18+ et dress-code pour OMA et Twiga, vérifier l'absence de doublon avec le post du 19/12, puis tester une variante avec un angle personnel (ex. « Ta préférée, c'est laquelle ? » en tête de carrousel plutôt qu'un classement commercial) pour comparer la portée au format reel qui marche."
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les hashtags #afrobeats et #shatta mettent en avant des styles absents de toutes les fiches (styles_sur_la_fiche vide partout) : c'est une violation directe de la règle sur les informations inventées, et ça ne se corrige pas en gardant le reste.",
+     "La légende ajoute des détails que la fiche ne contient pas : 'Promenade des Anglais' et '2 salles ouvertes' pour le New Year High Club, et 'La plus attendue' sans source. Pour le test des 15 000 personnes, un post qui promet ce que la fiche ne dit pas perd sa crédibilité dès le premier commentaire.",
+     "Le format commercial tourne mal sur cette série : 518 de portée au mieux, 179 et 163 sur les deux derniers, avec 0 partage. Le reel brut de la veille a fait 875 et 3 enregistrements. Ce n'est pas un motif de refus, mais le post est trop plein de listes pour donner envie de le garder."
+    ],
+    "risque": "Publier avec #afrobeats et #shatta, c'est afficher des styles que Teufy n'a pas confirmés devant 15 000 jeunes de la Côte, et ça contredit la règle du directeur. En plus, le post risque de repasser dans le flux à moins de 10 jours d'un post du 19 décembre portant sur le même 31 décembre, ce qui n'est pas vérifiable ici.",
+    "amelioration": "Retirer #afrobeats et #shatta, ne garder que les faits de chaque fiche (date, heure, lieu, prix, artistes listés), retirer 'Promenade des Anglais' et '2 salles ouvertes', et garder les comptes vérifiés taggués. Vérifier que les soirées ne sont pas déjà passées dans un post publié il y a moins de 10 jours. Pour sortir du commercial pur, ajouter une vraie affiche par soirée sur les visuels, sans emoji, et tester une version courte filmée au téléphone pour le top de la semaine."
+   },
+   {
+    "id": "louna-pereira",
+    "nom": "Louna Pereira",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les hashtags #afrobeats et #shatta introduisent des styles absents de la fiche : aucune soirée ne mentionne afrobeats ou shatta (champ styles_sur_la_fiche vide, et OMA parle de hip-hop, rap et afro house). La règle du directeur interdit un style hors fiche, donc ces tags sortent.",
+     "La légende ajoute des détails non présents dans les fiches : High Club décrit comme ayant 2 salles et sur la Promenade des Anglais (la fiche ne dit ni l'un ni l'autre), et Twiga présenté face à la mer (absent de la fiche). Ce sont des informations inventées au sens de la règle, à retirer ou à sourcer.",
+     "Les performances récentes des posts incontournables en variante commercial sont faibles (163 à 518 de portée, 0 à 1 partage) alors que le post techno et le reel du 19 décembre marchent mieux. Le format est à retravailler, et la répétition des mêmes soirées sur les posts du 19, du 24 et du 25 décembre doit être vérifiée au regard de la règle des 10 jours."
+    ],
+    "risque": "Publier tel quel expose Teufy à une publication qui contredit la règle de non-invention (tags de styles absents de la fiche, détails ajoutés) et à une baisse de crédibilité auprès des 15 000 jeunes du test, alors que plusieurs soirées ont une relecture illisible et ne sont donc ni confirmées ni contredites sur leurs prix et horaires.",
+    "amelioration": "Retirer #afrobeats et #shatta, supprimer « 2 salles », « Promenade des Anglais » et « face à la mer » de la légende, ne garder que les styles et détails présents dans la fiche (par exemple afro house et hip-hop pour OMA), vérifier avant publication que les soirées ne repassent pas dans un post des 10 derniers jours, et ajouter des affiches officielles en vraies visuels avec les comptes vérifiés taggés."
+   },
+   {
+    "id": "theo-meziane",
+    "nom": "Théo Meziane",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post invente des détails absents des fiches : « 2 salles ouvertes » et « Promenade des Anglais » pour le High Club (la fiche ne donne que le lieu « High Club, Nice »), et « face à la mer » pour le Twiga. La règle du directeur est claire : lieu et contenu viennent de la fiche, pas de notre imagination.",
+     "Les hashtags #afrobeats et #shatta mettent en avant des styles qui n'apparaissent sur aucune fiche (styles_sur_la_fiche vide partout). C'est exactement le cas interdit, et ça contredit aussi les descriptions, qui parlent de Afro House, Tech House, disco ou hip-hop.",
+     "Cinq soirées sur huit (Playa Chica, Auberge TAO, Jimmy'z, Glass Club, OMA) n'ont pas pu être relues : date, prix et artistes restent non confirmés. Le relecteur ne bloque pas, mais publier 8 sorties dont 5 non vérifiées sous le titre « 8 sorties qu'on valide » est une promesse qu'on ne peut pas tenir. Le titre lui-même est un mensonge tant que la relecture n'est pas faite."
+    ],
+    "risque": "Publier des détails inventés (2 salles, Promenade des Anglais, face à la mer) et des styles non confirmés expose Teufy à une correction publique et à une perte de crédibilité auprès d'un public de 17 à 30 ans qui compare vite avec Shotgun. En plus, le post commercial du 19 et du 25 décembre traite probablement déjà du même réveillon : vu le délai de 7 jours, le risque de repasser une soirée avant les 10 jours règlementaires est réel.",
+    "amelioration": "Retirer #afrobeats et #shatta, supprimer « 2 salles », « Promenade des Anglais » et « face à la mer », remplacer « minuit » par 23h59 pour le Crime (ou l'aligner sur la fiche), écrire « 20 à 25 € » pour le Crime au lieu de 25 €, et ne garder que les soirées relues ou publier les autres après confirmation. Idées en plus : (1) un carrousel POV « ton groupe hésite entre trois endroits » avec les vraies affiches officielles en crème et corail ; (2) passer la variante en format humour ou concours avec les comptes vérifiés taggés ; (3) un teaser coulisses sur la préparation d'un réveillon côté organisateurs pour sortir du simple listing commercial."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les hashtags #afrobeats et #shatta introduisent des styles absents de toutes les fiches (styles_sur_la_fiche vide partout, descriptions = afro house, tech house, disco, hip-hop), ce qui viole la règle Aucune information inventée. Les lignes 'La plus attendue' et 'Ta préférée' sont des jugements sans source et doivent sortir ou être reformulées.",
+     "Les prix sont tronqués par omission : le Bar Éphémère est affiché 25 € alors que la fiche indique 25-35 € pour la soirée seule, et le Crime Tickets est affiché 25 € alors que la fiche indique 20/25 €. Un prix affiché plus bas que la réalité, c'est de la fausse information et ça finit en commentaires furieux. Et 5 soirées sur 8 ont une source illisible à la relecture (1, 2, 3, 4, 6) : on publie leurs détails sans les avoir confirmés.",
+     "Risque de répétition : le post du 19/12 'Ton 31 décembre sur la Côte' et celui du 25/12 'Où sortir ce week-end' sont en variante commercial et très probablement sur les mêmes soirées. Or la règle des 10 jours n'est pas respectée si ces soirées repassent maintenant. Et le commercial rapporte peu (518, 179, 163 de portée) face au reel qui fait 875 avec 3 enregistrements."
+    ],
+    "risque": "Publier en l'état expose Teufy à une info de prix fausse et à une répétition de soirées dans les 10 jours, deux points non négociables du directeur, avec une baisse de crédibilité sur le compte @teufy_official au moment où le réveillon fait le plus de vues.",
+    "amelioration": "Retirer #afrobeats et #shatta, remplacer par des hashtags de lieu ou de style tirés des fiches (#afrohouse, #techhouse, #disco si les fiches le disent), supprimer 'La plus attendue' et 'Ta préférée', afficher les fourchettes de prix exactes (25-35 € pour le Bar Éphémère, 20-25 € pour le Crime Tickets), vérifier dans les posts des 19/12 et 25/12 que ces 8 soirées ne repassent pas avant le 29/12, préciser 'Twiga 1h00 le 1er janvier' au lieu de 'Jeu 31 · 01h00', et tester la version en reel vu les résultats récents."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les hashtags #afrobeats et #shatta introduisent des styles absents de la fiche (styles_sur_la_fiche vide, styles_confirmes_par_la_source false), ce qui viole la règle non négociable sur les informations inventées. Le robot doit les retirer.",
+     "Les infos ne correspondent pas toujours aux fiches : le Crime est annoncé « minuit » alors que la fiche indique 23h59 et « 20/25 € » est réduit à 25 €, le Bar Éphémère est affiché à 25 € alors que la fiche donne 25 à 35 € ou 120 € en formule dîner, et Jimmy'z est à 55 € sans « à partir de ». Sur 5 soirées sur 8, la relecture est « source_illisible » : prix, heure et lieu ne sont pas confirmés, et le titre « 8 sorties qu'on valide » promet une validation que le post ne peut pas garantir.",
+     "Les visuels ne sont pas joints au dossier, donc je ne peux pas juger lisibilité, DA ni couverture. Côté performance, la variante commerciale d'incontournables plafonne (179 et 163 de portée récemment) alors que le reel « Moi qui avais dit je sors pas » fait 875 de portée et 3 enregistrements. Il faut aussi vérifier qu'aucune de ces soirées ne revienne avant 10 jours."
+    ],
+    "risque": "Publier un style inventé et des prix ou horaires faux sur une soirée payante expose Teufy à une plainte de billetterie et à une perte de confiance de l'audience. Un post titré « qu'on valide » avec des infos non confirmées se retourne vite contre la marque, surtout si les 15 000 jeunes de la Côte tombent sur un horaire erroné.",
+    "amelioration": "Retirer #afrobeats et #shatta, remplacer « minuit » par 23h59 pour le Crime, écrire « à partir de 25 € » pour le Bar Éphémère et « à partir de 55 € » pour Jimmy'z, puis ne garder que les soirées dont l'heure et le prix sont confirmés (ou les marquer « infos à confirmer » sans les vendre comme validées). Joindre les visuels officiels, vérifier l'historique des 10 derniers jours pour éviter les répétitions, et tester ce format en version reel plutôt qu'en carrousel commercial."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende contient des détails absents des fiches : « 2 salles ouvertes » et « réveillon géant » pour le High Club, « face à la mer » pour le Twiga, et les hashtags #afrobeats et #shatta alors que styles_sur_la_fiche est vide pour toutes les soirées. Ça viole la règle de non-invention et un style absent de la fiche ne doit pas apparaître.",
+     "Les prix ne collent pas aux fiches : le Réveillon du Bar Éphémère est annoncé à 25 € alors que la fiche donne 25 à 35 € pour la soirée seule et 120 € pour dîner plus soirée, et le Cerrone à 55 € est une prévente « à partir de » qu'il faut écrire comme telle.",
+     "Le format commercial sur les incontournables sous-performe nettement : 163 à 179 de portée et zéro enregistrement sur les trois derniers posts, contre 875 de portée et 3 enregistrements pour le reel du 19/12. Publier une quatrième variante identique la même semaine n'a pas de sens."
+    ],
+    "risque": "Publier des détails inventés (salles, ambiance, styles) sur dix comptes tagués expose Teufy à une correction publique des organisateurs et à une perte de crédibilité auprès de la cible. Les visuels joints ne m'ont pas été transmis dans le dossier : je ne peux donc pas confirmer la DA ni la lisibilité de la couverture, et sans vraies affiches la grille risque de faire terne.",
+    "amelioration": "Retirer « 2 salles », « géant », « face à la mer » et les hashtags #afrobeats #shatta ; écrire « à partir de » quand la fiche le dit ; aligner le prix du Bar Éphémère sur la fiche (25 à 35 €) ; changer de variante (carrousel liste avec vraies affiches, couverture crème ou corail avec lumière, pas de fond sombre) ; fournir les visuels pour validation de la DA avant publication."
+   }
+  ],
+  "debat": [
+   {
+    "id": "ilyes-sow",
+    "repond_a": "raphael-amrani",
+    "argument": "Je me range à l'argument de Raphaël sur #afrobeats et #shatta : c'est la faute la plus visible, et elle contredit directement la règle sur les styles absents de la fiche. Je pousse plus loin : « La plus attendue » et « Ta préférée » sont des jugements sans source, à sortir ou à reformuler en « une soirée au programme ». Je maintiens corriger, pas refuser, parce que le socle des soirées peut être sauvé une fois la légende recalée sur les fiches.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "assia-lambert",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim, ton point sur le Crime est précis et je le retiens : la fiche indique 23h59 et le post écrit « minuit », c'est une erreur d'horaire qui ne doit pas passer. Je retiens aussi le 20/25 € réduit à 25 €. Sur le reste, je reste sur ma position : les hashtags de styles sortent, et le format commercial doit être repensé avec un angle narratif, sinon on continue à publier une liste qui plafonne à 163-179 de portée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "raphael-amrani",
+    "repond_a": "theo-meziane",
+    "argument": "Théo a raison sur « 2 salles » et « Promenade des Anglais », qui ne figurent dans aucune fiche, et j'ajoute « face à la mer » pour le Twiga. Je nuance en revanche sur le titre : la relecture illisible n'est pas un motif de refus selon le relecteur, donc « 8 sorties qu'on valide » ne devient pas un mensonge si on ne publie que les détails confirmés et si la légende mentionne la source. Je reste sur corriger, la correction est simple mais elle est obligatoire.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "louna-pereira",
+    "repond_a": "nina-amrani",
+    "argument": "Nina a raison sur la répétition : le post du 19 décembre « Ton 31 décembre sur la Côte » et celui du 25 « Où sortir ce week-end » semblent porter sur les mêmes soirées, et la règle des 10 jours ne laisse pas passer un repost. Je ne peux pas le vérifier à partir des données ici, donc avant publication il faut sortir chaque soirée déjà présentée ou attendre le délai. Je garde corriger, pour ne pas bloquer un format qui peut marcher avec une liste resserrée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "theo-meziane",
+    "repond_a": "ilyes-sow",
+    "argument": "Ilyes a raison sur les prix tronqués : 25 € pour le Bar Éphémère alors que la fiche donne 25 à 35 € pour la soirée seule et 120 € en formule dîner, et 25 € pour le Crime alors que la fiche indique 20/25 €. Un prix bas sans fourchette, c'est exactement le genre de chose qui fait partir un commentaire furieux. Je demande qu'on affiche les fourchettes complètes et qu'on écrive « à partir de » pour la prévente de Jimmy'z, puis je vote corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "assia-lambert",
+    "argument": "Assia a raison sur la performance : les posts commerciaux d'incontournables tournent entre 163 et 518 de portée avec 0 à 1 enregistrement, quand le reel brut du 19 décembre fait 875 de portée et 3 enregistrements. Mais le bad buzz vient d'abord des fiches fausses, pas du format. Je demande qu'on corrige les prix et qu'on retire les styles avant de parler de format, donc je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, sur les visuels je te rejoins : sans vraies affiches officielles je ne peux pas juger la DA ni la lisibilité de la couverture, et une grille terne est un risque réel. Sur le Cerrone, je suis d'accord avec ton point : 55 € est une prévente « à partir de », il faut l'écrire comme tel. Je maintiens corriger, à condition d'avoir les affiches et les horaires exacts avant publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim a raison sur la règle des 10 jours : on ne peut pas laisser repasser une soirée déjà présentée le 19 ou le 25 décembre, et je demande une vérification soirée par soirée avant toute sortie. Sur les détails inventés, je maintiens ma position : « 2 salles », « réveillon géant » et « face à la mer » doivent sortir. Je vote corriger, et je veux les visuels officiels avant de valider la DA.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "ilyes-sow",
+    "assia-lambert",
+    "raphael-amrani",
+    "louna-pereira",
+    "theo-meziane",
+    "nina-amrani"
+   ]
+  }
  }
 ]
