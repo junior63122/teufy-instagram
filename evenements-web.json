@@ -7,6 +7,65 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Shotgun",
+      "name": "Le Dix-Huit x Club Vivy x La Treille",
+      "start": "2027-01-16T16:00:00.000Z",
+      "venue": "Le Dix-Huit",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille",
+      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/1C578CD6-C684-48D7-893D-C5DB5CA29900_aiiwlh.png",
+      "price": 12.99,
+      "tags": [
+        "house",
+        "deep house",
+        "electro house",
+        "House",
+        "Deep House",
+        "Électro House",
+        "electro",
+        "microhouse",
+        "Electro House",
+        "hip‑hop"
+      ],
+      "description": "Le 16 janvier 2027, le club Vivy s’associe à La Treille et au bar Le Dix Huit pour une soirée de folie à Nice. Le line‑up comprend Charonne 75, Caswell Vera, lakozooo et gianluuucca, promettant un mix de sons électro et house. L’événement démarre à 17 h et se prolonge jusqu’à 23 h30, avec food toute la soirée et un parking à deux minutes à pied. Les billets sont en vente sur Shotgun via le lien en bio. Ambiance détendue, public jeune, dress‑code libre.",
+      "public_cible": 0.85,
+      "confiance": 0.95,
+      "buzz": 0.75,
+      "buzz_raison": "Format day party et vins vivants apprécié de la jeune scène créative niçoise.",
+      "accroche": "Day party conviviale entre vins vivants et micro-clubbing au boulevard Carabacel.",
+      "instagram": [
+        "ledixhuit.nice",
+        "ledixhuit_nice",
+        "club_vivy"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille",
+          "prix": 10.99
+        }
+      ],
+      "via_veille": true,
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille",
+      "lien_verifie": "https://www.instagram.com/reel/Dg-e89fgnXi/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "sources_sites": [
+        "Shotgun",
+        "instagram.com",
+        "Instagram"
+      ],
+      "offres_verifiees": [
+        "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille"
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/1C578CD6-C684-48D7-893D-C5DB5CA29900_aiiwlh.png"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "Edgar Yves – VIGILANCE",
       "start": "2027-01-29T19:00:00.000Z",
@@ -3921,64 +3980,6 @@
       "lien_verifie": "https://shotgun.live/fr/events/the-last-ink-new-year-s-eve",
       "offres_verifiees": [
         "https://shotgun.live/events/the-last-ink-new-year-s-eve"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Le Dix-Huit x Club Vivy x La Treille",
-      "start": "2027-01-16T16:00:00.000Z",
-      "venue": "Le Dix-Huit",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/1C578CD6-C684-48D7-893D-C5DB5CA29900_aiiwlh.png",
-      "price": 12.99,
-      "tags": [
-        "house",
-        "deep house",
-        "electro house",
-        "House",
-        "Deep House",
-        "Électro House",
-        "electro",
-        "microhouse",
-        "Electro House",
-        "hip‑hop"
-      ],
-      "description": "Le 16 janvier 2027, le club Vivy s’associe à La Treille et au bar Le Dix Huit pour une soirée de folie à Nice. Le line‑up comprend Charonne 75, Caswell Vera, lakozooo et gianluuucca, promettant un mix de sons électro et house. L’événement démarre à 17 h et se prolonge jusqu’à 23 h30, avec food toute la soirée et un parking à deux minutes à pied. Les billets sont en vente sur Shotgun via le lien en bio. Ambiance détendue, public jeune, dress‑code libre.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.75,
-      "buzz_raison": "Format day party et vins vivants apprécié de la jeune scène créative niçoise.",
-      "accroche": "Day party conviviale entre vins vivants et micro-clubbing au boulevard Carabacel.",
-      "instagram": [
-        "ledixhuit.nice",
-        "ledixhuit_nice",
-        "club_vivy"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille",
-          "prix": 10.99
-        }
-      ],
-      "via_veille": true,
-      "styles_web": true,
-      "url_verifiee": "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille",
-      "lien_verifie": "https://www.instagram.com/reel/Dg-e89fgnXi/",
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "sources_sites": [
-        "Shotgun",
-        "instagram.com"
-      ],
-      "offres_verifiees": [
-        "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille"
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/1C578CD6-C684-48D7-893D-C5DB5CA29900_aiiwlh.png"
       ]
     },
     {
@@ -8331,5 +8332,5 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-27T17:12:14.999Z"
+  "maj_instagram": "2026-12-27T18:12:13.852Z"
 }
