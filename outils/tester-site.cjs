@@ -297,7 +297,12 @@ if (require.main === module && process.argv[2] !== '--poids') (async () => {
     await clic('ville', 'nice'); const nC = await n();
     ok(nC === nNC - nNice, `${nom} : désélection d'une ville incorrecte`);
     await clic('ville', 'tout'); ok(await n() === total, `${nom} : « Partout » ne remet pas tout`);
-    await clic('style', 'techno'); const nT = await n(); await clic('style', 'house'); const nTH = await n();
+    // Veille du 27/12/2026 : avant le Nouvel An, aucune soirée house à l'accueil, donc pas de bouton « house » : l'étape s'arrêtait
+    // (30 s d'attente) et laissait le filtre posé pour la suite. On prend les deux premiers styles proposés qui ont des soirées.
+    const [s1, s2] = await p.evaluate(() => { const v = [...document.querySelectorAll('.liste .carte:not([hidden])')].map((c) => ` ${c.dataset.styles || ''} `);
+      const dispo = [...document.querySelectorAll('.filtres [data-filtre="style"]:not(.rapide) [data-v]')].map((x) => x.dataset.v).filter((m) => m !== 'tout' && v.some((x) => x.includes(` ${m} `)));
+      return [dispo[0] || 'techno', dispo[1] || dispo[0] || 'house']; });
+    await clic('style', s1); const nT = await n(); await clic('style', s2); const nTH = await n();
     ok(nTH >= nT && nT > 0, `${nom} : styles multiples incorrects (${nT}, ${nTH})`);
     await clic('style', 'tout');
     await clic('prix', 'gratuit'); ok(await n() < total, `${nom} : filtre Gratuit sans effet`); await clic('prix', 'tout');
