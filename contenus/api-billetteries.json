@@ -1,57 +1,6 @@
 {
- "maj": "2026-12-26T21:18:25.703Z",
+ "maj": "2026-12-27T07:27:39.588Z",
  "evenements": [
-  {
-   "source": "eventbrite",
-   "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
-   "start": "2026-12-26T19:30:00.000Z",
-   "end": "2026-12-27T00:30:00.000Z",
-   "venue": "27 Rue de la Huchette",
-   "city": "Paris",
-   "address": "27 Rue de la Huchette, 75005 Paris",
-   "url": "https://www.eventbrite.fr/e/billets-riviera-bar-crawl-paris-1-social-club-for-global-travelers-party-lovers-1500491473389",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F245079809%2F95356021183%2F1%2Foriginal.20220310-180758?auto=format%2Ccompress&q=75&sharp=10&s=fd3253f5237a27442e50b11010243901",
-   "price": 19.32,
-   "tags": [],
-   "description": "Riviera Bar Crawl Paris presents the ultimate bar hopping in Paris Latin Quarter with a group of travelers, expats, and locals. Every Night",
-   "popularite": null,
-   "pays": "FR",
-   "organisateur": "Riviera Bar Crawl Paris"
-  },
-  {
-   "source": "eventbrite",
-   "name": "Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers",
-   "start": "2026-12-26T20:00:00.000Z",
-   "end": "2026-12-27T01:00:00.000Z",
-   "venue": "Hostel Villa Saint Exupery Beach",
-   "city": "Nice",
-   "address": "6 Rue Sacha Guitry, 06000 Nice",
-   "url": "https://www.eventbrite.fr/e/riviera-bar-crawl-nices-1-social-club-for-global-travelers-party-lovers-tickets-1286313220469",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F793522169%2F95356021183%2F1%2Foriginal.20240620-202552?auto=format%2Ccompress&q=75&sharp=10&s=4408259a65966c4e132b3dbac64a4bc2",
-   "price": 27.84,
-   "tags": [],
-   "description": "Experience the best of Nice nightlife with Riviera Bar Crawl Nice. Meet people worldwide, enjoy exclusive deals, create  your memories now",
-   "popularite": null,
-   "pays": "FR",
-   "organisateur": "Riviera Bar Crawl & Tours"
-  },
-  {
-   "source": "eventbrite",
-   "name": "Live Music aux Folies d'Edmonde",
-   "start": "2026-12-26T20:00:00.000Z",
-   "end": "2026-12-26T23:00:00.000Z",
-   "venue": "Les folies d'Edmonde",
-   "city": "Nice",
-   "address": "16 Rue Benoît Bunico, 06300 Nice",
-   "url": "https://www.eventbrite.com/e/billets-live-music-aux-folies-dedmonde-2007419513804",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197418918%2F1005056076123%2F1%2Foriginal.20261106-105310?auto=format%2Ccompress&q=75&sharp=10&s=fbbfb9eead00c8bc2945fca52bf6e4a3",
-   "price": 0,
-   "tags": [],
-   "description": "Musique live dans notre cave voûtée du XVIIe, Vieux-Nice. Live music in our 17th-century vaulted cellar in Old Town Nice.",
-   "popularite": null,
-   "pays": "FR",
-   "organisateur": "Les Folies d'Edmonde"
-  },
   {
    "source": "eventbrite",
    "name": "Concert du nouvel an à Lyon : Musicâme France",
@@ -95,6 +44,23 @@
    "city": "Paris",
    "address": "27 Rue de la Huchette, 75005 Paris",
    "url": "https://www.eventbrite.fr/e/billets-riviera-bar-crawl-paris-1-social-club-for-global-travelers-party-lovers-1500407582469",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F245079809%2F95356021183%2F1%2Foriginal.20220310-180758?auto=format%2Ccompress&q=75&sharp=10&s=fd3253f5237a27442e50b11010243901",
+   "price": 19.32,
+   "tags": [],
+   "description": "Riviera Bar Crawl Paris presents the ultimate bar hopping in Paris Latin Quarter with a group of travelers, expats, and locals. Every Night",
+   "popularite": null,
+   "pays": "FR",
+   "organisateur": "Riviera Bar Crawl Paris"
+  },
+  {
+   "source": "eventbrite",
+   "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
+   "start": "2027-01-01T19:30:00.000Z",
+   "end": "2027-01-02T00:30:00.000Z",
+   "venue": "27 Rue de la Huchette",
+   "city": "Paris",
+   "address": "27 Rue de la Huchette, 75005 Paris",
+   "url": "https://www.eventbrite.fr/e/billets-riviera-bar-crawl-paris-1-social-club-for-global-travelers-party-lovers-1500409518259",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F245079809%2F95356021183%2F1%2Foriginal.20220310-180758?auto=format%2Ccompress&q=75&sharp=10&s=fd3253f5237a27442e50b11010243901",
    "price": 19.32,
    "tags": [],
@@ -209,7 +175,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 12
+   "evenements": 10
   },
   {
    "source": "ticketmaster-api",

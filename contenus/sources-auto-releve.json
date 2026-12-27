@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T15:18:44.586Z",
+ "maj": "2026-12-27T07:29:33.975Z",
  "evenements": [
   {
    "source": "source-auto",
@@ -193,61 +193,6 @@
   },
   {
    "source": "source-auto",
-   "name": "X-mas party by Nightcore",
-   "start": "2026-12-26T20:00:00.000Z",
-   "end": null,
-   "venue": "Nightcore music",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/x-mas-party-by-nightcore",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/1000049117_qswcsd.jpg",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "BLACK CODE - DRESS IN BLACK - OMA CLUB - 26.12",
-   "start": "2026-12-26T22:55:00.000Z",
-   "end": null,
-   "venue": "Oma Club",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/black-code-dress-in-black-oma-club-2612",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/5B605F02-AA55-4FE3-9847-F863AD5EC2DD_mjlgyc.png",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "MANSORY MUZIK - Tech-House / Techno",
-   "start": "2026-12-27T04:00:00.000Z",
-   "end": null,
-   "venue": "L'Antre",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/mansory-muzik-tech-house-techno",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/16_tn2e6s.webp",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "confiance": 0.85,
-   "_lieu_source": "L’Antre"
-  },
-  {
-   "source": "source-auto",
    "name": "AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 31.12",
    "start": "2026-12-31T18:00:00.000Z",
    "end": null,
@@ -342,61 +287,6 @@
   },
   {
    "source": "source-auto",
-   "name": "X-mas party by Nightcore",
-   "start": "2026-12-26T20:00:00.000Z",
-   "end": null,
-   "venue": "Nightcore music",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/x-mas-party-by-nightcore",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/1000049117_qswcsd.jpg",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/nice/techno",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "BLACK CODE - DRESS IN BLACK - OMA CLUB - 26.12",
-   "start": "2026-12-26T22:55:00.000Z",
-   "end": null,
-   "venue": "Oma Club",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/black-code-dress-in-black-oma-club-2612",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/5B605F02-AA55-4FE3-9847-F863AD5EC2DD_mjlgyc.png",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/nice/techno",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "MANSORY MUZIK - Tech-House / Techno",
-   "start": "2026-12-27T04:00:00.000Z",
-   "end": null,
-   "venue": "L'Antre",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/mansory-muzik-tech-house-techno",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/16_tn2e6s.webp",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/nice/techno",
-   "confiance": 0.85,
-   "_lieu_source": "L’Antre"
-  },
-  {
-   "source": "source-auto",
    "name": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
    "start": "2026-12-31T21:00:00.000Z",
    "end": null,
@@ -454,152 +344,6 @@
   },
   {
    "source": "source-auto",
-   "name": "Concert : What elle's",
-   "start": "2026-12-26T22:59:00.000Z",
-   "venue": "Port Hercule – quai Albert Ier",
-   "city": "Monaco",
-   "address": "98000 Monaco",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCa54ilwf10oLqahSpcYU6x34FT0GkjvtWCbO9Q",
-   "price": null,
-   "tags": [
-    "concert"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "Port Hercule, quai Albert Ier, 98000 Monaco"
-  },
-  {
-   "source": "source-auto",
-   "name": "The Serial Band",
-   "start": "2026-12-26T22:59:00.000Z",
-   "venue": "15 Rue Auguste Gal",
-   "city": "Nice",
-   "address": "15 Rue Auguste Gal, 06300 Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaTQQaVvPwNZJozbhx5i3Gy2rQTCwg7aBEPHuq",
-   "price": null,
-   "tags": [
-    "concert"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "15 Rue Auguste Gal, 06300 Nice",
-   "_titre_source": "The Serial Band en concert"
-  },
-  {
-   "source": "source-auto",
-   "name": "Live Music",
-   "start": "2026-12-26T22:59:00.000Z",
-   "venue": "16 rue Benoit Bunico",
-   "city": "Vieux Nice",
-   "address": "16 rue Benoit Bunico, Vieux Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCah5otn8TbSRWcFo3d74y21nteTsgBXzOEq0Uu",
-   "price": null,
-   "tags": [
-    "concert"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice"
-  },
-  {
-   "source": "source-auto",
-   "name": "X-mas party by Nightcore",
-   "start": "2026-12-26T22:59:00.000Z",
-   "venue": "22 bis Rue Benoît Bunico",
-   "city": "Nice",
-   "address": "22 bis Rue Benoît Bunico, 06300 Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaIv8BT2aofBawDkru97bPKtTNSsWn2FzZL3y4",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "22 bis Rue Benoît Bunico, 06300 Nice"
-  },
-  {
-   "source": "source-auto",
-   "name": "Saturday Night Fever",
-   "start": "2026-12-26T22:59:00.000Z",
-   "venue": "16 Rue de l'Abbaye 06300 Nice",
-   "city": "Nice",
-   "address": "",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCagdVMMfJc5uSkeXsYQdHAxLOGDztUyM04fCEn",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "Réveillon Live & DJ",
-   "start": "2026-12-31T22:59:00.000Z",
-   "venue": "16 rue Benoit Bunico",
-   "city": "Vieux Nice",
-   "address": "16 rue Benoit Bunico, Vieux Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCahKpU2mTbSRWcFo3d74y21nteTsgBXzOEq0Uu",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice"
-  },
-  {
-   "source": "source-auto",
-   "name": "2027 New Year Party",
-   "start": "2026-12-31T22:59:00.000Z",
-   "venue": "16 Rue de l'Abbaye 06300 Nice",
-   "city": "Nice",
-   "address": "",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaBnuIIntlk2TAVePjzicJHwgD4SWy73sNUumo",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
    "name": "Nouvel An : Je Dis Techno + After",
    "start": "2026-12-31T22:59:00.000Z",
    "venue": "8 Rue Sacha-Guitry",
@@ -643,6 +387,27 @@
   },
   {
    "source": "source-auto",
+   "name": "Réveillon Live & DJ",
+   "start": "2026-12-31T22:59:00.000Z",
+   "venue": "16 rue Benoit Bunico",
+   "city": "Vieux Nice",
+   "address": "16 rue Benoit Bunico, Vieux Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCahKpU2mTbSRWcFo3d74y21nteTsgBXzOEq0Uu",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice"
+  },
+  {
+   "source": "source-auto",
    "name": "Soirée du 31 décembre au BDA Bar",
    "start": "2026-12-31T22:59:00.000Z",
    "venue": "13 Rue Cassini 06300 Nice",
@@ -650,6 +415,53 @@
    "address": "",
    "url": "https://beehiveevents.app/fr/evenements/nice",
    "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaOEIPf0zLpwIMdo6jfcvqGuAy8xFT3QKismNH",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "Eiffel Follie's - Soirée du Réveillon",
+   "start": "2026-12-31T22:59:00.000Z",
+   "venue": "45 A boulevard du Jardin Exotique",
+   "city": "Monaco",
+   "address": "98000 Monaco",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaTFQhH4wNZJozbhx5i3Gy2rQTCwg7aBEPHuqY",
+   "price": null,
+   "tags": [
+    "spectacle"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "images_autres": [
+    "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaQATynFlrQCanD0JhNL63oMHjIRFTtqf2OesZ"
+   ],
+   "doublons": [
+    "https://beehiveevents.app/fr/evenements/nice"
+   ],
+   "_lieu_source": "45 A boulevard du Jardin Exotique, 98000 Monaco"
+  },
+  {
+   "source": "source-auto",
+   "name": "2027 New Year Party",
+   "start": "2026-12-31T22:59:00.000Z",
+   "venue": "16 Rue de l'Abbaye 06300 Nice",
+   "city": "Nice",
+   "address": "",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaBnuIIntlk2TAVePjzicJHwgD4SWy73sNUumo",
    "price": null,
    "tags": [
     "soiree"
@@ -725,26 +537,6 @@
   },
   {
    "source": "source-auto",
-   "name": "Christmas Party — concours du plus beau Père Noël",
-   "start": "2026-12-26T17:00:00.000Z",
-   "end": null,
-   "venue": "SPORT'N BEER – Bar & restaurant NICE",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/christmas-party-concours-du-plus-beau-pere-noel-",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/igexport-DgatwHbCJko-10_zoopdu.jpg",
-   "price": 0,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "disponibilite": "en_vente",
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing",
-   "confiance": 0.85,
-   "_lieu_source": "SPORT'N BEER - Bar & restaurant NICE"
-  },
-  {
-   "source": "source-auto",
    "name": "HONEY CLUB - New Year Party",
    "start": "2026-12-31T22:00:00.000Z",
    "end": null,
@@ -764,7 +556,7 @@
   },
   {
    "source": "source-auto",
-   "name": "Afro Love Kizomba - 4 ans du Monkeys",
+   "name": "Afro Love Kizomba - 3 ans du Monkeys",
    "start": "2026-12-29T22:59:00.000Z",
    "venue": "Monkeys",
    "city": "Saint-Laurent-du-Var",
@@ -920,16 +712,16 @@
    "soirees": 6
   },
   "https://lupop.fr/sortir/departement/alpes-maritimes/techno": {
-   "soirees": 8
+   "soirees": 5
   },
   "https://lupop.fr/sortir/nice/techno": {
-   "soirees": 6
+   "soirees": 3
   },
   "https://beehiveevents.app/fr/evenements/nice/decembre-2026": {
-   "soirees": 13
+   "soirees": 9
   },
   "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing": {
-   "soirees": 2
+   "soirees": 1
   },
   "https://www.salsa06.com": {
    "soirees": 7

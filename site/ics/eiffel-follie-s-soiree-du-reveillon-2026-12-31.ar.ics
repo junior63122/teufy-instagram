@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eiffel-follie-s-soiree-du-reveillon-2026-12-31@teufy
+DTSTAMP:20261227T073246Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Eiffel Follie's - Soirée du Réveillon
+LOCATION:45 A boulevard du Jardin Exotique\, Monaco
+DESCRIPTION:معلومات : https://beehiveevents.app/fr/evenements/nice\n
+ Via Teufy @teufy_official
+URL:https://beehiveevents.app/fr/evenements/nice
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Eiffel Follie's - Soirée du Réveillon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Eiffel Follie's - Soirée du Réveillon
+END:VALARM
+END:VEVENT
+END:VCALENDAR

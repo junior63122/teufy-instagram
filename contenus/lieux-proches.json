@@ -14313,5 +14313,53 @@
    "m": 64
   },
   "taxi": null
+ },
+ "43.73376,7.41432": {
+  "le": "2026-12-27T07:31:36.437Z",
+  "parkings": [
+   {
+    "nom": "Parking du Jardin Exotique",
+    "type": "underground",
+    "payant": true,
+    "m": 69
+   },
+   {
+    "nom": "Dépose minute",
+    "type": "underground",
+    "payant": null,
+    "m": 129
+   },
+   {
+    "nom": "Parking Plati",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 205
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Villa Paloma",
+    "type": "bus",
+    "m": 30,
+    "lignes": ""
+   },
+   {
+    "nom": "Engelin",
+    "type": "bus",
+    "m": 80,
+    "lignes": ""
+   },
+   {
+    "nom": "Monaco - Monte Carlo",
+    "type": "train",
+    "m": 652,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "",
+   "m": 167
+  },
+  "taxi": null
  }
 }
