@@ -122,12 +122,18 @@ const rang = (e) => (e.manuel ? -1 : /^(?:allevents|infoconcert)/i.test(String(e
 /** 4. Même lieu, même nuit, mêmes mots du titre (2 au moins) ou même lien : une seule soirée. */
 // 26/12/2026 : titre court entièrement contenu dans l'autre (« Live Music » / « Live Music aux Folies d'Edmonde »), même lieu, même nuit.
 const inclus = (a, b) => a.size >= 1 && [...a].every((w) => b.has(w));
+// Veille du 27/12/2026 (31/12 au Town, Vieux Nice : « Journée de l'An 2027 – Town », 20 h, et « Uptown Nice New Year's Eve », « Town –
+// Up Town & Down Town », 22 h, deux posts Instagram, mêmes 10 €, même DJ, même « 25 Rue Benoit Bunico » dans les deux textes : deux
+// cartes, les titres n'ont aucun mot en commun). Même lieu, même nuit, débuts à 3 h au plus d'écart, même adresse écrite dans les deux
+// textes et aucun prix différent = la même soirée.
+const adresseTexte = (e) => (sansAccent(`${e.description || ''} ${e.accroche || ''}`).replace(/[^a-z0-9]+/g, ' ').match(/\b\d+(?: bis| ter)? (?:rue|avenue|boulevard|quai|place|chemin|route|cours|allee|impasse|promenade) [a-z]+(?: [a-z]+)?/) || [''])[0];
+const memeAdresseTexte = (a, b) => { const x = adresseTexte(a); return !!x && x === adresseTexte(b) && Math.abs(Date.parse(a.start) - Date.parse(b.start)) <= 3 * 3600e3 && (a.price == null || b.price == null || Number(a.price) === Number(b.price)); };
 export function fusionnerMemeNuit(events) {
   const tri = [...events].sort((a, b) => rang(a) - rang(b));
   const gardes = [];
   for (const e of tri) {
     const m = mots(e.name);
-    const double = gardes.find((g) => nuit(g) === nuit(e) && memeLieu(g, e) && ((e.url && (e.url === g.url || e.url === g.billet || e.billet === g.url)) || [...mots(g.name)].filter((w) => m.has(w)).length >= 2 || inclus(m, mots(g.name)) || inclus(mots(g.name), m)));
+    const double = gardes.find((g) => nuit(g) === nuit(e) && memeLieu(g, e) && ((e.url && (e.url === g.url || e.url === g.billet || e.billet === g.url)) || [...mots(g.name)].filter((w) => m.has(w)).length >= 2 || inclus(m, mots(g.name)) || inclus(mots(g.name), m) || memeAdresseTexte(g, e)));
     if (!double) { gardes.push(e); continue; }
     // Panel tour 17 : le prix laissé vide par l'équipe n'est jamais complété par la recherche web (« 100 € » sans source pour le Twiga).
     // Panel tour 18 : règle généralisée (toute source, pas seulement la recherche web ; heure de fin jamais sans heure de début).

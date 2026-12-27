@@ -232,7 +232,15 @@ const B = process.env.BASE || 'http://localhost:8765/';
   { const c = await b.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' }); const x = await c.newPage(); const bas = [];
     for (const u of ['', 'ar/', 'ce-week-end/', 'soirees-nice/', 'ar/clubs-bars/', 'en/ce-week-end/']) {
       await x.goto(B + u, { waitUntil: 'networkidle' });
-      const fg = await x.evaluate(() => { const e = document.querySelector('.hero h1 em'); if (!e) return null; e.scrollIntoView({ block: 'center' }); const m = getComputedStyle(e).color.match(/\d+/g).map(Number); e.style.setProperty('color', 'transparent', 'important'); return m.slice(0, 3); });
+      // Veille du 27/12/2026 : thème du Nouvel An (data-saison=nouvel-an), mot en dégradé or découpé dans le texte (background-clip: text,
+      // couleur transparente) : la couleur lue était « transparent » (noir) et le dégradé restait sur la capture. On mesure alors la
+      // couleur la plus sombre du dégradé et on retire le dégradé avant la capture.
+      const fg = await x.evaluate(() => { const e = document.querySelector('.hero h1 em'); if (!e) return null; e.scrollIntoView({ block: 'center' }); const st = getComputedStyle(e);
+        let m = st.color.match(/[\d.]+/g).map(Number);
+        if (/text/.test(st.backgroundClip || st.webkitBackgroundClip || '') && /gradient/.test(st.backgroundImage)) { const L = (c) => c.reduce((s, v, k) => s + v * [0.2126, 0.7152, 0.0722][k], 0);
+          const cs = [...st.backgroundImage.matchAll(/rgba?\(([^)]+)\)/g)].map((x) => x[1].split(',').slice(0, 3).map(Number)); if (cs.length) m = cs.sort((a, z) => L(a) - L(z))[0];
+          e.style.setProperty('background', 'none', 'important'); }
+        e.style.setProperty('color', 'transparent', 'important'); return m.slice(0, 3); });
       if (!fg) continue; const png = (await (await x.$('.hero h1 em')).screenshot()).toString('base64');
       const med = await x.evaluate(async ({ png, fg }) => { const i = new Image(); i.src = `data:image/png;base64,${png}`; await i.decode(); const cv = document.createElement('canvas'); cv.width = i.width; cv.height = i.height; const g = cv.getContext('2d'); g.drawImage(i, 0, 0); const d = g.getImageData(0, 0, i.width, i.height).data;
         const L = (r, gg, bb) => [r, gg, bb].map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }).reduce((s, v, k) => s + v * [0.2126, 0.7152, 0.0722][k], 0);

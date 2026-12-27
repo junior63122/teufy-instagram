@@ -168,5 +168,33 @@
     "liens_ecartes": [
       "https://ra.co/events/2050946"
     ]
+  },
+  {
+    "name": "Le Nouvel An de Ginger & Misstik x Pamela’s Restaurant",
+    "start": "2026-12-31T20:00:00+01:00",
+    "end": "2027-01-01T01:30:00+01:00",
+    "venue": "Pamela’s Restaurant",
+    "city": "Nice",
+    "address": "26 rue Smolett, 06300 Nice",
+    "url": "https://www.explorenicecotedazur.com/en/event/le-nouvel-an-de-ginger-misstik-x-pamelas-restaurant/",
+    "image": "",
+    "price": 65,
+    "instagram": [],
+    "organisateur": "Pamela’s Restaurant",
+    "tags": [],
+    "accroche": "Dîner-spectacle du réveillon au Pamela’s : show drag de Ginger & Misstik, musique live puis DJ set jusqu’à 1 h 30.",
+    "description": "Le Pamela’s Restaurant (Nice Pam Hotel, 26 rue Smolett) fête le 31 décembre avec un dîner festif, un show drag de Ginger & Misstik, de la musique live et un DJ set, de 20 h à 1 h 30. Plein tarif 65 €, enfant 32,50 €, réservation sur Zenchef.",
+    "confiance": 1,
+    "sources_officielles": [
+      "https://www.explorenicecotedazur.com/en/event/le-nouvel-an-de-ginger-misstik-x-pamelas-restaurant/"
+    ],
+    "_note": "Ajoutée le 27/12/2026 (veille quotidienne) : date, heures (20 h à 1 h 30), lieu, adresse, prix (65 €, enfant 32,50 €) et programme (dîner, show drag, musique live, DJ set) relus sur la fiche de l’office de tourisme Explore Nice Côte d’Azur. Aucun nom de DJ ni style de musique sur la fiche : aucun style mis. Pas d’affiche officielle trouvée.",
+    "offres": [
+      {
+        "plateforme": "zenchef",
+        "url": "https://bookings.zenchef.com/results?rid=375892",
+        "prix": 65
+      }
+    ]
   }
 ]

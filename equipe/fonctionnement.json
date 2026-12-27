@@ -502,7 +502,9 @@
   "proposition": "Reprogrammer le robot pour qu'il n'initie aucun passage avant 12 h UTC (soit 6 h après le début de la fenêtre du comité). Ajouter une étape de vérification automatique qui bloque la publication tant que le comité n'a pas validé le post dans le délai de 6 h. Ainsi le robot ne déclenchera les publications qu'après validation, réduisant les retards.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu – similaire à Lilou mais moins précis sur le rappel. Reprogrammer le robot à 12 h UTC est pertinent, même si le détail du mécanisme de blocage reste vague."
+  "critique": "Retenu – similaire à Lilou mais moins précis sur le rappel. Reprogrammer le robot à 12 h UTC est pertinent, même si le détail du mécanisme de blocage reste vague.",
+  "fait_le": "2026-12-27",
+  "motif": "Non appliqué : la règle du directeur (11/12/2026) fixe le comité 6 h avant l’heure prévue, et le robot passe déjà chaque heure dès 9 h UTC (7 h avant le créneau de 16 h UTC). Les retards cités ne viennent pas de la fenêtre : sur les 7 derniers posts (20 au 26/12), 6 sont sortis 10 à 11 min après l’heure prévue ; seul le 24/12 (3 h 28 de retard) est venu d’une panne du post de secours, réparée le jour même. La « checklist » existe déjà : avis individuels, vérification des faits, DA, rédaction en chef, direction marketing (deliberer). Un rappel 30 min avant ne changerait rien pour des avis simulés."
  },
  {
   "id": "fonct-lilou-hamdi-2026-12-25",
@@ -514,7 +516,9 @@
   "proposition": "Faire passer le point de validation du comité à 12 h d'avance et automatiser un rappel 30 min avant l'heure prévue. Ainsi le robot aura le feu vert bien avant le créneau de passage, éliminant le goulot d'étranglement de la validation tardive.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu – proposition claire et réaliste : passer la validation à 12 h d'avance et ajouter un rappel automatisé. Cela résout le décalage sans bouleverser le planning du robot."
+  "critique": "Retenu – proposition claire et réaliste : passer la validation à 12 h d'avance et ajouter un rappel automatisé. Cela résout le décalage sans bouleverser le planning du robot.",
+  "fait_le": "2026-12-27",
+  "motif": "Non appliqué : la règle du directeur (11/12/2026) fixe le comité 6 h avant l’heure prévue, et le robot passe déjà chaque heure dès 9 h UTC (7 h avant le créneau de 16 h UTC). Les retards cités ne viennent pas de la fenêtre : sur les 7 derniers posts (20 au 26/12), 6 sont sortis 10 à 11 min après l’heure prévue ; seul le 24/12 (3 h 28 de retard) est venu d’une panne du post de secours, réparée le jour même. La « checklist » existe déjà : avis individuels, vérification des faits, DA, rédaction en chef, direction marketing (deliberer). Un rappel 30 min avant ne changerait rien pour des avis simulés."
  },
  {
   "id": "fonct-leila-romano-2026-12-25",
@@ -550,7 +554,9 @@
   "proposition": "Avancer la réunion du comité à 12 h avant l'heure prévue de publication et formaliser un checklist de validation (contenu, tags, DA) à valider en moins de 30 min. Implémenter un rappel automatisé 12 h avant chaque post pour déclencher la validation.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu. C'est la seule proposition qui traite le problème comme un processus marketing et non juste technique. La checklist de 30 min est cruciale pour garantir la conformité DA et les règles de sécurité (pas d'emoji, tags vérifiés). En tant que nouveau, je sais que la pression du dernier moment crée des erreurs. Avancer à 12h nous donne la marge pour respirer et vérifier que le 'Test des 15 000' est passé. C'est prudent et efficace."
+  "critique": "Retenu. C'est la seule proposition qui traite le problème comme un processus marketing et non juste technique. La checklist de 30 min est cruciale pour garantir la conformité DA et les règles de sécurité (pas d'emoji, tags vérifiés). En tant que nouveau, je sais que la pression du dernier moment crée des erreurs. Avancer à 12h nous donne la marge pour respirer et vérifier que le 'Test des 15 000' est passé. C'est prudent et efficace.",
+  "fait_le": "2026-12-27",
+  "motif": "Non appliqué : la règle du directeur (11/12/2026) fixe le comité 6 h avant l’heure prévue, et le robot passe déjà chaque heure dès 9 h UTC (7 h avant le créneau de 16 h UTC). Les retards cités ne viennent pas de la fenêtre : sur les 7 derniers posts (20 au 26/12), 6 sont sortis 10 à 11 min après l’heure prévue ; seul le 24/12 (3 h 28 de retard) est venu d’une panne du post de secours, réparée le jour même. La « checklist » existe déjà : avis individuels, vérification des faits, DA, rédaction en chef, direction marketing (deliberer). Un rappel 30 min avant ne changerait rien pour des avis simulés."
  },
  {
   "id": "fonct-camille-lemoine-2026-12-26",
@@ -562,7 +568,9 @@
   "proposition": "Étendre le délai de passage du robot à 12 h avant l’heure prévue et organiser la réunion du comité à 8 h après le passage, afin de garantir un temps de révision suffisant et éviter les publications en retard ou non publiées.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu en partie. L'analyse des données est solide (12 retards sur 20), mais la proposition de calage horaire (robot à -12h, comité à -8h) est un peu rigide. Si le robot tombe sur un week-end ou un événement imprévu, on se retrouve bloqué. J'apprécie la rigueur, mais il faut laisser une souplesse opérationnelle. On va fusionner cette logique de délai avec la checklist de Valentin."
+  "critique": "Retenu en partie. L'analyse des données est solide (12 retards sur 20), mais la proposition de calage horaire (robot à -12h, comité à -8h) est un peu rigide. Si le robot tombe sur un week-end ou un événement imprévu, on se retrouve bloqué. J'apprécie la rigueur, mais il faut laisser une souplesse opérationnelle. On va fusionner cette logique de délai avec la checklist de Valentin.",
+  "fait_le": "2026-12-27",
+  "motif": "Non appliqué : la règle du directeur (11/12/2026) fixe le comité 6 h avant l’heure prévue, et le robot passe déjà chaque heure dès 9 h UTC (7 h avant le créneau de 16 h UTC). Les retards cités ne viennent pas de la fenêtre : sur les 7 derniers posts (20 au 26/12), 6 sont sortis 10 à 11 min après l’heure prévue ; seul le 24/12 (3 h 28 de retard) est venu d’une panne du post de secours, réparée le jour même. La « checklist » existe déjà : avis individuels, vérification des faits, DA, rédaction en chef, direction marketing (deliberer). Un rappel 30 min avant ne changerait rien pour des avis simulés."
  },
  {
   "id": "fonct-quentin-moreau-2026-12-26",

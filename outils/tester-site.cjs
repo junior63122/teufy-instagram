@@ -12,7 +12,13 @@ const path = require('path');
 const B = process.env.SITE || 'http://localhost:8765/';
 const ROOT = path.resolve(__dirname, '..');
 const echecs = [];
-const samediSoir = () => { const j = new Date(); j.setUTCDate(j.getUTCDate() + ((6 - j.getUTCDay() + 7) % 7)); const jour = j.toISOString().slice(0, 10);
+// Veille du 27/12/2026 : l'accueil ne garde que les 60 prochaines soirées ; un dimanche avant le Nouvel An, elles s'arrêtaient au
+// 31/12 et le samedi suivant (02/01, 23 h 30) n'en laissait aucune (« agenda presque vide (0) » sur tous les écrans). Quand le samedi
+// tombe après le dernier jour de l'accueil, on prend le premier jour à venir de l'accueil (le plus proche de la construction des pages :
+// trois jours plus tard, les cartes passées masquées laissaient des trous que la reconstruction horaire du site ne laisse jamais).
+const joursAccueil = () => { try { return [...new Set([...fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').matchAll(/data-jour="(\d{4}-\d{2}-\d{2})"/g)].map((m) => m[1]))].sort(); } catch { return []; } };
+const samediSoir = () => { const j = new Date(); j.setUTCDate(j.getUTCDate() + ((6 - j.getUTCDay() + 7) % 7)); let jour = j.toISOString().slice(0, 10);
+  { const js = joursAccueil().filter((d) => d >= new Date().toISOString().slice(0, 10)); if (js.length && jour > js[js.length - 1]) jour = js[0]; }
   const decalage = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', timeZoneName: 'shortOffset' }).formatToParts(new Date(`${jour}T12:00:00Z`)).find((x) => x.type === 'timeZoneName').value.replace('GMT', '') || '+0';
   const h = Number(decalage.split(':')[0]); return new Date(Date.parse(`${jour}T23:30:00Z`) - h * 3600e3); };
 const nbVisibles = (p) => p.locator('.liste .carte:not([hidden])').count();
