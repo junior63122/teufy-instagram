@@ -587,11 +587,12 @@
   },
   {
    "jour": "2026-12-27",
-   "le": "2026-12-27T12:54:51.578Z",
+   "le": "2026-12-27T14:13:34.761Z",
    "passages": [
     "09:21",
     "11:31",
     "12:54",
+    "14:13",
     "23:38"
    ],
    "ok": [
@@ -602,8 +603,7 @@
    "problemes": [],
    "facebook": [
     "Facebook pret-2026-12-26-reel-samedi-suite|2026-12-26 : relais désactivé (désactivé (config facebook.actif))"
-   ],
-   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+   ]
   }
  ]
 }
