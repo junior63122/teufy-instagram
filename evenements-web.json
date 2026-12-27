@@ -3453,7 +3453,9 @@
         "hip-hop",
         "rnb",
         "electro",
-        "dj set"
+        "dj set",
+        "dîner",
+        "spectacle"
       ],
       "description": "Direction le Grimaldi Forum pour fêter le passage à 2027 dans l'ambiance jet-set du Twiga Monte Carlo. Dès 23h, la partie clubbing prend le relais avec Francis Key aux platines pour un set house et afro house jusqu'à 5h. Le cadre face à la Méditerranée réunit les fêtards pour une nuit internationale et glamour. Prévois ta tenue la plus soignée et ta prévente clubbing disponible à partir de 100 euros.",
       "public_cible": 0.8,
@@ -3472,7 +3474,7 @@
         {
           "plateforme": "twigaworld.com",
           "url": "https://twigaworld.com/montecarlo/",
-          "prix": null
+          "prix": 100
         }
       ],
       "sources_sites": [
