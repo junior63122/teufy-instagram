@@ -7,7 +7,9 @@
 #   2. OSV-Scanner : cherche des dépendances vulnérables dans les fichiers de verrouillage
 #      (package-lock.json, pnpm-lock.yaml, requirements.txt...), d'après la base publique osv.dev.
 #
-# Gratuit, sans compte, sans IA, sans minute GitHub Actions. Ne télécharge rien et ne modifie rien.
+# Gratuit, sans compte, sans IA, sans minute GitHub Actions. Ne modifie rien dans le dépôt.
+# Attention : OSV-Scanner envoie à osv.dev la liste des paquets et de leurs versions (pas le code ni les secrets) ;
+# gitleaks travaille hors ligne.
 # Les secrets trouvés sont masqués dans la sortie (--redact) : ne jamais les recopier ailleurs.
 #
 # Installation des outils (une fois, à vérifier avec la somme de contrôle publiée) :

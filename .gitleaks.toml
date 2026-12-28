@@ -1,11 +1,14 @@
 # Configuration de gitleaks pour ce dépôt (28/12/2026) : règles par défaut, plus une exclusion.
 # Les fichiers de données générés par le robot contiennent des identifiants de soirée en minuscules
 # séparés par des tirets (ex. nom-du-club-key-2026-12-30) que la règle generic-api-key prend pour des clés.
-# Une vraie clé n'a jamais cette forme : on ignore seulement ces valeurs, partout ailleurs la règle reste.
+# L'exclusion ne vaut que dans les fichiers JSON générés (site/ et contenus/) : ailleurs, un UUID ou un hexadécimal
+# avec tirets reste signalé (condition AND : chemin ET forme de la valeur).
 [extend]
 useDefault = true
 
 [[allowlists]]
 description = "Identifiants de soirée (slugs) dans les données générées"
+condition = "AND"
+paths = ['''^site/.*\.json$''','''^contenus/.*\.json$''']
 regexTarget = "secret"
 regexes = ['''^[a-z0-9]+(-[a-z0-9]+)+$''']
