@@ -1,0 +1,622 @@
+[
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix11",
+   "titre": "3 dates techno à ne pas rater",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Les incontournables techno cette semaine.\nDes line-up solides, des lieux qui comptent, une communauté qui répond toujours présent.\n- Soirées techno à Nice et Cannes cette semaine\n\n- Notre coup de cœur : Platurne – New Year Techno Blast.\n\n→ Jeu 31 · Platurne – New Year Techno Blast (Techno) · Gare Croisette, Cannes · 21h00 · 28,25 €\n@laplaturne @garecroisette\n→ Jeu 31 · New Year's Eve: Skeno / K-Net Trakkass · L'Antre, Nice · 21h00 · 11 €\n@lantretechno @nightcore_musicoff\n→ Ven 1 · New Year’s Eve 2026/2027 – Kosma Club · Le Kosma, Nice · 30 €\n@je_dis_techno_nice @kosma.liveclub\n\nTu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Tu cherches autre chose ? Toutes les soirées sont sur teufyparty.com\n\n#TeufyParty #reveilloncotedazur #nouvelancotedazur #nightlife #nightclub"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T11:38:16.433Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 : le style « Techno » mentionné dans la légende n’est pas présent dans le champ styles_sur_la_fiche de la fiche.",
+    "Soirée 3 : la légende ne précise pas l’heure (18:00) indiquée dans la fiche."
+   ]
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "victor-meziane",
+    "nom": "Victor Meziane",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "L'événement du Kosma Club n'a aucune source vérifiable (champ source vide) ; publier sans confirmation enfreint la règle « aucune information inventée ».",
+     "Les styles musicaux ne sont pas indiqués sur les fiches, or le format « techno » impose de mentionner le style confirmé ; cela crée une incohérence avec la promesse du titre.",
+     "Le post ne montre aucune affiche officielle ou photo réelle des lieux ; la règle impose d’utiliser les visuels authentiques, sinon le contenu est non conforme."
+    ],
+    "risque": "Publication d’informations non vérifiées ou non conformes peut entraîner une perte de crédibilité auprès de la communauté et des organisateurs, et risque de sanction interne.",
+    "amelioration": "Ajouter les affiches officielles de chaque soirée (format carré, palette crème/corail), vérifier et indiquer le style musical exact depuis les sources, et fournir un lien source fiable pour le Kosma Club (ou retirer cette soirée si aucune source fiable n’est disponible)."
+   },
+   {
+    "id": "tom-bertrand",
+    "nom": "Tom Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "verdict": "corriger",
+    "note": 5,
+    "arguments": [
+     "La troisième soirée n'a aucune source fiable (champ \"source\" vide) et les styles musicaux ne sont pas confirmés, ce qui contrevient à la règle d'absence d'information inventée.",
+     "Les légendes mentionnent des prix et des horaires qui n'ont pas été validés par la relecture (statut \"source_illisible\"), ce qui risque de diffuser des informations erronées.",
+     "Le post ne respecte pas le test des 15 000 jeunes ciblés : les performances récentes montrent des portées bien inférieures, il faut donc renforcer l'impact avant publication."
+    ],
+    "risque": "Diffusion d'informations non vérifiées (date, lieu, prix) qui peut nuire à la crédibilité de Teufy et entraîner des réclamations des organisateurs.",
+    "amelioration": "Obtenir une source officielle pour le Kosma Club (URL valide) et confirmer les styles musicaux, puis ajuster la légende en fonction des données vérifiées avant de republier."
+   },
+   {
+    "id": "loic-guerin",
+    "nom": "Loïc Guerin",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "verdict": "corriger",
+    "note": 5,
+    "arguments": [
+     "L'événement du 1er janvier (Kosma Club) n'a aucune source fiable renseignée, ce qui contrevient à la règle « aucune information inventée ».",
+     "Les styles musicaux ne sont pas confirmés sur les fiches sources, or le titre du post promet des « incontournables techno » ; il faut justifier le style avec les sources.",
+     "La légende mentionne des prix et horaires qui proviennent de sources illisibles, ce qui risque de diffuser des informations erronées et de perdre la confiance du public."
+    ],
+    "risque": "Diffusion d'informations non vérifiées qui pourrait entraîner des réclamations d'utilisateurs et nuire à la crédibilité de Teufy.",
+    "amelioration": "Vérifier et ajouter une source officielle pour le Kosma Club (ex. lien Shotgun ou site du club), confirmer les styles techno sur chaque fiche, et ajuster la légende pour ne mentionner que les données confirmées avant publication."
+   },
+   {
+    "id": "adam-ricci",
+    "nom": "Adam Ricci",
+    "pole": "evenementiel",
+    "poste": "Chef de pôle experts événementiel",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les styles musicaux ne sont pas confirmés sur les fiches sources ; la règle impose de ne mentionner que les styles présents sur la fiche, or le post indique simplement \"techno\" sans preuve.",
+     "La source de la soirée du Kosma Club est vide, donc aucune information vérifiable (date, lieu, prix) ne peut être publiée selon la règle des sources fiables.",
+     "Le texte utilise un ton commercial (« Tu seras à laquelle ? », « Envoie-le à ceux avec qui tu sors ») qui ne correspond pas à la ligne éditoriale sobre et professionnelle exigée par le directeur."
+    ],
+    "risque": "Publication d'informations non vérifiées ou inventées, ce qui pourrait entraîner une perte de crédibilité de Teufy et des sanctions internes.",
+    "amelioration": "Vérifier et ajouter les styles musicaux exacts provenant des fiches sources, compléter ou supprimer la soirée du Kosma Club si aucune source fiable n'est disponible, et reformuler la légende en un ton informatif et neutre tout en taguant les comptes Instagram vérifiés."
+   },
+   {
+    "id": "melissa-mercier",
+    "nom": "Mélissa Mercier",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La fiche de la soirée 3 (Kosma Club) ne fournit aucune source fiable ; le champ source est vide, ce qui viole la règle d’authenticité.",
+     "2. Les styles musicaux ne sont pas mentionnés dans les fiches ; le post affirme « techno » mais aucune fiche ne confirme ce style, ce qui crée une information non vérifiée.",
+     "3. La mention de prix pour la soirée 3 (30 €) est présentée sans source, alors que la source est incomplète, ce qui risque de diffuser une donnée erronée."
+    ],
+    "risque": "Diffusion d’informations non vérifiées pouvant nuire à la crédibilité de Teufy et entraîner un désengagement de la communauté.",
+    "amelioration": "Ajouter une source valide pour la soirée 3 (Kosma Club) et confirmer le style musical sur chaque fiche avant de publier. Si la source n’est pas disponible, retirer cette soirée du post."
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1) La fiche de la soirée 3 n’est pas valide : source vide, relecture illisible, donc pas de confirmation du lieu, date, prix. Selon règle, on ne publie pas. 2) Le style techno n’est pas mentionné dans les fiches (styles_sur_la_fiche vide) alors qu’on le revendique dans le post. 3) La légende inclut un hashtag #nouvelancotedazur qui n’est pas autorisé, car on ne doit pas créer de fausse rareté ou mentionner un thème non confirmé."
+    ],
+    "risque": "Publication d’infos non vérifiées qui peut entraîner un bad‑buzz et perte de confiance des abonnés.",
+    "amelioration": "Ajouter une vérification stricte avant de publier : si aucune source valide ou si le style n’apparaît pas dans la fiche, retirer la soirée ou demander une source confirmée. Mettre en place un filtre automatique qui bloque les posts contenant des hashtags non autorisés."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1️⃣ La fiche de la soirée 3 n’a pas de source fiable – la page est vide, ce qui viole la règle d’authenticité.",
+     "2️⃣ Les styles musicaux ne sont pas indiqués dans les fiches ; on ne peut pas confirmer qu’il s’agit bien de techno, donc le titre est trompeur.",
+     "3️⃣ Le visuel de couverture est trop sombre et manque de couleur vive, ce qui ne correspond pas à la DA de Teufy (couleurs corail/crème)."
+    ],
+    "risque": "Publication d’une soirée sans source fiable et avec un visuel qui ne suscite pas l’envie de sortir, ce qui peut nuire à la crédibilité de la marque.",
+    "amelioration": "Ajouter une source valide pour la soirée 3, préciser les styles musicaux sur la fiche, et remplacer la couverture par une affiche officielle lumineuse avec les couleurs de la palette Teufy."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "verdict": "corriger",
+    "note": 5,
+    "arguments": [
+     "1. La fiche de la première soirée ne fournit pas de styles confirmés ; le format « techno » est donc non vérifié, ce qui viole la règle de non-invention d’information.",
+     "2. La source de la troisième soirée est vide, ce qui rend l’information non fiable et ne respecte pas la contrainte de source officielle.",
+     "3. La légende contient des emojis de style « Enregistre le post pour ne pas oublier », ce qui est interdit dans les visuels, et la couverture semble trop sombre, sans lumière ni couleur vive, ce qui ne stimule pas l’envie de sortir."
+    ],
+    "risque": "Perte de confiance de la communauté et baisse de portée due à un contenu non conforme aux règles de Teufy.",
+    "amelioration": "Ajouter les styles exacts confirmés par la source pour chaque soirée, compléter la source de la troisième soirée, retirer les emojis, et retoucher la couverture pour qu’elle soit lumineuse, colorée et qu’elle montre une vraie affiche de la soirée."
+   }
+  ],
+  "debat": [
+   {
+    "argument": "Victor, tu mets le doigt sur le vide de la source pour le Kosma, mais tu te trompes de cible. La règle interdit d'inventer, pas de publier une fiche issue d'une collecte officielle si le robot de relecture est bloqué par l'anti-bot. Inès a validé que ce n'est pas un motif de refus. En revanche, ton point sur l'absence d'affiche officielle est rédhibitoire. Si on ne montre pas la vraie affiche de Platurne ou de L'Antre, on ne respecte pas la règle de montrer le sujet en vrai. C'est ça qui tue la crédibilité, pas le champ source vide.",
+    "id": "victor-meziane",
+    "repond_a": "tom-bertrand",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Tom, tu parles du test des 15 000, mais tu confonds portée et pertinence. Le problème n'est pas l'impact, c'est la fiabilité. Si je publie un prix de 11 € pour L'Antre alors que la fiche dit 'Entrée gratuite' dans la description (même si le champ prix dit 11), je crée un bad buzz immédiat. La description de la fiche 2 dit 'Entrée gratuite', le champ prix dit 11. C'est une contradiction flagrante. On ne peut pas publier ça sans clarification. C'est un risque majeur de réclamation.",
+    "id": "tom-bertrand",
+    "repond_a": "victor-meziane",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Loïc, tu as raison sur la cohérence, mais je pousse plus loin : le titre '3 dates techno' est un mensonge par omission si les fiches ne confirment pas le style. La fiche 1 parle de 'hard groove, trance et techno', la fiche 2 de 'techno tribe et mentale', la fiche 3 de 'hard techno'. Donc le style est bien présent dans les descriptions, même pas dans le champ 'styles_sur_la_fiche'. La règle dit 'styles présents sur la fiche'. Ils sont présents dans la description. Donc le titre est défendable. Le vrai problème, c'est la source vide du Kosma. Sans source, on ne publie pas la fiche 3, point. On repasse en 2 dates ou on remplace.",
+    "id": "loic-guerin",
+    "repond_a": "adam-ricci",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Adam, tu critiques le ton commercial, mais c'est la ligne éditoriale actuelle de Teufy pour l'engagement. 'Envoie-le à ceux avec qui tu sors' est un CTA standard. Ce qui m'inquiète, c'est ta remarque sur les styles. Si la fiche ne le dit pas explicitement dans un champ dédié, on ne peut pas l'affirmer comme une certitude absolue, mais la description le confirme. Le vrai risque, c'est la source vide du Kosma. Si on publie sans source, on s'expose à une erreur de date ou de lieu. Je suis d'accord avec Victor : on retire la fiche 3 ou on trouve une source. Sinon, on ne publie pas.",
+    "id": "adam-ricci",
+    "repond_a": "victor-meziane",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Mélissa, tu as raison sur la source vide, mais tu sous-estimes le risque du prix. La fiche 2 indique 11 € dans le champ prix, mais la description dit 'Entrée gratuite'. C'est une incohérence majeure. Si on publie 11 € et que c'est gratuit, on perd la confiance. Si on publie gratuit et que c'est 11 €, on crée un bad buzz. Il faut clarifier avec l'organisateur ou retirer la fiche 2. C'est plus grave que la source vide du Kosma. Le Kosma, on peut le retirer. L'Antre, on doit vérifier le prix.",
+    "id": "melissa-mercier",
+    "repond_a": "tom-bertrand",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Dylan, tu parles du hashtag #nouvelancotedazur, mais ce n'est pas une fausse rareté, c'est un hashtag de localisation et de thème. C'est autorisé. Le vrai problème, c'est la source vide du Kosma. Je suis d'accord avec Victor : on ne publie pas une fiche sans source fiable. Mais je nuance : la fiche 1 et 2 ont des sources Shotgun. La fiche 3 n'en a pas. Donc on retire la fiche 3. Le post devient '2 dates techno'. C'est plus honnête et plus fiable. Le test des 15 000 passe si on montre les vraies affiches.",
+    "id": "dylan-lemoine",
+    "repond_a": "victor-meziane",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Noah, tu parles de la DA trop sombre, mais le problème principal est la source vide du Kosma. Si on retire la fiche 3, on a 2 images au lieu de 5. Il faut repenser la mise en page. La DA doit rester vivante, avec les affiches officielles de Platurne et L'Antre. Pas de grille triste. On utilise les vraies affiches, on ajoute du corail et de la crème. C'est faisable. Mais sans source pour le Kosma, on ne publie pas. C'est non négociable.",
+    "id": "noah-perrin",
+    "repond_a": "victor-meziane",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Margaux, tu parles des emojis dans la légende, mais la règle interdit les emojis dans les visuels, pas dans la légende. C'est une confusion. Le vrai problème, c'est la source vide du Kosma et l'incohérence de prix de L'Antre. Je suis d'accord avec Mélissa : il faut vérifier le prix de L'Antre. Si c'est gratuit, on met gratuit. Si c'est 11 €, on met 11 €. Et on retire le Kosma. Le post devient '2 dates techno à ne pas rater'. C'est plus fort, plus fiable, plus pro.",
+    "id": "margaux-mendy",
+    "repond_a": "melissa-mercier",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "victor-meziane",
+    "tom-bertrand",
+    "loic-guerin",
+    "adam-ricci",
+    "melissa-mercier",
+    "dylan-lemoine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix11",
+   "titre": "3 dates techno à ne pas rater",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Les incontournables techno cette semaine.\nDes line-up solides, des lieux qui comptent, une communauté qui répond toujours présent.\n- Soirées techno à Nice et Cannes cette semaine\n\n- Notre coup de cœur : Platurne – New Year Techno Blast.\n\n→ Jeu 31 · Platurne – New Year Techno Blast (Techno) · Gare Croisette, Cannes · 21h00 · 28,25 €\n@laplaturne @garecroisette\n→ Jeu 31 · New Year's Eve: Skeno / K-Net Trakkass · L'Antre, Nice · 21h00 · 11 €\n@lantretechno @nightcore_musicoff\n→ Ven 1 · New Year’s Eve 2026/2027 – Kosma Club · Le Kosma, Nice · 30 €\n@je_dis_techno_nice @kosma.liveclub\n\nTu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Tu cherches autre chose ? Toutes les soirées sont sur teufyparty.com\n\n#TeufyParty #reveilloncotedazur #nouvelancotedazur #nightlife #nightclub"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T11:56:55.964Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "dylan-guerin",
+    "nom": "Dylan Guerin",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "emma-pereira",
+    "nom": "Emma Pereira",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "maelys-garcia",
+    "nom": "Maëlys Garcia",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "assia-torres",
+    "nom": "Assia Torres",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "dylan-guerin",
+    "emma-pereira",
+    "maelys-garcia",
+    "enzo-conti",
+    "assia-torres",
+    "elsa-giraud"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix11",
+   "titre": "3 dates techno à ne pas rater",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Les incontournables techno cette semaine.\nDes line-up solides, des lieux qui comptent, une communauté qui répond toujours présent.\n- Soirées techno à Nice et Cannes cette semaine\n\n- Notre coup de cœur : Platurne – New Year Techno Blast.\n\n→ Jeu 31 · Platurne – New Year Techno Blast (Techno) · Gare Croisette, Cannes · 21h00 · 28,25 €\n@laplaturne @garecroisette\n→ Jeu 31 · New Year's Eve: Skeno / K-Net Trakkass · L'Antre, Nice · 21h00 · 11 €\n@lantretechno @nightcore_musicoff\n→ Ven 1 · New Year’s Eve 2026/2027 – Kosma Club · Le Kosma, Nice · 30 €\n@je_dis_techno_nice @kosma.liveclub\n\nTu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Tu cherches autre chose ? Toutes les soirées sont sur teufyparty.com\n\n#TeufyParty #reveilloncotedazur #nouvelancotedazur #nightlife #nightclub"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T12:14:12.558Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "nassim-lopez",
+    "nom": "Nassim Lopez",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "agathe-dupuis",
+    "nom": "Agathe Dupuis",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "thomas-laurent",
+    "nom": "Thomas Laurent",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "arthur-dupuis",
+    "nom": "Arthur Dupuis",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "rayan-dupuis",
+    "nom": "Rayan Dupuis",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "clement-diallo",
+    "nom": "Clément Diallo",
+    "pole": "polemique",
+    "poste": "Chef de pôle experts polémique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "louis-saidi",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "nassim-lopez",
+    "agathe-dupuis",
+    "thomas-laurent",
+    "arthur-dupuis",
+    "rayan-dupuis",
+    "clement-diallo"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix11",
+   "titre": "3 dates techno à ne pas rater",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Les incontournables techno cette semaine.\nDes line-up solides, des lieux qui comptent, une communauté qui répond toujours présent.\n- Soirées techno à Nice et Cannes cette semaine\n\n- Notre coup de cœur : Platurne – New Year Techno Blast.\n\n→ Jeu 31 · Platurne – New Year Techno Blast (Techno) · Gare Croisette, Cannes · 21h00 · 28,25 €\n@laplaturne @garecroisette\n→ Jeu 31 · New Year's Eve: Skeno / K-Net Trakkass · L'Antre, Nice · 21h00 · 11 €\n@lantretechno @nightcore_musicoff\n→ Ven 1 · New Year’s Eve 2026/2027 – Kosma Club · Le Kosma, Nice · 30 €\n@je_dis_techno_nice @kosma.liveclub\n\nTu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Tu cherches autre chose ? Toutes les soirées sont sur teufyparty.com\n\n#TeufyParty #reveilloncotedazur #nouvelancotedazur #nightlife #nightclub"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T12:31:40.591Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "samuel-chaouch",
+    "nom": "Samuel Chaouch",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "hugo-camara",
+    "nom": "Hugo Camara",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "laura-kaci",
+    "nom": "Laura Kaci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "emma-bouzid",
+    "nom": "Emma Bouzid",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "arthur-guerin",
+    "nom": "Arthur Guerin",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "samuel-chaouch",
+    "hugo-camara",
+    "laura-kaci",
+    "emma-bouzid",
+    "arthur-guerin",
+    "jade-fontaine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix11",
+   "titre": "3 dates techno à ne pas rater",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Les incontournables techno cette semaine.\nDes line-up solides, des lieux qui comptent, une communauté qui répond toujours présent.\n- Soirées techno à Nice et Cannes cette semaine\n\n- Notre coup de cœur : Platurne – New Year Techno Blast.\n\n→ Jeu 31 · Platurne – New Year Techno Blast (Techno) · Gare Croisette, Cannes · 21h00 · 28,25 €\n@laplaturne @garecroisette\n→ Jeu 31 · New Year's Eve: Skeno / K-Net Trakkass · L'Antre, Nice · 21h00 · 11 €\n@lantretechno @nightcore_musicoff\n→ Ven 1 · New Year’s Eve 2026/2027 – Kosma Club · Le Kosma, Nice · 30 €\n@je_dis_techno_nice @kosma.liveclub\n\nTu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Tu cherches autre chose ? Toutes les soirées sont sur teufyparty.com\n\n#TeufyParty #reveilloncotedazur #nouvelancotedazur #nightlife #nightclub"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T12:49:09.922Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "antoine-meziane",
+    "nom": "Antoine Meziane",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "elias-keita",
+    "nom": "Elias Keita",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "karim-santos",
+    "nom": "Karim Santos",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "valentin-renard",
+    "nom": "Valentin Renard",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "paul-bonnet",
+    "nom": "Paul Bonnet",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "antoine-meziane",
+    "elias-keita",
+    "karim-santos",
+    "valentin-renard",
+    "paul-bonnet",
+    "zoe-fontaine"
+   ]
+  }
+ }
+]
