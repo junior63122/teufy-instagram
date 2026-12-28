@@ -7,6 +7,89 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Shotgun",
+      "name": "XXL F#CKING NEW YEAR (WAZA SOUND x BPM MARS)",
+      "start": "2026-12-31T18:00:00.000Z",
+      "venue": "Bar Pub LE CIRQUE",
+      "city": "Hyères",
+      "address": "",
+      "url": "https://shotgun.live/fr/events/xxl-f-cking-new-year",
+      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/1000055155_c5fb9p.png",
+      "price": 16.01,
+      "tags": [
+        "acid techno",
+        "acidcore",
+        "hardcore",
+        "tribe",
+        "hard techno",
+        "Acid Techno",
+        "Acidcore",
+        "Hardcore",
+        "uptempo",
+        "Tekno",
+        "techno"
+      ],
+      "description": "Waza Sound et BPM Mars fusionnent pour un réveillon tekno géant au Pub Le Cirque à Hyères le 31 décembre de 19h00 à 04h00. Au programme, 34,5 kW de son répartis sur trois scènes dont un Techno Bus dédié. Plus de dix artistes se succèdent aux platines : IND, Foussy, Caika, Ashka, Lakave ou encore SergasTek. Stands tattoo, merch et food trucks sur place. Préventes early bird à 10 euros.",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.85,
+      "buzz_raison": "34,5 kW de sound system, Techno Bus et union de deux figures tekno régionales.",
+      "accroche": "3 scènes tekno et 34,5 kW de gros son pour un réveillon rave mémorable à Hyères.",
+      "instagram": [
+        "waza_sound",
+        "bpm_mars",
+        "barpublecirque"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/xxl-f-cking-new-year",
+          "prix": 10
+        }
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/1000055155_c5fb9p.png",
+        "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/957597599_18187965862432734_5111458218139143811_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=o0EjA8BsaXkQ7kNvwHjYbV-&_nc_oc=AdpmWgPU_dh4yb-I8nYl-tY70QigDxYN0bxw32Dhpx67Prbp0hBtshSJF4xS2qqMqVI&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=WSz_r-WWRuRXS2cQjcXnbg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbjfieJFpWRvsLf_LPUkGGSSuWV-XXN8zhlAhWt-0sBAw&oe=6B3848A4"
+      ],
+      "styles_web": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://shotgun.live/fr/events/xxl-f-cking-new-year",
+      "lien_verifie": "https://shotgun.live/events/xxl-f-cking-new-year",
+      "sources_sites": [
+        "Shotgun",
+        "Shotgun.live",
+        "Instagram"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "Soirée du 9 Janvier – Frequences Sauvage",
+      "start": "2027-01-09T17:00:00.000Z",
+      "venue": "Bar Pub le Cirque",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhNyNblDLZM/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/938412581_122162311323354547_422707727736106786_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fPTvFCIQx84Q7kNvwEURY3I&_nc_oc=AdrbNYeB0RYuJBGLZr0a_xJhMZYzR3ek9E57y60YCBSsbb6VsHNAJGYImfBuzEvmzdk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=WSz_r-WWRuRXS2cQjcXnbg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaLtnTMzNl6x3W_hcZYZWBctrfhoEmivbL-KGYUAf6SmA&oe=6B3830D1",
+      "price": 0,
+      "tags": [
+        "house",
+        "electro"
+      ],
+      "description": "Le samedi 9 janvier, le Bar Pub le Cirque te donne rendez‑vous pour une soirée festive de 18 h à 1 h du matin. Happy hour de 18 h à 20 h, entrée libre et ambiance house/electro pour danser jusqu'au bout de la nuit. Pense à réserver tes billets sur Billetweb via le lien indiqué. Dress code décontracté, ambiance bonne humeur garantie !",
+      "public_cible": 0.9,
+      "confiance": 0.8,
+      "buzz": 0.35,
+      "buzz_raison": "Soirée post‑nouvel an, happy hour, entrée libre, visibilité locale",
+      "accroche": "Samedi 9 janvier, ambiance festive et happy hour au Bar Pub le Cirque !",
+      "instagram": [
+        "barpublecirque"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "DAMN PEACH x NOUVEL AN BARILLON",
       "start": "2026-12-31T20:00:00.000Z",
@@ -3020,60 +3103,6 @@
       "offres": [],
       "billetterie_cherchee": true,
       "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "XXL F#CKING NEW YEAR (WAZA SOUND x BPM MARS)",
-      "start": "2026-12-31T18:00:00.000Z",
-      "venue": "Bar Pub LE CIRQUE",
-      "city": "Hyères",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/xxl-f-cking-new-year",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/1000055155_c5fb9p.png",
-      "price": 16.01,
-      "tags": [
-        "acid techno",
-        "acidcore",
-        "hardcore",
-        "tribe",
-        "hard techno",
-        "Acid Techno",
-        "Acidcore",
-        "Hardcore",
-        "uptempo",
-        "Tekno"
-      ],
-      "description": "Waza Sound et BPM Mars fusionnent pour un réveillon tekno géant au Pub Le Cirque à Hyères le 31 décembre de 19h00 à 04h00. Au programme, 34,5 kW de son répartis sur trois scènes dont un Techno Bus dédié. Plus de dix artistes se succèdent aux platines : IND, Foussy, Caika, Ashka, Lakave ou encore SergasTek. Stands tattoo, merch et food trucks sur place. Préventes early bird à 10 euros.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.85,
-      "buzz_raison": "34,5 kW de sound system, Techno Bus et union de deux figures tekno régionales.",
-      "accroche": "3 scènes tekno et 34,5 kW de gros son pour un réveillon rave mémorable à Hyères.",
-      "instagram": [
-        "waza_sound",
-        "bpm_mars",
-        "lecirquepub"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/xxl-f-cking-new-year",
-          "prix": 10
-        }
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/1000055155_c5fb9p.png"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/events/xxl-f-cking-new-year",
-      "lien_verifie": "https://shotgun.live/events/xxl-f-cking-new-year",
-      "sources_sites": [
-        "Shotgun",
-        "Shotgun.live"
-      ]
     },
     {
       "source": "web",
@@ -8475,5 +8504,5 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-28T13:00:20.625Z"
+  "maj_instagram": "2026-12-28T14:24:20.050Z"
 }
