@@ -4,13 +4,15 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:le-nouvel-an-au-sheraton-2026-12-31@teufy
-DTSTAMP:20261228T212558Z
+DTSTAMP:20261228T222833Z
 DTSTART:20261231T193000Z
 DTEND:20270101T010000Z
 SUMMARY:Le Nouvel An au Sheraton
 LOCATION:Sheraton Nice\, 480 Promenade des Anglais\, 06200 Nice
-DESCRIPTION:التذاكر : https://www.explorenicecotedazur.com/en/event/
- le-nouvel-an-au-sheraton/\nVia Teufy @teufy_official
+DESCRIPTION:ليلة رأس السنة في Sheraton، على كورنيش 
+ الأنجلز: عشاء من ثلاثة أطباق ثم جلسة DJ حت
+ ى الساعة 2 صباحًا.\nالتذاكر : https://www.explorenicec
+ otedazur.com/en/event/le-nouvel-an-au-sheraton/\nVia Teufy @teufy_official
 URL:https://www.explorenicecotedazur.com/en/event/le-nouvel-an-au-sheraton/
 BEGIN:VALARM
 ACTION:DISPLAY
