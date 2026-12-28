@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T07:28:01.189Z",
+ "maj": "2026-12-28T13:41:59.475Z",
  "evenements": [
   {
    "source": "eventbrite",
@@ -139,6 +139,23 @@
   },
   {
    "source": "eventbrite",
+   "name": "Concert à Nice : Vivaldi x Bach x Piazzolla Vol.2",
+   "start": "2027-02-08T19:00:00.000Z",
+   "end": "2027-02-08T20:15:00.000Z",
+   "venue": "Théâtre Francis Gag",
+   "city": "Nice",
+   "address": "4 Rue de la Croix, 06300 Nice",
+   "url": "https://www.eventbrite.fr/e/concert-a-nice-vivaldi-x-bach-x-piazzolla-vol2-tickets-2008039989664",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200468715%2F465876791261%2F1%2Foriginal.20261228-122919?auto=format%2Ccompress&q=75&sharp=10&s=a58c312071996ccb47d76be24ac5be54",
+   "price": 27.84,
+   "tags": [],
+   "description": "Musique classique à Nice : découvrez Vivaldi, Bach et Piazzolla dans un voyage musical vibrant entre virtuosité et rythmes argentins.",
+   "popularite": null,
+   "pays": "FR",
+   "organisateur": "Musicâme France"
+  },
+  {
+   "source": "eventbrite",
    "name": "Le Piume di Morris – Concert live au Quartier du Poulpe",
    "start": "2027-02-12T19:45:00.000Z",
    "end": "2027-02-12T22:59:00.000Z",
@@ -175,7 +192,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 10
+   "evenements": 11
   },
   {
    "source": "ticketmaster-api",
