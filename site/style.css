@@ -3011,7 +3011,8 @@ p.retour{display:block;text-align:center;background:none;border:0;padding-inline
    de la rangée et c'est la zone d'affiche qui s'allonge (affiche entière sur son fond flou), jamais un aplat crème vide. */
 @media(min-width:760px){
   .grille:has(> .carte-suggestion){align-items:stretch}
-  .grille:has(> .carte-suggestion) > .carte{align-self:stretch}
+  .grille:has(> .carte-suggestion) > .carte{align-self:stretch!important}
+  .grille:has(> .carte-suggestion) > .carte > .affiche.sans:has(> .vtypo){height:auto!important;align-self:stretch!important}
   .grille:has(> .carte-suggestion) > .carte > .affiche{flex:1 0 auto}
   .grille:has(> .carte-suggestion) > .carte > .infos{flex-grow:0}
 }

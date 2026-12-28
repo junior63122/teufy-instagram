@@ -196,5 +196,34 @@
         "prix": 65
       }
     ]
+  },
+  {
+    "name": "Le Nouvel An au Sheraton",
+    "start": "2026-12-31T20:30:00+01:00",
+    "end": "2027-01-01T02:00:00+01:00",
+    "venue": "Sheraton Nice",
+    "city": "Nice",
+    "address": "480 Promenade des Anglais, 06200 Nice",
+    "url": "https://www.explorenicecotedazur.com/en/event/le-nouvel-an-au-sheraton/",
+    "image": "",
+    "price": 149,
+    "instagram": [],
+    "organisateur": "Sheraton Nice",
+    "tags": [],
+    "accroche": "Réveillon au Sheraton, sur la promenade des Anglais : dîner trois plats puis DJ set jusqu’à 2 h.",
+    "description": "Le Sheraton Nice (480 promenade des Anglais) fête le 31 décembre avec un dîner trois plats à partir de 20 h 30, puis un DJ set pour passer en 2027, jusqu’à 2 h. À partir de 149 € (repas, apéritif, deux verres de vin, une coupe de champagne, eau et café). Réservation sur le site de l’hôtel ou au 04 89 03 87 51.",
+    "confiance": 1,
+    "sources_officielles": [
+      "https://www.explorenicecotedazur.com/en/event/le-nouvel-an-au-sheraton/",
+      "https://www.marriott.com/fr/offers/new-year-s-eve-package-off-262126/ncesi-sheraton-nice"
+    ],
+    "_note": "Ajoutée le 28/12/2026 (veille quotidienne) : date, heures (20 h 30 à 2 h), lieu, adresse, prix (à partir de 149 €) et programme (dîner, DJ set) relus sur la fiche de l’office de tourisme Explore Nice Côte d’Azur. Aucun nom de DJ ni style de musique sur la fiche : aucun style mis. Pas d’affiche officielle.",
+    "offres": [
+      {
+        "plateforme": "marriott",
+        "url": "https://www.marriott.com/fr/offers/new-year-s-eve-package-off-262126/ncesi-sheraton-nice",
+        "prix": 149
+      }
+    ]
   }
 ]
