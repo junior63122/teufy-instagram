@@ -77,8 +77,22 @@ export function budgetOk(f, L = {}, secondaire = false) { // L est réaffecté p
   if (secondaire && L.budget_jour_eur != null && eJ >= partSecondaire() * L.budget_jour_eur) { console.error(`Budget IA : tâche secondaire reportée (≈ ${eJ.toFixed(2)} € dépensés, réserve gardée pour les soirées et les publications).`); return false; }
   const okEJ = L.budget_jour_eur == null || eJ < L.budget_jour_eur, okEM = L.budget_mois_eur == null || eM < L.budget_mois_eur;
   if (!okEJ || !okEM) { if (!(budgetOk.dit ||= new Set()).has(f)) console.error(`Budget IA (${f}) : ${okEM ? `budget du jour atteint (≈ ${eJ.toFixed(2)} € / ${L.budget_jour_eur} €)` : `budget du mois atteint (≈ ${eM.toFixed(2)} € / ${L.budget_mois_eur} €)`} : plus d'appel payant avant ${okEM ? 'demain' : 'le mois prochain'}.`); budgetOk.dit.add(f); }
+  // 28/12/2026 (veille quotidienne) : plafond du mois de Claude atteint le 27/12 et Gemini sans crédit : le comité avant
+  // publication ne tient plus que sur Groq (100 requêtes par jour et par modèle). Le 27/12, Groq était épuisé dès 9 h 11 UTC
+  // par les passages de nuit (veille, site, réunion), avant la fenêtre du comité : aucun post. Tant que Claude ne peut pas
+  // relayer le comité, les passages hors publication s'arrêtent à `max_appels_groq_hors_publication_jour` appels Groq réussis
+  // dans la journée (UTC) : le reste de la limite est gardé pour le comité et la création du post.
+  if (f === 'groq' && !publication() && groqSeulPourLeComite(L, b) && (b.aujourdhui.groq || 0) >= (L.max_appels_groq_hors_publication_jour ?? 40)) {
+    if (!budgetOk.reserveGroq) console.error(`Budget IA : Groq gardé pour le comité et les publications (${b.aujourdhui.groq} appels aujourd'hui, Claude au plafond du mois) : tâche reportée.`);
+    budgetOk.reserveGroq = true; return false;
+  }
   if (exception && okM && okEM && (!okJ || !okEJ)) { if (!budgetOk.exc) console.error(`Budget IA (${f}) : plafond du jour dépassé en exception pour publier.`); budgetOk.exc = true; return true; }
   return okJ && okM && okEJ && okEM;
+}
+// Claude ne peut plus servir de secours au comité (secours désactivé ou plafond du mois atteint) : Groq est son dernier recours.
+export function groqSeulPourLeComite(L = {}, b = lireBudget()) {
+  if (!L.payant_autorise || L.secours_comite === false) return true;
+  return (b.total?.anthropic || 0) >= (L.max_appels_anthropic_mois ?? PLAFONDS.anthropic[1]);
 }
 // Coût estimé d'un appel (euros), réglable dans config.llm.cout_eur : une recherche web coûte bien plus qu'une rédaction.
 const COUT_DEFAUT = { gemini_recherche: 0.04, gemini_appel: 0.004, gemini_image: 0.04, gemini_image_pro: 0.13, anthropic_recherche: 0.6, anthropic_appel: 0.12, anthropic_appel_leger: 0.01 };
