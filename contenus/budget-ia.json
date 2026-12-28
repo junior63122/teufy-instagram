@@ -3,13 +3,13 @@
  "jour": "2026-12-28",
  "total": {
   "tavily": 828,
-  "groq": 4019,
+  "groq": 4020,
   "anthropic": 2537,
   "gemini": 633
  },
  "aujourdhui": {
   "tavily": 30,
-  "groq": 149,
+  "groq": 150,
   "anthropic": 36
  },
  "euros_jour": 0.36,
@@ -33,9 +33,9 @@
   }
  },
  "requetes_jour": {
-  "groq": 9
+  "groq": 11
  },
  "jetons_jour": {
-  "groq": 45199
+  "groq": 52488
  }
 }
