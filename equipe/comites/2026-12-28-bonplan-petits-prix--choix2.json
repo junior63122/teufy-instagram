@@ -1,0 +1,869 @@
+[
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix2",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #nouvelancotedazur #nightlifecotedazur #fête #toulonbynight"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T10:20:50.035Z",
+  "important": false,
+  "votes": {
+   "publier": 1,
+   "corriger": 7,
+   "refuser": 0
+  },
+  "faits": {
+   "erreurs": [],
+   "faits_ok": true
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "ilyes-sow",
+    "nom": "Ilyes Sow",
+    "pole": "digital",
+    "poste": "Community manager",
+    "amelioration": "Couper la liste à 5 soirées max (les 3-4 plus fortes) pour aérer le visuel, corriger le titre en 'Le Réveillon' et virer le hashtag Toulon qui fait faux.",
+    "arguments": [
+     "Le titre 'Où sortir cette semaine' est un mensonge : 7 soirées sur 8 sont le 31 décembre, c'est du réveillon, pas une semaine type. Ça trahit la cible 25-30 ans qui cherche de la précision.",
+     "La DA va être illisible : 10 images pour 8 soirées, c'est du spam visuel. On ne fait pas Shotgun avec une grille qui déborde, on fait du top 5 ou top 7 max.",
+     "Le hashtag #toulonbynight est hors zone (Côte d'Azur = Nice/Monaco/Cannes). C'est du bruit algorithmique qui dilue la portée locale et fait amateur."
+    ],
+    "note": 4,
+    "risque": "Décrochage immédiat de la cible jeune qui voit un post trop long et mal titré, et risque de signalement pour info trompeuse sur la période.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "amira-martin",
+    "nom": "Amira Martin",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende contient des informations non confirmées (prix, horaires) provenant de sources non vérifiables, ce qui viole la règle de non-invention.",
+     "Il y a un mélange de formats (incontournables et commercial) et de styles non présents sur les fiches, ce qui crée une incohérence visuelle et éditoriale.",
+     "Le post inclut des hashtags génériques (#toulonbynight) qui ne correspondent pas aux comptes vérifiés et ne respectent pas la DA du flux (couleurs neutres)."
+    ],
+    "risque": "Mauvaise réputation et perte de confiance des abonnés suite à des données erronées, entraînant un risque de désabonnement et de baisse de portée.",
+    "amelioration": "Vérifier chaque donnée (date, heure, lieu, prix) via les fiches officielles, supprimer les éléments non confirmés, aligner le format sur le style « incontournables » avec une grille cohérente et taguer uniquement les comptes vérifiés mentionnés."
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende contient des informations non vérifiées (prix, horaires) pour plusieurs soirées, ce qui viole la règle 1. La mention de « plus que quelques jours avant le 31 » crée une urgence artificielle sans preuve de disponibilité. Le texte mélange plusieurs formats (incontournables, commercial) et ne respecte pas la promesse de titre (« Où sortir cette semaine ») en présentant uniquement le 31 décembre.",
+     "Il y a un risque majeur de non-conformité aux règles de Teufy : l’usage d’images sans affiche officielle, l’absence de photo d’affiche, et la présence d’un texte trop long qui pourrait être tronqué sur Instagram, réduisant l’impact de la publication."
+    ],
+    "risque": "non-conformité aux règles de Teufy, perte de crédibilité",
+    "amelioration": "Réduire la légende à 150–200 caractères, vérifier chaque prix et horaire via la source officielle, ajouter une affiche officielle pour chaque soirée, et reformuler le titre pour qu’il reflète exactement le contenu (ex. « 31 décembre : 8 soirées NYE à la Côte d’Azur »)."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "amelioration": "Couper le post en deux : un post 'Réveillon' (les 7 soirées du 31) et un post 'Après' (Le Crime). Raccourcir la légende de 50% pour ne pas noyer l'info. Ajouter les styles musicaux (Afro House, Disco) dans la légende pour les 3 grosses têtes d'affiche, car c'est l'argument de vente principal.",
+    "arguments": [
+     "Le post est un catalogue de 10 images qui tue l'engagement : les 3 derniers posts 'incontournables' ont fait moins de 200 de portée, c'est un échec commercial.",
+     "Confusion sur les prix du Bar Éphémère : la fiche indique 120€ (dîner+soirée) ou 25-35€ (soirée seule), le post met 25€ sans préciser, c'est trompeur et ça va générer des commentaires négatifs.",
+     "Le titre 'Où sortir cette semaine' est trop vague et générique, il ne donne pas envie de scroller : on ne voit pas l'urgence du 31 décembre."
+    ],
+    "note": 4,
+    "risque": "Baisse de la portée organique du compte à cause de la saturation de contenu commercial peu engageant, et risque de signalement pour information trompeuse sur le prix du Bar Éphémère.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "theo-meziane",
+    "nom": "Théo Meziane",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 8,
+    "verdict": "publier",
+    "arguments": [
+     "Le post respecte les règles de source et de tag des comptes vérifiés, aucune information inventée, les styles ne sont pas mentionnés car absents sur les fiches, la légende est claire et incitative.",
+     "La structure du post est cohérente avec le format « incontournables » et le ton commercial, aligné avec les performances précédentes (portée moyenne 160-170).",
+     "Le contenu propose une sélection variée de soirées (Nice, Monaco, Cannes) et inclut un appel à l'action pour l'enregistrement et le partage, renforçant la vitalité. "
+    ],
+    "risque": "Le risque principal est la saturation de l'audience avec 10 images et un texte long, ce qui peut diluer l'impact visuel et réduire le taux d'engagement. ",
+    "amelioration": "Réduire le nombre d'images à 5-6 et condenser la légende en 2-3 phrases percutantes pour maintenir l'attention et favoriser le partage."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "amelioration": "Supprime la mention de la prévente (fausse urgence), remplace le titre par « Le Réveillon 2027 : la liste » et ajoute les styles confirmés (Disco, Afro House) pour les fiches 1 et 3 pour donner de la chair au post.",
+    "arguments": [
+     "La mention « Envoie-le à celui qui n'a toujours pas pris sa prévente » est une violation directe de la règle interdisant la fausse rareté et l'urgence artificielle, ce qui peut déclencher un bad buzz de crédibilité.",
+     "Le titre « Où sortir cette semaine » est trop générique et ne respecte pas la promesse de pertinence pour les 15 000 jeunes de la Côte ; il faut un titre qui claque comme « Le Réveillon 2027 : la liste ».",
+     "Les styles musicaux sont absents de la légende alors qu'ils sont présents dans les descriptions des fiches (Disco, Afro House pour Cerrone/AZTEK), ce qui réduit l'attrait pour les passionnés."
+    ],
+    "note": 6,
+    "risque": "Perte de crédibilité et baisse de l'engagement due à l'urgence artificielle et au manque de détails musicaux.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "amelioration": "Supprime la mention 'gratuit' dans le CTA final (fausse promesse, aucune soirée gratuite listée). Remplace la couverture par une photo réelle de la foule au Jimmy'z ou une affiche Cerrone haute en couleurs, et remplace le titre par 'Le Réveillon : 8 plans pour passer la nuit' pour être plus direct et vendeur.",
+    "arguments": [
+     "La mention 'gratuit' dans le CTA final est une fausse promesse : aucune des 8 soirées listées n'est gratuite (prix entre 14,69 et 150 €), ce qui viole la règle de la promesse tenue et risque de générer des commentaires négatifs.",
+     "Le titre 'Où sortir cette semaine' est trop générique et faible pour un événement majeur comme le 31 décembre ; il ne crée aucune urgence ni désir immédiat, contrairement à ce que ferait un titre plus punchy centré sur le réveillon.",
+     "Le post mélange des événements du 31 décembre et du 2 janvier sans distinction claire dans la légende, ce qui peut créer de la confusion sur la période couverte, alors que le titre ne mentionne que 'cette semaine' de manière vague."
+    ],
+    "note": 5,
+    "risque": "La fausse promesse de soirées gratuites dans le CTA final peut entraîner une perte de crédibilité et des signalements, en plus d'une faible performance organique due à un titre trop mou.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Remplacer la couverture par une mosaïque haute luminosité des 3 affiches officielles (Cerrone, High Club, Twiga) sur fond crème, avec un titre en gras corail : 'NYE 2027 : 8 plans'. Supprimer le 8ème slot (High Club samedi 2) pour rester sur 7 slots et éviter la dilution de l'urgence du 31. Ajouter une mention 'Prévente' en surimpression sur les prix pour pousser la conversion.",
+    "arguments": [
+     "Le format 'incontournables' commercial a une performance médiocre récemment (portée moyenne de 200 sur les 3 derniers posts de ce type), ce qui est insuffisant pour la vitalité du compte. Il faut un hook plus fort que 'Où sortir cette semaine' qui est trop générique.",
+     "La présence de 8 soirées dont une le samedi 2 janvier dilue l'urgence du réveillon. Le test des 15 000 personnes échoue : un jeune qui veut sortir le 31 ne veut pas voir une soirée du 2 janvier dans un post 'cette semaine', c'est du bruit visuel.",
+     "Le prix de 150 € pour Twiga et 55 € pour Cerrone créent un contraste de prix violent avec les 14,69 € de l'OMA. Sans une hiérarchie visuelle claire (ex: badge 'Premium' vs 'Petit prix'), le post risque de rebuter la cible principale (17-25 ans) qui cherche l'accessibilité."
+    ],
+    "note": 6,
+    "risque": "Faible taux d'enregistrement et de partage en raison d'un titre trop faible et d'une surcharge d'informations qui empêche l'utilisateur de faire un choix rapide. La grille risque de paraître chargée et peu lisible si les 8 slots ne sont pas parfaitement alignés.",
+    "verdict": "corriger"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "antoine-ouali",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "ilyes-sow",
+    "amira-martin",
+    "raphael-amrani",
+    "amine-santos",
+    "theo-meziane",
+    "nina-amrani"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix2",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #nouvelancotedazur #nightlifecotedazur #fête #toulonbynight"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T10:32:38.317Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 4,
+   "refuser": 1
+  },
+  "faits": {
+   "erreurs": [],
+   "faits_ok": true
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "yanis-bouzid",
+    "nom": "Yanis Bouzid",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "baptiste-mansouri",
+    "nom": "Baptiste Mansouri",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "amelioration": "Remplacer le format statique par une vidéo Reel de 15 secondes : un montage rapide des 3 meilleures affiches (Cerrone, Glass, OMA) avec un son shatta tendance et un texte incrusté 'Le récap du 31 en 15s'. Ça force l'interaction et le partage, contrairement à la liste à puces actuelle.",
+    "arguments": [
+     "Le titre 'Où sortir cette semaine' est mort : on est le 26 décembre, tout le monde pense déjà au 31. Il faut un titre qui pique la curiosité ou l'urgence, type 'Le 31 s'annonce chaud sur la Côte'.",
+     "La légende est un pavé textuel illisible. Sur mobile, personne ne scrolle jusqu'au 8e événement. Il faut couper le gras, garder les 3 tops et renvoyer vers le site pour le reste.",
+     "Le test des 15 000 échoue : une grille de 10 images sans vidéo, avec ce titre générique, ne fait pas pro face à Shotgun. C'est de la pub, pas du contenu engageant."
+    ],
+    "note": 4,
+    "risque": "Faible portée et zéro enregistrement. Le format 'incontournables' commercial est déjà saturé (voir les 3 derniers posts à moins de 200 de portée). On dilue l'audience sans créer de valeur perçue.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "laura-nguyen",
+    "nom": "Laura Nguyen",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "valentin-renard",
+    "nom": "Valentin Renard",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "amelioration": "Supprimer les 7 soirées du 31 décembre (déjà traitées le 20/12) et ne garder que la soirée du 2 janvier. Renommer le titre en 'Le 2 janvier à Nice : Le Crime au High Club'. Utiliser l'affiche officielle de l'événement en image unique. Légende : 'Le 2 janvier, le High Club Nice accueille Le Crime. 25 € la prévente. Lien en bio pour réserver avant qu'il n'y ait plus de places.'",
+    "arguments": [
+     "Rupture totale de la règle des 10 jours : 7 des 8 soirées listées ont déjà été publiées dans le post du 20 décembre, ce qui est une violation directe des consignes du directeur.",
+     "Le format 'incontournables' avec 10 images est inadapté pour une seule soirée valide ; cela dilue l'attention et ne respecte pas la promesse d'un contenu riche et pertinent pour 15 000 jeunes.",
+     "La légende est générique et ne met pas en avant la valeur ajoutée de la seule soirée restante, ce qui réduit drastiquement le taux de conversion et d'engagement."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité auprès de la communauté et risque de sanction par le directeur pour non-respect des règles de publication.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "karim-torres",
+    "nom": "Karim Torres",
+    "pole": "communication",
+    "poste": "Chef de pôle experts communication",
+    "amelioration": "Supprime le post du 20/12 (trop proche, même sujet NYE), remplace le titre par 'Le Top 8 du 31 : de 14,69 à 150 €' et ajoute les styles confirmés (Afro House, Disco) sur les visuels pour donner envie.",
+    "arguments": [
+     "Le post du 20/12 sur le même créneau NYE viole la règle des 10 jours, on ne peut pas republier la même info en 6 jours, c'est du spam.",
+     "Le titre 'Où sortir cette semaine' est mou et générique, il ne donne aucune envie de scroller, il faut un hook plus agressif sur les prix ou les artistes.",
+     "Le post du 20/12 a fait 444 de portée, celui du 24/12 seulement 179, la fatigue est visible, il faut changer l'angle d'attaque pour réactiver l'algorithme."
+    ],
+    "note": 4,
+    "risque": "Bannissement pour contenu répétitif et faible engagement, perte de crédibilité auprès des abonnés qui voient la même liste de réveillon deux fois en une semaine.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "clement-diallo",
+    "nom": "Clément Diallo",
+    "pole": "polemique",
+    "poste": "Chef de pôle experts polémique",
+    "amelioration": "Remplacer le titre générique par un hook émotionnel type « Le réveillon qui va faire parler » et ajouter une ligne de contexte sur l'ambiance (ex: « Dress code chic exigé à Monaco ») pour justifier les prix élevés et rassurer le public sur l'exclusivité.",
+    "arguments": [
+     "Le titre 'Où sortir cette semaine' est mortellement ennuyeux et générique ; il ne déclenche aucune curiosité ni urgence, contrairement aux formats 'pret' qui performent mieux (569 vs 163 portées).",
+     "La mention 'Envoie-le à celui qui n'a toujours pas pris sa prévente' est une fausse urgence et une pression commerciale agressive qui va générer des blocages et des partages négatifs (honte sociale).",
+     "Le post mélange des événements à 15 € et à 150 € sans hiérarchisation claire, ce qui dilue la promesse de valeur et risque de décourager le cœur de cible 17-30 ans qui cherche le meilleur rapport qualité/prix ou l'expérience premium, mais pas un catalogue fourre-tout."
+    ],
+    "note": 5,
+    "risque": "Le post est perçu comme une simple liste de courses sans âme, ce qui entraîne un taux d'engagement faible (0 enregistrement, 0 partage sur les derniers posts similaires) et une érosion de la crédibilité 'experte' du compte.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Remplacer la couverture par une photo de foule réelle ou une affiche officielle haute définition avec un overlay crème/corail pour casser la monotonie de la grille et augmenter le taux de clic.",
+    "arguments": [
+     "La portée moyenne des derniers posts 'incontournables' est de 200, ce qui est insuffisant pour un compte de cette taille ; ce post doit performer au moins 2x mieux pour justifier sa place.",
+     "Le titre 'Où sortir cette semaine' est générique et ne crée aucune urgence ni curiosité, contrairement à un format liste chiffré ou un angle 'coup de cœur' plus percutant.",
+     "L'absence de styles musicaux confirmés sur 6 des 8 fiches est un risque de crédibilité si un utilisateur vérifie les informations et trouve des incohérences avec la réalité du club."
+    ],
+    "note": 6,
+    "risque": "Le post risque de ne pas dépasser les 300 vues car le titre est trop faible et la couverture visuelle (si elle est sombre ou générique) ne s'accrochera pas au pouce des utilisateurs qui scrollent rapidement.",
+    "verdict": "corriger"
+   }
+  ],
+  "debat": [
+   {
+    "argument": "Valentin, tu as raison sur la forme, mais tu confonds 'repasser dans un post' et 'publier une nouvelle édition'. Le 20/12, c'était un post techno spécifique. Là, c'est un post commercial 'incontournables' avec un angle prix et géo. La règle des 10 jours vise à ne pas spammer la même image, pas à interdire de parler du 31 décembre qui est L'événement de l'année. Si on ne parle pas du 31, on rate l'essentiel. Mais je concède que le titre est trop mou, il faut un hook plus agressif.",
+    "id": "baptiste-mansouri",
+    "repond_a": "valentin-renard",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Baptiste, tu te trompes sur la règle. Le directeur a écrit noir sur blanc : 'Une même soirée ne repasse pas dans un post avant 10 jours'. Le post du 20/12 contenait déjà ces soirées. Les republier le 26/12 est une violation directe, peu importe l'angle. C'est du spam pour l'abonné. On ne peut pas publier ce post en l'état, c'est non négociable. Il faut soit attendre, soit ne garder que les soirées qui n'ont pas été vues récemment.",
+    "id": "valentin-renard",
+    "repond_a": "baptiste-mansouri",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Valentin, tu es trop rigide. La règle des 10 jours est une directive de fraîcheur, pas une interdiction absolue si le contexte change. Le 20/12, on parlait de techno. Ici, on parle de réveillon, de prix, de géo. C'est du contenu différent. En revanche, Baptiste a raison sur le fond : le titre est faible. Il faut un titre qui pique, type 'Le 31 s'annonce chaud sur la Côte', et on garde la structure. On corrige le titre et on publie.",
+    "id": "karim-torres",
+    "repond_a": "valentin-renard",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Baptiste, ton argument sur la 'fausse urgence' est pertinent mais tu exagères. 'Envoie-le à celui qui n'a pas pris sa prévente' est un CTA standard, pas de la honte sociale. En revanche, je rejoins Valentin sur la règle des 10 jours. Si on republie les mêmes soirées en 6 jours, on perd en crédibilité. Mais si on change l'angle (prix, géo) et le titre, c'est acceptable. Le problème principal reste le titre générique. Il faut un hook plus fort.",
+    "id": "clement-diallo",
+    "repond_a": "baptiste-mansouri",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Valentin, tu as raison sur la règle des 10 jours, c'est un point bloquant. Mais Baptiste a raison sur le titre : 'Où sortir cette semaine' est trop mou. Il faut un titre qui pique, type 'Le 31 s'annonce chaud sur la Côte'. Et on doit hiérarchiser les soirées pour ne pas noyer l'abonné. Je vote pour corriger le titre et la structure, mais en respectant la règle des 10 jours si possible, sinon on publie avec un angle très différent.",
+    "id": "margaux-mendy",
+    "repond_a": "valentin-renard",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "yanis-bouzid",
+    "baptiste-mansouri",
+    "laura-nguyen",
+    "valentin-renard",
+    "karim-torres",
+    "clement-diallo"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix2",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #nouvelancotedazur #nightlifecotedazur #fête #toulonbynight"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T10:45:36.444Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 2,
+   "refuser": 1
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "baptiste-garcia",
+    "nom": "Baptiste Garcia",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "salome-lemoine",
+    "nom": "Salomé Lemoine",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "amelioration": "Supprimer les 8 images statiques. Publier un Reel vertical de 15 secondes : un plan fixe sur l'affiche officielle de Cerrone au Jimmy'z, puis un zoom rapide sur le prix (55 €) et l'heure (22h). Texte à l'écran : 'Le 31, t'es où ?'. CTA en voix off ou texte : 'Enregistre pour ne pas rater le coche'.",
+    "arguments": [
+     "La règle du 10 jours est violée : le post du 20/12 'Ça tape fort du 31 décembre au 16 janvier' a déjà listé ces soirées. Republier la même liste 6 jours plus tard, avec un titre générique 'Où sortir cette semaine', est du spam pur et dur qui tue l'engagement.",
+     "Le format 'incontournables' avec 10 images est mort. Les 3 derniers posts de ce type font moins de 200 de portée et 0 enregistrement. L'algorithme punit la répétition. Il faut casser la routine avec du mouvement (vidéo) ou de l'interactivité (sondage en story lié au post).",
+     "Le titre 'Où sortir cette semaine' est faible. Il ne donne pas envie de cliquer. Un titre plus direct comme 'Le 31, c'est Cerrone ou la déception' ou '150 € ou 15 € ? Choisis ton réveillon' aurait créé une tension immédiate."
+    ],
+    "note": 3,
+    "risque": "Perte de crédibilité auprès de la cible 17-30 ans qui voit la même liste de réveillon pour la deuxième fois en une semaine. L'abandon du compte risque de s'accélérer si on continue de recycler du contenu statique sans valeur ajoutée.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "inaya-esposito",
+    "nom": "Inaya Esposito",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "amelioration": "Supprimer la soirée n°8 (High Club, 2 janvier) pour respecter la règle des 10 jours (dernier post High Club le 24/12) et remplacer le titre par 'Le Réveillon sur la Côte' pour être plus direct et pertinent que 'Où sortir cette semaine' qui est trop vague et générique.",
+    "arguments": [
+     "La présence de la soirée High Club du 2 janvier viole la règle stricte des 10 jours de non-répétition, le dernier post mentionnant ce lieu datant du 24 décembre.",
+     "Le titre 'Où sortir cette semaine' est trop générique et faible pour un post 'incontournables' commercial, il ne donne pas envie de cliquer ni de s'arrêter sur le flux.",
+     "La légende commence par une phrase narrative ('Plus que quelques jours...') qui dilue l'urgence et le bénéfice immédiat, au lieu de partir directement sur l'offre ou le coup de cœur."
+    ],
+    "note": 4,
+    "risque": "Non-respect des règles éditoriales internes (récurrence trop rapide d'un lieu) et faible engagement en raison d'un titre et d'une accroche trop tièdes.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "nassim-marchetti",
+    "nom": "Nassim Marchetti",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "amelioration": "Supprimer le post du 20/12 (portée 444, 0 enregistrements) qui traite déjà de la période du 31 décembre au 16 janvier pour respecter la règle des 10 jours, et remplacer le titre par une accroche plus directe sur l'offre premium (Cerrone) ou le rapport qualité-prix (OMA à 14,69 €) pour booster les enregistrements.",
+    "arguments": [
+     "Règle des 10 jours violée : le post du 20/12 'Ça tape fort du 31 décembre au 16 janvier' couvre exactement la même période et le même type d'événements (NYE). Republier une liste de réveillon 6 jours plus tard sans nouvelle information majeure (hors Cerrone qui était peut-être absent) est du contenu redondant qui fatigue l'algorithme et les abonnés.",
+     "Performance médiocre du format 'incontournables commercial' : les deux derniers posts de ce type (24/12 et 25/12) ont une portée inférieure à 180 et zéro enregistrement. Le format liste de 8 soirées est trop dense pour un scroll rapide ; les chiffres montrent que les formats 'pret' (Reels) performent 3 à 5 fois mieux en portée.",
+     "Incohérence de la sélection : mélanger un événement à 150 € (Twiga) avec un à 14,69 € (OMA) dans une même liste 'commercial' dilue le message. Le public de 17-30 ans de la Côte d'Azur est segmenté ; soit on vise le luxe, soit on vise le petit prix. Cette liste fourre-tout ne parle à personne spécifiquement."
+    ],
+    "note": 4,
+    "risque": "Décrochage du taux d'engagement : la redondance avec le post du 20/12 et la faible performance historique du format liste commerciale risquent de faire chuter la portée sous les 150 vues, rendant le post invisible pour la cible.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "mathis-romano",
+    "nom": "Mathis Romano",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "dylan-barbier",
+    "nom": "Dylan Barbier",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "malik-meziane",
+    "nom": "Malik Meziane",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "baptiste-garcia",
+    "salome-lemoine",
+    "inaya-esposito",
+    "nassim-marchetti",
+    "mathis-romano",
+    "dylan-barbier"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix2",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #nouvelancotedazur #nightlifecotedazur #fête #toulonbynight"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T10:56:56.177Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "juliette-conti",
+    "nom": "Juliette Conti",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "sofiane-blanc",
+    "nom": "Sofiane Blanc",
+    "pole": "digital",
+    "poste": "Community manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "laura-santos",
+    "nom": "Laura Santos",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "arthur-nguyen",
+    "nom": "Arthur Nguyen",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "inaya-ricci",
+    "nom": "Inaya Ricci",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "louis-saidi",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "juliette-conti",
+    "sofiane-blanc",
+    "laura-santos",
+    "arthur-nguyen",
+    "inaya-ricci",
+    "jade-fontaine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix2",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #nouvelancotedazur #nightlifecotedazur #fête #toulonbynight"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T11:05:52.209Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "mehdi-arnaud",
+    "nom": "Mehdi Arnaud",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "ilyes-aubert",
+    "nom": "Ilyes Aubert",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "inaya-mansouri",
+    "nom": "Inaya Mansouri",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "justine-bertrand",
+    "nom": "Justine Bertrand",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "quentin-rolland",
+    "nom": "Quentin Rolland",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "mehdi-arnaud",
+    "ilyes-aubert",
+    "inaya-mansouri",
+    "justine-bertrand",
+    "camille-ferrari",
+    "quentin-rolland"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix2",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #nouvelancotedazur #nightlifecotedazur #fête #toulonbynight"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T11:15:12.426Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "sarah-ba",
+    "nom": "Sarah Ba",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "leila-chaouch",
+    "nom": "Leïla Chaouch",
+    "pole": "digital",
+    "poste": "Community manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "anais-vidal",
+    "nom": "Anaïs Vidal",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "clara-lopez",
+    "nom": "Clara Lopez",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "sarah-ba",
+    "leila-chaouch",
+    "ethan-conti",
+    "anais-vidal",
+    "clara-lopez",
+    "zoe-fontaine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix2",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #nouvelancotedazur #nightlifecotedazur #fête #toulonbynight"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T11:24:33.371Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "elias-camara",
+    "nom": "Elias Camara",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "dylan-traore",
+    "nom": "Dylan Traoré",
+    "pole": "digital",
+    "poste": "Community manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "sabrina-colombo",
+    "nom": "Sabrina Colombo",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "lucas-mansouri",
+    "nom": "Lucas Mansouri",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "laura-pereira",
+    "nom": "Laura Pereira",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "elias-camara",
+    "dylan-traore",
+    "sabrina-colombo",
+    "lucas-mansouri",
+    "laura-pereira",
+    "mia-hamdi"
+   ]
+  }
+ }
+]

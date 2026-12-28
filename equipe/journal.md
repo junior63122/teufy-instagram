@@ -722,3 +722,19 @@ Aucun point.
 - Avertissement (-5) aux managers responsables : Diego Sow (Rédaction en chef), Rayan Gomez (Direction marketing).
 - Réunion extraordinaire convoquée pour le prochain passage du robot. (Avis et personnages simulés.)
 
+- 2026-12-28 10:16 UTC · bonplan-petits-prix « 3 dates techno à ne pas rater » : **refuse** (pour 0, à corriger 8, contre 0) · faits non vérifiés : Soirée 3 : source manquante, impossible de vérifier les informations de la fiche. ; Soirée 3 : absence de source entraîne l'impossibilité de confirmer le style musical annoncé (ou non annoncé) et toute autre donnée de la fiche. · equipe/comites/2026-12-28-bonplan-petits-prix.json
+- 2026-12-28 10:16 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix refuse 0.5)
+- 2026-12-28 10:20 UTC · bonplan-petits-prix--choix2 « Où sortir cette semaine » : **absent** (pour 1, à corriger 7, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix2.json
+- 2026-12-28 10:20 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix2 absent 0.563)
+- 2026-12-28 10:32 UTC · bonplan-petits-prix--choix2 « Où sortir cette semaine » : **absent** (pour 0, à corriger 4, contre 1) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix2.json
+- 2026-12-28 10:32 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix2 absent 0.2)
+- 2026-12-28 10:45 UTC · bonplan-petits-prix--choix2 « Où sortir cette semaine » : **absent** (pour 0, à corriger 2, contre 1) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix2.json
+- 2026-12-28 10:45 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix2 absent 0)
+- 2026-12-28 10:56 UTC · bonplan-petits-prix--choix2 « Où sortir cette semaine » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix2.json
+- 2026-12-28 10:56 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix2 absent 0)
+- 2026-12-28 11:05 UTC · bonplan-petits-prix--choix2 « Où sortir cette semaine » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix2.json
+- 2026-12-28 11:05 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix2 absent 0)
+- 2026-12-28 11:15 UTC · bonplan-petits-prix--choix2 « Où sortir cette semaine » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix2.json
+- 2026-12-28 11:15 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix2 absent 0)
+- 2026-12-28 11:24 UTC · bonplan-petits-prix--choix2 « Où sortir cette semaine » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix2.json
+- 2026-12-28 11:24 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix2 absent 0)

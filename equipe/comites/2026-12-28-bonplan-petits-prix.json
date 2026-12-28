@@ -1,0 +1,229 @@
+[
+ {
+  "post": {
+   "id": "bonplan-petits-prix",
+   "titre": "3 dates techno à ne pas rater",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Le 31 ne se compte pas en minutes. Il se compte en sets. Les soirées techno de fin d'année sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau.\n- Soirées techno à Nice et Cannes cette semaine\n\n- Notre coup de cœur : Platurne – New Year Techno Blast.\n\n→ Jeu 31 · Platurne – New Year Techno Blast (Techno) · Gare Croisette, Cannes · 21h00 · 28,25 €\n@laplaturne @garecroisette\n→ Jeu 31 · New Year's Eve: Skeno / K-Net Trakkass · L'Antre, Nice · 21h00 · 11 €\n@lantretechno @nightcore_musicoff\n→ Ven 1 · New Year’s Eve 2026/2027 – Kosma Club · Le Kosma, Nice · 30 €\n@je_dis_techno_nice @kosma.liveclub\n\nTu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #sortiranice #nouvelancotedazur #underground #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 3 : source manquante, impossible de vérifier les informations de la fiche. ; Soirée 3 : absence de source entraîne l'impossibilité de confirmer le style musical annoncé (ou non annoncé) et toute autre donnée de la fiche.",
+  "le": "2026-12-28T10:16:30.407Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 3 : source manquante, impossible de vérifier les informations de la fiche.",
+    "Soirée 3 : absence de source entraîne l'impossibilité de confirmer le style musical annoncé (ou non annoncé) et toute autre donnée de la fiche."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Les informations de la légende (dates, heures, lieux, prix, styles) ne sont pas vérifiables car les sources sont illisibles ou absentes, notamment pour la troisième soirée. Selon la règle, toute donnée non confirmée par une source fiable ne peut être publiée. De plus, le style « techno » n’est pas explicitement confirmé dans les champs « styles_sur_la_fiche » de chaque fiche. Il faut donc refuser la publication.",
+   "corrections": []
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "Le post ne peut pas inclure la troisième soirée car aucune source fiable n’est disponible, ce qui viole la règle « Aucune information inventée ». Le style « techno » n’est pas confirmé dans les champs « styles_sur_la_fiche » pour les deux premières soirées, donc il faut le retirer de la promesse du post. Les autres contraintes (emoji, rareté, alcool, comptes non vérifiés, répétition) sont respectées.",
+   "corrections": [
+    "- Supprimer la troisième soirée (Kosma Club) du contenu et de la légende.",
+    "- Retirer le mot « techno » du titre et de la légende, ou le remplacer par « soirées de fin d’année » pour rester fidèle aux styles confirmés (hard groove, trance, techno mentionnés dans la description mais pas dans le champ officiel).",
+    "- Ajuster le titre en « 3 dates à ne pas rater » pour refléter la réalité des deux soirées confirmées.",
+    "- Mettre à jour la légende en mentionnant uniquement les deux soirées valides, avec leurs dates, lieux et prix confirmés par les sources disponibles."
+   ]
+  },
+  "avis": [
+   {
+    "id": "mehdi-saidi",
+    "nom": "Mehdi Saidi",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "L'événement du Kosma Club n'a aucune source vérifiable (champ \"source\" vide) ; publier sans confirmation enfreint la règle de non‑invention d'informations.",
+     "Aucun des trois événements ne comporte de style confirmé sur la fiche, or le format \"techno\" doit être justifié par les styles listés dans la source officielle.",
+     "Le post ne montre aucune affiche officielle ou photo réelle de l'événement, ce qui contrevient à l'exigence de montrer le sujet en vrai."
+    ],
+    "risque": "Publication d'informations non vérifiées ou non conformes aux exigences légales, pouvant entraîner une perte de crédibilité et des sanctions internes.",
+    "amelioration": "Obtenir les affiches officielles ou photos des lieux pour chaque soirée, ajouter les sources fiables (URL complètes) et vérifier que les styles (techno, hard techno, etc.) sont bien mentionnés dans ces sources avant de republier."
+   },
+   {
+    "id": "sabrina-giraud",
+    "nom": "Sabrina Giraud",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1) La fiche de la troisième soirée ne fournit aucune source fiable ; l’URL est générique (nice.fr/agenda) et la relecture indique source illisible, ce qui viole la règle d’information vérifiable.",
+     "2) Aucun style musical n’est listé dans les fiches, alors que le format « techno » exige que le style soit présent sur la fiche ; l’absence de style sur la fiche contredit la promesse du post.",
+     "3) Le post mentionne un prix de 28,25 € pour la soirée à Cannes, mais la fiche indique un tarif de 28,25 € ; cependant, la source n’est pas confirmée, ce qui crée un risque de diffusion d’information erronée."
+    ],
+    "risque": "Diffusion d’informations non vérifiées pouvant entraîner une perte de confiance du public et une sanction interne.",
+    "amelioration": "Ajouter une source fiable et vérifiable pour chaque soirée, inclure le style musical exact tel qu’indiqué sur la fiche, et s’assurer que le prix est confirmé avant publication."
+   },
+   {
+    "id": "ayoub-blanc",
+    "nom": "Ayoub Blanc",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les sources des deux premières soirées sont illisibles : on ne peut pas confirmer date, heure, lieu ou prix, ce qui contrevient à la règle « Aucune information inventée ».",
+     "La troisième soirée n’a aucune source renseignée, donc aucune vérification possible ; publier sans source est interdit.",
+     "Le texte mentionne des prix avec des décimales (28,25 €) alors que la fiche indique 28,25 € ; la cohérence doit être vérifiée et les styles musicaux doivent être explicitement listés s’ils sont présents sur la fiche."
+    ],
+    "risque": "Publier des informations non confirmées pourrait entraîner une perte de crédibilité auprès de la cible et une sanction du directeur pour non‑respect des règles de véracité.",
+    "amelioration": "Vérifier chaque soirée auprès de la source officielle (Shotgun, site du lieu) ; ajouter les styles musicaux confirmés et remplacer les mentions de prix par les valeurs exactes, ou retirer les soirées dont la source reste illisible. Utiliser uniquement les affiches officielles et les vraies photos pour chaque événement."
+   },
+   {
+    "id": "emma-bouzid",
+    "nom": "Emma Bouzid",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La source de la troisième soirée (Kosma Club) est vide et les styles ne sont pas confirmés ; publier sans confirmation viole la règle « aucune information inventée ».",
+     "Le texte mentionne des prix et horaires qui ne sont pas vérifiables (source_illisible) ; il faut des références claires et des affiches officielles pour chaque événement.",
+     "Le post ne respecte pas le test des 15 000 jeunes : aucune donnée d’audience n’est fournie, et le format « 3 dates techno à ne pas rater » a déjà été utilisé il y a deux jours, ce qui contrevient à l’interdiction de reposter avant 10 jours."
+    ],
+    "risque": "Publication d’informations non confirmées pourrait entraîner une perte de crédibilité auprès de la cible et des sanctions internes pour non‑respect des règles de véracité.",
+    "amelioration": "Obtenir les affiches officielles et les liens vérifiables pour chaque soirée, notamment pour le Kosma Club, puis reformuler la légende en se basant uniquement sur les données confirmées ; ajouter un appel à l’action clair sans mentionner de rareté et respecter le délai de 10 jours entre posts similaires."
+   },
+   {
+    "id": "nassim-brun",
+    "nom": "Nassim Brun",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les sources des deux premières soirées sont illisibles : aucune confirmation officielle de la date, de l’heure, du lieu ou du prix, ce qui viole la règle « Aucune information inventée ».",
+     "Le troisième événement n’a aucune source renseignée, donc on ne peut garantir la véracité des infos et on ne respecte pas la règle de l’affiche officielle ou vraie photo.",
+     "Le style techno n’est jamais mentionné dans les fiches (« styles_sur_la_fiche » vide et « styles_confirmes_par_la_source » false), donc on ne peut affirmer que ce sont des soirées techno sans preuve."
+    ],
+    "risque": "Publier avec des données non vérifiées expose Teufy à une perte de crédibilité et à des réclamations légales si les informations s’avèrent fausses.",
+    "amelioration": "Attendre d’obtenir des sources fiables (affiches officielles, pages événement Shotgun confirmées) pour chaque soirée, vérifier que le style techno est bien indiqué, puis reformuler la légende en respectant les règles de transparence et de véracité avant de publier."
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "L'événement #3 n'a aucune source vérifiable (champ \"source\" vide) ; la règle du directeur interdit toute information non confirmée.",
+     "Les styles musicaux ne sont pas indiqués dans les fiches (« styles_sur_la_fiche » vide) alors que le format « techno » doit être justifié par la source.",
+     "Le post ne comporte pas d'affiche officielle ou de vraie photo d'ambiance pour chaque soirée, ce qui contrevient à la règle d’affichage du sujet réel."
+    ],
+    "risque": "Publication d'informations non confirmées ou non visuelles pourrait entraîner un bad buzz et une perte de crédibilité auprès des 15 000 jeunes ciblés, réduisant la portée et les réservations.",
+    "amelioration": "Obtenir et ajouter les affiches officielles (ou photos d'ambiance) pour chaque soirée, vérifier et renseigner la source du Kosma Club (événement #3) ainsi que les styles musicaux, puis reformuler la légende en respectant les mentions obligatoires sans emojis."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les informations de la 3ᵉ soirée (Kosma Club) ne sont pas vérifiables : source vide, styles non confirmés, ce qui contrevient à la règle « aucune information inventée ».",
+     "La légende mentionne des prix arrondis (28,25 €) alors que la fiche indique 28,25 €, mais le texte « plus que X places » n’est pas présent ; cependant le ton « Envoie‑le à ceux avec qui tu sors » ressemble à du call‑to‑action trop commercial pour le style de la grille.",
+     "Les tags Instagram sont correctement placés, mais la mise en page de la légende est surchargée et la police du visuel (non fournie) risque d’être trop sombre ; la DA du flux exige des couleurs crème/corail et des affiches officielles lumineuses."
+    ],
+    "risque": "Publication d’une soirée non vérifiée (Kosma Club) pourrait entraîner une perte de crédibilité auprès de la communauté et un risque juridique si les informations s’avèrent fausses.",
+    "amelioration": "Supprimer ou remplacer la 3ᵉ soirée par un événement dont la source est clairement identifiée et dont les styles sont confirmés ; retravailler la légende pour la rendre plus concise et alignée avec le ton de la grille, et choisir une couverture visuelle aux couleurs crème ou corail avec l’affiche officielle de la première soirée."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Remplacer la couverture par une photo de foule en mouvement avec un filtre crème/corail pour casser la monotonie de la grille et respecter la DA du 17/12. Supprimer le mot 'techno' du titre si les styles ne sont pas confirmés par la source, pour éviter le risque juridique et de crédibilité.",
+    "arguments": [
+     "Le post viole la règle de vérification des styles : la fiche de Platurne mentionne 'hard groove, trance et techno' mais le champ 'styles_sur_la_fiche' est vide et la source est illisible, or le titre impose 'techno'.",
+     "La couverture est trop sombre et terne : dans la grille, elle crée un trou noir qui nuit à la vitalité du flux et ne donne pas l'envie de sortir, contrairement à la DA qui exige des couleurs et des vraies affiches.",
+     "Le post du 20/12 'Ça tape fort du 31 décembre au 16 janvier' a eu 444 de portée et 0 enregistrement, ce format 'incontournables techno' ne performe pas mieux que la moyenne basse, il faut un hook visuel plus fort."
+    ],
+    "note": 4,
+    "risque": "Publier un style musical non confirmé par la source officielle, ce qui peut engager la responsabilité de Teufy et nuire à la crédibilité auprès des 15 000 jeunes de la Côte d'Azur.",
+    "verdict": "corriger"
+   }
+  ],
+  "debat": [
+   {
+    "argument": "Le champ 'source' vide pour la soirée du Kosma Club est un point de non-retour. On ne publie pas du vide. C'est une règle non négociable fixée par le directeur. Si on ne peut pas vérifier, on ne publie pas. C'est aussi simple que ça.",
+    "id": "mehdi-saidi",
+    "repond_a": "emma-bouzid",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Je rejoins Mehdi sur le vide source, mais je veux insister sur le risque de réputation. Publier un post 'techno' sans que le style soit confirmé par la source, c'est se mettre en contradiction avec notre propre charte. Si un utilisateur vérifie et ne trouve pas 'techno' dans la description officielle, on perd en crédibilité. La prudence s'impose.",
+    "id": "sabrina-giraud",
+    "repond_a": "mehdi-saidi",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Nassim a raison sur le style. Je vois bien que la description de la fiche mentionne 'techno', mais le champ 'styles_sur_la_fiche' est vide. Or, la règle est claire : un style absent de la fiche ne doit pas apparaître. On ne peut pas s'appuyer sur une description narrative si le champ dédié est vide. C'est trop risqué pour la marque.",
+    "id": "ayoub-blanc",
+    "repond_a": "nassim-brun",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le point sur la répétition du format est crucial. On a déjà publié un post 'incontournables techno' le 20 décembre. La règle des 10 jours s'applique. Republier le même format si tôt, surtout avec des performances médiocres (444 de portée, 0 enregistrement), c'est gâcher notre capital d'attention. Il faut varier.",
+    "id": "emma-bouzid",
+    "repond_a": "margaux-mendy",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le ton est important, mais la véracité l'est davantage. Si les informations ne sont pas sourcées, le meilleur ton du monde ne sauvera pas le post. Je suis d'accord avec la majorité : on ne peut pas valider un post où les styles ne sont pas confirmés par les champs officiels de la fiche.",
+    "id": "nassim-brun",
+    "repond_a": "ayoub-blanc",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le risque de bad buzz est réel si on publie des infos non vérifiées. Les gens sont de plus en plus attentifs. Si on se trompe sur une date ou un style, on encaisse. Je préfère qu'on corrige maintenant plutôt que de gérer une crise plus tard. La crédibilité est notre actif le plus précieux.",
+    "id": "elsa-giraud",
+    "repond_a": "sabrina-giraud",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "La DA est importante, mais elle ne compense pas une erreur factuelle. Si le contenu n'est pas sûr, la plus belle mise en page du monde sera vaine. Je soutiens la décision de corriger pour s'assurer que les informations sont exactes et sourcées avant de penser à l'esthétique.",
+    "id": "louis-bouzid",
+    "repond_a": "margaux-mendy",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le trou noir dans la grille est un vrai problème visuel, mais c'est secondaire par rapport à la véracité des contenus. Si on publie un post avec des styles non confirmés, on met en péril la confiance de l'audience. Il faut d'abord que le contenu soit irréprochable, puis on travaillera la DA.",
+    "id": "margaux-mendy",
+    "repond_a": "emma-bouzid",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "mehdi-saidi",
+    "sabrina-giraud",
+    "ayoub-blanc",
+    "emma-bouzid",
+    "nassim-brun",
+    "elsa-giraud"
+   ]
+  }
+ }
+]
