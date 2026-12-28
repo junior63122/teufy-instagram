@@ -14606,5 +14606,47 @@
    "m": 61
   },
   "taxi": null
+ },
+ "43.11176,5.94047": {
+  "le": "2026-12-28T20:26:08.403Z",
+  "parkings": [
+   {
+    "nom": "La Carte Postale",
+    "type": "surface",
+    "payant": false,
+    "m": 458
+   },
+   {
+    "nom": "Place de la Fosse à Bois",
+    "type": "",
+    "payant": null,
+    "m": 500
+   },
+   {
+    "nom": "Square Président Jaques Boyer",
+    "type": "surface",
+    "payant": false,
+    "m": 627
+   }
+  ],
+  "transports": [
+   {
+    "nom": "C.N.M.S.S.",
+    "type": "bus",
+    "m": 127,
+    "lignes": "33"
+   },
+   {
+    "nom": "Bazeilles",
+    "type": "bus",
+    "m": 161,
+    "lignes": "3;23;31;33"
+   }
+  ],
+  "velo": null,
+  "taxi": {
+   "nom": "",
+   "m": 169
+  }
  }
 }
