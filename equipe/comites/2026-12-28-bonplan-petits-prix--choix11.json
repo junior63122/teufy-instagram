@@ -3419,5 +3419,868 @@
     "mia-hamdi"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix11",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTu sors où cette semaine ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nouvelancotedazur #monaco #tekno #nightlife06"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T19:05:41.235Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 7,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "assia-lambert",
+    "nom": "Assia Lambert",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne plusieurs styles musicaux (tekno, disco, hip‑hop) qui ne figurent pas dans les fiches sources, violation de la règle « aucune information inventée ».",
+     "Le texte utilise le ton commercial « Plus que quelques jours avant le 31 » et crée une fausse rareté (« Plus que quelques jours »), ce qui est interdit.",
+     "Les dates et heures de certaines soirées (ex. \"sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit\") ne sont pas confirmées par les sources (statut confirmé seulement pour date/lieu/prix), donc le post ne tient pas la promesse de précision requise."
+    ],
+    "risque": "Non‑conformité aux exigences du directeur (information non vérifiée et rareté artificielle) pouvant entraîner le retrait du post et nuire à la crédibilité de Teufy auprès des 15 000 jeunes ciblés.",
+    "amelioration": "Reformuler la légende en ne mentionnant que les éléments confirmés par les sources (date, heure, lieu, prix) et supprimer toute référence à des styles musicaux ou à la rareté ; ajouter les affiches officielles et taguer uniquement les comptes Instagram vérifiés fournis."
+   },
+   {
+    "id": "amira-martin",
+    "nom": "Amira Martin",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les styles musicaux ne sont pas indiqués dans les fiches, mais le post les mentionne (house, techno) sans source, ce qui viole la règle 1.",
+     "La légende contient des chiffres de prix non confirmés (15,99 €) et des informations de prévente non vérifiées, ce qui crée un risque de diffusion d’informations erronées.",
+     "Le post mélange plusieurs formats (incontournables, commercial) et ne respecte pas la contrainte de 10 jours entre publications d’une même soirée, car plusieurs événements de la même semaine sont listés.",
+     ""
+    ],
+    "risque": "diffusion d’informations non vérifiées pouvant nuire à la crédibilité de Teufy",
+    "amelioration": "Ajouter les styles musicaux confirmés par les sources officielles ou retirer les mentions de styles non confirmés, et vérifier chaque prix avant publication."
+   },
+   {
+    "id": "diego-colombo",
+    "nom": "Diego Colombo",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des styles musicaux (ex. « tekno ») qui ne figurent pas dans les fiches sources, violation de la règle « aucune information inventée ».",
+     "Le post utilise le ton commercial (« Plus que quelques jours…», « Envoie‑le à celui qui n’a toujours pas pris sa prévente») et crée une fausse rareté, ce qui est interdit par la charte (pas de « plus que X places »).",
+     "Les dates et heures de certaines soirées sont floues ou contradictoires (ex. « Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit » alors que la fiche indique 23:59), ce qui ne respecte pas l’obligation de tenir la promesse du titre."
+    ],
+    "risque": "Publication d’informations non vérifiées ou trompeuses qui pourrait entraîner une perte de crédibilité auprès des 15 000 jeunes ciblés et un rejet par le directeur.",
+    "amelioration": "Reformuler la légende en se limitant aux faits confirmés : supprimer les mentions de styles non présents, éviter le language de rareté, harmoniser les horaires avec les fiches sources et ajouter les vraies affiches/photos officielles pour chaque soirée."
+   },
+   {
+    "id": "valentin-renard",
+    "nom": "Valentin Renard",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende contient des informations non vérifiées (prix, horaires) pour plusieurs soirées, ce qui viole la règle 1. La mention « plus que quelques jours avant le 31 » crée une urgence artificielle sans preuve de disponibilité. Le texte mélange plusieurs formats (incontournables, commercial) et ne respecte pas la promesse de titre (« Où sortir cette semaine ») en présentant uniquement des NYE, ce qui limite la portée pour le public cible."
+    ],
+    "risque": "Perte de confiance du public et risque de sanctions internes pour non-conformité aux règles de Teufy, entraînant une baisse de portée et d’engagement.",
+    "amelioration": "Séparer les soirées NYE d’une série « Où sortir cette semaine » dédiée aux événements de la semaine, vérifier chaque détail (date, heure, prix) via la source officielle, et limiter la légende à 2-3 soirées représentatives avec un appel à l’action clair (ex. « Réservez votre place sur teufyparty.com »)."
+   },
+   {
+    "id": "lilou-mercier",
+    "nom": "Lilou Mercier",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Les fiches ne listent pas de styles musicaux, pourtant la légende mentionne « techno », « house », « afro house » ; cela viole la règle de ne pas ajouter d’information non présente sur la source.",
+     "Le post regroupe 8 soirées différentes sans séparer les titres, ce qui rend le visuel surchargé et ne respecte pas la promesse de titre « Où sortir cette semaine » qui devrait mettre en avant une sélection claire.",
+     "La légende contient des termes marketing trop génériques (« le bon plan ») qui ne proviennent pas de l’affiche officielle et ne sont pas vérifiés par les comptes tagués, ce qui peut créer de la confusion auprès de l’audience."
+    ],
+    "risque": "perte de crédibilité auprès des abonnés, baisse de portée due à un visuel trop chargé et à des informations non vérifiées",
+    "amelioration": "Séparer chaque soirée en un post distinct, ajouter uniquement les styles indiqués dans la source, et reformuler la légende pour qu’elle reflète strictement les informations officielles."
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "amelioration": "Supprimer la soirée de l'Auberge TAO (prix incohérent avec la fiche source) et remplacer le hashtag #tekno par #house et #disco pour coller aux styles réels des fiches (Cerrone, AZTEK).",
+    "arguments": [
+     "Le prix de 25 € pour l'Auberge TAO est une erreur factuelle majeure : la fiche indique 25-35 € pour la soirée seule ou 120 € pour le dîner, mais le post ne précise pas la formule, ce qui est trompeur et viole la règle de l'information exacte.",
+     "Le hashtag #tekno est un mensonge éditorial : aucune fiche ne mentionne la tekno, on a de la disco, de la house et de l'afro house. C'est du SEO pourri qui va attirer la mauvaise audience et générer des commentaires négatifs.",
+     "La légende est trop longue et générique. 'Où sortir cette semaine' est un titre faible pour un post de 10 images. Il faut un hook plus agressif sur le Réveillon, c'est le moment fort de l'année, pas un simple agenda."
+    ],
+    "note": 4,
+    "risque": "Erreur factuelle sur le prix de l'Auberge TAO qui peut mener à des plaintes ou à une perte de crédibilité immédiate auprès des 15 000 jeunes de la Côte d'Azur.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "amelioration": "Remplacer la couverture par une vraie photo de Cerrone ou Jimmy'Z en live, avec un fond corail vif et le titre 'NYE MONACO' en gras. Retirer le hashtag #tekno car aucun style n'est confirmé sur les fiches, ce qui est une violation directe des règles. Raccourcir la légende pour mettre en avant les prix et les lieux dès les deux premières lignes.",
+    "arguments": [
+     "Le titre 'Où sortir cette semaine' est trop générique et mou, il ne donne aucune envie de cliquer ni de partager, contrairement aux formats 'pret' qui performent mieux.",
+     "Le hashtag #tekno est une hallucination : aucun style n'est confirmé sur les fiches (styles_confirmes_par_la_source: false), c'est une faute professionnelle grave pour un compte sérieux.",
+     "La mention 'Plus que quelques jours avant le 31' est une fausse urgence si le post est publié plus de 48h avant, ce qui contrevient à la règle de ne pas créer de fausse rareté ou d'urgence artificielle."
+    ],
+    "note": 4,
+    "risque": "Perte de crédibilité auprès des organisateurs et des abonnés à cause du hashtag #tekno non justifié et du titre trop générique qui dilue la portée.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "assia-lambert",
+    "amira-martin",
+    "diego-colombo",
+    "valentin-renard",
+    "lilou-mercier",
+    "dylan-lemoine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix11",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTu sors où cette semaine ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nouvelancotedazur #monaco #tekno #nightlife06"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T19:17:52.196Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "noah-sow",
+    "nom": "Noah Sow",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "mehdi-saidi",
+    "nom": "Mehdi Saidi",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "malik-benali",
+    "nom": "Malik Benali",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "nassim-marchetti",
+    "nom": "Nassim Marchetti",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "assia-mercier",
+    "nom": "Assia Mercier",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "noah-sow",
+    "mehdi-saidi",
+    "malik-benali",
+    "nassim-marchetti",
+    "assia-mercier",
+    "valentin-esposito"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix11",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTu sors où cette semaine ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nouvelancotedazur #monaco #tekno #nightlife06"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T19:26:48.624Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "salome-lemoine",
+    "nom": "Salomé Lemoine",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "ilyes-sow",
+    "nom": "Ilyes Sow",
+    "pole": "digital",
+    "poste": "Community manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "ayoub-blanc",
+    "nom": "Ayoub Blanc",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "arthur-nguyen",
+    "nom": "Arthur Nguyen",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "theo-meziane",
+    "nom": "Théo Meziane",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "louis-saidi",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "salome-lemoine",
+    "ilyes-sow",
+    "ayoub-blanc",
+    "arthur-nguyen",
+    "theo-meziane",
+    "elsa-giraud"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix11",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTu sors où cette semaine ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nouvelancotedazur #monaco #tekno #nightlife06"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T19:35:44.532Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "baptiste-mansouri",
+    "nom": "Baptiste Mansouri",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "sarah-ba",
+    "nom": "Sarah Ba",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "justine-bertrand",
+    "nom": "Justine Bertrand",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "nassim-brun",
+    "nom": "Nassim Brun",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "baptiste-mansouri",
+    "sarah-ba",
+    "raphael-amrani",
+    "justine-bertrand",
+    "nassim-brun",
+    "nina-amrani"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix11",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTu sors où cette semaine ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nouvelancotedazur #monaco #tekno #nightlife06"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T19:44:40.031Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "sofiane-blanc",
+    "nom": "Sofiane Blanc",
+    "pole": "digital",
+    "poste": "Community manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "baptiste-garcia",
+    "nom": "Baptiste Garcia",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "inaya-esposito",
+    "nom": "Inaya Esposito",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "lucas-mansouri",
+    "nom": "Lucas Mansouri",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "mathis-romano",
+    "nom": "Mathis Romano",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "clement-diallo",
+    "nom": "Clément Diallo",
+    "pole": "polemique",
+    "poste": "Chef de pôle experts polémique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "sofiane-blanc",
+    "baptiste-garcia",
+    "inaya-esposito",
+    "lucas-mansouri",
+    "mathis-romano",
+    "clement-diallo"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix11",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTu sors où cette semaine ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nouvelancotedazur #monaco #tekno #nightlife06"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T19:53:35.488Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "yanis-bouzid",
+    "nom": "Yanis Bouzid",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "dylan-traore",
+    "nom": "Dylan Traoré",
+    "pole": "digital",
+    "poste": "Community manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "laura-nguyen",
+    "nom": "Laura Nguyen",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "anais-vidal",
+    "nom": "Anaïs Vidal",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "karim-torres",
+    "nom": "Karim Torres",
+    "pole": "communication",
+    "poste": "Chef de pôle experts communication",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "dylan-barbier",
+    "nom": "Dylan Barbier",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "malik-meziane",
+    "nom": "Malik Meziane",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "yanis-bouzid",
+    "dylan-traore",
+    "laura-nguyen",
+    "anais-vidal",
+    "karim-torres",
+    "dylan-barbier"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix11",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTu sors où cette semaine ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nouvelancotedazur #monaco #tekno #nightlife06"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T20:02:31.322Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "mehdi-arnaud",
+    "nom": "Mehdi Arnaud",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "juliette-conti",
+    "nom": "Juliette Conti",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "laura-santos",
+    "nom": "Laura Santos",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "adam-ricci",
+    "nom": "Adam Ricci",
+    "pole": "evenementiel",
+    "poste": "Chef de pôle experts événementiel",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "inaya-ricci",
+    "nom": "Inaya Ricci",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "mehdi-arnaud",
+    "juliette-conti",
+    "laura-santos",
+    "adam-ricci",
+    "inaya-ricci",
+    "jade-fontaine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix11",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule, Biot et ailleurs sur la Côte cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTu sors où cette semaine ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nouvelancotedazur #monaco #tekno #nightlife06"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T20:11:27.224Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "ilyes-aubert",
+    "nom": "Ilyes Aubert",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "tom-bertrand",
+    "nom": "Tom Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "inaya-mansouri",
+    "nom": "Inaya Mansouri",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "quentin-rolland",
+    "nom": "Quentin Rolland",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "antoine-ouali",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "ilyes-aubert",
+    "tom-bertrand",
+    "inaya-mansouri",
+    "nour-caron",
+    "camille-ferrari",
+    "quentin-rolland"
+   ]
+  }
  }
 ]

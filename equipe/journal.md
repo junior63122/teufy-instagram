@@ -817,3 +817,19 @@ Aucun point.
 - 2026-12-28 18:35 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix11 absent 0)
 - 2026-12-28 18:45 UTC · bonplan-petits-prix--choix11 « Où sortir cette semaine » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix11.json
 - 2026-12-28 18:45 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix11 absent 0)
+- 2026-12-28 19:05 UTC · bonplan-petits-prix--choix11 « Où sortir cette semaine » : **absent** (pour 0, à corriger 7, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix11.json
+- 2026-12-28 19:05 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix11 absent 0.5)
+- 2026-12-28 19:17 UTC · bonplan-petits-prix--choix11 « Où sortir cette semaine » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix11.json
+- 2026-12-28 19:17 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix11 absent 0)
+- 2026-12-28 19:26 UTC · bonplan-petits-prix--choix11 « Où sortir cette semaine » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix11.json
+- 2026-12-28 19:26 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix11 absent 0)
+- 2026-12-28 19:35 UTC · bonplan-petits-prix--choix11 « Où sortir cette semaine » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix11.json
+- 2026-12-28 19:35 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix11 absent 0)
+- 2026-12-28 19:44 UTC · bonplan-petits-prix--choix11 « Où sortir cette semaine » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix11.json
+- 2026-12-28 19:44 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix11 absent 0)
+- 2026-12-28 19:53 UTC · bonplan-petits-prix--choix11 « Où sortir cette semaine » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix11.json
+- 2026-12-28 19:53 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix11 absent 0)
+- 2026-12-28 20:02 UTC · bonplan-petits-prix--choix11 « Où sortir cette semaine » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix11.json
+- 2026-12-28 20:02 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix11 absent 0)
+- 2026-12-28 20:11 UTC · bonplan-petits-prix--choix11 « Où sortir cette semaine » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-28-bonplan-petits-prix--choix11.json
+- 2026-12-28 20:11 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix11 absent 0)
