@@ -25,8 +25,8 @@ function lireBudget() {
   const j = new Date().toISOString().slice(0, 10), m = j.slice(0, 7);
   let b = {}; try { b = existsSync(fichierBudget()) ? JSON.parse(readFileSync(fichierBudget(), 'utf8')) : {}; } catch { b = {}; }
   if (b.mois !== m) b = { mois: m, jour: j, total: {}, aujourdhui: {}, euros_jour: 0, euros_mois: 0 };
-  if (b.jour !== j) { b.jour = j; b.aujourdhui = {}; b.euros_jour = 0; for (const x of Object.values(b.euros_ia || {})) x.jour = 0; }
-  b.total ||= {}; b.aujourdhui ||= {};
+  if (b.jour !== j) { b.jour = j; b.aujourdhui = {}; b.requetes_jour = {}; b.jetons_jour = {}; b.euros_jour = 0; for (const x of Object.values(b.euros_ia || {})) x.jour = 0; }
+  b.total ||= {}; b.aujourdhui ||= {}; b.requetes_jour ||= {}; b.jetons_jour ||= {};
   // Ancien compteur commun : ce qui a déjà été dépensé est attribué à Claude (seule IA payante utilisée jusqu'ici).
   b.euros_ia ||= { anthropic: { jour: b.euros_jour || 0, mois: b.euros_mois || 0 } };
   return b;
@@ -82,8 +82,13 @@ export function budgetOk(f, L = {}, secondaire = false) { // L est réaffecté p
   // par les passages de nuit (veille, site, réunion), avant la fenêtre du comité : aucun post. Tant que Claude ne peut pas
   // relayer le comité, les passages hors publication s'arrêtent à `max_appels_groq_hors_publication_jour` appels Groq réussis
   // dans la journée (UTC) : le reste de la limite est gardé pour le comité et la création du post.
-  if (f === 'groq' && !publication() && groqSeulPourLeComite(L, b) && (b.aujourdhui.groq || 0) >= (L.max_appels_groq_hors_publication_jour ?? 40)) {
-    if (!budgetOk.reserveGroq) console.error(`Budget IA : Groq gardé pour le comité et les publications (${b.aujourdhui.groq} appels aujourd'hui, Claude au plafond du mois) : tâche reportée.`);
+  // 28/12/2026 (contrôle du soir) : la réserve comptait les appels RÉUSSIS, pas les requêtes envoyées (un appel JSON essaie jusqu'à
+  // 3 modèles × 3 formats ; une recherche web en fait deux) ni les jetons. Or la limite de Groq est de 100 requêtes ET 200 000 jetons
+  // par jour et par modèle : le 28/12, gpt-oss-120b et qwen étaient à 198 000 jetons dès 10 h 22 UTC, comité impossible à réunir.
+  // La réserve compte donc aussi les requêtes et les jetons réellement consommés (`requetes_jour`, `jetons_jour`).
+  const reqG = Math.max(b.aujourdhui.groq || 0, b.requetes_jour.groq || 0), jetG = b.jetons_jour.groq || 0;
+  if (f === 'groq' && !publication() && groqSeulPourLeComite(L, b) && (reqG >= (L.max_appels_groq_hors_publication_jour ?? 40) || jetG >= (L.max_jetons_groq_hors_publication_jour ?? 150000))) {
+    if (!budgetOk.reserveGroq) console.error(`Budget IA : Groq gardé pour le comité et les publications (${reqG} requêtes et ${jetG} jetons aujourd'hui, Claude au plafond du mois) : tâche reportée.`);
     budgetOk.reserveGroq = true; return false;
   }
   if (exception && okM && okEM && (!okJ || !okEJ)) { if (!budgetOk.exc) console.error(`Budget IA (${f}) : plafond du jour dépassé en exception pour publier.`); budgetOk.exc = true; return true; }
@@ -104,6 +109,11 @@ export function compter(f, type = 'appel') {
     const c = COUTS[`${f}_${type}`] ?? 0; b.euros_jour = Math.round(((b.euros_jour || 0) + c) * 1000) / 1000; b.euros_mois = Math.round(((b.euros_mois || 0) + c) * 1000) / 1000; b.euros_ia ||= {}; const e = (b.euros_ia[f] ||= { jour: 0, mois: 0 }); e.jour = Math.round((e.jour + c) * 1000) / 1000; e.mois = Math.round((e.mois + c) * 1000) / 1000; mkdirSync(path.dirname(fichierBudget()), { recursive: true }); writeFileSync(fichierBudget(), JSON.stringify(b, null, 1) + '\n'); } catch { /* compteur indisponible : pas bloquant */ }
 }
 export function etatBudget() { return lireBudget(); }
+// Requête Groq qui a reçu une réponse du modèle (même non conforme) : comptée avec ses jetons, base de la réserve du comité.
+export function compterRequeteGroq(jetons = 0) {
+  try { const b = lireBudget(); b.requetes_jour.groq = (b.requetes_jour.groq || 0) + 1; b.jetons_jour.groq = (b.jetons_jour.groq || 0) + (Number(jetons) || 0);
+    mkdirSync(path.dirname(fichierBudget()), { recursive: true }); writeFileSync(fichierBudget(), JSON.stringify(b, null, 1) + '\n'); } catch { /* compteur indisponible : pas bloquant */ }
+}
 const GH = 'https://models.github.ai/inference/chat/completions';
 
 // `gratuit: true` : les IA gratuites passent devant Claude (veille horaire, tâches fréquentes et peu coûteuses).
@@ -383,6 +393,7 @@ async function groqAppel(body, essai = 0, { tronqueOk = false } = {}) {
   // 14/12/2026 : le type de limite (par minute ou par jour, « Limit N ») était coupé à 200 caractères : gardé dans le message.
   if (!res.ok) { const lim = txt.match(/on (?:tokens|requests) per \w+ \(\w+\): Limit \d+, Used \d+/)?.[0]; const e = new Error(`Groq HTTP ${res.status} ${txt.slice(0, 200)}${lim ? ` [${lim}]` : ''}`); e.status = res.status; throw e; }
   const j = JSON.parse(txt); // une réponse non JSON (comme le « OK » de GitHub Models) lève une erreur : jamais pris pour un succès
+  if (!estXai()) compterRequeteGroq(j.usage?.total_tokens);
   const c = j.choices?.[0]?.message?.content;
   if (!c || !String(c).trim()) throw new Error('Groq : réponse vide');
   if (j.choices[0].finish_reason === 'length') {

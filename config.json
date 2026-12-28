@@ -278,6 +278,8 @@
     "max_appels_anthropic_jour": 30,
     "max_appels_anthropic_mois": 2500,
     "max_appels_groq_hors_publication_jour": 40,
+    "max_jetons_groq_hors_publication_jour": 150000,
+    "_max_jetons_groq_hors_publication_jour": "28/12/2026 (contrôle du soir) : la réserve compte aussi les requêtes envoyées (pas seulement les appels réussis) et les jetons consommés ; hors publication, Groq s'arrête aussi à ce nombre de jetons par jour (UTC), sur 3 modèles à 200 000 jetons par jour chacun.",
     "_max_appels_groq_hors_publication_jour": "28/12/2026 (veille) : seulement quand Claude ne peut plus relayer le comité (plafond du mois atteint) : hors publication, Groq s'arrête à ce nombre d'appels réussis par jour (UTC), le reste de sa limite (100 requêtes par jour et par modèle) est gardé pour le comité et le post.",
     "max_appels_gemini_jour": 200,
     "max_appels_gemini_mois": 30000,

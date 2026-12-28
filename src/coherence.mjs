@@ -2,7 +2,7 @@
 // les infos erronées ou qui ne correspondent pas au titre du carrousel »). Chaque format a une promesse (son titre) ;
 // une soirée qui ne la tient pas est retirée AVANT la fabrication, et le post entier est bloqué juste avant la publication
 // s'il reste la moindre incohérence (mieux vaut un autre post qu'une fausse info).
-import { isTechno, isUnderground } from './genres.mjs';
+import { isTechno, isUnderground, vueStyles } from './genres.mjs';
 import { horsSoiree, dateContredite, URGENCE, PROMESSE } from './filtre-agenda.mjs';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
@@ -41,8 +41,11 @@ export function problemesSoiree(e, { format, fenetre, now = new Date(), prixMax 
   { const d = dateContredite(e, e.description) || dateContredite(e, e.accroche); if (d) p.push(`texte d'une autre date (${d})`); }
   if (URGENCE.test(`${e.description || ''} ${e.accroche || ''}`)) p.push('urgence ou fausse rareté dans le texte');
   if (PROMESSE.test(`${e.description || ''} ${e.accroche || ''}`)) p.push('promesse non vérifiée dans le texte');
-  if (format === 'tekno' && !isUnderground(e)) p.push('pas techno underground');
-  if (format === 'techno' && !isTechno(e)) p.push('pas techno');
+  // 28/12/2026 (contrôle du soir : « 3 dates techno à ne pas rater » refusé deux fois par le comité, avis simulés : « style techno
+  // absent des styles_sur_la_fiche ») : la promesse techno d'un post est tenue par le style de la FICHE (règle du directeur du
+  // 10/12/2026, stylesSurFiche), jamais par les étiquettes ou le texte écrits par la recherche web (seul le nom compte alors).
+  if (format === 'tekno' && !isUnderground(vueStyles(e))) p.push('pas techno underground');
+  if (format === 'techno' && !isTechno(vueStyles(e))) p.push('pas techno');
   if (format === 'commercial' && isTechno(e)) p.push('techno dans un post commercial');
   if (format === 'petits-prix' && !(e.price != null && Number(e.price) <= prixMax)) p.push(`prix inconnu ou supérieur à ${prixMax} €`);
   if (format === 'a-reserver' && COMPLET.test(texte(e))) p.push('déjà complet');

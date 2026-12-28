@@ -1620,7 +1620,9 @@ export function texteAutreSoiree(e, texte, autres = []) {
   if (!texte || !e?.venue) return '';
   const t = ` ${sansAccent(texte).replace(/[^a-z0-9]+/g, ' ')} `, a = Date.parse(e.start);
   const propres = motsPropresSoiree(e);
-  const lieuE = motsSignif(`${e.venue || ''} ${e.address || ''}`);
+  // 28/12/2026 (contrôle du soir) : la ville compte aussi comme mot du lieu (« Réveillon du Nouvel An 2027 – Calypso Frejus » faisait
+  // retirer la description de « MÊME PAS CAP ! », au Calypso de Fréjus le 1er janvier, parce qu'elle écrit « à Fréjus »).
+  const lieuE = motsSignif(`${e.venue || ''} ${e.address || ''} ${e.city || ''}`);
   if (!propres.size || [...propres].some((w) => t.includes(` ${w} `))) return '';
   // 10/12/2026 (« Gare Croisette – Week of Parties ») : le programme de plusieurs jours (« du jeudi 10 au dimanche 13 ») cite les
   // soirées qu'il contient ; ce n'est pas le texte recopié d'une autre soirée.
