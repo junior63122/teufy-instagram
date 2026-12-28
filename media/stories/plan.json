@@ -2,9 +2,15 @@
   "jour": "2026-12-28",
   "plan": [
     {
-      "type": "soirees",
-      "cles": [],
-      "frames": []
+      "type": "offre",
+      "cles": [
+        "code-TEUFYxPANDA20"
+      ],
+      "frames": [
+        {
+          "image": "2026-12-28-offre.jpg"
+        }
+      ]
     }
   ]
 }
