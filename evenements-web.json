@@ -8318,6 +8318,56 @@
       ],
       "url_verifiee": "https://www.instagram.com/reel/DhdhcAYoChw/",
       "lien_verifie": "https://www.instagram.com/reel/DhdhcAYoChw/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Ritual of Bass vol 5 – Lounjah set",
+      "start": "2027-01-08T21:00:00.000Z",
+      "venue": "Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhdbVViF_zX/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958217014_17925339495541553_4268751563096020653_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2ZbhN-i5VY4Q7kNvwFPbiXG&_nc_oc=AdqXuubrTmmaLWbhhrIiOHm7E6RxV_gs3IBnW5JGQ1msgF8WClvxzhgC60BMxjlnePg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=f7wPsSycE2Ra3rGwp5rSmg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZxqKf22rn4EG0gskFJWsf9HWgJo8dJfp3B6PaMKSqXDw&oe=6B37E8A3",
+      "price": null,
+      "tags": [
+        "acidcore",
+        "hardtek"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Lounjah en live au Ritual of Bass vol 5 le 8 janvier.",
+      "instagram": [
+        "kontakt_6tem"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Showcase Wilson & DJ Badberone",
+      "start": "2027-01-01T23:00:00.000Z",
+      "venue": "BOKA CLUB, 3261 avenue de la Résistance, 83000 Toulon",
+      "city": "Toulon",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dhdc6joMZ_V/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/982537783_18155353270552654_2741575346167854114_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=eVJjv8BzJVQQ7kNvwF8z44w&_nc_oc=AdqytM6y5Kz-_eYZJ3nowjGgnT8ZzlfPM0KLj_YoZtQi8cRg8y53li8gZuotfzNGF9U&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_hzEzkc1cbJuaWLX7zQVQA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaahVPV89pCnmKba3OOcGl0JbNg1T7gj9pKcNVWsMTaJg&oe=6B37E078",
+      "price": null,
+      "tags": [
+        "electro",
+        "party"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Showcase au Boka Club le 2 janvier avec Wilson et Badberone.",
+      "instagram": [
+        "_boka_officiel_"
+      ],
+      "styles_web": true
     }
   ]
 }
