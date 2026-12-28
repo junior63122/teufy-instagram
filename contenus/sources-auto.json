@@ -1255,7 +1255,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T11:55:21.360Z",
+   "teste_le": "2026-12-28T07:17:13.612Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2843,7 +2843,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T11:55:21.360Z",
+   "teste_le": "2026-12-28T07:17:13.612Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2897,7 +2897,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T11:55:21.360Z",
+   "teste_le": "2026-12-28T07:17:13.612Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4519,7 +4519,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T11:55:21.360Z",
+   "teste_le": "2026-12-28T07:17:13.612Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -5512,7 +5512,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T11:55:21.360Z",
+   "teste_le": "2026-12-28T07:17:13.612Z",
    "soirees": 5,
    "raison": "5 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -5528,14 +5528,14 @@
      "lieu": "Les Nuits Insolentes, Nice"
     },
     {
-     "nom": "31 · THE OTHER SIDE · NEW YEAR’S EVE · SKY CLUB",
-     "debut": "2026-12-31T22:00:00.000Z",
-     "lieu": "Casino de Beaulieu, Beaulieu-sur-Mer"
-    },
-    {
      "nom": "Nouvel An : Je Dis Techno + After",
      "debut": "2026-12-31T22:00:00.000Z",
      "lieu": "Je Dis Techno, Nice"
+    },
+    {
+     "nom": "31 · THE OTHER SIDE · NEW YEAR’S EVE · SKY CLUB",
+     "debut": "2026-12-31T22:00:00.000Z",
+     "lieu": "Casino de Beaulieu, Beaulieu-sur-Mer"
     },
     {
      "nom": "NYE 2027 - SPÉCIAL GUEST « DAVY »- OMA CLUB - 31.12",
@@ -5929,7 +5929,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T11:55:21.360Z",
+   "teste_le": "2026-12-28T07:17:13.612Z",
    "soirees": 3,
    "raison": "3 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -5989,9 +5989,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T11:55:21.360Z",
-   "soirees": 9,
-   "raison": "9 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-28T07:17:13.612Z",
+   "soirees": 12,
+   "raison": "12 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
@@ -6000,9 +6000,9 @@
    "statut": "active",
    "exemples": [
     {
-     "nom": "Nouvel An : Je Dis Techno + After",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "8 Rue Sacha-Guitry, Nice"
+     "nom": "Club Francis Key",
+     "debut": "2026-12-30T22:59:00.000Z",
+     "lieu": "10 avenue Princesse Grace, Monaco"
     },
     {
      "nom": "New Year 2027 · High Club",
@@ -6010,22 +6010,22 @@
      "lieu": "45 Promenade des Anglais, Nice"
     },
     {
+     "nom": "Soirée du Nouvel An 2027 à La Môme Monte-Carlo",
+     "debut": "2026-12-31T22:59:00.000Z",
+     "lieu": "Port Palace, Monaco"
+    },
+    {
+     "nom": "New Year's Eve Party Francis Key",
+     "debut": "2026-12-31T22:59:00.000Z",
+     "lieu": "10 avenue Princesse Grace, Monaco"
+    },
+    {
      "nom": "Réveillon Live & DJ",
      "debut": "2026-12-31T22:59:00.000Z",
      "lieu": "16 rue Benoit Bunico, Vieux Nice"
-    },
-    {
-     "nom": "Soirée du 31 décembre au BDA Bar",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "13 Rue Cassini 06300 Nice, Nice"
-    },
-    {
-     "nom": "Eiffel Follie's - Soirée du Réveillon",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "45 A boulevard du Jardin Exotique, Monaco"
     }
    ],
-   "soirees_publiees": 8,
+   "soirees_publiees": 10,
    "activee_le": "2026-12-23"
   },
   {
@@ -6040,7 +6040,7 @@
     "poste": "Chef de pôle ingénieurs sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T11:55:21.360Z",
+   "teste_le": "2026-12-28T07:17:13.612Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6066,7 +6066,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-27T11:55:21.360Z",
+   "teste_le": "2026-12-28T07:17:13.612Z",
    "soirees": 7,
    "raison": "7 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6539,6 +6539,73 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.varactu.fr/que-faire-dans-le-var-ce-samedi-19-decembre-malgre-la-pluie-voici-le-programme-des-sorties",
+   "nom": "Que faire dans le Var ce samedi 19 décembre malgré la pluie ? Voici le programme",
+   "type": "recherche-web",
+   "requete": "agenda soirées Fréjus Saint-Raphaël décembre 2026",
+   "trouvee_le": "2026-12-28",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-28T07:17:13.612Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.varactu.fr/que-faire-dans-le-var-ce-samedi-19-decembre-malgre-la-pluie-voici-le-programme-des-sorties"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.varactu.fr/que-faire-ce-week-end-dans-le-var-les-sorties-a-ne-pas-manquer-du-25-au-27-decembre-2026",
+   "nom": "Que faire ce week-end dans le Var ? Les sorties à ne pas manquer du 25 au 27 déc",
+   "type": "recherche-web",
+   "requete": "agenda soirées Fréjus Saint-Raphaël décembre 2026",
+   "trouvee_le": "2026-12-28",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-28T07:17:13.612Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.varactu.fr/que-faire-ce-week-end-dans-le-var-les-sorties-a-ne-pas-manquer-du-25-au-27-decembre-2026",
+    "https://www.varactu.fr/category/agenda/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://frejus-saintraphael.maville.com/actu/actudet_-les-soldes-d-hiver-prolonges-d-une-semaine-afin-de-soutenir-les-commercants-apres-un-automne-difficile-annonce-le-premier-ministre_54135-7622643_actu.Htm",
+   "nom": "Les soldes d’hiver prolongés d’une semaine afin de « soutenir les commerçants ap",
+   "type": "recherche-web",
+   "requete": "agenda soirées Fréjus Saint-Raphaël décembre 2026",
+   "trouvee_le": "2026-12-28",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-28T07:17:13.612Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://frejus-saintraphael.maville.com/actu/actudet_-les-soldes-d-hiver-prolonges-d-une-semaine-afin-de-soutenir-les-commercants-apres-un-automne-difficile-annonce-le-premier-ministre_54135-7622643_actu.Htm"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -6856,14 +6923,23 @@
    "rejetees": 0,
    "a_retester": 2,
    "soirees_en_plus": 34
+  },
+  {
+   "le": "2026-12-28T07:17:13.612Z",
+   "testes": 12,
+   "nouvelles": 3,
+   "activees": 0,
+   "rejetees": 3,
+   "a_retester": 0,
+   "soirees_en_plus": 37
   }
  ],
- "tour": 292,
+ "tour": 295,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-27T11:55:21.360Z",
+ "maj": "2026-12-28T07:17:13.612Z",
  "resume": {
   "actives": 9,
-  "rejetees": 274,
+  "rejetees": 277,
   "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [
