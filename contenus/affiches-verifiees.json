@@ -11459,7 +11459,7 @@
  "v2|25a233b3b392": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-26T07:23:54.192Z",
+  "le": "2026-12-28T08:21:19.583Z",
   "nom": "Gildaa (Solo) + Blandine",
   "lu": {
    "titre": "",
@@ -12331,7 +12331,7 @@
  "v2|72fda1adfa24": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-26T07:23:52.100Z",
+  "le": "2026-12-28T08:20:59.703Z",
   "nom": "Laphigue – Sortie de résidence",
   "lu": {
    "titre": "",
@@ -12368,7 +12368,7 @@
  "v2|f20cc29aff7d": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-26T07:24:01.338Z",
+  "le": "2026-12-28T08:21:41.315Z",
   "nom": "Malted Milk",
   "lu": {
    "titre": "",
@@ -12698,7 +12698,7 @@
  "v2|6fc34215cee1": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-26T07:25:12.557Z",
+  "le": "2026-12-28T08:22:20.741Z",
   "nom": "23:59 – NYE 12H MARATHON",
   "lu": {
    "titre": "",
@@ -14298,7 +14298,7 @@
  "v2|6619f7b6e378": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-26T07:24:33.439Z",
+  "le": "2026-12-28T08:22:01.221Z",
   "nom": "★ Palais Nikaia : So Floyd \"Pink Floyd Show\"",
   "lu": {
    "titre": "",
@@ -16288,6 +16288,113 @@
    "vigilance",
    "edgar",
    "yves"
+  ]
+ },
+ "v2|7353c9d480ac": {
+  "ok": true,
+  "le": "2026-12-28T08:19:05.066Z",
+  "nom": "Club Francis Key",
+  "lu": {
+   "titre": "Soirée",
+   "dates": [
+    "2026-12-30"
+   ],
+   "artistes": [
+    "FRANCIS KEY"
+   ],
+   "lieu": "TWIGA"
+  },
+  "commun": [
+   "francis"
+  ]
+ },
+ "og|https://www.explorenicecotedazur.com/en/event/le-nouvel-an-au-sheraton/": "https://cdn.iris-etourism.io/media/nice/8083897/db6dd944b4c0893a-800x520.webp",
+ "v2|0f163d0b5e8b": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-28T08:19:16.179Z",
+  "nom": "Soirée du Nouvel An 2027 à La Môme Monte-Carlo",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|0484974a4d5a": {
+  "ok": true,
+  "le": "2026-12-28T08:19:31.618Z",
+  "nom": "Eiffel Follie's - Soirée du Réveillon",
+  "lu": {
+   "titre": "Eiffel Follie's",
+   "dates": [],
+   "artistes": [
+    "Valentina del Pearls",
+    "LE BURLESQUE KLUB"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "eiffel",
+   "follie"
+  ]
+ },
+ "v2|cbfaf437a5fd": {
+  "ok": true,
+  "le": "2026-12-28T08:19:51.297Z",
+  "nom": "New Year’s Eve 2026/2027 – Kosma Club",
+  "lu": {
+   "titre": "JE DIS TECHNO NOUVEL AN AFTER PARTY",
+   "dates": [
+    "2026-01-12"
+   ],
+   "artistes": [
+    "INSOLENTE",
+    "JOSHY",
+    "GUIZZBLANC"
+   ],
+   "lieu": "8 RUE SACHA-GUITRY"
+  },
+  "commun": []
+ },
+ "v2|cd7175ba971c": {
+  "ok": true,
+  "le": "2026-12-28T08:20:26.586Z",
+  "nom": "BOKA Club Showcase – Wilson + DJ Badberone",
+  "lu": {
+   "titre": "Showcase WILSON",
+   "dates": [
+    "2027-01-02"
+   ],
+   "artistes": [
+    "WILSON",
+    "DJ BADBERONE"
+   ],
+   "lieu": "BOKA CLUB"
+  },
+  "commun": [
+   "showcase",
+   "wilson",
+   "badberone"
+  ]
+ },
+ "v2|f6d09a1ee8c5": {
+  "ok": true,
+  "le": "2026-12-28T08:20:40.285Z",
+  "nom": "Saturday Night Fever avec DJ Kenzo",
+  "lu": {
+   "titre": "SATURDAY NIGHT FEVER",
+   "dates": [],
+   "artistes": [
+    "DJ KENZO"
+   ],
+   "lieu": "BULLDOG POMPEI"
+  },
+  "commun": [
+   "saturday",
+   "fever",
+   "kenzo"
   ]
  }
 }

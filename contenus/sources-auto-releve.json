@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T20:12:34.733Z",
+ "maj": "2026-12-28T08:18:20.908Z",
  "evenements": [
   {
    "source": "source-auto",
@@ -230,14 +230,14 @@
   },
   {
    "source": "source-auto",
-   "name": "31 · THE OTHER SIDE · NEW YEAR’S EVE · SKY CLUB",
+   "name": "Nouvel An : Je Dis Techno + After",
    "start": "2026-12-31T22:00:00.000Z",
    "end": null,
-   "venue": "Casino de Beaulieu",
-   "city": "Beaulieu-sur-Mer",
+   "venue": "Je Dis Techno",
+   "city": "Nice",
    "address": "",
-   "url": "https://lupop.fr/sortir/beaulieu-sur-mer/evenement/31-the-other-side-new-years-eve-sky-club",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/4E3484E1-9F4E-46A5-9DC4-17CFF7B7A8B8_hwu4tq.png",
+   "url": "https://lupop.fr/sortir/nice/evenement/nouvel-an-je-dis-techno-after",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
    "price": null,
    "tags": [],
    "description": "",
@@ -248,14 +248,14 @@
   },
   {
    "source": "source-auto",
-   "name": "Nouvel An : Je Dis Techno + After",
+   "name": "31 · THE OTHER SIDE · NEW YEAR’S EVE · SKY CLUB",
    "start": "2026-12-31T22:00:00.000Z",
    "end": null,
-   "venue": "Je Dis Techno",
-   "city": "Nice",
+   "venue": "Casino de Beaulieu",
+   "city": "Beaulieu-sur-Mer",
    "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/nouvel-an-je-dis-techno-after",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+   "url": "https://lupop.fr/sortir/beaulieu-sur-mer/evenement/31-the-other-side-new-years-eve-sky-club",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/4E3484E1-9F4E-46A5-9DC4-17CFF7B7A8B8_hwu4tq.png",
    "price": null,
    "tags": [],
    "description": "",
@@ -344,13 +344,13 @@
   },
   {
    "source": "source-auto",
-   "name": "Nouvel An : Je Dis Techno + After",
-   "start": "2026-12-31T22:59:00.000Z",
-   "venue": "8 Rue Sacha-Guitry",
-   "city": "Nice",
-   "address": "8 Rue Sacha-Guitry, Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaIsEgK4aofBawDkru97bPKtTNSsWn2FzZL3y4",
+   "name": "Club Francis Key",
+   "start": "2026-12-30T22:59:00.000Z",
+   "venue": "10 avenue Princesse Grace",
+   "city": "Monaco",
+   "address": "10 avenue Princesse Grace, 98000 Monaco",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCauNQtZj2P1Kp6ktWYodTbVQZqezyLg4Ujnr3M",
    "price": null,
    "tags": [
     "soiree"
@@ -361,7 +361,11 @@
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
-   "_lieu_source": "8 Rue Sacha-Guitry, Nice"
+   "_lieu_source": "10 avenue Princesse Grace, 98000 Monaco",
+   "autres_dates": [
+    "2027-01-01T22:59:00.000Z",
+    "2027-01-02T22:59:00.000Z"
+   ]
   },
   {
    "source": "source-auto",
@@ -384,6 +388,48 @@
    "confiance": 0.85,
    "_lieu_source": "45 Promenade des Anglais, Nice",
    "_titre_source": "New Year 2027 @ High Club"
+  },
+  {
+   "source": "source-auto",
+   "name": "Soirée du Nouvel An 2027 à La Môme Monte-Carlo",
+   "start": "2026-12-31T22:59:00.000Z",
+   "venue": "Port Palace",
+   "city": "Monaco",
+   "address": "7 avenue John F. Kennedy, 98000 Monaco",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCa4CrVq5ew73CnAWVoGkPQqOycD8efFRhs1NKj",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "Port Palace, 7 avenue John F. Kennedy, 98000 Monaco"
+  },
+  {
+   "source": "source-auto",
+   "name": "New Year's Eve Party Francis Key",
+   "start": "2026-12-31T22:59:00.000Z",
+   "venue": "10 avenue Princesse Grace",
+   "city": "Monaco",
+   "address": "10 avenue Princesse Grace, 98000 Monaco",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaO4jGcrzLpwIMdo6jfcvqGuAy8xFT3QKismNH",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "10 avenue Princesse Grace, 98000 Monaco"
   },
   {
    "source": "source-auto",
@@ -434,7 +480,7 @@
    "city": "Monaco",
    "address": "98000 Monaco",
    "url": "https://beehiveevents.app/fr/evenements/nice",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaTFQhH4wNZJozbhx5i3Gy2rQTCwg7aBEPHuqY",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaToBpNawNZJozbhx5i3Gy2rQTCwg7aBEPHuqY",
    "price": null,
    "tags": [
     "spectacle"
@@ -472,6 +518,52 @@
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "Nouvel An : Je Dis Techno + After",
+   "start": "2026-12-31T22:59:00.000Z",
+   "venue": "8 Rue Sacha-Guitry",
+   "city": "Nice",
+   "address": "8 Rue Sacha-Guitry, Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaIsEgK4aofBawDkru97bPKtTNSsWn2FzZL3y4",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "8 Rue Sacha-Guitry, Nice"
+  },
+  {
+   "source": "source-auto",
+   "name": "Saturday Night Fever avec DJ Kenzo",
+   "start": "2027-01-02T22:59:00.000Z",
+   "venue": "16 Rue de l'Abbaye",
+   "city": "Nice",
+   "address": "16 Rue de l'Abbaye, Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCawl6YgJBbyOXMlN0v2gBpWP5JmGUxLkS8terF",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "16 Rue de l'Abbaye, Nice",
+   "artistes": [
+    "DJ Kenzo"
+   ],
+   "_artistes_du_titre": true
   },
   {
    "source": "source-auto",
@@ -513,27 +605,6 @@
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
    "_lieu_source": "16 rue Benoit Bunico, Vieux Nice"
-  },
-  {
-   "source": "source-auto",
-   "name": "Concert d'hiver duo piano et violon",
-   "start": "2027-02-12T22:59:00.000Z",
-   "venue": "Auditorium",
-   "city": "Saint-Paul-de-Vence",
-   "address": "150 Route des Serres, 06570 Saint-Paul-de-Vence",
-   "url": "https://beehiveevents.app/fr/evenements/nice",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaTcsPznwNZJozbhx5i3Gy2rQTCwg7aBEPHuqY",
-   "price": null,
-   "tags": [
-    "concert"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "150 Route des Serres, Auditorium, 06570 Saint-Paul-de-Vence, France"
   },
   {
    "source": "source-auto",
@@ -718,7 +789,7 @@
    "soirees": 3
   },
   "https://beehiveevents.app/fr/evenements/nice/decembre-2026": {
-   "soirees": 9
+   "soirees": 12
   },
   "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing": {
    "soirees": 1

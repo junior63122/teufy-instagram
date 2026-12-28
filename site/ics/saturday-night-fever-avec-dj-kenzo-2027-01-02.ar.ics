@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:saturday-night-fever-avec-dj-kenzo-2027-01-02@teufy
+DTSTAMP:20261228T082446Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Saturday Night Fever avec DJ Kenzo
+LOCATION:16 Rue de l'Abbaye\, 16 Rue de l'Abbaye\, Nice
+DESCRIPTION:معلومات : https://beehiveevents.app/fr/evenements/nice\n
+ Via Teufy @teufy_official
+URL:https://beehiveevents.app/fr/evenements/nice
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Saturday Night Fever avec DJ Kenzo
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Saturday Night Fever avec DJ Kenzo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

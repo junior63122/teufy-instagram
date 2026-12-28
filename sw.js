@@ -2,7 +2,7 @@
 // - images, polices, scripts versionnés : servis depuis le cache (instantané), mis en cache au premier passage ;
 // - pages : toujours le réseau d'abord (agenda à jour), le cache seulement hors connexion ou réseau très lent ;
 // - vidéos et autres sites : jamais interceptés.
-const V = '280c8da3';
+const V = 'df10999f';
 const PAGES = `teufy-pages-${V}`, FICHIERS = 'teufy-fichiers-v1';
 const MAX_FICHIERS = 400;
 

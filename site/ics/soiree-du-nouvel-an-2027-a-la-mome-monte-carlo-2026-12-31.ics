@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:soiree-du-nouvel-an-2027-a-la-mome-monte-carlo-2026-12-31@teufy
+DTSTAMP:20261228T082446Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Soirée du Nouvel An 2027 à La Môme Monte-Carlo
+LOCATION:Port Palace\, 7 avenue John F. Kennedy\, 98000 Monaco
+DESCRIPTION:Infos : https://beehiveevents.app/fr/evenements/nice\nVia Teufy
+  @teufy_official
+URL:https://beehiveevents.app/fr/evenements/nice
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Soirée du Nouvel An 2027 à La Môme Monte-Carlo
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Soirée du Nouvel An 2027 à La Môme Monte-Carlo
+END:VALARM
+END:VEVENT
+END:VCALENDAR
