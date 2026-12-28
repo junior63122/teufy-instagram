@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:zouk-love-toulon-2027-01-29@teufy
+DTSTAMP:20261228T202947Z
+DTSTART:20270129T230000Z
+DTEND:20270131T040000Z
+SUMMARY:Zouk Love Toulon
+LOCATION:Boka Club\, 3261 avenue de la Résistance 83000 Toulon
+DESCRIPTION:التذاكر : https://www.bizouk.com/events/details/zouk-lov
+ e-toulon/136426\nVia Teufy @teufy_official
+URL:https://www.bizouk.com/events/details/zouk-love-toulon/136426
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Zouk Love Toulon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Zouk Love Toulon
+END:VALARM
+END:VEVENT
+END:VCALENDAR
