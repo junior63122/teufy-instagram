@@ -1,10 +1,126 @@
 {
-  "maj": "2026-12-27T07:18:07.278Z",
-  "du": "2026-12-27",
-  "au": "2027-02-10",
-  "nb_bruts": 0,
+  "maj": "2026-12-28T07:18:44.570Z",
+  "du": "2026-12-28",
+  "au": "2027-02-11",
+  "nb_bruts": 2,
   "recherches_abouties": "2/12",
   "evenements": [
+    {
+      "source": "web",
+      "source_site": "https://nice.fr/agenda",
+      "name": "New Year’s Eve 2026/2027 – Kosma Club",
+      "start": "2027-01-01T17:00:00.000Z",
+      "venue": "Kosma Club – 1 Rue des Anges, 06300 Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938528725_18078583697766120_7507668827932959450_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6B_fztUz7UQQ7kNvwH4Qbk9&_nc_oc=Adrry5Gr7K4CnA2vxa1dIWNJQeIVv0i-UH-7Fp8-rvK4i_Orard-y6z1xg3pZMVKSEs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kLUhV6oRyTOtz1tEZHGFoQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWeTAGHiNFfWAs53wREK0jw5RMB6ltAyQz9cES0-KPkCg&oe=6B13D22F",
+      "price": 30,
+      "tags": [
+        "Techno",
+        "Hard Techno",
+        "techno",
+        "DJ",
+        "Sound system XXL"
+      ],
+      "description": "Le 1er janvier 2027, le Kosma Club de Nice accueille l’after officiel NYE 2027 de 6 h à 11 h. Le collectif propose un marathon hard techno avec un sound system XXL, réservé aux fans d’underground. L’événement se situe derrière les Galeries Lafayette, en plein cœur de la ville. La billetterie est en mode shotgun (lien en bio), donc arrive tôt pour sécuriser ta place. Pas de dress‑code imposé, prépare‑toi à danser jusqu’au petit matin dans une ambiance électrique.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.8,
+      "buzz_raison": "Club légendaire, after‑NYE, 6h de musique intense, tarif abordable.",
+      "accroche": "After‑NYE hard‑techno set, 6 h‑11 h, featuring local DJs.",
+      "instagram": [
+        "kosmaclub",
+        "je_dis_techno_nice",
+        "lantretechno"
+      ],
+      "via_veille": true,
+      "offres": [],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgYGCY0gO6f/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Xceed",
+      "name": "NEW YEAR FAST PASS HIGH CLUB",
+      "start": "2026-12-31T22:00:00.000Z",
+      "venue": "High Club",
+      "city": "Nice",
+      "address": "",
+      "url": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club--148674",
+      "image": "https://images.xceed.me/events/banners/new-year-fast-pass-high-club-nice-xceed-square-5be0.png?w=1920&h=1920&ar=1:1&fm=auto",
+      "price": 25,
+      "tags": [
+        "électro",
+        "edm",
+        "hip-hop",
+        "reggaeton",
+        "Clubbing",
+        "Généraliste",
+        "Hip-Hop",
+        "House",
+        "Reggaeton",
+        "Shatta",
+        "clubbing",
+        "house",
+        "latino",
+        "club",
+        "electro",
+        "techno",
+        "afro",
+        "dance",
+        "Électro",
+        "Open format",
+        "Urban",
+        "Electro",
+        "Hip‑Hop",
+        "Club Hits",
+        "Techno",
+        "Hip‑hop"
+      ],
+      "description": "Cannes vous invite à sa soirée New Year’s Eve au High Club. Le club ouvre trois salles, chacune avec une ambiance différente, et un DJ booth central 360° pour une expérience immersive. La programmation inclut du hard‑techno, de la house et du hip‑hop, avec des DJs internationaux et locaux. La soirée débute à 20h et se poursuit jusqu’à 2h du matin. Le tarif est de 35 € et la billetterie est déjà disponible. Préparez votre soirée, votre énergie et votre bonne humeur pour une nuit mémorable sur la Côte d’Azur.",
+      "public_cible": 0.98,
+      "confiance": 0.95,
+      "buzz": 0.9,
+      "buzz_raison": "Club incontournable de la Promenade des Anglais, 2 salles et gros risque de sold out.",
+      "accroche": "Le réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes.",
+      "instagram": [
+        "highclubnice",
+        "highclub",
+        "highclubcannes"
+      ],
+      "age_min": 18,
+      "offres": [
+        {
+          "plateforme": "xceed.me",
+          "url": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club--149721",
+          "prix": 20
+        }
+      ],
+      "images_autres": [
+        "https://images.xceed.me/events/banners/new-year-fast-pass-high-club-nice-xceed-square-5be0.png"
+      ],
+      "sources_sites": [
+        "Xceed",
+        "highclub.fr",
+        "Teufy",
+        "instagram",
+        "https://cannes.com/agenda"
+      ],
+      "lien_verifie": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club--149721",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "via_veille": true,
+      "_nettoye": "08/12/2026 (panel tour 2) : texte, offres et comptes d'autres soirées (The Place, Le Mas d'Hiver, Magnolia Café, Fréjus) retirés après une fusion sur le seul titre. 08/12/2026 (panel tour 3) : highclubnice.com n'existe pas (DNS NXDOMAIN) : lien, prix (25 €) et heure (18h00) venus de cette page inventée retirés ; image retirée (page niteapp, pas une image). Soirée confirmée par le post Instagram du club du 03/12/2026 (« The biggest Party to welcome 2027, Thursday December 31th, Tickets and Tables booking online => Bio »), sans heure ni prix.",
+      "styles_web": true,
+      "url_verifiee": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club--148674"
+    },
     {
       "source": "web",
       "source_site": "Shotgun",
@@ -136,7 +252,9 @@
       ],
       "images_autres": [
         "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958685288_18355301872254355_7490104084726056488_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X3ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XcfO9iWw2OUQ7kNvwE36xq6&_nc_oc=AdrVN54IUPWkoitPV8A1ibQ8PPyQ3-miaIw8xoPTgxjr-Urvse3JBMKFXjJeDbQ5cJ0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Mq6d6eTB1AhXr9Aqe4s-TA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYuktFbiFsgr8usGI2d1vMXjN-m4H7AD8zy3ZTEXfjdzg&oe=6B374BD6"
-      ]
+      ],
+      "url_verifiee": "https://www.instagram.com/p/DhdABJ2FvNr/",
+      "lien_verifie": "https://www.instagram.com/p/DhdABJ2FvNr/"
     },
     {
       "source": "web",
@@ -3102,78 +3220,6 @@
     },
     {
       "source": "web",
-      "source_site": "Xceed",
-      "name": "NEW YEAR FAST PASS HIGH CLUB",
-      "start": "2026-12-31T22:00:00.000Z",
-      "venue": "High Club",
-      "city": "Nice",
-      "address": "",
-      "url": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club--148674",
-      "image": "https://images.xceed.me/events/banners/new-year-fast-pass-high-club-nice-xceed-square-5be0.png?w=1920&h=1920&ar=1:1&fm=auto",
-      "price": 25,
-      "tags": [
-        "électro",
-        "edm",
-        "hip-hop",
-        "reggaeton",
-        "Clubbing",
-        "Généraliste",
-        "Hip-Hop",
-        "House",
-        "Reggaeton",
-        "Shatta",
-        "clubbing",
-        "house",
-        "latino",
-        "club",
-        "electro",
-        "techno",
-        "afro",
-        "dance",
-        "Électro",
-        "Open format",
-        "Urban",
-        "Electro",
-        "Hip‑Hop",
-        "Club Hits"
-      ],
-      "description": "Le High Club t'accueille pour le passage a la nouvelle annee sur la Prom'. Au programme : deux salles avec deux ambiances distinctes, entre sons electro et edm sur le main stage et vibrations reggaeton latino dans la Latin Room. L'entree est reservee aux personnes majeures avec tenue de soiree exigee. Billet coupe-file disponible en ligne a partir de 20 euros pour eviter la file d'attente.",
-      "public_cible": 0.98,
-      "confiance": 0.95,
-      "buzz": 0.9,
-      "buzz_raison": "Club incontournable de la Promenade des Anglais, 2 salles et gros risque de sold out.",
-      "accroche": "Le réveillon géant du High Club sur la Promenade des Anglais avec 2 salles ouvertes.",
-      "instagram": [
-        "highclubnice",
-        "highclub"
-      ],
-      "age_min": 18,
-      "offres": [
-        {
-          "plateforme": "xceed.me",
-          "url": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club--149721",
-          "prix": 20
-        }
-      ],
-      "images_autres": [
-        "https://images.xceed.me/events/banners/new-year-fast-pass-high-club-nice-xceed-square-5be0.png"
-      ],
-      "sources_sites": [
-        "Xceed",
-        "highclub.fr",
-        "Teufy",
-        "instagram"
-      ],
-      "lien_verifie": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club--149721",
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "via_veille": true,
-      "_nettoye": "08/12/2026 (panel tour 2) : texte, offres et comptes d'autres soirées (The Place, Le Mas d'Hiver, Magnolia Café, Fréjus) retirés après une fusion sur le seul titre. 08/12/2026 (panel tour 3) : highclubnice.com n'existe pas (DNS NXDOMAIN) : lien, prix (25 €) et heure (18h00) venus de cette page inventée retirés ; image retirée (page niteapp, pas une image). Soirée confirmée par le post Instagram du club du 03/12/2026 (« The biggest Party to welcome 2027, Thursday December 31th, Tickets and Tables booking online => Bio »), sans heure ni prix.",
-      "styles_web": true,
-      "url_verifiee": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club--148674"
-    },
-    {
-      "source": "web",
       "source_site": "Billetweb",
       "name": "Destination 2027 - Le grand réveillon",
       "start": "2026-12-31T22:30:00.000Z",
@@ -4940,47 +4986,6 @@
     {
       "source": "web",
       "source_site": "Shotgun",
-      "name": "Rewind - Old School Night",
-      "start": "2026-12-27T18:00:00.000Z",
-      "venue": "Honey Club",
-      "city": "Antibes",
-      "address": "",
-      "url": "https://shotgun.live/events/rewind-old-school-night",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/Affiche_ne%CC%81on_Rewind_a%CC%80_Antibes_wdkthf.png",
-      "price": 11,
-      "tags": [
-        "rap",
-        "rnb",
-        "shatta",
-        "bouyon",
-        "dancehall"
-      ],
-      "description": "Rendez-vous à Antibes le dimanche 27 décembre des 19h00 pour Rewind Old School Night, co-organisée par La Mescla Festival et BumBum06. Une soirée entièrement consacrée aux classiques urbains et caribéens des années 90 à 2010. Attends-toi à un mix explosif de rap old school, R&B, shatta, bouyon et dancehall. Les entrées sont disponibles dès 11 euros sur Shotgun.",
-      "public_cible": 0.95,
-      "confiance": 0.9,
-      "buzz": 0.75,
-      "buzz_raison": "Collaboration exclusive entre La Mescla et BumBum06, très populaires sur la Côte.",
-      "accroche": "Retour aux hits 90s à 2010 avec La Mescla et BumBum06 au Honey Club d'Antibes !",
-      "instagram": [
-        "lamesclafestival",
-        "bumbum06_"
-      ],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/rewind-old-school-night",
-          "prix": 11
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/events/rewind-old-school-night",
-      "lien_verifie": "https://shotgun.live/events/rewind-old-school-night"
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
       "name": "Nouvel An À Back To Bac",
       "start": "2026-12-31T18:00:00.000Z",
       "venue": "Back to Bac",
@@ -6377,44 +6382,6 @@
       "offres": [],
       "billetterie_cherchee": true,
       "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "AFTER NYE 2027 – Hard Techno at Kosma Club",
-      "start": "2027-01-01T05:00:00.000Z",
-      "venue": "KOSMA CLUB",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgYGCY0gO6f/",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938528725_18078583697766120_7507668827932959450_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6B_fztUz7UQQ7kNvwH4Qbk9&_nc_oc=Adrry5Gr7K4CnA2vxa1dIWNJQeIVv0i-UH-7Fp8-rvK4i_Orard-y6z1xg3pZMVKSEs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kLUhV6oRyTOtz1tEZHGFoQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWeTAGHiNFfWAs53wREK0jw5RMB6ltAyQz9cES0-KPkCg&oe=6B13D22F",
-      "price": null,
-      "tags": [
-        "techno",
-        "DJ",
-        "Sound system XXL",
-        "Techno"
-      ],
-      "description": "Le 1er janvier 2027, le Kosma Club de Nice accueille l’after officiel NYE 2027 de 6 h à 11 h. Le collectif propose un marathon hard techno avec un sound system XXL, réservé aux fans d’underground. L’événement se situe derrière les Galeries Lafayette, en plein cœur de la ville. La billetterie est en mode shotgun (lien en bio), donc arrive tôt pour sécuriser ta place. Pas de dress‑code imposé, prépare‑toi à danser jusqu’au petit matin dans une ambiance électrique.",
-      "public_cible": 0.95,
-      "confiance": 0.9,
-      "buzz": 0.8,
-      "buzz_raison": "After‑NYE très attendu, première heure de l’an, forte notoriété du collectif, billetterie limitée",
-      "accroche": "1er janvier 2027, 6h‑11h, after NYE hard techno au Kosma Club, Nice.",
-      "instagram": [
-        "je_dis_techno_nice",
-        "lantretechno"
-      ],
-      "via_veille": true,
-      "offres": [],
-      "sources_sites": [
-        "Instagram",
-        "instagram.com"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/DgYGCY0gO6f/",
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "styles_web": true
     },
     {
       "source": "web",
@@ -8224,82 +8191,9 @@
       "instagram": [
         "palaisnikaia"
       ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Sunday Reset",
-      "start": "2026-12-27T19:00:00.000Z",
-      "venue": "Bulldog Pub, Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dhco71YIwd-/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/985192828_18221923573369532_2527141014669957708_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=YQZsgRCNrMoQ7kNvwH0XEu2&_nc_oc=Adq4-qZJj7pins972ojXZpFB8T7tkbBK_V3L35m9lvZg2HbTNdW0iWGJ5pOPhZZrdUA&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=FnsJbJvTKckhKH2e04bukg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQat2s3HWlLmgjZBdXnIVRyL0lLgJ3auXq5JycBrEh9q3A&oe=6B37090F",
-      "price": null,
-      "tags": [
-        "electro",
-        "dance"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "After‑party du dimanche 27 déc. avec DJ Kenzo",
-      "instagram": [
-        "bulldogpompeipub"
-      ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "After Noël",
-      "start": "2026-12-27T19:00:00.000Z",
-      "venue": "3 Rue Barillerie, Vieux Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/reel/Dha_coKOnPu/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "house",
-        "pop"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "After‑party du 27 déc. au 2 jan. avec happy hour",
-      "instagram": [
-        "trafalbarnice"
-      ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "After Christmas Party",
-      "start": "2026-12-27T19:00:00.000Z",
-      "venue": "9 Rue du Batéguier, Carré d’Or, Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DhaP9hIq9U4/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "electro",
-        "pop"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "After‑party du 27 déc. avec offres boissons",
-      "instagram": [
-        "barracuda.cannes"
-      ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.nikaia.fr",
+      "lien_verifie": "https://www.nikaia.fr"
     },
     {
       "source": "web",
@@ -8323,7 +8217,9 @@
       "instagram": [
         "les.bonnesfranquettes"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/reel/Dhdi0F3PGtd/",
+      "lien_verifie": "https://www.instagram.com/reel/Dhdi0F3PGtd/"
     },
     {
       "source": "web",
@@ -8344,7 +8240,9 @@
       "accroche": "Soirée du Nouvel An du 31 déc. 2026 au 1 janv. 2027, 12 h00 – 5 h00",
       "instagram": [
         "nayaclubcannes"
-      ]
+      ],
+      "url_verifiee": "https://www.instagram.com/p/Dhc5myQtvd7/",
+      "lien_verifie": "https://www.instagram.com/p/Dhc5myQtvd7/"
     },
     {
       "source": "web",
@@ -8367,7 +8265,9 @@
         "downtown.nice",
         "bulldogpompeipub",
         "trafalbarnice"
-      ]
+      ],
+      "url_verifiee": "https://www.instagram.com/reel/DhdhcAYoChw/",
+      "lien_verifie": "https://www.instagram.com/reel/DhdhcAYoChw/"
     },
     {
       "source": "web",
@@ -8390,7 +8290,9 @@
         "downtown.nice",
         "bulldogpompeipub",
         "trafalbarnice"
-      ]
+      ],
+      "url_verifiee": "https://www.instagram.com/reel/DhdhcAYoChw/",
+      "lien_verifie": "https://www.instagram.com/reel/DhdhcAYoChw/"
     },
     {
       "source": "web",
@@ -8413,8 +8315,9 @@
         "downtown.nice",
         "bulldogpompeipub",
         "trafalbarnice"
-      ]
+      ],
+      "url_verifiee": "https://www.instagram.com/reel/DhdhcAYoChw/",
+      "lien_verifie": "https://www.instagram.com/reel/DhdhcAYoChw/"
     }
-  ],
-  "maj_instagram": "2026-12-27T22:12:21.392Z"
+  ]
 }

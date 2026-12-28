@@ -1,6 +1,48 @@
 {
-  "maj": "2026-12-26T02:17:54.748Z",
+  "maj": "2026-12-28T07:18:44.570Z",
   "evenements": [
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "IPN : New Year’s Eve 2026",
+      "start": "2026-12-31T22:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/events/ipn-new-year-s-eve-2026",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "Hip‑Hop",
+        "RnB",
+        "Rap",
+        "Trap",
+        "Hip-Hop",
+        "R&B",
+        "hip-hop",
+        "rnb",
+        "party"
+      ],
+      "description": "Le 31 décembre, IPN te propose une nuit de sept heures non‑stop entre Hip‑Hop, RnB, rap et trap. Le tout dans le cadre intimiste du 23 Cours Sextius à Aix‑en‑Provence. L'ambiance club urbaine promet un dancefloor chargé d’énergie, idéal pour accueillir la nouvelle année entre amis. Les billets sont requis, même si le prix exact n’est pas indiqué, alors réserve vite. Dress code libre, ambiance 18‑30 ans, et l’entrée se fait dès 23 h pour une soirée qui s’étire jusqu’au petit matin.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "verifie": true,
+      "buzz": 0.85,
+      "accroche": "Sept heures de Hip‑Hop et RnB pour fêter le passage à 2027 dans le club IPN.",
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/en/events/ipn-new-year-s-eve-2026",
+          "prix": 0
+        }
+      ],
+      "sources_sites": [
+        "Shotgun",
+        "shotgun.live"
+      ],
+      "styles_web": true
+    },
     {
       "source": "web",
       "source_site": "shotgun.live",
@@ -54,83 +96,6 @@
     {
       "source": "web",
       "source_site": "instagram",
-      "name": "L’ENTREPÔT – Noël des Raveurs",
-      "start": "2026-12-25T22:59:00.000Z",
-      "venue": "L’ENTREPÔT, 36 av. du Dr Schinazi, 33300 Bordeaux",
-      "city": "Bordeaux",
-      "address": "",
-      "url": "https://www.instagram.com/entrepot.bordeaux",
-      "image": "",
-      "price": 12,
-      "tags": [
-        "Techno"
-      ],
-      "description": "Le 25 décembre, L’ENTREPÔT propose une soirée techno de Noël avec les artistes Hfl Production, RAVEON, D1VE, LILHOE et MOU. Ambiance stroboscopique et rave jusqu’à 5h du matin. Entrée 12 € et dress‑code libre. Idéal pour finir l’année en danse, réservée aux 18‑30 ans.",
-      "public_cible": 0.8,
-      "confiance": 0.92,
-      "verifie": true,
-      "buzz": 0.5,
-      "accroche": "Soirée techno de fin d’année avec Hfl Production, RAVEON et D1VE pour un Noël rave.",
-      "instagram": [
-        "hfl_production"
-      ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram",
-      "name": "L’ENTREPÔT – Contest Tape",
-      "start": "2026-12-26T22:59:00.000Z",
-      "venue": "L’ENTREPÔT, 36 av. du Dr Schinazi, 33300 Bordeaux",
-      "city": "Bordeaux",
-      "address": "",
-      "url": "https://www.instagram.com/entrepot.bordeaux",
-      "image": "",
-      "price": 15,
-      "tags": [
-        "Techno",
-        "House"
-      ],
-      "description": "Le 26 décembre, L’ENTREPÔT accueille le collectif Tape Officiel pour une nuit techno/house. Ambiance club, porte à 23h59 et fête jusqu’à 6h30. Entrée 15 €, dress‑code libre, idéal pour les noctambules de 18‑30 ans qui veulent prolonger les fêtes de fin d’année.",
-      "public_cible": 0.75,
-      "confiance": 0.92,
-      "verifie": true,
-      "buzz": 0.45,
-      "accroche": "Techno/house avec le collectif Tape Officiel, soirée club jusqu’à 6h30.",
-      "instagram": [
-        "tape_officiel"
-      ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram",
-      "name": "L’ENTREPÔT – Neurotek",
-      "start": "2026-12-17T23:00:00.000Z",
-      "venue": "L’ENTREPÔT, 36 av. du Dr Schinazi, 33300 Bordeaux",
-      "city": "Bordeaux",
-      "address": "",
-      "url": "https://www.instagram.com/entrepot.bordeaux",
-      "image": "",
-      "price": 12,
-      "tags": [
-        "Techno",
-        "House"
-      ],
-      "description": "Le 18 décembre, L’ENTREPÔT propose une nuit techno/house animée par Neurotek Events. La porte s’ouvre à minuit, la fête se prolonge jusqu’à 6h. Entrée 12 €, ambiance club, dress‑code libre, ciblant les 18‑30 ans qui aiment les sons percutants.",
-      "public_cible": 0.78,
-      "confiance": 0.92,
-      "verifie": true,
-      "buzz": 0.4,
-      "accroche": "Techno/house avec le collectif Neurotek Events, soirée club du 18 décembre.",
-      "instagram": [
-        "neurotek_events"
-      ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram",
       "name": "L’ENTREPÔT – TBG",
       "start": "2027-01-22T23:00:00.000Z",
       "venue": "L’ENTREPÔT, 36 av. du Dr Schinazi, 33300 Bordeaux",
@@ -178,79 +143,6 @@
     },
     {
       "source": "web",
-      "source_site": "https://www.strasbourg.eu/agenda",
-      "name": "BAD SANTA 4 – LESKUD ALL NIGHT LONG",
-      "start": "2026-12-25T21:00:00.000Z",
-      "venue": "Studio Sagl io",
-      "city": "Strasbourg",
-      "address": "",
-      "url": "https://www.strasbourg.eu/agenda",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "hard‑bounce",
-        "hard‑techno",
-        "hardcore"
-      ],
-      "description": "Une nuit sans fin dédiée aux sons les plus durs : hard‑bounce, hard‑techno et hardcore. Leskud vous fait vibrer dans un club underground, sans pull de Noël. L’ambiance est électrique, la musique est lourde et la foule est prête à danser jusqu’au petit matin. L’entrée est gratuite, mais le paiement en espèces ou CB est possible sur place. La soirée démarre à 22h et se poursuit jusqu’au petit matin, idéale pour les amateurs de techno extrême.",
-      "public_cible": 0.5,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.5,
-      "accroche": "Soirée All Night Long avec Leskud, hard‑techno et hardcore à Studio Sagl io.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "https://lupop.fr/sortir/strasbourg/techno",
-      "name": "Solar Tribe W/ Moldetek",
-      "start": "2026-11-30T23:00:00.000Z",
-      "venue": "Lieux multiples (programme Lupop)",
-      "city": "Strasbourg",
-      "address": "",
-      "url": "https://lupop.fr/sortir/strasbourg/techno",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "techno",
-        "electro"
-      ],
-      "description": "Une soirée techno électro où Solar Tribe et Moldetek prennent les platines pour offrir une programmation électro du mois. L’ambiance est club, avec une sélection de beats entraînants et une atmosphère conviviale. La soirée est gratuite, idéale pour les amateurs de techno et d’électro. Les dates précises ne sont pas indiquées, mais la soirée est listée dans le programme de décembre 2026 sur Lupop.",
-      "public_cible": 0.5,
-      "confiance": 0.8,
-      "verifie": false,
-      "buzz": 0.5,
-      "accroche": "Soirée techno électro avec Solar Tribe et Moldetek, programme du 1‑31 / 12.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "https://lupop.fr/sortir/strasbourg/techno",
-      "name": "COMBO CLUB",
-      "start": "2026-12-17T16:00:00.000Z",
-      "venue": "COMBO CLUB",
-      "city": "Strasbourg",
-      "address": "",
-      "url": "https://lupop.fr/sortir/strasbourg/techno",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "electro",
-        "techno"
-      ],
-      "description": "Une soirée électro/techno gratuite où des DJs locaux comme Essi, jamzzaz, Loui, osskio et Parnijoon se produisent. L’ambiance est club intimiste, avec une sélection de beats électroniques. La soirée commence à 17h, idéale pour une sortie en fin de journée. L’entrée est gratuite.",
-      "public_cible": 0.5,
-      "confiance": 0.8,
-      "verifie": false,
-      "buzz": 0.5,
-      "accroche": "Soirée électro/techno gratuite avec des DJs locaux à COMBO CLUB.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
       "source_site": "https://oazis.app/it/evento/queer-up",
       "name": "Rêvéél (Nouvel An) – BILEL TACHINI EN LIVE EXCLUSIVE AU NEXT CLUB",
       "start": "2026-12-31T22:00:00.000Z",
@@ -269,53 +161,6 @@
       "verifie": true,
       "buzz": 0.7,
       "accroche": "Nouvel An en live avec Bilel Tachini à Next Club.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "https://oazis.app/it/evento/queer-up",
-      "name": "Queer Up : Bal d’hiver (Strasbourg)",
-      "start": "2026-12-11T22:30:00.000Z",
-      "venue": "Next Club",
-      "city": "Strasbourg",
-      "address": "",
-      "url": "https://oazis.app/it/evento/queer-up",
-      "image": "",
-      "price": 12,
-      "tags": [
-        "electro",
-        "pop"
-      ],
-      "description": "Un bal lesbien et queer avec une décoration hivernale, des goodies et des cocktails sur‑mesure. La musique est électro et pop, l’ambiance est festive et inclusive. La soirée commence à 23h30. Le prix est de 12 €, et l’entrée est payante. Idéal pour les jeunes de 18‑30 ans à la recherche d’une soirée queer.",
-      "public_cible": 0.8,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.8,
-      "accroche": "Bal queer d’hiver à Next Club, cocktails et déco hivernale.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "https://www.jds.fr/strasbourg/salle-de-concert-spectacle/la-laiterie-strasbourg-419_L",
-      "name": "La RvfLeuze – La Laiterie",
-      "start": "2026-12-12T18:30:00.000Z",
-      "venue": "La Laiterie",
-      "city": "Strasbourg",
-      "address": "",
-      "url": "https://www.jds.fr/strasbourg/salle-de-concert-spectacle/la-laiterie-strasbourg-419_L",
-      "image": "",
-      "price": null,
-      "tags": [
-        "rap"
-      ],
-      "description": "Un concert rap de La RvfLeuze à La Laiterie. L’ambiance est intimiste, avec une sélection de beats rap. Le lieu est La Laiterie. Le prix n’est pas indiqué, mais les billets sont généralement entre 10 € et 15 €.",
-      "public_cible": 0.5,
-      "confiance": 0.8,
-      "verifie": false,
-      "buzz": 0.5,
-      "accroche": "Concert rap de La RvfLeuze à La Laiterie.",
       "instagram": [],
       "styles_web": true
     },
@@ -340,33 +185,6 @@
       "verifie": false,
       "buzz": 0.5,
       "accroche": "Soirée techno mélodique live à La Laiterie.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "https://festscanner.com/de/event/ritual-by-ipn-unfiltered-2612-aix-en-provence-2026-12-26",
-      "name": "RITUAL. BY IPN : Unfiltered 26.12",
-      "start": "2026-12-26T22:50:00.000Z",
-      "venue": "IPN",
-      "city": "Aix-en-Provence",
-      "address": "",
-      "url": "https://festscanner.com/de/event/ritual-by-ipn-unfiltered-2612-aix-en-provence-2026-12-26",
-      "image": "https://festscanner.com/de/event/ritual-by-ipn-unfiltered-2612-aix-en-provence-2026-12-26",
-      "price": 20,
-      "tags": [
-        "Techno",
-        "House",
-        "Dancehall",
-        "Pop",
-        "Hip-Hop"
-      ],
-      "description": "RITUAL. BY IPN : Unfiltered 26.12 t’invite à une nuit de techno et house à l’IPN d’Aix-en-Provence. Le line‑up local, avec des DJ comme BAART, promet une ambiance club, danse et lumière intense. Le club, situé au 23 Cours Sextius, ouvre à 23 h 50 min. Le tarif minimum est de 20 €, idéal pour les 18‑30 ans qui cherchent une soirée électrisante avant le réveillon. La billetterie est en prévente sur FestScanner.",
-      "public_cible": 0.8,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.6,
-      "accroche": "Soirée techno/house à l’IPN, 23 h 50 min, vibe club intense.",
       "instagram": [],
       "styles_web": true
     },
@@ -560,31 +378,6 @@
     {
       "source": "web",
       "source_site": "Shotgun",
-      "name": "Ruby Special Christmas",
-      "start": "2026-12-26T22:00:00.000Z",
-      "venue": "La Nuit Paris",
-      "city": "Paris",
-      "address": "",
-      "url": "https://shotgun.live/fr/venues/la-nuit-paris",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/031_01h13m__pauldfu_mhsui2.jpg",
-      "price": 9.99,
-      "tags": [
-        "Pop",
-        "Disco",
-        "Hip Hop"
-      ],
-      "description": "Rendez-vous à La Nuit Paris sur le Boulevard de la Madeleine pour prolonger la magie des fêtes avec l'édition Ruby Special Christmas. Les résidents du club t'embarquent dès 23h00 dans un mix décomplexé de pop, disco et hip-hop au milieu d'un décor scintillant. Entrée dès 9,99 € pour faire la fête jusqu'au bout de la nuit.",
-      "public_cible": 0.85,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.65,
-      "accroche": "La Nuit célèbre Noël avec sa soirée pop et inclusive Ruby sur les grands boulevards.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
       "name": "The Biggest Hip Hop And Afrobeat New Year Eve 2027",
       "start": "2026-12-31T21:00:00.000Z",
       "venue": "Solum Paris",
@@ -757,57 +550,6 @@
       "verifie": true,
       "buzz": 0.95,
       "accroche": "HUGEL transforme la nef historique du Grand Palais en club géant afro house.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Resident Advisor",
-      "name": "Christmas Club : Arm Aber Sexy x La Teuf de la Meuf",
-      "start": "2026-12-25T22:00:00.000Z",
-      "venue": "Le Sucre",
-      "city": "Lyon",
-      "address": "",
-      "url": "https://ra.co/events/fr/lyon",
-      "image": "https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vNGE1NWYzYjU1MzJlYTJlYzExNjVlN2Y0YTc5NjI4OTEyMDQ3MDMxYi5wbmc=",
-      "price": 10,
-      "tags": [
-        "House",
-        "Indie Dance",
-        "Disco",
-        "Electro"
-      ],
-      "description": "Pour le soir de Noël, les collectifs Arm Aber Sexy et La Teuf de la Meuf joignent leurs forces sur le rooftop lyonnais. Cornelius Doctor, Reine Mayr et Maggy Smiss prennent le contrôle du DJ booth de 23h00 à 05h00 pour une fête bienveillante et colorée. Sélection entre indie dance, house et disco festive dès 10 €.",
-      "public_cible": 0.85,
-      "confiance": 0.85,
-      "verifie": true,
-      "buzz": 0.7,
-      "accroche": "Noël décalé et solaire au Sucre avec Cornelius Doctor, Reine Mayr et Maggy Smiss.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Noche Latina - 26/12",
-      "start": "2026-12-26T22:00:00.000Z",
-      "venue": "Barrio Club",
-      "city": "Lyon",
-      "address": "",
-      "url": "https://shotgun.live/fr/cities/lyon",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "Reggaeton",
-        "Latin House",
-        "Dembow"
-      ],
-      "description": "Réchauffe ton samedi soir au Barrio Club au coeur des ruelles du Vieux-Lyon. Les DJs résidents distillent le meilleur du reggaeton, de la latin house et du dembow dès 23h00. Cocktails et ambiance dansante garantie jusqu'au bout de la nuit avec entrée gratuite avant minuit.",
-      "public_cible": 0.8,
-      "confiance": 0.8,
-      "verifie": false,
-      "buzz": 0.5,
-      "accroche": "Ambiance reggaeton et dembow dans le Vieux-Lyon avec entrée libre avant minuit.",
       "instagram": [],
       "styles_web": true
     },
@@ -1314,45 +1056,6 @@
       "buzz": 0.8,
       "accroche": "Le boss du label Mutual Rytm SHDW s'empare de la Friche pour une nuit Techno Resistance.",
       "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "IPN : New Year’s Eve 2026",
-      "start": "2026-12-31T22:00:00.000Z",
-      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
-      "city": "Aix‑en‑Provence",
-      "address": "",
-      "url": "https://shotgun.live/en/events/ipn-new-year-s-eve-2026",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "Hip‑Hop",
-        "RnB",
-        "Rap",
-        "Trap",
-        "Hip-Hop",
-        "R&B"
-      ],
-      "description": "Le 31 décembre, IPN te propose une nuit de sept heures non‑stop entre Hip‑Hop, RnB, rap et trap. Le tout dans le cadre intimiste du 23 Cours Sextius à Aix‑en‑Provence. L'ambiance club urbaine promet un dancefloor chargé d’énergie, idéal pour accueillir la nouvelle année entre amis. Les billets sont requis, même si le prix exact n’est pas indiqué, alors réserve vite. Dress code libre, ambiance 18‑30 ans, et l’entrée se fait dès 23 h pour une soirée qui s’étire jusqu’au petit matin.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.8,
-      "accroche": "Sept heures de Hip‑Hop et RnB pour fêter le passage à 2027 dans le club IPN.",
-      "instagram": [],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/en/events/ipn-new-year-s-eve-2026",
-          "prix": 0
-        }
-      ],
-      "sources_sites": [
-        "Shotgun",
-        "shotgun.live"
-      ],
       "styles_web": true
     }
   ]
