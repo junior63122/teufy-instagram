@@ -715,3 +715,10 @@ Aucun point.
 - 2026-12-27 21:05 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre absent 0)
 - 2026-12-27 21:14 UTC · libre « 8 sorties qu'on valide » : **absent** (pour 0, à corriger 0, contre 0) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-27-libre.json
 - 2026-12-27 21:14 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre absent 0)
+
+### 2026-12-28 · Vigie des publications
+
+- **Alerte** : 1 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-26) sans alerte de l'équipe. Jours vides sur 7 jours : 2026-12-27.
+- Avertissement (-5) aux managers responsables : Diego Sow (Rédaction en chef), Rayan Gomez (Direction marketing).
+- Réunion extraordinaire convoquée pour le prochain passage du robot. (Avis et personnages simulés.)
+

@@ -76,5 +76,18 @@
    "Timing de validation du comité : Faire passer le point de validation du comité à 12 h d'avance et automatiser un rappel 30 min avant l'heure prévue. Ainsi le robot aura le feu vert bien avant le créneau de passage, éliminant le goulot d'étranglement de la validation tardive."
   ],
   "tenue_le": "2026-12-26T10:12:58.434Z"
+ },
+ {
+  "id": "reunion-2026-12-28",
+  "le": "2026-12-28T01:00:23.757Z",
+  "cree_le": "2026-12-28T01:00:23.757Z",
+  "convoque_par": "Vigie des publications (automatique)",
+  "motif": "Jours sans publication : 1 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-26) sans alerte de l'équipe",
+  "ordre_du_jour": [
+   "Pourquoi aucun post n'est sorti (planning, comité, IA, robot) et qui devait le voir",
+   "Ce qui garantit un post chaque jour à partir de demain",
+   "Sanctions et responsabilités des managers"
+  ],
+  "tenue_le": "2026-12-28T01:00:23.757Z"
  }
 ]

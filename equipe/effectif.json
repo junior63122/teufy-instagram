@@ -132,7 +132,7 @@
     "Le Bonbon"
    ],
    "statut": "avertissement",
-   "score": 30,
+   "score": 25,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -158,6 +158,12 @@
      "type": "note",
      "texte": "comité du 24/12 (1er tour) : refus fondé (« afro » et « électro » absents des fiches), la légende corrigée a été publiée le soir même ; avis juste",
      "points": 0
+    },
+    {
+     "le": "2026-12-28",
+     "type": "avertissement",
+     "texte": "vigie des publications : 1 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-26) sans alerte de l'équipe",
+     "points": -5
     }
    ],
    "supervise": [
@@ -165,8 +171,8 @@
     "verification"
    ],
    "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
-   "dernier_comite": "2026-12-27T21:14:10.183Z",
-   "comites": 301
+   "dernier_comite": "2026-12-28T01:00:23.757Z",
+   "comites": 302
   },
   {
    "id": "margaux-mendy",
@@ -219,8 +225,8 @@
     "da"
    ],
    "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
-   "dernier_comite": "2026-12-27T21:14:10.183Z",
-   "comites": 301
+   "dernier_comite": "2026-12-28T01:00:23.757Z",
+   "comites": 302
   },
   {
    "id": "florian-benali",
@@ -669,12 +675,18 @@
      "type": "proposition-retenue",
      "texte": "Top 5 des techno & hard‑techno du 31 déc. au 8 jan. sur la Côte d'Azur : Assia, ton 'Top 5' est solide et les prix sont vérifiés. C'est pro. Mais attention : tu mélanges des dates (27 déc, 8 jan) dans un titre qui parle du 31 déc au 8 jan. C'est cohérent, mais assure-toi que la DA ne soit pas 'triste' comme le directeur l'a rappelé. Le ton est un peu scolaire, rends-le plus 'Teufy'.",
      "points": 5
+    },
+    {
+     "le": "2026-12-28",
+     "type": "proposition-refusee",
+     "texte": "Le Dix-Huit x Club Vivy x La Treille – Soirée Disco Pop à Nice : Rejeté. Le titre annonce 'Disco Pop' mais la fiche source ne mentionne pas ce style. C'est une invention d'information, ce qui est interdit. De plus, le format reel pour une seule soirée est correct, mais le contenu est trop générique. Tu dois utiliser l'affiche officielle et vérifier que le style 'Disco Pop' est bien présent dans la fiche. Sinon, change le titre pour refléter le style réel (probablement électro/club). Ne jamais inventer un style.",
+     "points": 0
     }
    ],
-   "propositions": 2,
+   "propositions": 3,
    "retenues": 1,
-   "dernier_comite": "2026-12-27T18:19:29.812Z",
-   "comites": 16,
+   "dernier_comite": "2026-12-28T01:00:23.757Z",
+   "comites": 17,
    "semaines_80": 0
   },
   {
@@ -1123,9 +1135,15 @@
      "type": "proposition-refusee",
      "texte": "Girls Only – Soirée exclusive pour les femmes : La proposition ne respecte pas la règle de 15 000 17‑30 ans car elle cible uniquement les femmes. Il faut élargir l’audience ou fournir une soirée qui répond aux critères de la règle. De plus, il manque l’affiche officielle et la source.",
      "points": 0
+    },
+    {
+     "le": "2026-12-28",
+     "type": "proposition-refusee",
+     "texte": "Format Boiler 360° NYE 2027 – Hangar & Hard Techno : Même problème que Dylan : focalisation sur une seule soirée. Le titre est clair, le prix est bon. Mais pourquoi un carrousel pour une seule soirée ? C'est un format gaspillé. Un reel ou un post statique serait plus adapté. Si tu tiens au carrousel, ajoute des slides avec le line-up détaillé ou les infos pratiques, mais assure-toi que la première slide est l'affiche officielle. Sinon, c'est trop léger.",
+     "points": 0
     }
    ],
-   "propositions": 1,
+   "propositions": 2,
    "retenues": 0,
    "dernier_comite": "2026-12-27T18:19:29.812Z",
    "comites": 15,
@@ -1639,7 +1657,7 @@
     "Instagram @creators"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -1647,13 +1665,19 @@
      "type": "proposition-refusee",
      "texte": "NOUVEL AN 2027 : VIBES HARD TECHNO : Le post comporte trop de soirées (9) et dépasse la limite raisonnable pour un carrousel, ce qui dilue l’impact. De plus, l’accroche mentionne « 10 jours après la dernière publication », ce qui n’est pas nécessaire et peut être perçu comme du filler. Réduire la sélection à 4‑5 événements et simplifier l’accroche.",
      "points": 0
+    },
+    {
+     "le": "2026-12-28",
+     "type": "proposition-retenue",
+     "texte": "Techno & Hard : le meilleur du Nouvel An à la Côte d'Azur : Presque bon, mais le titre est un piège. Tu annonces 'Techno & Hard' mais tu inclus 'Ritual Of Bass' (qui est du bass/deep) et 'NYE Party' (50€, style non précisé dans le titre). Si le style 'bass' n'est pas dans le titre, il ne doit pas y avoir de soirée bass dans le post, ou le titre doit être plus large. De plus, le prix de 50€ pour la NYE Party contraste fortement avec le reste (10-13€), ce qui peut sembler incohérent pour la cible 17-30 ans si le titre ne le promet pas. Corrige le titre pour inclure 'Bass' ou retire les soirées qui ne collent pas au 'Hard'.",
+     "points": 5
     }
    ],
-   "dernier_comite": "2026-12-27T18:10:22.251Z",
-   "comites": 16,
+   "dernier_comite": "2026-12-28T01:00:23.757Z",
+   "comites": 17,
    "semaines_80": 0,
-   "propositions": 1,
-   "retenues": 0
+   "propositions": 2,
+   "retenues": 1
   },
   {
    "id": "ilyes-sow",
@@ -2162,7 +2186,7 @@
     "Shotgun (blog et réseaux)"
    ],
    "statut": "actif",
-   "score": 55,
+   "score": 60,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -2170,12 +2194,18 @@
      "type": "proposition-retenue",
      "texte": "Techno & Fêtes : 5 soirées qui vont faire vibrer la Côte : Bonne diversité, mais trop de soirées pour un seul post. Risque de surcharge visuelle. Limitez à 4-5 événements et assurez une cohérence de style.",
      "points": 5
+    },
+    {
+     "le": "2026-12-28",
+     "type": "proposition-retenue",
+     "texte": "Techno & Hard Beats : le top de la Côte d'Azur du 31 déc. au 16 jan. : Retenu. C'est la seule proposition qui respecte strictement la règle de la promesse : le titre annonce une période précise (31 déc. au 16 jan.) et un genre (Techno & Hard Beats), et la liste ne contient que des événements correspondant à ces critères. Le format carrousel est pertinent pour une liste. Attention à la DA : il faut s'assurer que les 7 slides ne soient pas 'tristes' et qu'on utilise les vraies affiches. Le prix de 18€ pour la NYE Party (contrairement aux 50€ d'autres sources) doit être vérifié sur la fiche source, sinon on retire cette soirée ou on corrige le prix. Sinon, c'est le plus proche de la validation.",
+     "points": 5
     }
    ],
-   "dernier_comite": "2026-12-27T18:10:22.251Z",
-   "comites": 18,
-   "propositions": 1,
-   "retenues": 1,
+   "dernier_comite": "2026-12-28T01:00:23.757Z",
+   "comites": 19,
+   "propositions": 2,
+   "retenues": 2,
    "semaines_80": 0
   },
   {
@@ -2415,10 +2445,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-28",
+     "type": "proposition-refusee",
+     "texte": "NYE Party – AZTEK & CLUB SONORE : Non retenu. Le prix de 50€ est un frein majeur pour la cible 17-30 ans si le titre ne le promet pas explicitement comme une 'soirée premium'. De plus, le style 'Hard Techno' n'est pas clairement indiqué dans le titre, alors que c'est le genre. Si la fiche source indique un autre style, on ne peut pas l'inventer. L'accroche est trop descriptive et manque de punch. Refais avec un titre qui inclut le genre exact et vérifie la cohérence prix/style.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-27T18:19:29.812Z",
    "comites": 17,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "ayoub-blanc",
@@ -2903,12 +2942,20 @@
     {
      "le": "2026-12-18",
      "quoi": "revue du fonctionnement : point retenu"
+    },
+    {
+     "le": "2026-12-28",
+     "type": "proposition-refusee",
+     "texte": "Techno & Drum‑Bass : le top des after‑hours du 16‑17 janvier : Rejeté. Le titre annonce 'Techno & Drum-Bass' mais la liste inclut 'La Wave' (Shatta Séduction, qui est du reggae/dancehall) et 'XXL Edition' (style non précisé, probablement pas du drum-bass). C'est une violation directe de la règle : 'Un style absent de la fiche ne doit pas apparaître' et 'Les posts doivent tenir la promesse de leur titre'. Tu ne peux pas mélanger des genres aussi différents sans le dire. De plus, le prix de 15,99€ pour XXL est plus élevé que les autres, ce qui crée une incohérence. Corrige la liste pour qu'elle soit homogène en genre.",
+     "points": 0
     }
    ],
-   "dernier_comite": "2026-12-27T19:07:44.805Z",
-   "comites": 25,
+   "dernier_comite": "2026-12-28T01:00:23.757Z",
+   "comites": 26,
    "semaines_80": 0,
-   "derniere_revue_fonctionnement": "2026-12-18"
+   "derniere_revue_fonctionnement": "2026-12-18",
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "justine-bertrand",
@@ -4918,12 +4965,18 @@
      "type": "proposition-refusee",
      "texte": "NYE à petit prix sur la Côte d'Azur : Bonne idée de prix bas, mais plusieurs liens Instagram sont fournis alors que les règles interdisent de mettre des URLs dans le texte et de mentionner des comptes non‑vérifiés. Enlever les URLs et ne taguer que les comptes vérifiés listés. Le reste du format est correct.",
      "points": 0
+    },
+    {
+     "le": "2026-12-28",
+     "type": "proposition-refusee",
+     "texte": "Format Boiler 360° NYE 2027 – Hangar & Hard Techno : Bon réflexe de se focaliser sur une seule soirée pour un reel. Cependant, l'accroche 'Vivez l'adrénaline...' est un peu générique. Assure-toi que le visuel utilise l'affiche officielle de 'Format Boiler 360°' et non une photo d'ambiance. Le prix de 12,99€ est attractif. Si l'affiche est dispo et que le style 'Hard Techno' est bien mis en avant, ça peut passer. Mais attention : si d'autres posts du jour couvrent déjà cette soirée, on a un problème de redondance. Vérifie le planning global.",
+     "points": 0
     }
    ],
-   "propositions": 3,
+   "propositions": 4,
    "retenues": 1,
-   "dernier_comite": "2026-12-27T19:43:38.965Z",
-   "comites": 38,
+   "dernier_comite": "2026-12-28T01:00:23.757Z",
+   "comites": 39,
    "semaines_80": 0
   },
   {
@@ -5569,7 +5622,7 @@
     "Stratégies"
    ],
    "statut": "actif",
-   "score": 53,
+   "score": 58,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -5589,13 +5642,19 @@
      "type": "bon-pronostic",
      "texte": "contre le post « Ton week-end est réglé » (146 comptes, médiane 420) : bon pronostic",
      "points": 3
+    },
+    {
+     "le": "2026-12-28",
+     "type": "proposition-retenue",
+     "texte": "Incontournables techno du 31 décembre au 16 janvier : Le titre 'Incontournables techno' est trop vague par rapport à la règle de la promesse (période/genre précis). De plus, tu mélanges des prix très variés (8,30€ à 50€) sans justification dans le titre. Le format reel est risqué pour 7 soirées : on ne peut pas montrer les 7 affiches officielles clairement dans un reel court sans que ce soit illisible. Passe en carrousel si tu veux lister autant d'événements, ou réduis à 3-4 soirées max pour un reel. Vérifie aussi la source du prix de 50€ pour la NYE Party.",
+     "points": 5
     }
    ],
-   "dernier_comite": "2026-12-27T18:10:22.251Z",
-   "comites": 17,
+   "dernier_comite": "2026-12-28T01:00:23.757Z",
+   "comites": 18,
    "semaines_80": 0,
-   "propositions": 1,
-   "retenues": 0
+   "propositions": 2,
+   "retenues": 1
   },
   {
    "id": "inaya-ricci",
@@ -6114,8 +6173,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-27T20:09:11.668Z",
-   "comites": 36,
+   "dernier_comite": "2026-12-28T01:00:23.757Z",
+   "comites": 37,
    "semaines_80": 0
   },
   {
@@ -6461,8 +6520,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-27T20:29:30.031Z",
-   "comites": 49,
+   "dernier_comite": "2026-12-28T01:00:23.757Z",
+   "comites": 50,
    "semaines_80": 0
   },
   {
@@ -7009,7 +7068,7 @@
     "billetteries"
    ],
    "statut": "actif",
-   "score": 59,
+   "score": 62,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -7037,12 +7096,18 @@
     {
      "le": "2026-12-25",
      "quoi": "revue du fonctionnement : point refuse"
+    },
+    {
+     "le": "2026-12-28",
+     "type": "prime-source",
+     "texte": "source https://www.le-mensuel.com/agenda/hyeres : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
    "derniere_revue_fonctionnement": "2026-12-25",
    "primes_sources": {
-    "https://www.le-mensuel.com/agenda/hyeres": "2026-12-21",
+    "https://www.le-mensuel.com/agenda/hyeres": "2026-12-28",
     "https://www.salsa06.com": "2026-12-24"
    }
   },
@@ -7109,7 +7174,7 @@
     "pages agenda des clubs"
    ],
    "statut": "actif",
-   "score": 65,
+   "score": 68,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -7149,13 +7214,19 @@
     {
      "le": "2026-12-26",
      "quoi": "revue du fonctionnement : point refuse"
+    },
+    {
+     "le": "2026-12-28",
+     "type": "prime-source",
+     "texte": "source https://lupop.fr/sortir/departement/alpes-maritimes/techno : 5 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
    "primes_sources": {
     "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse": "2026-12-14",
     "https://my.weezevent.com/the-riviera-skate-balade": "2026-12-14",
-    "https://lupop.fr/sortir/departement/alpes-maritimes/techno": "2026-12-22",
+    "https://lupop.fr/sortir/departement/alpes-maritimes/techno": "2026-12-28",
     "https://lupop.fr/sortir/nice/techno": "2026-12-24"
    },
    "derniere_revue_fonctionnement": "2026-12-26"
@@ -7303,8 +7374,8 @@
     "Meta for Creators",
     "Stratégies"
    ],
-   "statut": "actif",
-   "score": 50,
+   "statut": "avertissement",
+   "score": 45,
    "embauche": "2026-12-15",
    "remplace": "adam-renard",
    "historique": [
@@ -7312,11 +7383,17 @@
      "le": "2026-12-15",
      "type": "embauche",
      "texte": "remplace Adam Renard (licencié le 15/12, 4 jours sans post sans alerte)"
+    },
+    {
+     "le": "2026-12-28",
+     "type": "avertissement",
+     "texte": "vigie des publications : 1 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-26) sans alerte de l'équipe",
+     "points": -5
     }
    ],
    "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)",
-   "dernier_comite": "2026-12-27T21:14:10.183Z",
-   "comites": 296
+   "dernier_comite": "2026-12-28T01:00:23.757Z",
+   "comites": 297
   }
  ]
 }

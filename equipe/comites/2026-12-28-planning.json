@@ -1,0 +1,132 @@
+[
+ {
+  "post": {
+   "id": "planning",
+   "titre": "Planning de la semaine"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T01:00:23.757Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 4
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "lea-laurent",
+    "nom": "Léa Laurent",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "amelioration": "Remplacer ce planning vide par un carrousel de 5 slides : slide 1 titre 'Le planning de la semaine', slides 2 à 5 les 4 meilleures soirées avec leurs vraies affiches et prix, pour respecter la règle de montrer le sujet en vrai et générer des enregistrements.",
+    "arguments": [
+     "Le champ 'soirees' est vide et 'nb_images' est à 0, ce qui viole la règle de montrer le sujet en vrai (affiche officielle) et rend le post non publiable.",
+     "La légende est une chaîne JSON brute illisible pour l'utilisateur final, ce qui échoue le test des 15 000 personnes sur la pertinence et le professionnalisme.",
+     "Publier un format 'planning' sans contenu visuel ni données concrètes va tuer l'engagement et contredire la promesse de la DA qui exige des mises en page tournantes avec vraies affiches."
+    ],
+    "note": 1,
+    "risque": "Publication d'un post vide ou illisible qui dégrade la crédibilité de la marque et viole les règles non négociables de Teufy.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "assia-lambert",
+    "nom": "Assia Lambert",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "amelioration": "Remplacer ce planning vide par un carrousel de 5 slides : une slide intro type 'Le top 3 des soirées de demain', suivie de 3 slides affichant l'affiche officielle, le lieu et le prix de 3 soirées clés (1 bon plan, 1 incontournable, 1 commerciale), et une slide finale avec le lien teufyparty.com. Utiliser les vraies données de la fiche pour garantir la conformité.",
+    "arguments": [
+     "Le champ 'soirees' est vide : publier un planning sans aucune information factuelle (lieu, artiste, prix) est une violation directe de la règle 'Aucune information inventée' et du 'Test des 15 000 personnes' qui exige de montrer le sujet en vrai.",
+     "La légende est un code JSON brut et illisible pour l'utilisateur final, ce qui détruit l'expérience utilisateur et la crédibilité de la marque, contrairement aux standards pro de Shotgun ou Dice.",
+     "Les données récentes montrent que les formats 'bonplan' et 'incontournables' génèrent une portée faible (163 à 444) et quasi nulle en enregistrements, ce qui indique que la simple liste sans visuel attractif ne convertit pas les 25-30 ans."
+    ],
+    "note": 2,
+    "risque": "Publication d'un contenu vide et illisible qui nuit à l'image de marque et viole les règles fondamentales de véracité des informations.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "diego-colombo",
+    "nom": "Diego Colombo",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "amelioration": "Supprimer le planning plat et publier un carrousel 'Top 5 des spots où la techno tape le plus fort cette semaine' avec les vraies affiches des 5 meilleures soirées, en mettant en avant les artistes confirmés plutôt que le prix.",
+    "arguments": [
+     "Le format planning est mort : tes 3 derniers 'incontournables' et 'bonplans' plafonnent à 200 de portée, c'est du bruit de fond qui ne crée aucune urgence.",
+     "Zéro image (nb_images: 0) sur un post événementiel, c'est un suicide visuel ; sans affiche officielle ou photo de foule, tu ne passes pas le test des 15 000 personnes qui te jugent sur ta crédibilité.",
+     "Tu répètes la même structure 'petits prix' et 'commercial' depuis le 21 décembre, l'audience sature et le taux d'engagement s'effondre, il faut casser la monotonie avec un angle éditorial fort."
+    ],
+    "note": 3,
+    "risque": "Perte d'abonnés par désabonnement massif suite à un flux perçu comme paresseux et non pertinent, en plus d'une chute définitive de la portée organique.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "arthur-dupuis",
+    "nom": "Arthur Dupuis",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "amelioration": "Remplacer le format planning par un format 'top 5' ou 'micro-trottoir' pour dynamiser le contenu.",
+    "arguments": [
+     "Le planning est un format mort sur Instagram, il ne génère aucune interaction.",
+     "Les résultats récents montrent que les formats 'pret' et 'incontournables' performent mieux.",
+     "Le planning ne respecte pas la règle de la DA (jamais une grille triste)."
+    ],
+    "note": 2,
+    "risque": "Baisse de la portée et désabonnement des followers.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "lilou-mercier",
+    "nom": "Lilou Mercier",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "lea-laurent",
+    "assia-lambert",
+    "diego-colombo",
+    "arthur-dupuis",
+    "lilou-mercier",
+    "dylan-lemoine"
+   ]
+  }
+ }
+]
