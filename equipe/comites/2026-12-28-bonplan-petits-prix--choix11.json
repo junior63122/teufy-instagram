@@ -2376,5 +2376,226 @@
     "zoe-fontaine"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix11",
+   "titre": "3 dates techno à ne pas rater",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Les incontournables techno cette semaine.\nDes line-up solides, des lieux qui comptent, une communauté qui répond toujours présent.\n- Soirées techno à Nice et Cannes cette semaine\n\n- Notre coup de cœur : Platurne – New Year Techno Blast.\n\n→ Jeu 31 · Platurne – New Year Techno Blast (Techno) · Gare Croisette, Cannes · 21h00 · 28,25 €\n@laplaturne @garecroisette\n→ Jeu 31 · New Year's Eve: Skeno / K-Net Trakkass · L'Antre, Nice · 21h00 · 11 €\n@lantretechno @nightcore_musicoff\n→ Ven 1 · New Year’s Eve 2026/2027 – Kosma Club · Le Kosma, Nice · 30 €\n@je_dis_techno_nice @kosma.liveclub\n\nTu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Tu cherches autre chose ? Toutes les soirées sont sur teufyparty.com\n\n#TeufyParty #reveilloncotedazur #nouvelancotedazur #nightlife #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1: style techno mentionné dans la légende mais absent des styles_sur_la_fiche; promesse de line‑up solide non confirmée dans la fiche; promesse de communauté toujours présente non confirmée dans la fiche. ; Soirée 2: style techno mentionné dans la légende mais absent des styles_sur_la_fiche; promesse de line‑up solide non confirmée dans la fiche; promesse de communauté toujours présente non confirmée dans la fiche. ; Soirée 3: style techno mentionné dans la légende mais absent des styles_sur_la_fiche; promesse de line‑up solide non confirmée dans la fiche; promesse de communauté toujours présente non confirmée dans la fiche.",
+  "le": "2026-12-28T17:18:04.133Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1: style techno mentionné dans la légende mais absent des styles_sur_la_fiche; promesse de line‑up solide non confirmée dans la fiche; promesse de communauté toujours présente non confirmée dans la fiche.",
+    "Soirée 2: style techno mentionné dans la légende mais absent des styles_sur_la_fiche; promesse de line‑up solide non confirmée dans la fiche; promesse de communauté toujours présente non confirmée dans la fiche.",
+    "Soirée 3: style techno mentionné dans la légende mais absent des styles_sur_la_fiche; promesse de line‑up solide non confirmée dans la fiche; promesse de communauté toujours présente non confirmée dans la fiche."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La fiche de la troisième soirée (New Year’s Eve 2026/2027 – Kosma Club) ne possède pas de source fiable (champ source vide). Selon la règle 1, aucune information inventée n’est autorisée. De plus, le style techno mentionné dans la légende n’est pas confirmé par les fiches sources, ce qui viole la règle de ne pas mentionner un style absent de la fiche. Ces deux infractions rendent la publication non conforme.",
+   "corrections": []
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La fiche de la troisième soirée (New Year’s Eve 2026/2027 – Kosma Club) ne possède pas de source fiable (champ source vide). Selon la règle 1, aucune information inventée n’est autorisée. De plus, le style techno mentionné dans la légende n’est pas confirmé par les fiches sources, ce qui viole la règle de ne pas mentionner un style absent de la fiche.",
+   "corrections": []
+  },
+  "avis": [
+   {
+    "id": "emma-pereira",
+    "nom": "Emma Pereira",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "L'événement du Kosma Club n'a aucune source fiable renseignée ; publier sans confirmation viole la règle de non‑invention d'informations.",
+     "Les styles musicaux ne sont pas indiqués dans les fiches sources, or le format « techno » doit être justifié par des styles confirmés.",
+     "La légende mentionne des hashtags génériques et le call‑to‑action « Envoie‑le à ceux avec qui tu sors » qui ne respecte pas la ligne éditoriale stricte de Teufy (pas de texte promotionnel vague)."
+    ],
+    "risque": "Publication d'informations non vérifiées (date, lieu, prix) qui pourrait entraîner une perte de crédibilité auprès de la cible de 15 000 jeunes et une éventuelle sanction du directeur.",
+    "amelioration": "Obtenir et ajouter la source officielle du Kosma Club (URL vérifiable), préciser les styles techno présents sur chaque fiche, et reformuler la légende en se concentrant sur les faits concrets tout en respectant la charte (pas de CTA vague, utilisation uniquement des hashtags approuvés)."
+   },
+   {
+    "id": "mia-leroy",
+    "nom": "Mia Leroy",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La fiche de la troisième soirée ne possède pas de source fiable et la date est hors de la fenêtre de 10 jours, ce qui viole la règle de non-republication.",
+     "Les styles musicaux ne sont pas confirmés sur les fiches, alors qu’on les mentionne dans le texte, ce qui crée une incohérence avec la règle 1.",
+     "Le post contient des emojis dans la légende (« → »), ce qui n’est pas autorisé dans les visuels selon les règles de Teufy."
+    ],
+    "risque": "perte de crédibilité auprès de la communauté et risque de sanction interne pour non-conformité aux directives de Teufy.",
+    "amelioration": "Supprimer la troisième soirée ou la reporter à une date valide, ajouter une source fiable, et retirer tout caractère non conforme aux règles de style (emoji, symboles)."
+   },
+   {
+    "id": "clement-martin",
+    "nom": "Clément Martin",
+    "pole": "marketing",
+    "poste": "Expert fidélisation",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le style techno n'est pas confirmé sur les fiches ; la règle impose de ne jamais mentionner un style absent de la source.",
+     "La source de la troisième soirée est vide, donc les infos (date, lieu, prix) sont non vérifiables ; cela contrevient à l'interdiction d'inventer des données.",
+     "Le texte incite à partager et à enregistrer, mais il ne montre aucune vraie affiche ou photo officielle, ce qui viole la règle de montrer le sujet en vrai."
+    ],
+    "risque": "Publication d'informations non confirmées ou inventées, ce qui peut nuire à la crédibilité de Teufy et entraîner un refus de la part du directeur.",
+    "amelioration": "Vérifier et ajouter les styles confirmés depuis les sources (ex. \"techno\" si présent), remplacer la troisième soirée par une soirée dont la source est complète, et intégrer les affiches officielles ou photos réelles de chaque événement dans le carrousel."
+   },
+   {
+    "id": "lucas-mansouri",
+    "nom": "Lucas Mansouri",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Les sources des soirées 2 et 3 sont illisibles ; sans confirmation du style techno, on risque de violer la règle « Aucune information inventée ».",
+     "Le post mentionne des prix et horaires qui ne sont pas vérifiables (source_illisible), ce qui peut être perçu comme non professionnel par la cible de 15 000 jeunes.",
+     "L'affiche officielle ou une vraie photo n'est pas fournie dans le contenu proposé, alors que la règle impose de montrer le sujet en vrai."
+    ],
+    "risque": "Publication d'informations non confirmées (style, prix, lieu) qui pourrait entraîner une perte de crédibilité et un signalement par les utilisateurs, diminuant la portée et l'engagement.",
+    "amelioration": "Obtenir les affiches officielles ou photos des trois événements, vérifier les styles musicaux sur les sites sources (ou contacter les organisateurs), puis reformuler la légende en ne citant que les éléments confirmés avant de republier."
+   },
+   {
+    "id": "dounia-esposito",
+    "nom": "Dounia Esposito",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La fiche de la troisième soirée ne possède pas de source valide ; la règle interdit la publication sans source confirmée, donc il faut la retirer ou la compléter. 2. Le style techno n’est pas mentionné sur les fiches ; il faut soit ajouter le style confirmé par la source, soit changer le titre pour éviter la promesse de « techno ». 3. Le post contient un hashtag « #nouvelancotedazur » qui n’est pas pertinent pour la Côte d’Azur et peut diluer le ciblage."
+    ],
+    "risque": "Publication d’une soirée sans source fiable pourrait entraîner un signalement et une perte de crédibilité auprès de la communauté.",
+    "amelioration": "Supprimer la troisième entrée ou ajouter une source valide, ajuster le titre pour refléter exactement les styles confirmés, et retirer les hashtags non pertinents."
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "amelioration": "Remplace la légende par un format liste brut et direct : '1. Platurne (Cannes) - 28,25€. 2. L'Antre (Nice) - 11€. 3. Kosma (Nice) - 30€. Lien en bio. C'est tout.' Supprime les phrases de remplissage.",
+    "arguments": [
+     "La légende est un pavé indigeste qui tue l'engagement : on ne lit pas 'une communauté qui répond toujours présent', on scrolle. Il faut du cash, des infos, point final.",
+     "Le post du 20/12 sur les incontournables techno a fait 444 de portée et 0 enregistrement. Republier le même format 'incontournables techno' moins d'une semaine après, avec les mêmes soirées, c'est du spam qui va faire fuir les abonnés.",
+     "Le titre '3 dates techno à ne pas rater' est faible. Sois plus agressif sur le prix ou le lieu pour capter l'œil, comme le font les comptes concurrents."
+    ],
+    "note": 4,
+    "risque": "Décrochage des abonnés par redondance et légende trop longue, entraînant une chute de la portée organique.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La fiche de la troisième soirée ne possède pas de source fiable – le champ source est vide, ce qui contrevient aux règles de Teufy. Sans preuve d’authenticité, on ne peut pas publier l’événement.",
+     "2. Les styles musicaux ne sont pas confirmés par les sources ; le champ styles_sur_la_fiche est vide pour chaque soirée, alors que le post les présente comme techno. Cela crée une incohérence avec la règle exigeant que le style provienne de la fiche officielle.",
+     "3. La couverture visuelle (non fournie dans le texte) risque d’être trop sombre ou terne si elle ne reflète pas l’énergie de la techno. Une photo de l’affiche officielle ou un visuel lumineux est indispensable pour susciter l’envie de sortir."
+    ],
+    "risque": "Publication d’un événement non vérifié ou d’un visuel non conforme, ce qui peut nuire à la crédibilité de Teufy et entraîner des désabonnements.",
+    "amelioration": "Ajouter une source valide pour la troisième soirée, préciser le style musical à partir de la fiche officielle, et remplacer la couverture par une image officielle de l’affiche ou un visuel lumineux et coloré conforme à la DA du flux."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Remplacer la couverture par une photo réelle de la foule à la Gare Croisette ou une affiche officielle haute luminosité. Utiliser la couleur corail pour le texte '28,25 €' au lieu du blanc pour créer un point focal immédiat. Supprimer la mention 'New Year's Eve 2026/2027' dans le titre si la date est déjà claire, pour gagner en lisibilité.",
+    "arguments": [
+     "La couverture est trop sombre : le contraste est faible et le texte blanc sur fond noir est illisible au scroll rapide, ce qui viole la règle de lisibilité dans la grille.",
+     "Le post du 20/12 a déjà traité des incontournables techno sur la même période avec une portée de 444. Republier un format similaire 7 jours plus tard sans angle nouveau (prix, lieu spécifique) dilue l'engagement et risque de saturation.",
+     "Le prix de 11 € pour L'Antre est un levier de conversion puissant absent du titre. L'argument '3 dates' est faible face à un argument 'dès 11 €' qui cible directement la cible 17-30 ans sensible au budget."
+    ],
+    "note": 4,
+    "risque": "Baisse de la portée due à la redondance avec le post du 20/12 et faible taux d'enregistrement à cause d'une couverture visuellement terne qui ne donne pas envie de cliquer.",
+    "verdict": "corriger"
+   }
+  ],
+  "debat": [
+   {
+    "argument": "La source de la soirée du Kosma est vide. C'est rédhibitoire. On ne publie pas du vent.",
+    "id": "emma-pereira",
+    "repond_a": "dylan-lemoine",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Dylan, tu veux de l'agressivité, mais si on met en avant un prix de 11 euros pour une soirée dont le style n'est pas confirmé sur la fiche, on triche. La règle 1 est absolue : pas de style inventé. Si la fiche dit 'techno tribe' ou 'mentale', on ne peut pas titrer 'Techno' sans preuve. Retire le mot techno du titre ou on ne publie pas.",
+    "id": "mia-leroy",
+    "repond_a": "dylan-lemoine",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Je rejoins Emma sur la source vide du Kosma. C'est un risque juridique et de crédibilité. On ne peut pas garantir la date ni le prix. Mieux vaut 2 soirées solides que 3 dont une est un mystère. La fidélité se construit sur la fiabilité, pas sur le volume.",
+    "id": "clement-martin",
+    "repond_a": "emma-pereira",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Margaux a raison sur le prix. 11 euros à Nice, c'est un argument massue. Mais attention, Dylan, si on pousse trop la techno sans preuve, on se tire une balle dans le pied. Le public de la Côte d'Azur est exigeant. Si on annonce de la techno et qu'il y a de la house, on aura des signalements. Je vote pour un titre qui joue sur le prix et le lieu, pas sur le genre si celui-ci n'est pas certifié.",
+    "id": "lucas-mansouri",
+    "repond_a": "margaux-mendy",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le hashtag #nouvelancotedazur est effectivement faible, mais le vrai problème c'est la légende. Elle est trop descriptive. Pour la cible 17-30, il faut du direct. 'Réveillon à Nice et Cannes dès 11 euros'. C'est ça qui fait scroller et s'arrêter. Le reste, c'est du bruit.",
+    "id": "dounia-esposito",
+    "repond_a": "dylan-lemoine",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Je suis d'accord avec Margaux sur la DA. Une couverture sombre, c'est mort. Mais mon point principal reste la redondance. On a déjà posté sur le même thème le 20/12. Si on reposte le même format 'incontournables techno' sans changer l'angle (ici, le prix bas), on sature le feed. Il faut soit changer le format, soit changer l'angle radicalement. Sinon, on se noie dans notre propre contenu.",
+    "id": "dylan-lemoine",
+    "repond_a": "margaux-mendy",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Je confirme, sans source, pas de publication. Le champ source est vide pour le Kosma. C'est une violation directe de la règle de non-invention. On ne peut pas valider ce post tel quel. Il faut retirer cette soirée ou trouver une source officielle. C'est non négociable.",
+    "id": "nassim-giraud",
+    "repond_a": "emma-pereira",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Je suis d'accord avec Dylan sur la fatigue du format, mais je refuse de sacrifier la fiabilité pour de l'agressivité. Si on ne peut pas confirmer le style techno, on ne dit pas techno. On dit 'Soirées de fin d'année'. C'est plus prudent, mais c'est propre. La crédibilité avant le clic. Si on perd la confiance, on perd tout.",
+    "id": "margaux-mendy",
+    "repond_a": "dylan-lemoine",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "emma-pereira",
+    "mia-leroy",
+    "clement-martin",
+    "lucas-mansouri",
+    "dounia-esposito",
+    "dylan-lemoine"
+   ]
+  }
  }
 ]
