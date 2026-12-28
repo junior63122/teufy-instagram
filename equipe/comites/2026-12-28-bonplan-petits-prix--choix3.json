@@ -1,0 +1,477 @@
+[
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix3",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Le plan est là, la tenue c'est ton problème. Envoie-le à celui qui décide jamais.\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le nouvel an des Frenchy · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\n@frenchy_prod @aperodesfrenchy\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice\n@highclubnice\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #cannesbynight #nouvelancotedazur #clubbing"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre « Où sortir cette semaine » : la période ne correspond pas aux soirées reprises (31 décembre et 2 janvier). Le titre doit être remplacé par une formule exacte de période, comme demandé au tour précédent. ; Clôture : « gratuit ou techno » reste dans la légende. Aucune fiche ne mentionne un style techno (styles_sur_la_fiche vide sur les 8 soirées) et aucune soirée n'est gratuite (aucun prix à 0 dans les fiches). La correction demandée n'a pas été appliquée. ; Clôture : « Ce soir, ce week-end » annonce une période non tirée des fiches (les dates reprises sont les 31 décembre et 2 janvier). Ce n'est pas une date sourcée.",
+  "le": "2026-12-28T20:36:25.280Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 6,
+   "refuser": 2
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre « Où sortir cette semaine » : la période ne correspond pas aux soirées reprises (31 décembre et 2 janvier). Le titre doit être remplacé par une formule exacte de période, comme demandé au tour précédent.",
+    "Clôture : « gratuit ou techno » reste dans la légende. Aucune fiche ne mentionne un style techno (styles_sur_la_fiche vide sur les 8 soirées) et aucune soirée n'est gratuite (aucun prix à 0 dans les fiches). La correction demandée n'a pas été appliquée.",
+    "Clôture : « Ce soir, ce week-end » annonce une période non tirée des fiches (les dates reprises sont les 31 décembre et 2 janvier). Ce n'est pas une date sourcée."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La legende contient des faits qui ne sont pas sur les fiches. Le titre « Où sortir cette semaine » et l'accroche « Ce soir, ce week-end » annoncent une période qui ne correspond pas aux soirées reprises (31 décembre et 2 janvier). La clôture écrit « gratuit ou techno » alors qu'aucune fiche ne mentionne de style techno (styles_sur_la_fiche vides) et qu'aucune soirée n'est gratuite. La soirée 8 est annoncée à 25 € alors que la fiche indique 20/25 €. La correction demandée au tour précédent n'a pas été appliquée. Les visuels officiels ne sont pas fournis, et le post annonce dix images pour huit soirées.",
+   "corrections": [
+    "Remplacer le titre « Où sortir cette semaine » par une formule exacte de période tirée des fiches (31 décembre et 2 janvier), et retirer « cette semaine ».",
+    "Retirer « Ce soir, ce week-end, gratuit ou techno » de la clôture et la remplacer par une formule sans style ni gratuité absents des fiches.",
+    "Soirée 8 : écrire la fourchette exacte de la fiche (20/25 €) au lieu de 25 €.",
+    "Ne reprendre aucun style qui ne figure pas sur la fiche de la soirée concernée.",
+    "Aligner le nombre d'images sur le nombre de soirées présentées (dix images annoncées pour huit soirées).",
+    "Fournir les visuels officiels (affiches ou vraies photos) pour chaque image, sans nom seul sur une photo d'ambiance.",
+    "Vérifier que les soirées reprises n'ont pas été publiées il y a moins de 10 jours (posts des 24 et 25 décembre) et soumettre une nouvelle version à vérification des faits."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Raison bloquante : la légende contient des faits absents des fiches. Le titre « Où sortir cette semaine » et l'accroche « Ce soir, ce week-end » annoncent une période qui ne correspond pas aux soirées reprises (31 décembre et 2 janvier). La clôture écrit « gratuit ou techno » alors que styles_sur_la_fiche est vide sur les huit soirées et qu'aucune soirée n'est gratuite. La soirée 8 est annoncée à 25 € alors que la fiche indique 20/25 €. La correction demandée au tour précédent n'a pas été appliquée, la vérification des faits est négative, et la rédaction en chef refuse. Le post annonce aussi dix images pour huit soirées, sans visuels officiels fournis.",
+   "corrections": [
+    "Remplacer le titre « Où sortir cette semaine » par une formule exacte de période tirée des fiches (31 décembre et 2 janvier) et retirer « cette semaine ».",
+    "Retirer « Ce soir, ce week-end, gratuit ou techno » de la clôture et la remplacer par une formule sans période, style ou gratuité absents des fiches.",
+    "Soirée 8 : écrire la fourchette exacte de la fiche (20/25 €) au lieu de 25 €.",
+    "Ne reprendre aucun style qui ne figure pas sur la fiche de la soirée concernée, notamment Afro House et Tech House pour la soirée 1 tant qu'ils ne sont pas confirmés par la source.",
+    "Aligner le nombre d'images sur le nombre de soirées présentées (dix images annoncées pour huit soirées).",
+    "Fournir les visuels officiels (affiches ou vraies photos) pour chaque image, sans nom seul sur une photo d'ambiance.",
+    "Reprendre la relecture des soirées 1, 3, 4 et 6 (source_illisible) pour confirmer date, heure, lieu, prix et artistes avant nouvelle version.",
+    "Vérifier que les soirées reprises n'ont pas été publiées il y a moins de 10 jours (posts des 24 et 25 décembre) et soumettre une nouvelle version à vérification des faits."
+   ]
+  },
+  "avis": [
+   {
+    "id": "florian-pereira",
+    "nom": "Florian Pereira",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Où sortir cette semaine » reste dans le post alors que le tour précédent demandait une formule de période exacte (31 décembre et 2 janvier), et la légende garde « Ce soir, ce week-end, gratuit ou techno », qui reprend un style et une gratuité absents des fiches : c'est une violation directe des règles du directeur, pas un détail.",
+     "Soirée 8 : la fiche indique 20/25 € mais le champ prix affiche 25 et la correction demandée (fourchette exacte) n'a pas été faite ; le post ne tient donc pas sa promesse de prix sur ce point. Les visuels officiels des dix images ne sont toujours pas fournis, et les soirées reprises n'ont pas été recoupées avec les posts du 24 et 25 décembre pour le délai de 10 jours.",
+     "Côté performance, les posts « incontournables commercial » des 24 et 25 décembre ont fait 179 et 163 de portée, zéro enregistrement, zéro partage, alors que la variante techno a fait 444. On reprend le même moule qui ne marche pas, avec un titre générique : il faut un angle qui divise, pas une liste."
+    ],
+    "risque": "Publier tel quel expose Teufy à une contradiction directe avec les règles écrites (titre et clôture non conformes, prix faux sur la soirée 8, visuels de type nom seul ou absents) et à un post qui se fait déjà ignorer par le flux, avec une portée qui s'effondre encore plus si le titre reste générique.",
+    "amelioration": "Remplacer le titre par « Le 31 décembre et le 2 janvier » ou « Nouvel an sur la Côte d'Azur : 31 décembre et 2 janvier », retirer « cette semaine » et « gratuit ou techno » de la légende, corriger le prix de la soirée 8 en 20/25 € d'après la fiche, ne garder que les styles présents dans chaque fiche, vérifier l'historique des soirées reprises, intégrer les dix visuels officiels, puis proposer une variante d'angle polémique (par exemple « Jimmy'z ou Twiga : lequel tu assumes pour le réveillon ? ») qui tienne la promesse des dates et des prix."
+   },
+   {
+    "id": "mia-leroy",
+    "nom": "Mia Leroy",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections du tour précédent ne sont pas appliquées : le titre reste « Où sortir cette semaine » alors que les dates sont le 31 décembre et le 2 janvier, et la clôture garde « gratuit ou techno » alors que ni style ni gratuité n'apparaissent sur les fiches. Le test des 15 000 ne passe pas : le post ne tient pas la promesse de son titre.",
+     "La clôture « Ce soir, ce week-end » ne correspond à aucune soirée listée (31 décembre et 2 janvier), et le titre promet une semaine qui n'est pas celle des soirées. Sur des chiffres récents, les incontournables commerciaux plafonnent entre 163 et 179 de portée avec zéro enregistrement, alors que le format prêt à l'emploi du 19 décembre fait 875 de portée et 3 enregistrements : le format ne se défend pas tel quel. Les visuels officiels ne sont pas fournis pour les dix images, et la vérification des chevauchements avec les posts des 24 et 25 décembre (règle des 10 jours) n'est pas documentée."
+    ],
+    "risque": "Publier un post dont le titre et la clôture affirment une période et un style non confirmés par les fiches, avec des visuels non fournis : cela expose Teufy à une publication non conforme aux règles du directeur et à un post sans enregistrements ni partages.",
+    "amelioration": "Remplacer le titre par « Les soirées du 31 décembre et du 2 janvier », retirer « cette semaine » et « gratuit ou techno » de la légende et de la clôture, puis remplacer la clôture par « Toutes les dates et tarifs sont sur teufyparty.com ». Fournir les affiches officielles pour les dix images, vérifier que les soirées reprises n'apparaissent pas dans les posts des 24 et 25 décembre, et soumettre une nouvelle version à vérification des faits."
+   },
+   {
+    "id": "loic-guerin",
+    "nom": "Loïc Guerin",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les corrections demandées au tour précédent ne sont pas appliquées : le titre « Où sortir cette semaine » et l'accroche « cette semaine » restent, alors que la période exacte (31 décembre et 2 janvier) était exigée.",
+     "La clôture garde « Ce soir, ce week-end, gratuit ou techno », alors que « gratuit ou techno » a été explicitement retiré et qu'aucun style ne figure sur les fiches (styles_sur_la_fiche vides).",
+     "Le post annonce 10 images mais ne présente que 8 soirées, sans visuels officiels ni vraies photos fournis ; le robot ne peut donc pas prouver le test des 15 000 ni la règle du sujet montré en vrai. Le risque de répétition avec les posts du 20 décembre et des 24-25 décembre n'est pas vérifié."
+    ],
+    "risque": "Publier en l'état, c'est repousser une dizaine de soirées déjà annoncées dans les posts récents, avec un titre faux sur la période et une clôture qui cite un style absent des fiches : une erreur de fait visible par 15 000 jeunes de la Côte d'Azur, et un compte qui se fait remarquer pour de mauvaises raisons.",
+    "amelioration": "Remplacer le titre et la clôture par la période exacte et les seuls éléments des fiches, aligner le nombre d'images sur les 8 soirées, fournir les affiches officielles pour chaque visuel, vérifier l'historique des 10 derniers jours, puis soumettre une nouvelle version à la vérification des faits."
+   },
+   {
+    "id": "samy-camara",
+    "nom": "Samy Camara",
+    "pole": "evenementiel",
+    "poste": "Ancien physio de club",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir cette semaine » et l'accroche « cette semaine » ne tiennent pas la promesse : les soirées couvrent le 31 décembre et le 2 janvier, et la légende garde « Ce soir, ce week-end », ce qui contredit la règle de période exacte. C'est une correction demandée au tour précédent qui n'a pas été faite.",
+     "La clôture « gratuit ou techno » reprend un style absent des fiches (styles_sur_la_fiche vides partout) et une gratuité qui n'existe dans aucune soirée listée. Ça passe la vérification des faits de travers, et la demande de retirer cette phrase est restée lettre morte.",
+     "Dix images annoncées sans aucun visuel officiel fourni ni décrit : on ne montre ni affiche ni vraie photo des soirées, alors que la règle impose le sujet en vrai. Et sur les soirées 1, 3, 4 et 6, la relecture est « source_illisible », donc à vérifier à nouveau avant toute nouvelle version."
+    ],
+    "risque": "Publier tel quel, c'est afficher une période fausse sur un compte de 17 à 30 ans de la Côte d'Azur, avec un style non confirmé et sans visuels officiels : on perd la confiance de l'audience et on se fait reprendre par le directeur. Les chiffres du tour précédent (portée 163 à 179 sur les posts commerciaux) ne plaident pas pour un risque de sur-exposition, mais une erreur visible sur une soirée pro se voit tout de suite.",
+    "amelioration": "Titre « Où sortir le 31 décembre et le 2 janvier » ; retirer « cette semaine » et « Ce soir, ce week-end » de la légende ; remplacer la clôture par « Toutes les dates sur teufyparty.com » ; retirer « gratuit ou techno » ; fournir les affiches officielles ou les vraies photos pour les dix images, avec les comptes vérifiés tagués ; vérifier que les soirées reprises n'ont pas été publiées il y a moins de 10 jours ; puis soumettre une nouvelle version à vérification des faits."
+   },
+   {
+    "id": "dounia-esposito",
+    "nom": "Dounia Esposito",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les corrections du tour précédent ne sont pas appliquées : le titre reste « Où sortir cette semaine », alors que les soirées sont le 31 décembre et le 2 janvier, et la clôture garde « gratuit ou techno ». Aucune fiche ne mentionne de soirée gratuite ni de style techno, donc c'est une information inventée, interdite par la règle du directeur.",
+     "Le post annonce 10 images, mais aucun visuel officiel n'est fourni. Sans affiche officielle ou vraie photo, on risque le nom seul sur une image d'ambiance, ce qui est exactement ce que le directeur interdit. Au test des 15 000 jeunes, un carrousel sans affiches ne fait ni pro, ni envie.",
+     "Quatre soirées (1, 3, 4 et 6) ont une relecture « source_illisible » : date, prix et artistes ne sont ni confirmés ni contredits. Le robot ne peut pas les vérifier. Mon scepticisme habituel me pousse à demander la source avant de les publier, et je ne le fais pas sans elle. Les posts des 24 et 25 décembre étaient déjà centrés sur le week-end, donc le délai de 10 jours doit être vérifié."
+    ],
+    "risque": "Publier en l'état affiche un titre faux sur la période, une promesse de soirée gratuite ou techno qui n'existe pas dans les fiches, et des soirées reprises sans contrôle du délai de 10 jours. Le tout sur un compte où la portée est déjà faible (163 à 214 vues sur les posts commerciaux récents) : la moindre erreur se voit, et le post ne se vend pas.",
+    "amelioration": "Remplacer le titre par « Les soirées du 31 décembre et du 2 janvier », supprimer « cette semaine » et « gratuit ou techno » de la légende, ne garder que les dates, heures et prix tirés des fiches, fournir les 10 visuels officiels (affiches ou vraies photos) et retirer ou confirmer les soirées 1, 3, 4 et 6 avant de soumettre une nouvelle version à vérification des faits."
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections du tour précédent ne sont pas appliquées : le titre « Où sortir cette semaine » et « cette semaine » restent, alors que la période réelle est le 31 décembre et le 2 janvier. Un post qui promet « cette semaine » et liste des dates de fin décembre et début janvier ne tient pas la promesse de son titre.",
+     "La clôture reprend « gratuit ou techno » alors que la demande était de la retirer, et aucune soirée de la liste n'est gratuite ni présentée comme techno sur sa fiche. C'est une promesse fausse, pas un détail de style. « Ce soir, ce week-end » est aussi faux pour une liste de réveillon.",
+     "Le format commercial tourne mal sur Teufy : « Ton week-end est réglé » a fait 179 de portée et « Où sortir ce week-end » 163, sans enregistrement. Ce post reprend la même mécanique avec huit soirées et dix visuels, sans visuel officiel fourni. Sans affiches ou vraies photos, on ne peut pas passer le test des 15 000 personnes sur la DA ni vérifier le rendu."
+    ],
+    "risque": "Publier tel quel fait passer une promesse fausse (« cette semaine », « gratuit ou techno ») et des visuels non vérifiés, avec un risque de bad buzz et de non-respect des règles du directeur. Il faut aussi vérifier dans l'historique que ces soirées n'ont pas été reprises il y a moins de 10 jours, ce que le post ne permet pas de confirmer.",
+    "amelioration": "Titre « 31 décembre et 2 janvier : 8 soirées sur la Côte d'Azur » ; retirer « cette semaine », « ce soir », « ce week-end » et « gratuit ou techno » ; clôture « Toutes les dates et tarifs sont sur teufyparty.com » ; ne garder que les dates, heures et prix tirés des fiches (soirée 8 à 23:59 et 20/25 €) ; fournir les affiches officielles pour les dix images, sans nom seul sur une photo d'ambiance ; vérifier l'historique des 10 jours et soumettre une nouvelle version à la vérification des faits."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Où sortir cette semaine » et « cette semaine » dans la légende ne tiennent pas la promesse : les soirées couvrent le 31 décembre et le 2 janvier, donc une formule exacte de période est obligatoire. La correction du tour précédent n'a pas été faite.",
+     "La soirée 8 est annoncée à 25 € alors que la fiche indique 20/25 €, et la clôture « gratuit ou techno » reste en place alors que ces mots ne figurent pas sur les fiches. Ce sont des informations inventées au sens du règlement, et le « techno » n'a aucune source.",
+     "Aucun visuel n'est joint à ce post, donc je ne peux pas valider lisibilité, DA ni rendu pro des dix images. Le test des 15 000 ne peut pas être passé sans affiches officielles ou vraies photos, et une grille sans visuel réel ne donne pas envie de sortir. Je ne peux pas juger la couverture sur ce qui n'a pas été fourni."
+    ],
+    "risque": "Publier en l'état expose Teufy à des informations non conformes à la fiche (prix de la soirée 8, styles, titre de période faux) et à une grille sans visuels officiels, ce qui peut nuire à la crédibilité de l'agenda auprès de 15 000 jeunes de la Côte d'Azur. Les soirées reprises doivent aussi être vérifiées contre l'historique des posts des 24 et 25 décembre pour respecter la règle des 10 jours.",
+    "amelioration": "Remplacer le titre par « 31 décembre et 2 janvier », retirer « cette semaine » et « gratuit ou techno » de la légende et de la clôture, afficher 20/25 € pour la soirée 8 tirée de la fiche, supprimer tout style absent des fiches, fournir les dix affiches officielles ou vraies photos (aucun nom seul sur une photo d'ambiance), vérifier l'historique des 24 et 25 décembre, puis soumettre une nouvelle version à vérification des faits."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Où sortir cette semaine » et la clôture « Ce soir, ce week-end, gratuit ou techno » restent dans le post, alors que la consigne était de les retirer : la période est fausse (31 décembre et 2 janvier) et « techno » ou « gratuit » ne figurent sur aucune fiche (styles_sur_la_fiche vides, aucune soirée gratuite).",
+     "Les visuels ne sont pas joints : impossible de vérifier que les dix images sont les affiches officielles ou de vraies photos, ni de juger lisibilité, DA crème/corail ou envie dans la grille. Sans ces visuels, le post ne passe pas le contrôle.",
+     "Le contenu factuel est globalement cohérent avec les fiches (dates, heures, prix 50 €, 55 €, 15,99 €, 40 €, 14,69 €, 150 €, comptes tagués vérifiés), mais la soirée 8 n'affiche pas la fourchette 20/25 € demandée, et il faut vérifier dans l'historique que les soirées reprises n'ont pas été publiées il y a moins de 10 jours (posts des 24 et 25 décembre)."
+    ],
+    "risque": "Publier tel quel expose Teufy à une annonce datée ou fausse (titre « cette semaine » alors que les soirées sont le 31 décembre et le 2 janvier), à une mention de techno absente des fiches, et à une publication sans visuels vérifiés, ce qui contredit la règle des vraies affiches et la DA de la grille.",
+    "amelioration": "Remplacer le titre par « Où sortir le 31 décembre et le 2 janvier », supprimer « cette semaine » et « gratuit ou techno » de la clôture, afficher 20/25 € pour la soirée 8, joindre les affiches officielles ou vraies photos pour les dix images (sans nom seul sur une photo d'ambiance), vérifier l'historique des 10 jours, puis soumettre une nouvelle version à la vérification des faits."
+   }
+  ],
+  "debat": [
+   {
+    "id": "florian-pereira",
+    "repond_a": "mia-leroy",
+    "argument": "Mia a raison sur le fond : le titre et la clôture ne tiennent pas la promesse des fiches. J'ajoute un point précis : la clôture « Ce soir, ce week-end » n'a de sens pour aucune soirée listée, qui tombent le 31 décembre et le 2 janvier. Une formule exacte de période règle les deux problèmes d'un coup, et ça se corrige sans refonte. Je reste sur corriger, pas refuser, tant que la correction est faite.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mia-leroy",
+    "repond_a": "florian-pereira",
+    "argument": "Florian a raison sur la clôture « gratuit ou techno ». Je lui réponds sur le format : les chiffres des incontournables commerciaux (163 à 179 de portée, zéro enregistrement) contre 875 de portée et 3 enregistrements pour le format prêt à l'emploi du 19 décembre. Changer le titre ne suffit pas, il faut changer l'angle. Je maintiens corriger : on reprend la liste avec une période exacte et un angle, puis on soumet à nouveau.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "loic-guerin",
+    "repond_a": "noah-perrin",
+    "argument": "Noah a raison sur la soirée 8 : la fiche indique 20/25 € et le champ affiche 25, ce qui fait une promesse de prix fausse. J'ajoute que mon point sur les dix images reste valable : huit soirées pour dix visuels annoncés. Ces défauts sont mécaniques et corrigeables. Je passe de refuser à corriger, à condition que les visuels officiels soient fournis et le nombre d'images aligné sur les soirées.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-camara",
+    "repond_a": "dylan-lemoine",
+    "argument": "Dylan a raison de dire que « cette semaine » et « gratuit ou techno » sont faux. Je pousse plus loin : sur les soirées 1, 3, 4 et 6, la relecture est source_illisible, donc date, prix et artistes ne sont ni confirmés ni contredits. Sur la soirée 1, la description parle d'Afro House et de Tech House alors que styles_sur_la_fiche est vide : on ne peut pas reprendre ce style sans le confirmer. Je maintiens refuser tant que ces points ne sont pas vérifiés à nouveau.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dounia-esposito",
+    "repond_a": "loic-guerin",
+    "argument": "Loïc a raison sur l'écart entre dix images annoncées et huit soirées listées : c'est une promesse de contenu que le post ne tient pas. Sans affiches officielles ni vraies photos, on risque le nom seul sur une image d'ambiance, ce que le directeur interdit. Je maintiens refuser tant que le nombre d'images et les visuels ne sont pas réglés, et que la période et la clôture ne sont pas corrigées.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dylan-lemoine",
+    "repond_a": "florian-pereira",
+    "argument": "Florian a raison de dire que le format tourne mal, mais attention à la conclusion : la variante techno a fait 444 de portée, et elle ne peut pas servir de modèle puisque le style techno n'est sur aucune fiche. Un angle qui divise n'est pas une licence pour inventer un style. Je reste sur corriger : on garde les soirées confirmées, on retire toute mention de style absente des fiches, et on change le titre.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison de dire que le contenu factuel est globalement cohérent avec les fiches, et je lui concède les prix 50 €, 55 €, 15,99 €, 40 € et 14,69 €. Mais elle ne peut pas dire que le post est bon en l'état : la soirée 8 reste à 25 € au lieu de 20/25 €, et le titre et la clôture restent faux. La cohérence globale ne rattrape pas ces erreurs. Je maintiens corriger, pas publier.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "noah-perrin",
+    "argument": "Noah a raison sur la soirée 8 : j'avais survolé la fourchette 20/25 €, et c'est une erreur de prix sur une fiche. J'accepte la correction. Je maintiens que la période exacte doit être écrite : le 31 décembre et le 2 janvier, pas « cette semaine ». Sans visuels officiels fournis, je ne peux pas valider la DA crème et corail, donc je reste sur corriger.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "louis-saidi",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "florian-pereira",
+    "mia-leroy",
+    "loic-guerin",
+    "samy-camara",
+    "dounia-esposito",
+    "dylan-lemoine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix3",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Du 31 décembre au 2 janvier\n\nLe plan est là, la tenue c'est ton problème. Envoie-le à celui qui décide jamais.\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le nouvel an des Frenchy · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\n@frenchy_prod @aperodesfrenchy\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice\n@highclubnice\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Retrouve tout l'agenda sur teufyparty.com\n\n#TeufyParty #cannesbynight #nouvelancotedazur #clubbing"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre « Où sortir cette semaine » : la période réelle des soirées va du 31 décembre au 2 janvier, la promesse « cette semaine » n'est pas tenue par les fiches et la correction demandée n'est pas appliquée. ; nb_images annoncé à 10 alors que le post présente 8 soirées : le nombre d'images doit correspondre au nombre de soirées. ; Dix jours : le dossier indique que des soirées de ce post ont été publiées les 24 et 25 décembre ; le post ne démontre pas que la règle des 10 jours est respectée, la vérification demandée n'est pas faite. ; Soirée 8 (LE CRIME TICKETS HIGH CLUB) : la correction demandée sur la fourchette de prix (20/25 €) n'est pas appliquée, la fiche ne donne pas de prix unique fiable (prix 25 contre « Ticket 20/25€ » dans la description).",
+  "le": "2026-12-28T20:36:25.280Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 6,
+   "refuser": 2
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre « Où sortir cette semaine » : la période réelle des soirées va du 31 décembre au 2 janvier, la promesse « cette semaine » n'est pas tenue par les fiches et la correction demandée n'est pas appliquée.",
+    "nb_images annoncé à 10 alors que le post présente 8 soirées : le nombre d'images doit correspondre au nombre de soirées.",
+    "Dix jours : le dossier indique que des soirées de ce post ont été publiées les 24 et 25 décembre ; le post ne démontre pas que la règle des 10 jours est respectée, la vérification demandée n'est pas faite.",
+    "Soirée 8 (LE CRIME TICKETS HIGH CLUB) : la correction demandée sur la fourchette de prix (20/25 €) n'est pas appliquée, la fiche ne donne pas de prix unique fiable (prix 25 contre « Ticket 20/25€ » dans la description)."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende corrigée ne contient plus de prix ni d'heure erronés : les heures et tarifs repris (19h00 à 50 €, 22h00 à 55 €, 22h00 à 15,99 €, 23h00 à 40 €, 23h30 à 14,69 €, 01h00 à 150 €) correspondent aux fiches. Le fait écrit en tête du post, « Où sortir cette semaine », reste faux : les soirées couvrent du 31 décembre au 2 janvier, pas la semaine en cours, et la correction demandée au tour précédent n'est pas appliquée sur le titre du post. Le nombre d'images annoncé (10) ne correspond pas aux 8 soirées présentées, et aucun visuel officiel n'est fourni pour vérifier que les images ne contiennent pas de nom seul sur une photo d'ambiance. Le délai de 10 jours n'est pas démontré alors que des soirées ont déjà été publiées les 24 et 25 décembre.",
+   "corrections": [
+    "Remplacer le titre « Où sortir cette semaine » par une formule exacte de période tirée des fiches, par exemple « Où sortir du 31 décembre au 2 janvier », et retirer « cette semaine » du titre comme de l'accroche.",
+    "Aligner le nombre d'images (10) sur le nombre de soirées présentées (8), ou ajouter les deux soirées manquantes avec leurs fiches.",
+    "Fournir pour chaque image l'affiche officielle ou une vraie photo de la soirée, sans nom seul sur une photo d'ambiance.",
+    "Vérifier dans l'historique que les soirées reprises (dont celles des posts des 24 et 25 décembre) ne repassent pas avant 10 jours, puis soumettre une nouvelle version à vérification des faits.",
+    "Garder la légende actuelle sans ajouter de style ni de gratuité absents des fiches, et ne pas indiquer de prix pour la soirée 8 tant que la fourchette 20/25 € de la fiche n'est pas reprise exactement."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Le titre du post reste « Où sortir cette semaine » alors que les soirées couvrent du 31 décembre au 2 janvier : c'est un fait faux, et la correction demandée au tour précédent n'est pas appliquée. Le nombre d'images annoncé (10) ne correspond pas aux 8 soirées présentées. Aucun visuel officiel n'est fourni pour vérifier l'absence de nom seul sur une photo d'ambiance. Le délai de 10 jours n'est pas démontré alors que des soirées de ce post ont déjà été publiées les 24 et 25 décembre. La rédaction en chef a refusé le post pour ces mêmes raisons.",
+   "corrections": [
+    "Remplacer le titre « Où sortir cette semaine » par une formule exacte de période tirée des fiches, par exemple « Où sortir du 31 décembre au 2 janvier », et retirer « cette semaine » du titre comme de l'accroche.",
+    "Aligner le nombre d'images (10) sur le nombre de soirées présentées (8), ou ajouter les soirées manquantes avec leurs fiches.",
+    "Fournir pour chaque image l'affiche officielle ou une vraie photo de la soirée, sans nom seul sur une photo d'ambiance.",
+    "Vérifier dans l'historique que les soirées reprises, dont celles des posts des 24 et 25 décembre, ne repassent pas avant 10 jours, puis soumettre une nouvelle version à vérification des faits.",
+    "Garder la légende actuelle sans ajouter de style ni de gratuité absents des fiches, et ne pas indiquer de prix pour la soirée 8 tant que la fourchette 20/25 € de la fiche n'est pas reprise exactement."
+   ]
+  },
+  "avis": [
+   {
+    "id": "florian-pereira",
+    "nom": "Florian Pereira",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Où sortir cette semaine » reste dans le post alors que le tour précédent demandait une formule de période exacte (31 décembre et 2 janvier), et la légende garde « Ce soir, ce week-end, gratuit ou techno », qui reprend un style et une gratuité absents des fiches : c'est une violation directe des règles du directeur, pas un détail.",
+     "Soirée 8 : la fiche indique 20/25 € mais le champ prix affiche 25 et la correction demandée (fourchette exacte) n'a pas été faite ; le post ne tient donc pas sa promesse de prix sur ce point. Les visuels officiels des dix images ne sont toujours pas fournis, et les soirées reprises n'ont pas été recoupées avec les posts du 24 et 25 décembre pour le délai de 10 jours.",
+     "Côté performance, les posts « incontournables commercial » des 24 et 25 décembre ont fait 179 et 163 de portée, zéro enregistrement, zéro partage, alors que la variante techno a fait 444. On reprend le même moule qui ne marche pas, avec un titre générique : il faut un angle qui divise, pas une liste."
+    ],
+    "risque": "Publier tel quel expose Teufy à une contradiction directe avec les règles écrites (titre et clôture non conformes, prix faux sur la soirée 8, visuels de type nom seul ou absents) et à un post qui se fait déjà ignorer par le flux, avec une portée qui s'effondre encore plus si le titre reste générique.",
+    "amelioration": "Remplacer le titre par « Le 31 décembre et le 2 janvier » ou « Nouvel an sur la Côte d'Azur : 31 décembre et 2 janvier », retirer « cette semaine » et « gratuit ou techno » de la légende, corriger le prix de la soirée 8 en 20/25 € d'après la fiche, ne garder que les styles présents dans chaque fiche, vérifier l'historique des soirées reprises, intégrer les dix visuels officiels, puis proposer une variante d'angle polémique (par exemple « Jimmy'z ou Twiga : lequel tu assumes pour le réveillon ? ») qui tienne la promesse des dates et des prix."
+   },
+   {
+    "id": "mia-leroy",
+    "nom": "Mia Leroy",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections du tour précédent ne sont pas appliquées : le titre reste « Où sortir cette semaine » alors que les dates sont le 31 décembre et le 2 janvier, et la clôture garde « gratuit ou techno » alors que ni style ni gratuité n'apparaissent sur les fiches. Le test des 15 000 ne passe pas : le post ne tient pas la promesse de son titre.",
+     "La clôture « Ce soir, ce week-end » ne correspond à aucune soirée listée (31 décembre et 2 janvier), et le titre promet une semaine qui n'est pas celle des soirées. Sur des chiffres récents, les incontournables commerciaux plafonnent entre 163 et 179 de portée avec zéro enregistrement, alors que le format prêt à l'emploi du 19 décembre fait 875 de portée et 3 enregistrements : le format ne se défend pas tel quel. Les visuels officiels ne sont pas fournis pour les dix images, et la vérification des chevauchements avec les posts des 24 et 25 décembre (règle des 10 jours) n'est pas documentée."
+    ],
+    "risque": "Publier un post dont le titre et la clôture affirment une période et un style non confirmés par les fiches, avec des visuels non fournis : cela expose Teufy à une publication non conforme aux règles du directeur et à un post sans enregistrements ni partages.",
+    "amelioration": "Remplacer le titre par « Les soirées du 31 décembre et du 2 janvier », retirer « cette semaine » et « gratuit ou techno » de la légende et de la clôture, puis remplacer la clôture par « Toutes les dates et tarifs sont sur teufyparty.com ». Fournir les affiches officielles pour les dix images, vérifier que les soirées reprises n'apparaissent pas dans les posts des 24 et 25 décembre, et soumettre une nouvelle version à vérification des faits."
+   },
+   {
+    "id": "loic-guerin",
+    "nom": "Loïc Guerin",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les corrections demandées au tour précédent ne sont pas appliquées : le titre « Où sortir cette semaine » et l'accroche « cette semaine » restent, alors que la période exacte (31 décembre et 2 janvier) était exigée.",
+     "La clôture garde « Ce soir, ce week-end, gratuit ou techno », alors que « gratuit ou techno » a été explicitement retiré et qu'aucun style ne figure sur les fiches (styles_sur_la_fiche vides).",
+     "Le post annonce 10 images mais ne présente que 8 soirées, sans visuels officiels ni vraies photos fournis ; le robot ne peut donc pas prouver le test des 15 000 ni la règle du sujet montré en vrai. Le risque de répétition avec les posts du 20 décembre et des 24-25 décembre n'est pas vérifié."
+    ],
+    "risque": "Publier en l'état, c'est repousser une dizaine de soirées déjà annoncées dans les posts récents, avec un titre faux sur la période et une clôture qui cite un style absent des fiches : une erreur de fait visible par 15 000 jeunes de la Côte d'Azur, et un compte qui se fait remarquer pour de mauvaises raisons.",
+    "amelioration": "Remplacer le titre et la clôture par la période exacte et les seuls éléments des fiches, aligner le nombre d'images sur les 8 soirées, fournir les affiches officielles pour chaque visuel, vérifier l'historique des 10 derniers jours, puis soumettre une nouvelle version à la vérification des faits."
+   },
+   {
+    "id": "samy-camara",
+    "nom": "Samy Camara",
+    "pole": "evenementiel",
+    "poste": "Ancien physio de club",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir cette semaine » et l'accroche « cette semaine » ne tiennent pas la promesse : les soirées couvrent le 31 décembre et le 2 janvier, et la légende garde « Ce soir, ce week-end », ce qui contredit la règle de période exacte. C'est une correction demandée au tour précédent qui n'a pas été faite.",
+     "La clôture « gratuit ou techno » reprend un style absent des fiches (styles_sur_la_fiche vides partout) et une gratuité qui n'existe dans aucune soirée listée. Ça passe la vérification des faits de travers, et la demande de retirer cette phrase est restée lettre morte.",
+     "Dix images annoncées sans aucun visuel officiel fourni ni décrit : on ne montre ni affiche ni vraie photo des soirées, alors que la règle impose le sujet en vrai. Et sur les soirées 1, 3, 4 et 6, la relecture est « source_illisible », donc à vérifier à nouveau avant toute nouvelle version."
+    ],
+    "risque": "Publier tel quel, c'est afficher une période fausse sur un compte de 17 à 30 ans de la Côte d'Azur, avec un style non confirmé et sans visuels officiels : on perd la confiance de l'audience et on se fait reprendre par le directeur. Les chiffres du tour précédent (portée 163 à 179 sur les posts commerciaux) ne plaident pas pour un risque de sur-exposition, mais une erreur visible sur une soirée pro se voit tout de suite.",
+    "amelioration": "Titre « Où sortir le 31 décembre et le 2 janvier » ; retirer « cette semaine » et « Ce soir, ce week-end » de la légende ; remplacer la clôture par « Toutes les dates sur teufyparty.com » ; retirer « gratuit ou techno » ; fournir les affiches officielles ou les vraies photos pour les dix images, avec les comptes vérifiés tagués ; vérifier que les soirées reprises n'ont pas été publiées il y a moins de 10 jours ; puis soumettre une nouvelle version à vérification des faits."
+   },
+   {
+    "id": "dounia-esposito",
+    "nom": "Dounia Esposito",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les corrections du tour précédent ne sont pas appliquées : le titre reste « Où sortir cette semaine », alors que les soirées sont le 31 décembre et le 2 janvier, et la clôture garde « gratuit ou techno ». Aucune fiche ne mentionne de soirée gratuite ni de style techno, donc c'est une information inventée, interdite par la règle du directeur.",
+     "Le post annonce 10 images, mais aucun visuel officiel n'est fourni. Sans affiche officielle ou vraie photo, on risque le nom seul sur une image d'ambiance, ce qui est exactement ce que le directeur interdit. Au test des 15 000 jeunes, un carrousel sans affiches ne fait ni pro, ni envie.",
+     "Quatre soirées (1, 3, 4 et 6) ont une relecture « source_illisible » : date, prix et artistes ne sont ni confirmés ni contredits. Le robot ne peut pas les vérifier. Mon scepticisme habituel me pousse à demander la source avant de les publier, et je ne le fais pas sans elle. Les posts des 24 et 25 décembre étaient déjà centrés sur le week-end, donc le délai de 10 jours doit être vérifié."
+    ],
+    "risque": "Publier en l'état affiche un titre faux sur la période, une promesse de soirée gratuite ou techno qui n'existe pas dans les fiches, et des soirées reprises sans contrôle du délai de 10 jours. Le tout sur un compte où la portée est déjà faible (163 à 214 vues sur les posts commerciaux récents) : la moindre erreur se voit, et le post ne se vend pas.",
+    "amelioration": "Remplacer le titre par « Les soirées du 31 décembre et du 2 janvier », supprimer « cette semaine » et « gratuit ou techno » de la légende, ne garder que les dates, heures et prix tirés des fiches, fournir les 10 visuels officiels (affiches ou vraies photos) et retirer ou confirmer les soirées 1, 3, 4 et 6 avant de soumettre une nouvelle version à vérification des faits."
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections du tour précédent ne sont pas appliquées : le titre « Où sortir cette semaine » et « cette semaine » restent, alors que la période réelle est le 31 décembre et le 2 janvier. Un post qui promet « cette semaine » et liste des dates de fin décembre et début janvier ne tient pas la promesse de son titre.",
+     "La clôture reprend « gratuit ou techno » alors que la demande était de la retirer, et aucune soirée de la liste n'est gratuite ni présentée comme techno sur sa fiche. C'est une promesse fausse, pas un détail de style. « Ce soir, ce week-end » est aussi faux pour une liste de réveillon.",
+     "Le format commercial tourne mal sur Teufy : « Ton week-end est réglé » a fait 179 de portée et « Où sortir ce week-end » 163, sans enregistrement. Ce post reprend la même mécanique avec huit soirées et dix visuels, sans visuel officiel fourni. Sans affiches ou vraies photos, on ne peut pas passer le test des 15 000 personnes sur la DA ni vérifier le rendu."
+    ],
+    "risque": "Publier tel quel fait passer une promesse fausse (« cette semaine », « gratuit ou techno ») et des visuels non vérifiés, avec un risque de bad buzz et de non-respect des règles du directeur. Il faut aussi vérifier dans l'historique que ces soirées n'ont pas été reprises il y a moins de 10 jours, ce que le post ne permet pas de confirmer.",
+    "amelioration": "Titre « 31 décembre et 2 janvier : 8 soirées sur la Côte d'Azur » ; retirer « cette semaine », « ce soir », « ce week-end » et « gratuit ou techno » ; clôture « Toutes les dates et tarifs sont sur teufyparty.com » ; ne garder que les dates, heures et prix tirés des fiches (soirée 8 à 23:59 et 20/25 €) ; fournir les affiches officielles pour les dix images, sans nom seul sur une photo d'ambiance ; vérifier l'historique des 10 jours et soumettre une nouvelle version à la vérification des faits."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Où sortir cette semaine » et « cette semaine » dans la légende ne tiennent pas la promesse : les soirées couvrent le 31 décembre et le 2 janvier, donc une formule exacte de période est obligatoire. La correction du tour précédent n'a pas été faite.",
+     "La soirée 8 est annoncée à 25 € alors que la fiche indique 20/25 €, et la clôture « gratuit ou techno » reste en place alors que ces mots ne figurent pas sur les fiches. Ce sont des informations inventées au sens du règlement, et le « techno » n'a aucune source.",
+     "Aucun visuel n'est joint à ce post, donc je ne peux pas valider lisibilité, DA ni rendu pro des dix images. Le test des 15 000 ne peut pas être passé sans affiches officielles ou vraies photos, et une grille sans visuel réel ne donne pas envie de sortir. Je ne peux pas juger la couverture sur ce qui n'a pas été fourni."
+    ],
+    "risque": "Publier en l'état expose Teufy à des informations non conformes à la fiche (prix de la soirée 8, styles, titre de période faux) et à une grille sans visuels officiels, ce qui peut nuire à la crédibilité de l'agenda auprès de 15 000 jeunes de la Côte d'Azur. Les soirées reprises doivent aussi être vérifiées contre l'historique des posts des 24 et 25 décembre pour respecter la règle des 10 jours.",
+    "amelioration": "Remplacer le titre par « 31 décembre et 2 janvier », retirer « cette semaine » et « gratuit ou techno » de la légende et de la clôture, afficher 20/25 € pour la soirée 8 tirée de la fiche, supprimer tout style absent des fiches, fournir les dix affiches officielles ou vraies photos (aucun nom seul sur une photo d'ambiance), vérifier l'historique des 24 et 25 décembre, puis soumettre une nouvelle version à vérification des faits."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Où sortir cette semaine » et la clôture « Ce soir, ce week-end, gratuit ou techno » restent dans le post, alors que la consigne était de les retirer : la période est fausse (31 décembre et 2 janvier) et « techno » ou « gratuit » ne figurent sur aucune fiche (styles_sur_la_fiche vides, aucune soirée gratuite).",
+     "Les visuels ne sont pas joints : impossible de vérifier que les dix images sont les affiches officielles ou de vraies photos, ni de juger lisibilité, DA crème/corail ou envie dans la grille. Sans ces visuels, le post ne passe pas le contrôle.",
+     "Le contenu factuel est globalement cohérent avec les fiches (dates, heures, prix 50 €, 55 €, 15,99 €, 40 €, 14,69 €, 150 €, comptes tagués vérifiés), mais la soirée 8 n'affiche pas la fourchette 20/25 € demandée, et il faut vérifier dans l'historique que les soirées reprises n'ont pas été publiées il y a moins de 10 jours (posts des 24 et 25 décembre)."
+    ],
+    "risque": "Publier tel quel expose Teufy à une annonce datée ou fausse (titre « cette semaine » alors que les soirées sont le 31 décembre et le 2 janvier), à une mention de techno absente des fiches, et à une publication sans visuels vérifiés, ce qui contredit la règle des vraies affiches et la DA de la grille.",
+    "amelioration": "Remplacer le titre par « Où sortir le 31 décembre et le 2 janvier », supprimer « cette semaine » et « gratuit ou techno » de la clôture, afficher 20/25 € pour la soirée 8, joindre les affiches officielles ou vraies photos pour les dix images (sans nom seul sur une photo d'ambiance), vérifier l'historique des 10 jours, puis soumettre une nouvelle version à la vérification des faits."
+   }
+  ],
+  "debat": [
+   {
+    "id": "florian-pereira",
+    "repond_a": "mia-leroy",
+    "argument": "Mia a raison sur le fond : le titre et la clôture ne tiennent pas la promesse des fiches. J'ajoute un point précis : la clôture « Ce soir, ce week-end » n'a de sens pour aucune soirée listée, qui tombent le 31 décembre et le 2 janvier. Une formule exacte de période règle les deux problèmes d'un coup, et ça se corrige sans refonte. Je reste sur corriger, pas refuser, tant que la correction est faite.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mia-leroy",
+    "repond_a": "florian-pereira",
+    "argument": "Florian a raison sur la clôture « gratuit ou techno ». Je lui réponds sur le format : les chiffres des incontournables commerciaux (163 à 179 de portée, zéro enregistrement) contre 875 de portée et 3 enregistrements pour le format prêt à l'emploi du 19 décembre. Changer le titre ne suffit pas, il faut changer l'angle. Je maintiens corriger : on reprend la liste avec une période exacte et un angle, puis on soumet à nouveau.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "loic-guerin",
+    "repond_a": "noah-perrin",
+    "argument": "Noah a raison sur la soirée 8 : la fiche indique 20/25 € et le champ affiche 25, ce qui fait une promesse de prix fausse. J'ajoute que mon point sur les dix images reste valable : huit soirées pour dix visuels annoncés. Ces défauts sont mécaniques et corrigeables. Je passe de refuser à corriger, à condition que les visuels officiels soient fournis et le nombre d'images aligné sur les soirées.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-camara",
+    "repond_a": "dylan-lemoine",
+    "argument": "Dylan a raison de dire que « cette semaine » et « gratuit ou techno » sont faux. Je pousse plus loin : sur les soirées 1, 3, 4 et 6, la relecture est source_illisible, donc date, prix et artistes ne sont ni confirmés ni contredits. Sur la soirée 1, la description parle d'Afro House et de Tech House alors que styles_sur_la_fiche est vide : on ne peut pas reprendre ce style sans le confirmer. Je maintiens refuser tant que ces points ne sont pas vérifiés à nouveau.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dounia-esposito",
+    "repond_a": "loic-guerin",
+    "argument": "Loïc a raison sur l'écart entre dix images annoncées et huit soirées listées : c'est une promesse de contenu que le post ne tient pas. Sans affiches officielles ni vraies photos, on risque le nom seul sur une image d'ambiance, ce que le directeur interdit. Je maintiens refuser tant que le nombre d'images et les visuels ne sont pas réglés, et que la période et la clôture ne sont pas corrigées.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dylan-lemoine",
+    "repond_a": "florian-pereira",
+    "argument": "Florian a raison de dire que le format tourne mal, mais attention à la conclusion : la variante techno a fait 444 de portée, et elle ne peut pas servir de modèle puisque le style techno n'est sur aucune fiche. Un angle qui divise n'est pas une licence pour inventer un style. Je reste sur corriger : on garde les soirées confirmées, on retire toute mention de style absente des fiches, et on change le titre.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison de dire que le contenu factuel est globalement cohérent avec les fiches, et je lui concède les prix 50 €, 55 €, 15,99 €, 40 € et 14,69 €. Mais elle ne peut pas dire que le post est bon en l'état : la soirée 8 reste à 25 € au lieu de 20/25 €, et le titre et la clôture restent faux. La cohérence globale ne rattrape pas ces erreurs. Je maintiens corriger, pas publier.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "noah-perrin",
+    "argument": "Noah a raison sur la soirée 8 : j'avais survolé la fourchette 20/25 €, et c'est une erreur de prix sur une fiche. J'accepte la correction. Je maintiens que la période exacte doit être écrite : le 31 décembre et le 2 janvier, pas « cette semaine ». Sans visuels officiels fournis, je ne peux pas valider la DA crème et corail, donc je reste sur corriger.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "victor-meziane",
+    "tom-arnaud",
+    "clement-martin",
+    "arthur-dupuis",
+    "melissa-mercier",
+    "valentin-esposito"
+   ]
+  }
+ }
+]

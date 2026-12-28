@@ -225,5 +225,246 @@
     "elsa-giraud"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix",
+   "titre": "Où sortir cette semaine",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Premier samedi de décembre. Le plan est là, la tenue c'est ton problème. Envoie-le à celui qui décide jamais.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule et Cannes cette semaine\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le nouvel an des Frenchy · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\n@frenchy_prod @aperodesfrenchy\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · minuit · 25 €\n@highclubnice\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #cannesbynight #nouvelancotedazur #toulonbynight #clubbing"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1: style absent dans fiche mais mentionné dans légende (Afro House, Tech House) ; Soirée 2: prix non fourni dans fiche mais mentionné dans légende (prix absent) ; Soirée 3: style absent dans fiche mais mentionné dans légende (disco, house, afro house) ; Soirée 4: style absent dans fiche mais mentionné dans légende (techno, house) ; Soirée 5: style absent dans fiche mais mentionné dans légende (house) ; Soirée 6: style absent dans fiche mais mentionné dans légende (hip‑hop, rap, afro house) ; Soirée 7: style absent dans fiche mais mentionné dans légende (house) ; Soirée 8: style absent dans fiche mais mentionné dans légende (house)",
+  "le": "2026-12-28T20:31:58.904Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1: style absent dans fiche mais mentionné dans légende (Afro House, Tech House)",
+    "Soirée 2: prix non fourni dans fiche mais mentionné dans légende (prix absent)",
+    "Soirée 3: style absent dans fiche mais mentionné dans légende (disco, house, afro house)",
+    "Soirée 4: style absent dans fiche mais mentionné dans légende (techno, house)",
+    "Soirée 5: style absent dans fiche mais mentionné dans légende (house)",
+    "Soirée 6: style absent dans fiche mais mentionné dans légende (hip‑hop, rap, afro house)",
+    "Soirée 7: style absent dans fiche mais mentionné dans légende (house)",
+    "Soirée 8: style absent dans fiche mais mentionné dans légende (house)"
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit des faits absents des fiches : « Premier samedi de décembre » ne correspond à aucune soirée (les dates listées sont le jeudi 31 décembre et le samedi 2 janvier) et « gratuit ou techno » cite un style qui n'apparaît dans aucune fiche (styles_sur_la_fiche vides). Le hashtag #toulonbynight renvoie à une ville absente du post. Les sources illisibles ne sont pas en cause ici, ce sont les faits écrits qui ne viennent pas des fiches.",
+   "corrections": [
+    "Remplacer l'accroche « Premier samedi de décembre » par les dates réelles tirées des fiches (jeudi 31 décembre et samedi 2 janvier) ou supprimer la formule.",
+    "Retirer le mot « techno » de la légende, car aucune fiche ne porte ce style ; ne reprendre un style que s'il figure sur la fiche de la soirée.",
+    "Retirer le hashtag #toulonbynight, Toulon n'étant pas dans le post.",
+    "Revoir le titre « Où sortir cette semaine » pour qu'il tienne la promesse de période, puisque la plupart des soirées sont le 31 décembre et une le 2 janvier.",
+    "Pour la soirée 8, écrire la fourchette exacte de la fiche (20/25 €) au lieu de 25 € seul.",
+    "Soumettre une nouvelle version avec visuels officiels, puis une nouvelle vérification des faits."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Raison bloquante : la légende contient des faits absents des fiches ou faux. Elle cite des styles musicaux (techno, house, afro house, disco, hip-hop, rap) alors que styles_sur_la_fiche est vide partout, ce qui viole la règle « un style absent de la fiche ne doit pas apparaître ». L'accroche « Premier samedi de décembre » est fausse : les soirées listées tombent le jeudi 31 décembre et le samedi 2 janvier. Le hashtag #toulonbynight renvoie à une ville absente du post. La rédaction en chef a refusé pour les mêmes motifs. Les sources illisibles ne sont pas le motif principal, mais elles restent à régler avant publication.",
+   "corrections": [
+    "Remplacer l'accroche « Premier samedi de décembre » par les dates réelles tirées des fiches (jeudi 31 décembre et samedi 2 janvier), ou supprimer la formule.",
+    "Retirer tous les styles musicaux de la légende (techno, house, afro house, disco, hip-hop, rap, tech house) sauf s'ils figurent sur la fiche de la soirée concernée.",
+    "Retirer le hashtag #toulonbynight, Toulon n'étant pas dans le post.",
+    "Revoir le titre « Où sortir cette semaine » pour qu'il tienne la promesse de période, la plupart des soirées tombant le 31 décembre et une seule le 2 janvier.",
+    "Soirée 8 : écrire la fourchette exacte de la fiche (20/25 €) et non 25 € seul.",
+    "Pour les soirées 1, 3, 4 et 6 (source illisible), obtenir une source lisible ou une confirmation de date, heure, lieu et prix avant de rééditer les prix en gras.",
+    "Soumettre une nouvelle version avec visuels officiels (affiches réelles, pas de nom seul sur photo), puis une nouvelle vérification des faits et un nouveau vote."
+   ]
+  },
+  "avis": [
+   {
+    "id": "lou-ndiaye",
+    "nom": "Lou Ndiaye",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des styles musicaux (techno, afro house) qui ne sont pas présents dans les fiches ; violation de la règle « aucun style absent de la fiche ».",
+     "Le post utilise le ton provocateur et la phrase « Envoie‑le à celui qui décide jamais » qui peut être perçu comme non professionnel et ne respecte pas la ligne éditoriale stricte de Teufy.",
+     "Des informations de prix et d’heure sont floues ou manquantes (ex. soirée 2 sans prix, plusieurs \"source_illisible\"), ce qui contrevient à l’obligation de tenir la promesse du titre et de fournir des données vérifiées."
+    ],
+    "risque": "Non‑conformité aux exigences du directeur : affichage d’informations non confirmées ou style non indiqué, ce qui peut entraîner un refus de diffusion et nuire à la crédibilité de Teufy auprès des partenaires vérifiés.",
+    "amelioration": "Revoir chaque ligne du post en ne conservant que les soirées dont toutes les données (date, heure, lieu, prix, styles) sont confirmées, supprimer les mentions de styles non présents sur les fiches, et reformuler la légende avec un ton plus neutre et professionnel tout en taguant les comptes Instagram vérifiés."
+   },
+   {
+    "id": "leila-chaouch",
+    "nom": "Leïla Chaouch",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte indique \"Premier samedi de décembre\" alors que le 31 décembre 2026 tombe un jeudi, créant une incohérence de date qui peut semer le doute chez les étudiants.",
+     "Certaines soirées mentionnent des prix et des horaires qui ne sont pas confirmés par les sources (statut \"source_illisible\"), ce qui contrevient à la règle de ne publier que des informations vérifiées.",
+     "Le post regroupe trop d'événements différents (8 soirées) dans un seul carrousel de 10 images, ce qui dilue le message et réduit l'impact auprès de la cible étudiante."
+    ],
+    "risque": "Diffusion d'informations erronées ou non confirmées, ce qui peut nuire à la crédibilité de Teufy auprès des 15 000 jeunes ciblés et entraîner des signalements ou un désengagement.",
+    "amelioration": "Réviser la légende pour corriger la référence temporelle (ex. \"Ce week-end du 31 décembre\"), ne conserver que les soirées dont les dates, heures, lieux et prix sont confirmés, et limiter le carrousel à 4‑5 événements clés avec leurs affiches officielles, en taguant systématiquement les comptes Instagram vérifiés."
+   },
+   {
+    "id": "sabrina-colombo",
+    "nom": "Sabrina Colombo",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte contient des informations non confirmées (prix, horaires) provenant de pages protégées, ce qui viole la règle de non-invention et risque de diffuser des données erronées.",
+     "Le post mélange plusieurs formats (incontournables, commercial) et inclut trop d'événements, ce qui dilue le message et ne respecte pas la promesse de titre (seulement la semaine).",
+     "La légende mentionne des hashtags génériques (#cannesbynight, #toulonbynight) qui ne correspondent pas aux lieux listés, créant une incohérence visuelle et de contenu."
+    ],
+    "risque": "Diffusion d’informations non vérifiées pouvant entraîner une perte de confiance et un risque juridique.",
+    "amelioration": "Séparer les soirées en plusieurs posts ciblés, vérifier chaque donnée via la source officielle, et adapter la légende pour qu’elle reflète uniquement les événements confirmés avec les hashtags appropriés."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende contient des références à des événements hors de la période annoncée (ex. “Premier samedi de décembre” alors que la plupart des soirées sont le 31 décembre). Cela crée une incohérence qui peut dérouter le public cible de 25‑30 ans.",
+     "2. Plusieurs soirées n’ont pas de prix confirmés (ex. “Le nouvel an des Frenchy” avec prix null). Publier sans prix précis viole la règle de transparence et peut entraîner des désagréments logistiques pour les abonnés.",
+     "3. La légende mentionne “gratuit ou techno” sans préciser d’événement spécifique, ce qui ne respecte pas la règle d’authenticité et peut être perçu comme une publicité générique non autorisée."
+    ],
+    "risque": "Perte de confiance du public et risque de désabonnement suite à des informations incomplètes ou contradictoires.",
+    "amelioration": "Réécrire la légende en alignant chaque soirée avec son jour exact, en ajoutant les prix confirmés ou en excluant les soirées sans prix, et en supprimant les références vagues (“gratuit ou techno”)."
+   },
+   {
+    "id": "laura-pereira",
+    "nom": "Laura Pereira",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte mélange plusieurs soirées sans hiérarchiser, ce qui brouille la lecture et ne respecte pas la règle de 10 jours avant réédition d’une même soirée ; plusieurs soirées sont déjà publiées récemment. Le format « incontournables » exige une sélection claire, mais ici on présente 8 événements différents, ce qui dilue l’impact. Le texte contient des mentions de prix en euros mais ne précise pas la devise ni l’unité de temps, ce qui peut prêter à confusion."
+    ],
+    "risque": "Perte d’engagement due à la surcharge d’informations et risque de confusion sur les dates et prix, entraînant un taux de clics faible.",
+    "amelioration": "Restructurer le post en sélectionnant 3-4 soirées phares, ajouter un visuel clair pour chaque événement, préciser les prix et horaires de façon concise, et respecter la règle de 10 jours avant de republier une même soirée."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "amelioration": "Supprimer le tag @allianzriviera (non mentionné dans la légende), corriger le titre en 'Où sortir le 31 décembre' pour respecter la promesse, et remplacer le CTA 'Envoie-le à celui qui décide jamais' par un appel à l'action plus direct sur l'enregistrement pour le réveillon.",
+    "arguments": [
+     "Le titre 'Où sortir cette semaine' est trompeur : 7 événements sur 8 sont le 31 décembre, ce qui viole la règle de cohérence titre/contenu et réduit la pertinence pour l'algorithme.",
+     "Le post est publié le 26 décembre pour une soirée du 31 : le délai est court mais acceptable pour le réveillon, cependant la légende 'Premier samedi de décembre' est factuellement fausse (le 31 est un jeudi) et crée une confusion immédiate.",
+     "L'absence de styles musicaux confirmés dans les fiches empêche de cibler les affinités (house, trance), mais la présence de Cerrone et d'AZTEK permet de justifier le choix sans inventer de genres non listés."
+    ],
+    "note": 6,
+    "risque": "La confusion sur la date (jeudi vs samedi) et le titre générique peuvent générer des commentaires négatifs et une baisse de l'engagement, surtout sur une période à forte concurrence comme le réveillon.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "L'accroche 'Premier samedi de décembre' est fausse : les soirées listées sont le jeudi 31 décembre et le samedi 2 janvier 2027, donc le texte ne tient pas la promesse de période du titre 'Où sortir cette semaine'. Le hashtag #toulonbynight renvoie à une ville absente du post (Nice, Monaco, Mandelieu-la-Napoule, Cannes), ce qui ferait douter le lecteur du sérieux de la grille.",
+     "Sur 8 soirées, 4 ont une relecture 'source_illisible' (1, 3, 4, 6) : date, heure, lieu, prix et artistes ne sont pas confirmés, et pourtant on affiche 50 €, 55 €, 15,99 € et 14,69 € en gras. Je ne publie pas des prix que personne n'a vérifiés, même si la note dit que ce n'est pas un motif de refus. Source ? Je la veux lisible avant de publier. Pour la soirée 8, la fiche indique 'Ticket 20/25€' alors que la légende n'affiche que 25 € : il faut écrire la fourchette exacte.",
+     "Le format 'commercial' a les pires résultats de la semaine (179, 163 portée, 0 partage et 0 enregistrement), alors que les posts techno et reel ont mieux tenu. Le titre 'Où sortir ce week-end' posté le 25 décembre est très proche de celui-ci : risque de répétition des soirées dans les 10 jours, à vérifier avant publication. Les visuels ne figurent pas dans l'entrée : je ne peux donc pas juger lisibilité, DA ni couleur de couverture, et je refuse de valider une grille sans les avoir vus."
+    ],
+    "risque": "Publier des prix et des horaires non confirmés (4 soirées sur 8 illisibles) sur un compte public, avec une fausse période dans l'accroche, peut faire perdre la confiance des abonnés et exposer Teufy à une erreur d'information. Le risque secondaire est de répéter des soirées déjà postées il y a moins de 10 jours.",
+    "amelioration": "Corriger l'accroche en 'Les soirées du 31 décembre et du 2 janvier' ou une période exacte, retirer #toulonbynight, afficher pour chaque soirée uniquement les prix confirmés (ou une fourchette sourcée, par exemple 20 à 25 € pour le Crime), vérifier les soirées illisibles auprès de la billetterie ou les retirer, contrôler l'absence de doublon avec le post du 25 décembre, et joindre les visuels officiels des soirées (affiches réelles, couleurs crème et corail) pour que la couverture donne envie sans paraître sombre."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Remplacer la couverture par une mosaïque de 4 vraies affiches officielles (Jimmy'z, Twiga, High Club, OMA) sur fond crème, avec le titre 'Où sortir ce week-end' en typo grasse corail. Supprimer la mention 'Le plan est là, la tenue c'est ton problème' qui sonne condescendant et ne convertit pas. Ajouter un CTA clair 'Lien en bio pour réserver' au lieu de 'Envoie-le à celui qui décide jamais' qui est trop vague pour la conversion directe.",
+    "arguments": [
+     "La portée moyenne des 3 derniers posts 'incontournables commercial' est de 185 vues avec 0 enregistrement, ce qui est catastrophique pour un format liste censé être sauvegardé. Ce post doit battre cette moyenne ou on ne publie pas.",
+     "Le titre 'Où sortir cette semaine' est trop générique. Les données montrent que les titres spécifiques ou provocants (type 'Moi qui avais dit je sors pas') performent 4x mieux. Ici, on parle de Réveillon, il faut assumer l'urgence et l'exception.",
+     "Le post mélange 8 soirées dont 7 sont le 31 décembre. C'est du spam visuel. Il faut hiérarchiser : mettre en avant les 3 gros noms (Cerrone, Twiga, High Club) et mettre les autres en second plan, sinon l'utilisateur ne sait pas où cliquer et il scroll sans enregistrer."
+    ],
+    "note": 4,
+    "risque": "Le post est trop dense et générique, il ne déclenchera ni l'enregistrement (valeur perçue faible) ni le partage (ton trop passif). On risque de diluer l'audience sans générer de réservations, surtout que les prix varient de 15 à 150 euros sans segmentation claire.",
+    "verdict": "corriger"
+   }
+  ],
+  "debat": [
+   {
+    "id": "lou-ndiaye",
+    "repond_a": "nassim-giraud",
+    "argument": "Je suis d'accord avec Nassim : quatre soirées sur huit ont une relecture source_illisible, et on affiche quand même des prix en gras. Le « pas un motif de refus » de la note ne suffit pas, il faut une source lisible avant publication. J'ajoute un point que personne n'a relevé : la légende parle de « techno » alors qu'aucune fiche ne porte ce style, donc la règle d'un style absent de la fiche est violée. Je maintiens corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "leila-chaouch",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim pointe le bon problème, et il rejoint mon constat sur la date : « Premier samedi de décembre » est faux, le premier samedi de décembre 2026 est le 5, alors que les soirées sont le jeudi 31 et le samedi 2 janvier. Corrige l'accroche avant de penser au reste. Je maintiens corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "sabrina-colombo",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo, ton argument 3 ne tient pas : la ligne « gratuit ou techno » n'a rien d'une publicité générique non autorisée, c'est une formule d'accroche. Le vrai problème est ailleurs, c'est que « techno » ne figure dans aucune fiche. Et sur les hashtags, tu as raison sur un point : #cannesbynight correspond au Glass Club, c'est #toulonbynight qui est hors sujet. Je maintiens corriger, mais sur des arguments recentrés.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "sabrina-colombo",
+    "argument": "Sabrina, tu écris que #cannesbynight ne correspond à aucun lieu listé, c'est faux : Glass Club est à Cannes. Ce qui est hors sujet, c'est #toulonbynight, Toulon n'apparaît nulle part dans le post. Corrige ton diagnostic avant de le répéter. Sur le fond, je maintiens corriger : les prix non confirmés et la date fausse dans l'accroche restent bloquants.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-pereira",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, tu avances que les titres provocants font « 4x mieux », mais ton échantillon ne le prouve pas : « Moi qui avais dit je sors pas » est un reel, avec 875 de portée, et ce n'est pas comparable à un carrousel liste. Je te suis sur la hiérarchisation : huit soirées dans un seul carrousel diluent le message. Je maintiens corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim, je reprends ton point sur les prix non vérifiés, c'est le plus fort du débat. Sur la date, je confirme : le premier samedi de décembre 2026 est le 5, donc l'accroche est fausse et le titre « Où sortir cette semaine » ne tient pas la promesse non plus. Je maintiens corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "lou-ndiaye",
+    "argument": "Lou, ton point sur le style est juste et il rejoint mon constat : « techno » n'est écrit dans aucune fiche, et la règle est non négociable. Ajoute le fait que la fiche de Playa Chica cite Afro House et Tech House sans que ce soit confirmé par la source, donc même là on ne peut pas l'écrire tel quel. Je maintiens corriger, et je veux les visuels avant de revoter.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim, tu as raison sur les prix : quatre soirées illisibles, c'est trop pour afficher 50 € ou 14,69 € en gras. Je ne suis pas d'accord sur le « spam » du post : la structure en liste peut fonctionner si on met les gros noms en tête. Mais je ne publie pas sans visuels, donc je maintiens corriger.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "lou-ndiaye",
+    "leila-chaouch",
+    "sabrina-colombo",
+    "enzo-conti",
+    "laura-pereira",
+    "zoe-fontaine"
+   ]
+  }
  }
 ]
