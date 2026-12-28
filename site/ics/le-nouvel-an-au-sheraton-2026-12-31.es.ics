@@ -4,13 +4,15 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:le-nouvel-an-au-sheraton-2026-12-31@teufy
-DTSTAMP:20261228T203222Z
+DTSTAMP:20261228T212558Z
 DTSTART:20261231T193000Z
 DTEND:20270101T010000Z
 SUMMARY:Le Nouvel An au Sheraton
 LOCATION:Sheraton Nice\, 480 Promenade des Anglais\, 06200 Nice
-DESCRIPTION:Entradas : https://www.explorenicecotedazur.com/en/event/le-nou
- vel-an-au-sheraton/\nVia Teufy @teufy_official
+DESCRIPTION:Fin de año en el Sheraton\, en la promenade des Anglais: cena 
+ de tres platos y luego DJ set hasta las 2 h.\nEntradas : https://www.explo
+ renicecotedazur.com/en/event/le-nouvel-an-au-sheraton/\nVia Teufy @teufy_o
+ fficial
 URL:https://www.explorenicecotedazur.com/en/event/le-nouvel-an-au-sheraton/
 BEGIN:VALARM
 ACTION:DISPLAY

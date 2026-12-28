@@ -16396,5 +16396,39 @@
    "fever",
    "kenzo"
   ]
+ },
+ "v2|54c95b2b72ae": {
+  "ok": true,
+  "le": "2026-12-28T21:21:53.698Z",
+  "nom": "X MAS PARTY NICE",
+  "lu": {
+   "titre": "XMAS PARTY",
+   "dates": [
+    "2026-12-29"
+   ],
+   "artistes": [
+    "DJ HOSEIN AERIAL"
+   ],
+   "lieu": "NICE"
+  },
+  "commun": []
+ },
+ "v2|f4d877cde876": {
+  "ok": true,
+  "le": "2026-12-28T21:22:19.215Z",
+  "nom": "Zouk Love Toulon",
+  "lu": {
+   "titre": "ZOUK Love ÉDITION CARNAVAL",
+   "dates": [],
+   "artistes": [
+    "DJ Feeling"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "zouk",
+   "love",
+   "feeling"
+  ]
  }
 }
