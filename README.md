@@ -206,3 +206,7 @@ npm test
 - **« Pas assez de soirées trouvées »** : rien n'est publié et GitHub envoie un e-mail. Les pages récupérées sont dans l'artefact (`out/debug/`).
 - **Erreur Instagram** : le message de l'API est dans le journal du workflow (jeton ou autorisation manquante, le plus souvent).
 - **Pas de double publication** : `historique.json` garde tout ce qui a été publié.
+
+## Vérification de sécurité locale (à lancer à la main)
+
+`bash outils/securite-depot.sh` : gitleaks (secrets dans les changements non commités et les 200 derniers commits ; `--historique` pour tout l'historique, `--commits N` pour en changer le nombre) puis OSV-Scanner (dépendances vulnérables d'après osv.dev). Sortie : 0 rien trouvé, 1 secret ou faille trouvé (valeurs masquées), 2 outil absent ou erreur (non vérifié). Gratuit, sans compte, sans IA, sans minute GitHub Actions ; ce script n'est pas dans la suite de tests. Faux positifs revus à la main : empreinte dans `.gitleaksignore` (règle large pour les slugs de soirée dans `.gitleaks.toml`). Installation des outils : voir l'en-tête du script (ajouté le 28/12/2026).
