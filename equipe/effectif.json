@@ -171,8 +171,8 @@
     "verification"
    ],
    "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
-   "dernier_comite": "2026-12-28T01:00:23.757Z",
-   "comites": 302
+   "dernier_comite": "2026-12-28T09:13:15.025Z",
+   "comites": 303
   },
   {
    "id": "margaux-mendy",
@@ -225,8 +225,8 @@
     "da"
    ],
    "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
-   "dernier_comite": "2026-12-28T01:00:23.757Z",
-   "comites": 302
+   "dernier_comite": "2026-12-28T09:13:15.025Z",
+   "comites": 303
   },
   {
    "id": "florian-benali",
@@ -387,8 +387,8 @@
      "points": 5
     }
    ],
-   "dernier_comite": "2026-12-27T18:28:25.267Z",
-   "comites": 17,
+   "dernier_comite": "2026-12-28T09:13:15.025Z",
+   "comites": 18,
    "semaines_80": 0,
    "propositions": 1,
    "retenues": 1
@@ -714,7 +714,7 @@
     "Hootsuite blog"
    ],
    "statut": "actif",
-   "score": 70,
+   "score": 75,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -737,6 +737,12 @@
     },
     {
      "le": "2026-12-21",
+     "type": "prime",
+     "texte": "salarié de la semaine",
+     "points": 5
+    },
+    {
+     "le": "2026-12-28",
      "type": "prime",
      "texte": "salarié de la semaine",
      "points": 5
@@ -1145,8 +1151,8 @@
    ],
    "propositions": 2,
    "retenues": 0,
-   "dernier_comite": "2026-12-27T18:19:29.812Z",
-   "comites": 15,
+   "dernier_comite": "2026-12-28T09:13:15.025Z",
+   "comites": 16,
    "semaines_80": 0
   },
   {
@@ -1507,7 +1513,7 @@
     "TikTok Creative Center"
    ],
    "statut": "actif",
-   "score": 73,
+   "score": 78,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -1545,6 +1551,12 @@
      "type": "bon-pronostic",
      "texte": "contre le post « Ton week-end est réglé » (146 comptes, médiane 420) : bon pronostic",
      "points": 3
+    },
+    {
+     "le": "2026-12-28",
+     "type": "prime",
+     "texte": "salarié de la semaine",
+     "points": 5
     }
    ],
    "propositions": 1,
@@ -2453,8 +2465,8 @@
      "points": 0
     }
    ],
-   "dernier_comite": "2026-12-27T18:19:29.812Z",
-   "comites": 17,
+   "dernier_comite": "2026-12-28T09:13:15.025Z",
+   "comites": 18,
    "semaines_80": 0,
    "propositions": 1,
    "retenues": 0
@@ -2525,7 +2537,7 @@
     "Stratégies"
    ],
    "statut": "actif",
-   "score": 70,
+   "score": 75,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -2548,6 +2560,12 @@
     },
     {
      "le": "2026-12-21",
+     "type": "prime",
+     "texte": "salarié de la semaine",
+     "points": 5
+    },
+    {
+     "le": "2026-12-28",
      "type": "prime",
      "texte": "salarié de la semaine",
      "points": 5
@@ -3180,8 +3198,8 @@
      "quoi": "revue du fonctionnement : point retenu"
     }
    ],
-   "dernier_comite": "2026-12-27T19:16:40.268Z",
-   "comites": 25,
+   "dernier_comite": "2026-12-28T09:13:15.025Z",
+   "comites": 26,
    "semaines_80": 0,
    "derniere_revue_fonctionnement": "2026-12-22"
   },
@@ -4822,8 +4840,8 @@
      "points": 3
     }
    ],
-   "dernier_comite": "2026-12-27T19:52:34.476Z",
-   "comites": 34,
+   "dernier_comite": "2026-12-28T09:13:15.025Z",
+   "comites": 35,
    "semaines_80": 0
   },
   {
@@ -5320,8 +5338,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-27T18:19:29.812Z",
-   "comites": 17,
+   "dernier_comite": "2026-12-28T09:13:15.025Z",
+   "comites": 18,
    "semaines_80": 0
   },
   {
@@ -6109,8 +6127,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-27T20:20:33.098Z",
-   "comites": 38,
+   "dernier_comite": "2026-12-28T09:13:15.025Z",
+   "comites": 39,
    "semaines_80": 0
   },
   {
@@ -6417,8 +6435,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-27T20:38:26.357Z",
-   "comites": 47,
+   "dernier_comite": "2026-12-28T09:13:15.025Z",
+   "comites": 48,
    "semaines_80": 0
   },
   {
@@ -7392,8 +7410,8 @@
     }
    ],
    "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)",
-   "dernier_comite": "2026-12-28T01:00:23.757Z",
-   "comites": 297
+   "dernier_comite": "2026-12-28T09:13:15.025Z",
+   "comites": 298
   }
  ]
 }

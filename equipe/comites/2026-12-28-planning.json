@@ -128,5 +128,103 @@
     "dylan-lemoine"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "planning",
+   "titre": "Planning de la semaine"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-28T09:13:15.025Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "noah-sow",
+    "nom": "Noah Sow",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "arthur-amrani",
+    "nom": "Arthur Amrani",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "malik-benali",
+    "nom": "Malik Benali",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "samy-camara",
+    "nom": "Samy Camara",
+    "pole": "evenementiel",
+    "poste": "Ancien physio de club",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "assia-mercier",
+    "nom": "Assia Mercier",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "noah-sow",
+    "arthur-amrani",
+    "malik-benali",
+    "samy-camara",
+    "assia-mercier",
+    "valentin-esposito"
+   ]
+  }
  }
 ]
