@@ -2,20 +2,20 @@
 
 Mis à jour automatiquement chaque jour. **Note /100** : 50 = performance habituelle du compte pour ce format, 100 = deux fois mieux. Elle combine likes, commentaires (×2), enregistrements (×3), partages (×4), abonnés gagnés (×10), visites du profil, portée et, pour les reels, la part de la vidéo regardée.
 
-**Abonnés** : 14352 (-65 sur 30 jours) · **Posts notés** : 108 · **Moyenne bot** : 36 · **Moyenne posts de l'équipe** : 72
+**Abonnés** : 14350 (-67 sur 30 jours) · **Posts notés** : 109 · **Moyenne bot** : 36 · **Moyenne posts de l'équipe** : 73
 
-## Objectif du prochain post : 40/100
+## Objectif du prochain post : 33/100
 
+- 2026-12-26 pret-2026-12-26-reel-samedi-suite : 11/100 ❌
 - 2026-12-25 incontournables-commercial : 9/100 ❌
 - 2026-12-24 incontournables-techno : 15/100 ❌
 - 2026-12-23 libre : 41/100 ✅
-- 2026-12-22 libre : 35/100 ❌
-- 2026-12-21 bonplan-petits-prix : 27/100 ❌
-- 2026-12-20 libre : 26/100 ❌
+- 2026-12-22 libre : 36/100 ✅
+- 2026-12-21 bonplan-petits-prix : 28/100 ❌
+- 2026-12-20 libre : 27/100 ❌
 - 2026-12-19 pret-2026-12-19-reel-samedi-suite : 41/100 ✅
-- 2026-12-19 incontournables-commercial : 18/100 ❌
+- 2026-12-19 incontournables-commercial : 19/100 ❌
 - 2026-12-18 pret-2026-12-20-bal-feerique-noel : 100/100 ✅
-- 2026-12-17 incontournables-tekno : 92/100 ✅
 
 ## Meilleurs posts
 
@@ -37,8 +37,8 @@ Mis à jour automatiquement chaque jour. **Note /100** : 50 = performance habitu
 | Date | Par | Post | Note /100 | Portée | Likes | Comm. | Enreg. | Partages | Abonnés gagnés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-11-26 | bot | reel-viral | **7** | 158 | 1 | 0 | 0 | 0 | 0 |
-| 2026-11-08 | bot | incontournables-commercial | **7** | 355 | 1 | 0 | 0 | 0 | 0 |
 | 2026-11-14 | bot | reel-grand-debat | **8** | 439 | 0 | 0 | 0 | 0 | - |
+| 2026-11-08 | bot | incontournables-commercial | **8** | 355 | 1 | 0 | 0 | 0 | 0 |
 | 2026-12-25 | bot | incontournables-commercial | **9** | 163 | 1 | 0 | 0 | 0 | 0 |
 | 2026-11-24 | bot | reel-tague-ton-pote | **10** | 186 | 1 | 0 | 0 | 0 | - |
 
@@ -46,9 +46,9 @@ Mis à jour automatiquement chaque jour. **Note /100** : 50 = performance habitu
 
 Écart de note moyen quand le post a ce trait (heure, jour, format, type, style, lieu, ville, source, prix, hashtags, forme de la légende…), sur 2 posts minimum.
 
-**Ce qui fait monter** : hashtag:#acidtechno (+44, 2 posts) · hashtag:#technoparty (+44, 2 posts) · hashtag:#soiréetechno (+44, 2 posts) · lieu:green-musik (+44, 2 posts) · heure:22h (+40, 2 posts) · hashtag:#danse (+35, 3 posts) · hashtag:#sortircannes (+34, 3 posts) · hashtag:#clubfrance (+32, 2 posts) · hashtag:#realite (+32, 2 posts) · hashtag:#verite (+32, 2 posts) · hashtag:#evenement (+30, 2 posts) · hashtag:#france (+30, 2 posts)
+**Ce qui fait monter** : hashtag:#acidtechno (+43, 2 posts) · hashtag:#technoparty (+43, 2 posts) · hashtag:#soiréetechno (+43, 2 posts) · lieu:green-musik (+43, 2 posts) · heure:22h (+41, 2 posts) · hashtag:#sortircannes (+35, 3 posts) · hashtag:#danse (+34, 3 posts) · hashtag:#clubfrance (+32, 2 posts) · hashtag:#realite (+32, 2 posts) · hashtag:#verite (+32, 2 posts) · hashtag:#sortirmonaco (+31, 2 posts) · hashtag:#evenement (+30, 2 posts)
 
-**Ce qui fait baisser** : style:annees-2000 (-47, 2 posts) · lieu:playa-chica-glass-club-cannes (-46, 2 posts) · style:latino (-46, 2 posts) · style:amapiano (-46, 2 posts) · style:tech-house (-42, 6 posts) · style:reggaeton (-38, 6 posts) · type:bonplan-a-reserver (-38, 4 posts) · style:house (-38, 6 posts) · type:reel-grand-debat (-37, 2 posts) · hashtag:#2 (-36, 2 posts)
+**Ce qui fait baisser** : style:annees-2000 (-47, 2 posts) · lieu:playa-chica-glass-club-cannes (-46, 2 posts) · style:latino (-46, 2 posts) · style:amapiano (-46, 2 posts) · style:tech-house (-41, 6 posts) · type:bonplan-a-reserver (-38, 4 posts) · type:reel-grand-debat (-38, 2 posts) · style:house (-38, 6 posts) · style:reggaeton (-37, 6 posts) · jour:sam (-37, 8 posts)
 
 ## Analyse de la semaine du 2026-12-27
 
