@@ -349,7 +349,8 @@
         "highclub.fr",
         "Teufy",
         "instagram",
-        "https://cannes.com/agenda"
+        "https://cannes.com/agenda",
+        "instagram.com"
       ],
       "lien_verifie": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club--149721",
       "billetterie_cherchee": true,
@@ -8528,6 +8529,27 @@
         "lebarathymtoulon"
       ],
       "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Beth Hart – Concert",
+      "start": "2027-03-17T19:00:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.nikaia.fr",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/961575813_18457329043131431_8347291602778334583_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0XWltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jU3tZ_pnBm8Q7kNvwGev_jC&_nc_oc=Adp6N7Qpf3yzXCxFbpfcQG5GMZ0soDgEC3ScKgE5yKFZdLav1W8UWoEBLAo1yMZsZHw&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=l2g6mD30W4B5tAeNvHsZdw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb644P-EpotgRWR98gPudNX_lZH-UbCOwTJAVJR3YKXbw&oe=6B38CB5E",
+      "price": null,
+      "tags": [],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Beth Hart en live à Nice le 17 mars ! 🎤",
+      "instagram": [
+        "palaisnikaia"
+      ]
     }
   ],
   "maj_instagram": "2026-12-28T21:21:13.963Z"
