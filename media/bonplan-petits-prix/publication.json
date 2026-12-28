@@ -1,8 +1,8 @@
 {
   "id": "bonplan-petits-prix",
-  "type": "bonplan",
-  "variante": "petits-prix",
-  "date": "2026-12-21",
+  "type": "incontournables",
+  "variante": "techno",
+  "date": "2026-12-28",
   "images": [
     "carrousel-00.jpg",
     "carrousel-01.jpg",
@@ -10,287 +10,305 @@
     "carrousel-03.jpg",
     "carrousel-04.jpg"
   ],
-  "legende": "Bon plan : sortir sur la Côte sans se ruiner. Gratuit ou petit prix, du 21 au 31 décembre.\n\n→ Sam 26 · Diego (CO) - All Night Long · Gustave – Hôtel Hermitage Monte-Carlo, Monaco · 18h00 · gratuit\n→ Sam 26 · Fréjus White Winter Party · Place Formigé, Fréjus · 19h00 · gratuit\nDancefloor en plein air et DJ set festif en plein cœur historique de Fréjus.\n→ Dim 27 · MANSORY MUZIK · L'Antre, Nice · 05h00 · 10 €\nProlonge ton samedi soir avec un after au cœur du Vieux Nice. @lantretechno @mansory.muzik\n\nPartagez à votre pote toujours fauché.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #oldtownnice #nice #clubbing",
-  "titre": "10 € max l'entrée",
+  "legende": "Le 31 ne se compte pas en minutes. Il se compte en sets. Les soirées techno de fin d'année sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau.\n- Soirées techno à Nice et Cannes cette semaine\n\n- Notre coup de cœur : Platurne – New Year Techno Blast.\n\n→ Jeu 31 · Platurne – New Year Techno Blast (Techno) · Gare Croisette, Cannes · 21h00 · 28,25 €\n@laplaturne @garecroisette\n→ Jeu 31 · New Year's Eve: Skeno / K-Net Trakkass · L'Antre, Nice · 21h00 · 11 €\n@lantretechno @nightcore_musicoff\n→ Ven 1 · New Year’s Eve 2026/2027 – Kosma Club · Le Kosma, Nice · 30 €\n@je_dis_techno_nice @kosma.liveclub\n\nTu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #sortiranice #nouvelancotedazur #underground #nightclub",
   "soirees": [
     {
       "source": "web",
-      "source_site": "Resident Advisor",
-      "name": "Diego (CO) - All Night Long",
-      "start": "2026-12-26T17:00:00.000Z",
-      "venue": "Gustave – Hôtel Hermitage Monte-Carlo",
-      "city": "Monaco",
+      "source_site": "Shotgun.live",
+      "name": "Platurne – New Year Techno Blast",
+      "start": "2026-12-31T20:00:00.000Z",
+      "venue": "Gare Croisette",
+      "city": "Cannes",
       "address": "",
-      "url": "https://ra.co/events/2051167",
-      "image": "evenements/auto/474487d09282.jpg",
-      "price": 0,
+      "url": "https://shotgun.live/fr/events/nouvel-an-a-gare-croisette-by-platurne",
+      "image": "evenements/auto/3c5427eda45c.jpg",
+      "price": 28.25,
       "tags": [
+        "Techno",
+        "Hard Groove",
+        "techno",
+        "hard trance",
+        "eurodance",
+        "neo-rave",
+        "Rave",
+        "Hard Trance",
+        "Neo-Trance",
+        "Trance",
+        "hard groove",
+        "trance",
         "house",
-        "tech house"
+        "Peak-time",
+        "Melodic Techno",
+        "hard bounce"
       ],
-      "description": "Diego Quintero s'installe aux platines du Gustave au sein du prestigieux Hôtel Hermitage Monte-Carlo pour un all night long de 18h00 à 22h00. Le DJ colombien distille une sélection house et tech house aux touches afro-caribéennes et tribal sous la coupole Eiffel du Jardin d'Hiver. L'entrée est totalement libre, idéal pour débuter ta soirée du samedi dans un cadre d'exception en Principauté.",
-      "public_cible": 0.7,
-      "confiance": 0.9,
-      "buzz": 0.5,
-      "buzz_raison": "Cadre palace exclusif de l'Hôtel Hermitage à Monaco.",
-      "accroche": "Warm-up house et tech house gratuit sous la coupole Eiffel de l'Hôtel Hermitage.",
+      "description": "Célèbre le passage en 2027 sous la halle de Gare Croisette avec une carte blanche offerte au collectif underground Platurne. Toute la nuit, SPÆCE, Lui, LOVI_tess et No2TheG vont enchaîner les sets hard groove, trance et techno face au port de Cannes. L'ambiance s'annonce bouillante, bienveillante et festive de 21h00 jusqu'à 04h00 du matin. Les préventes early démarrent à 28,25 € et la soirée est réservée aux personnes majeures.",
+      "public_cible": 0.92,
+      "confiance": 0.95,
+      "buzz": 0.85,
+      "buzz_raison": "Le collectif en vue Platurne qui privatise l'un des tiers-lieux branchés de Cannes.",
+      "accroche": "La Saint-Sylvestre techno cannoise dans le tiers-lieu du port par Platurne.",
       "instagram": [
-        "diegoquinteromusic",
-        "hotelhermitagemontecarlo"
-      ],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "ra.co",
-          "url": "https://ra.co/events/2051167",
-          "prix": 0
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://ra.co/events/2051167",
-      "lien_verifie": "https://ra.co/events/2051167",
-      "end": "2026-12-26T21:00:00.000Z",
-      "_fin_du_texte": true,
-      "_relecture": {
-        "statut": "source_illisible",
-        "par": "Théo Vasseur (Relecteur)",
-        "le": "2026-12-21T07:17:48.098Z"
-      },
-      "enrichi": true
-    },
-    {
-      "source": "web",
-      "source_site": "Estérel Côte d'Azur / Ville de Fréjus",
-      "name": "Fréjus White Winter Party",
-      "start": "2026-12-26T18:00:00.000Z",
-      "venue": "Place Formigé",
-      "city": "Fréjus",
-      "address": "1 Place Formige, 83600 Frejus",
-      "url": "https://www.frejus.fr/fete-manifestation/frejus-white-winter-party/",
-      "image": "evenements/auto/4d1021ec11eb.jpg",
-      "price": 0,
-      "tags": [
-        "clubbing",
-        "électro",
-        "open format",
-        "Généraliste",
-        "Open format",
-        "Hits festifs",
-        "Electro pop"
-      ],
-      "description": "Viens prolonger l'ambiance des fêtes en plein air sur la Place Formigé avec la White Winter Party. Au programme : DJ set festif sous les illuminations, chalets gourmands pour boire un verre et grignoter entre potes, le tout avec un dress code blanc suggéré. C'est en accès libre de 19h00 à minuit en plein centre historique de Fréjus. Le bon plan idéal et gratuit pour lancer ton samedi soir.",
-      "public_cible": 0.75,
-      "confiance": 0.85,
-      "buzz": 0.6,
-      "buzz_raison": "Grand rassemblement dancefloor hivernal gratuit au centre de Fréjus.",
-      "accroche": "Dancefloor en plein air et DJ set festif en plein cœur historique de Fréjus.",
-      "instagram": [
-        "villedefrejus",
-        "esterelcotedazur",
-        "frejustourisme"
+        "laplaturne",
+        "garecroisette",
+        "platurne"
       ],
       "offres": [
         {
-          "plateforme": "frejus.fr",
-          "url": "https://www.frejus.fr/fete-manifestation/frejus-white-winter-party/",
-          "prix": 0
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/nouvel-an-a-gare-croisette-by-platurne",
+          "prix": 28.25
         }
       ],
       "sources_sites": [
-        "Estérel Côte d'Azur / Ville de Fréjus",
-        "AllEvents",
-        null
+        "Shotgun.live",
+        "Shotgun"
       ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/production/artworks/GC27_NouvelAn_Shotgun_1920x1080_rec6gu.jpg",
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/GC27_NouvelAn_Shotgun_1920x1080_rec6gu.jpg"
+      ],
+      "age_min": 18,
+      "par_le_lieu": true,
       "styles_web": true,
-      "url_verifiee": "https://www.frejus.fr/fete-manifestation/frejus-white-winter-party/",
-      "lien_verifie": "https://www.frejus.fr/fete-manifestation/frejus-white-winter-party/",
+      "url_verifiee": "https://shotgun.live/fr/events/nouvel-an-a-gare-croisette-by-platurne",
+      "lien_verifie": "https://www.instagram.com/p/DgxBiv6kd8g/",
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "offres_verifiees": [
-        "https://www.frejus.fr/fete-manifestation/frejus-white-winter-party/"
+        "https://shotgun.live/events/nouvel-an-a-gare-croisette-by-platurne",
+        "https://shotgun.live/fr/events/nouvel-an-a-gare-croisette-by-platurne"
       ],
-      "_heure_du_texte": {
-        "source": "18:00",
-        "texte": 19
-      },
-      "_lien_retire": [],
-      "end": "2026-12-26T23:00:00.000Z",
+      "_prix_cites": [
+        28.25
+      ],
+      "end": "2027-01-01T03:00:00.000Z",
       "_fin_du_texte": true,
+      "contact_lieu": {
+        "instagram": "garecroisette"
+      },
+      "_relecture": {
+        "statut": "source_illisible",
+        "par": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+        "le": "2026-12-26T07:17:30.579Z"
+      },
       "enrichi": true
     },
     {
       "source": "web",
-      "source_site": "Resident Advisor",
-      "name": "MANSORY MUZIK - Tech-House / Techno",
-      "start": "2026-12-27T04:00:00.000Z",
+      "source_site": "shotgun.live",
+      "name": "New Year's Eve: Skeno / K-Net Trakkass",
+      "start": "2026-12-31T20:00:00.000Z",
       "venue": "L'Antre",
       "city": "Nice",
       "address": "",
-      "url": "https://ra.co/events/2047806",
-      "image": "evenements/auto/47fcf128eecf.jpg",
-      "price": 10,
+      "url": "https://shotgun.live/events/new-year-s-eve-skeno-k-net-trakkass",
+      "image": "evenements/auto/6e7a1307e959.jpg",
+      "price": 11,
       "tags": [
-        "tech house",
+        "Techno",
+        "Tribe",
+        "Mental",
         "techno",
-        "tech-house",
-        "Tech‑House",
-        "Techno"
+        "tribe",
+        "mental techno",
+        "house",
+        "mental",
+        "New Year"
       ],
-      "description": "L'Antre t'ouvre ses portes dès 05h00 du matin pour faire durer la nuit du samedi au dimanche dans sa cave voûtée intimiste. Mansory Muzik assure le set clubbing avec une sélection oscillant entre tech house entraînante et techno percutante jusqu'à 08h30. L'entrée est fixée à 10 € avec vestiaire.",
-      "public_cible": 0.85,
+      "description": "Le 31 décembre, L’Antre reste ouvert toute la nuit pour accueillir 2027 sur un dancefloor chargé de techno tribe et mentale. Au programme, SKENO, fondateur du Teknical Punch Crew, et le résident K‑NET, co‑fondateur de Trakkass de 21 h jusqu’au lever du jour. Entrée gratuite, mais prépare‑toi à danser jusqu’à l’aube dans le Vieux‑Nice. Dress code libre, ambiance résolument underground.",
+      "public_cible": 0.95,
       "confiance": 0.95,
-      "buzz": 0.6,
-      "buzz_raison": "After underground régulier dans le Vieux Nice pendant les fêtes.",
-      "accroche": "Prolonge ton samedi soir avec un after tech house et techno au cœur du Vieux Nice.",
+      "buzz": 0.8,
+      "buzz_raison": "Soirée du réveillon du Nouvel An 2027 axée culture sound system et mix vinyle.",
+      "accroche": "Réveillon 100% sound system et mix vinyle dans le Vieux-Nice pour passer 2027.",
       "instagram": [
         "lantretechno",
-        "mansory.muzik",
-        "lantre_nice"
+        "lantre_nice",
+        "knet_trakkass"
       ],
       "offres": [
         {
-          "plateforme": "ra.co",
-          "url": "https://ra.co/events/2047806",
-          "prix": 10
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/new-year-s-eve-skeno-k-net-trakkass",
+          "prix": 5
         },
         {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/mansory-muzik-tech-house-techno",
-          "prix": 10
+          "plateforme": "ra.co",
+          "url": "https://ra.co/events/2047807",
+          "prix": 5
         }
       ],
       "sources_sites": [
-        "Resident Advisor",
+        "shotgun.live",
+        "Shotgun.live",
         "Shotgun",
-        "Instagram @lantretechno"
+        "Resident Advisor"
       ],
       "images_autres": [
-        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/16_tn2e6s.webp",
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/938665658_17941288554407529_6915036546820684335_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sFNDxsz3bB8Q7kNvwEV6Qew&_nc_oc=AdrldDhpneOAvCxbjTiEZHortx7glbrBBhHxBmVZ3aXtwjFy1tZqpsMqQQ4c8Kx1AF4&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=jAW3fucuzrpCO7ERhe-YNA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUcSZMtQloGOBG8TfQXRJhA09hlVXOdqjYOZdrlfAI1zw&oe=6B14EE2E"
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/PHOTO-2026-12-01-19-41-27_gykdw3.jpg",
+        "https://images.ra.co/c0f6d9fff2d5c16a223f120f05a7896f3fa2faa9.jpg",
+        "https://images.ra.co/2dabf0035d11b16c2bcee8bfcb7bd80666c02312.jpg",
+        "https://www.lantre.com/soiree/31-12-2026",
+        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901748_17944876140407529_3506685388050160457_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GyaG9hW6cCUQ7kNvwFKmuql&_nc_oc=AdqDcMlwUDm_jYsGrnNf9w6gIL79npfQgmxGy8ZtIsG5tPWrsnIZID4UcbKpT2OsqZ0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TcYQSEok18_MhpDAVJjXAg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUBtu6t1ehXq-k3lUf_l-LHZDClsOEZKmLM4BlzsZeyJQ&oe=6B2F4639",
+        "https://assets.shotgun.live/image/upload/production/artworks/IMG_2477_fsal4p.png",
+        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/IMG_2477_fsal4p.png"
       ],
-      "via_veille": true,
-      "lien_verifie": "https://www.instagram.com/reel/DgYUQmoxqAB/",
       "styles_web": true,
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "url_verifiee": "https://ra.co/events/2047806",
+      "url_verifiee": "https://shotgun.live/events/new-year-s-eve-skeno-k-net-trakkass",
+      "lien_verifie": "https://ra.co/events/2047807",
       "offres_verifiees": [
-        "https://ra.co/events/2047806",
-        "https://shotgun.live/fr/events/mansory-muzik-tech-house-techno"
+        "https://shotgun.live/fr/events",
+        "https://shotgun.live/events/new-year-s-eve-skeno-k-net-trakkass"
       ],
+      "via_veille": true,
       "age_min": 18,
       "_prix_cites": [
-        10
+        11
       ],
-      "end": "2026-12-27T07:30:00.000Z",
-      "_fin_du_texte": true,
+      "doublons": [
+        "https://shotgun.live/fr/events/new-year-s-day-after-skeno-k-net-trakkass"
+      ],
+      "_lieu_source": "L'Antre Bar Electro Bar à Cocktails",
       "contact_lieu": {
         "instagram": "nightcore_musicoff"
       },
       "_relecture": {
         "statut": "source_illisible",
-        "par": "Mélissa Ferrand (Relectrice)",
-        "le": "2026-12-21T07:17:48.098Z"
+        "par": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+        "le": "2026-12-28T07:17:43.524Z"
       },
       "enrichi": true
+    },
+    {
+      "source": "web",
+      "source_site": "https://nice.fr/agenda",
+      "name": "New Year’s Eve 2026/2027 – Kosma Club",
+      "start": "2027-01-01T17:00:00.000Z",
+      "venue": "Le Kosma",
+      "city": "Nice",
+      "address": "1 Rue des Anges, 06300 Nice",
+      "url": "",
+      "image": "evenements/auto/9ddec169be4b.jpg",
+      "price": 30,
+      "tags": [
+        "Techno",
+        "Hard Techno",
+        "techno",
+        "DJ",
+        "Sound system XXL"
+      ],
+      "description": "Le 1er janvier 2027, le Kosma Club de Nice accueille l’after officiel NYE 2027 de 6 h à 11 h. Le collectif propose un marathon hard techno avec un sound system, réservé aux fans d’underground. L’événement se situe derrière les Galeries Lafayette, en plein cœur de la ville. La billetterie est en mode shotgun (lien en bio), donc arrive tôt pour sécuriser ta place. Pas de dress‑code imposé, prépare‑toi à danser jusqu’au petit matin dans une ambiance électrique.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.8,
+      "buzz_raison": "Club légendaire, after‑NYE, 6h de musique intense, tarif abordable.",
+      "accroche": "After‑NYE hard‑techno set, 6 h‑11 h, featuring local DJs.",
+      "instagram": [
+        "kosmaclub",
+        "je_dis_techno_nice",
+        "lantretechno"
+      ],
+      "via_veille": true,
+      "offres": [],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgYGCY0gO6f/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "styles_web": true,
+      "_cite_shotgun": true,
+      "heure_inconnue": true,
+      "_heure_douteuse": {
+        "source": "18:00",
+        "texte": [
+          6
+        ]
+      },
+      "_lieu_source": "Kosma Club – 1 Rue des Anges, 06300 Nice",
+      "site_lieu": "https://www.kosmaclub.com",
+      "contact_lieu": {
+        "instagram": "kosma.liveclub"
+      },
+      "_relecture": {
+        "statut": "source_illisible",
+        "par": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+        "le": "2026-12-25T07:19:29.898Z"
+      }
     }
   ],
+  "titre": "3 dates techno à ne pas rater",
   "tags": [
     [],
-    [],
-    [],
+    [
+      "laplaturne",
+      "garecroisette"
+    ],
     [
       "lantretechno",
-      "mansory.muzik",
-      "je_dis_techno_nice",
       "nightcore_musicoff"
+    ],
+    [
+      "je_dis_techno_nice",
+      "kosma.liveclub"
     ]
   ],
   "collabs": [
-    "je_dis_techno_nice",
-    "lantretechno",
-    "nightcore_musicoff"
+    "garecroisette",
+    "laplaturne",
+    "je_dis_techno_nice"
   ],
   "heure_utc": 16,
-  "photo": "vraies/foule-10",
+  "photo": "vraies/techno-12",
   "ia": false,
-  "mise": "cadre",
+  "mise": "affiche",
   "choix": {
     "creneau": "16",
-    "seuil-qualite": 0.7,
-    "titre-bonplan": "163vocy",
+    "seuil-qualite": 0.65,
+    "titre-techno": "1f59em",
+    "mise-couverture": "bas",
+    "intro-techno": "1axsnja",
+    "question-techno": "1ey3mre",
     "suivre": "tgkzd2",
-    "intro-petits-prix": "1xut9kl",
-    "fin-petits-prix": "g23a1s",
-    "site": "v0kxs6",
+    "site": "992dqy",
     "hashtags-local": [
-      "#oldtownnice",
-      "#nice"
+      "#sortiranice",
+      "#nouvelancotedazur"
     ],
-    "hashtags-general": [
-      "#housemusic",
-      "#clubbing"
+    "hashtags-techno": [
+      "#underground",
+      "#nightclub"
     ]
   },
   "features": [
-    "genre:commercial",
-    "source:web",
-    "lieu:gustave-hotel-hermitage-monte-carlo",
-    "ville:monaco",
-    "prix:gratuit",
-    "horaire:jour",
-    "genre:commercial",
-    "source:web",
-    "lieu:place-formige",
-    "ville:frejus",
-    "prix:gratuit",
-    "horaire:jour",
-    "genre:commercial",
+    "genre:techno",
     "source:web",
     "style:techno",
-    "style:house",
+    "lieu:gare-croisette",
+    "ville:cannes",
+    "prix:cher",
+    "horaire:nuit",
+    "genre:techno",
+    "source:web",
     "lieu:l-antre",
     "ville:nice",
-    "prix:petit",
-    "horaire:nuit"
+    "prix:moyen",
+    "horaire:nuit",
+    "genre:techno",
+    "source:web",
+    "lieu:le-kosma",
+    "ville:nice",
+    "prix:cher",
+    "horaire:jour"
   ],
   "nb_images": 5,
   "story": "story.jpg",
   "a_tester": [],
   "comite": {
-    "decision": "valide",
-    "motif": "La redaction en chef a valide le post, la verification des faits est conforme sans erreur et la legende a ete integralement purgee des styles musicaux non confirmes. Les comptes tagues font partie de la liste verifiee, les tarifs et horaires correspondent aux fiches et aucune regle bloquante du directeur n'est enfreinte.",
-    "votes": {
-      "publier": 0,
-      "corriger": 0,
-      "refuser": 8
-    },
-    "le": "2026-12-21T10:47:56.317Z",
-    "choix": [
-      {
-        "id": "bonplan-petits-prix",
-        "titre": "8 soirées à ne pas rater",
-        "decision": "refuse",
-        "voix": -1
-      },
-      {
-        "id": "choix2",
-        "titre": "10 € max l'entrée",
-        "decision": "valide",
-        "voix": -1
-      }
-    ]
-  },
-  "corrections_appliquees": [
-    "Supprimer toute mention des styles Techno et House, ainsi que les qualificatifs tech house et techno, dans la legende et le descriptif de la soiree a L Antre.",
-    "Retirer le hashtag #housemusic de la legende, aucun style house n etant valide sur les fiches des soirees presentees.",
-    "Faire verifier et relire les sources Resident Advisor des soirees 1 et 3 actuellement notees source_illisible pour garantir l exactitude absolue des horaires et tarifs avant toute republication.",
-    "Supprimer de la legende toutes les mentions Techno, House et tech house qui ne figurent pas dans le champ styles_sur_la_fiche de la soiree MANSORY MUZIK.",
-    "Retirer le hashtag #housemusic de la publication tant qu aucun style house n est officiellement confirme sur les fiches.",
-    "Faire corriger et valider la relecture des sources Resident Advisor pour les soirees a Monaco et Nice afin d attester la fiabilite des prix et horaires avant d envisager une reprogrammation.",
-    "Soirée 3 (MANSORY MUZIK - Tech-House / Techno) : les styles musicaux Techno et House (ainsi que la mention tech house) sont indiqués dans la légende alors que le champ styles_sur_la_fiche est vide. Selon la règle Teufy, un style absent de la fiche ne doit pas apparaître.",
-    "Faire verifier techniquement les liens Resident Advisor par les relecteurs, nettoyer les styles inventes, et basculer sur une story interactive ou un meme video percutant sur les galeres de thunes en soiree pour relancer l'engagement plutot qu'un carrousel tiede."
-  ],
-  "prepare_le": "2026-12-21T10:58:32.264Z"
+    "decision": "en_attente",
+    "motif": "candidat : le comité examine tous les posts préparés puis choisit"
+  }
 }
