@@ -122,7 +122,7 @@ const MOTS_STYLE = [...new Set([...GENRES, 'psytrance', 'psy', 'tekno', 'acid', 
   'schranz', 'tribe', 'trap', 'groove', 'dnb', 'drum and bass', 'dub', 'dubstep', 'reggae', 'soul', 'rnb', 'r&b', 'jazz', 'rock', 'metal', 'electro', 'electronique',
   'berlinoise', 'hardtek', 'hardcore', 'gabber', 'trance', 'minimal', 'deep', 'afro', 'latino', 'latin', 'shatta', 'kompa', 'zouk', 'rap', 'hip hop', 'funk', 'disco', 'pop',
   'industrial', 'industrielle', 'mentalcore', 'breakbeat', 'garage', 'ambient', 'downtempo', 'eurodance', 'variete'].map(norm))];
-const motsStyleDe = (t) => { const x = ` ${norm(t).replace(/[^a-z0-9&]+/g, ' ')} `; return MOTS_STYLE.filter((m) => x.includes(` ${m} `)); };
+export const motsStyleDe = (t) => { const x = ` ${norm(t).replace(/[^a-z0-9&]+/g, ' ')} `; return MOTS_STYLE.filter((m) => x.includes(` ${m} `)); };
 export function sansStyleNonVerifie(texte, e = {}) {
   if (!texte || stylesSurFiche(e)) return texte;
   const permis = new Set(motsStyleDe(e.name || ''));

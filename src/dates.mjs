@@ -70,7 +70,10 @@ export const jourNum = (d) => fmt({ day: 'numeric' }).format(nuit(d));
 export const moisCourt = (d) => fmt({ month: 'short' }).format(nuit(d)).replace('.', '');
 export const heure = (d) => { const x = fmt({ hour: '2-digit', minute: '2-digit' }).format(new Date(d)).replace(':', 'h'); return x === '23h59' ? 'minuit' : x; }; // 23h59 = minuit (convention des billetteries)
 // 26/12/2026 (carrousel du 25/12 : « minuit » affiché pour une soirée sans heure, lue à 23 h 59 sur un agenda) : jamais d'heure inventée.
-export const heureSi = (e) => (e?.heure_inconnue === true || e?.heureInconnue ? '' : heure(e.start));
+// 28/12/2026 (comité, avis simulés : LE CRIME TICKETS HIGH CLUB écrit « minuit » alors que la fiche n'a pas d'heure, lue à 23 h 59) :
+// 23 h 59 sans marque « heure inconnue » est aussi l'heure bouche-trou d'une date sans heure ; « minuit » seulement si la fiche l'écrit.
+export const heureSi = (e) => { if (e?.heure_inconnue === true || e?.heureInconnue) return ''; const h = heure(e.start);
+  return h === 'minuit' && !/\bminuit\b|\b0?0h(?:00)?\b|\b23[h:]59\b|\bmidnight\b/i.test(`${e.name || ''} ${e.description || ''}`) ? '' : h; };
 export const dateLongue = (d) => fmt({ weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(d));
 export const isoLocal = (d) => { const p = parts(new Date(d)); return `${p.year}-${p.month}-${p.day}`; };
 

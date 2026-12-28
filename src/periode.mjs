@@ -12,7 +12,11 @@ export function periodeDe(dates, now = new Date()) {
   const memeMois = debut.m === fin.m && debut.y === fin.y;
   if (Date.UTC(fin.y, fin.m - 1, fin.d) <= finSemaine) {
     const weekend = js.every((d) => [4, 5, 6].includes(paris(d).wd)); // ven, sam, dim
-    return { cle: weekend ? 'weekend' : 'semaine', label: weekend ? 'ce week-end' : 'cette semaine', mois: MOIS[debut.m - 1] };
+    // 28/12/2026 (comité, avis simulés : « Où sortir cette semaine » refusé trois fois, soirées du jeudi 31 décembre au samedi
+    // 2 janvier) : une semaine qui change de mois ou d'année se dit avec ses dates exactes (« du 31 décembre au 2 janvier »).
+    // Une seule nuit hors week-end (le 31 décembre) : la date, pas « cette semaine ».
+    const uneNuit = memeMois && debut.d === fin.d;
+    if (weekend || (memeMois && !uneNuit)) return { cle: weekend ? 'weekend' : 'semaine', label: weekend ? 'ce week-end' : 'cette semaine', mois: MOIS[debut.m - 1] };
   }
   const jours = (js.at(-1) - js[0]) / 864e5;
   if (memeMois && jours > 10) return { cle: 'mois', label: `en ${MOIS[debut.m - 1]}`, mois: MOIS[debut.m - 1] };

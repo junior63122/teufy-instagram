@@ -6,6 +6,7 @@
 import { comptesConfirmes } from './comptes.mjs';
 import { jourCourt, jourNum, moisCourt, heure, heureSi, plage } from './dates.mjs';
 import { styleLabel, sansStyleNonVerifie, vueStyles } from './genres.mjs';
+import { prixFiche, sansFait } from './legende-sourcee.mjs';
 
 // Tirage déterministe : même date → même texte (aperçu = publication réelle).
 export function rng(seedStr) {
@@ -47,7 +48,8 @@ export function hashtags(ch, genre = 'general', { events = [], sansLieux = false
   // 27/12/2026 (comité, « 8 sorties qu'on valide », refusé 36 fois) : #dancehall sur des soirées de la recherche web dont les
   // étiquettes (écrites par l'IA de recherche) ne sont pas sur la fiche. Seuls les styles de la fiche comptent (vueStyles).
   const styles = [...new Set(events.flatMap((e) => (vueStyles(e).tags || []).map(sl)).filter(Boolean))];
-  const styleTenu = (t) => !/afro|shatta|amapiano|dancehall|afrobeat|house|techno|rave/.test(t) || styles.some((x) => t.includes(x.slice(0, 5)) || x.includes(t.slice(1, 6)));
+  // 28/12/2026 : #tekno passait sans aucune soirée tekno sur sa fiche (vu par la vérification sans IA, src/legende-sourcee.mjs).
+  const styleTenu = (t) => !/afro|shatta|amapiano|dancehall|afrobeat|house|techno|tekno|trance|disco|reggaeton|latino|hiphop|rave/.test(t) || styles.some((x) => t.includes(x.slice(0, 5)) || x.includes(t.slice(1, 6)));
   // 21/12/2026 : un hashtag local porteur d'un style (#technocotedazur) passe aussi par le filtre des styles.
   // 27/12/2026 : des soirées montrées sans aucun style sur leur fiche ne donnent plus aucun hashtag de style (#shatta, #technonice) ;
   // le filtre ne s'efface que pour un post sans soirée (débat, appel aux organisateurs).
@@ -58,8 +60,12 @@ export function hashtags(ch, genre = 'general', { events = [], sansLieux = false
   // 21/12/2026 (comité, « 8 soirées à ne pas rater ») : quand trop peu de hashtags passaient le filtre des styles, le repli
   // reprenait toute la liste, styles absents compris (#dancehall sans aucune soirée dancehall). Le repli complète maintenant
   // avec les hashtags généraux, jamais avec un style qui n'est pas à l'affiche.
-  const repli = [...new Set([...styleOk, ...H.general.filter((t) => !horsSujet(t))])];
-  const g = ch.pickMany(`hashtags-${genre}`, (styleOk.length >= max - 3 ? styleOk : repli).filter((t) => !l.includes(t)), max - 3, scoreHashtag);
+  // 28/12/2026 (comité, avis simulés : « #toulonbynight renvoie à une ville absente du post ») : un hashtag de ville ne passe que si
+  // une soirée montrée est dans cette ville.
+  const VILLES_H = ['nice', 'cannes', 'monaco', 'antibes', 'toulon', 'menton', 'frejus', 'marseille', 'juan', 'hyeres', 'sainttropez', 'saintraphael', 'grasse'];
+  const villeTenue = (t) => !events.length || !VILLES_H.some((v) => sl(t).includes(v)) || villes.some((v) => VILLES_H.some((x) => sl(t).includes(x) && v.includes(x)));
+  const repli = [...new Set([...styleOk, ...H.general.filter((t) => !horsSujet(t))])].filter(villeTenue);
+  const g = ch.pickMany(`hashtags-${genre}`, (styleOk.filter(villeTenue).length >= max - 3 ? styleOk.filter(villeTenue) : repli).filter((t) => !l.includes(t)), max - 3, scoreHashtag);
   return [H.marque, ...l, ...g].slice(0, max).join(' ');
 }
 
@@ -82,7 +88,9 @@ const ligne = (e, avecMois = false) => {
   const sa = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const lieu = [e.venue, e.city && !sa(e.venue).includes(sa(e.city).split(/[\s-]/)[0]) ? e.city : ''].filter(Boolean).join(', '); // jamais « Glass Club Cannes, Cannes »
   const style = styleLabel(e);
-  const p = e.price === 0 ? ' · gratuit' : e.price != null ? ` · ${String(e.price).replace('.', ',')} €` : '';
+  // 28/12/2026 (comité, avis simulés : « 25 € » pour une fiche « Ticket 20/25€ », « minuit » pour une heure bouche-trou 23 h 59) :
+  // prix et heure écrits par src/legende-sourcee.mjs, depuis la fiche, sans arrondi ni heure supposée.
+  const p = prixFiche(e) ? ` · ${prixFiche(e)}` : '';
   // Accroche qui donne envie + comptes de l'organisateur et du lieu (tagués, ils sont prévenus).
   const tags = comptesConfirmes(e).slice(0, 2).map((h) => `@${h}`).join(' '); // comptes vérifiés seulement, jamais deux fois le même
   // 10/12/2026 (directeur : « n'invente jamais de données ») : l'accroche écrite par la recherche web n'est reprise que si la fiche a été lue.
@@ -102,7 +110,8 @@ const SITE = [
   '🔎 Toutes les soirées de la Côte, par ville, style et prix : teufyparty.com',
   '🔎 L\'agenda complet, jour par jour : teufyparty.com',
   '🔎 Tu cherches autre chose ? Toutes les soirées sont sur teufyparty.com',
-  '🔎 Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com',
+  // 28/12/2026 : « Ce soir, ce week-end, gratuit ou techno » retiré (comité, avis simulés : promesse de gratuité et de techno sans
+  // aucune soirée gratuite ni techno dans le post).
 ];
 const SUIVRE = [
   'Abonne-toi pour ne rien rater de ce qui se passe sur la Côte.',
@@ -157,13 +166,18 @@ export function captionIncontournables({ variante, events, from, to, ch, r, peri
   // réservation : chiffre ou promesse qu'aucune fiche ne porte, refusés. Une intro ajoutée ne porte ni nombre au-delà d'un jour du mois
   // ni promesse sur le lieu (alcool, foule, tenue, réservation, rooftop).
   const sansPromesse = (t) => !/\b(?:3[2-9]|[4-9]\d|\d{3,})\b/.test(t) && !/rooftop|cocktail|bond[ée]|tenue correcte|r[ée]servation conseill|physio/i.test(t);
-  const ajoutees = theme ? [] : (TENDANCES.intros_ajoutees?.[variante] || []).filter((t) => coherente(t) && sansPromesse(t)); // proposées par l'analyse hebdomadaire
+  // 28/12/2026 (comité, « Où sortir cette semaine », avis simulés : « Premier samedi de décembre », « trois endroits », « la tenue
+  // c'est ton problème ») : une accroche écrite par l'IA (analyse hebdomadaire) ne porte que le ton, aucun fait. Elle est écartée
+  // dès qu'elle affirme un prix, une heure, un style, un chiffre, un jour, un mois, une ville ou une promesse absents des fiches.
+  const sourcee = (t) => sansFait(t, events, { periode: P });
+  const ajoutees = theme ? [] : (TENDANCES.intros_ajoutees?.[variante] || []).filter((t) => coherente(t) && sansPromesse(t) && sourcee(t)); // proposées par l'analyse hebdomadaire
   const nouvelAn = theme === 'nouvel-an';
-  const intro = nouvelAn ? ch.pick('intro-nouvel-an', [
+  const tenues = (l) => { const k = l.filter(sourcee); return k.length ? k : [`Plusieurs dates, plusieurs ambiances.\nVoilà nos coups de cœur ${Lc}.`]; };
+  const intro = nouvelAn ? ch.pick('intro-nouvel-an', tenues([
     'Le 31, tout le monde pose la même question : on le passe où ?\nLes soirées du Nouvel An de la Côte, avec affiche, prix et horaires.',
     'Réveillon au club, en after ou en dîner-spectacle.\nLes soirées du 31 décembre sur la Côte, à envoyer au groupe pour choisir ensemble.',
     'Le Nouvel An se décide maintenant, pas le 30 au soir.\nVoilà où ça se passe le 31 sur la Côte.',
-  ]) : ch.pick(`intro-${variante}`, [...ajoutees, ...(tekno
+  ])) : ch.pick(`intro-${variante}`, tenues([...ajoutees, ...(tekno
     ? [
       `Édition Tekno 🔊 Hard techno, tekno, acid, tribe, psytrance : l'underground de la Côte ${Lc}.\nPas de house, pas de commercial. Que du son qui tape.`,
       `Pour ceux qui viennent pour le son, et rien d'autre.\nLa sélection underground ${Lc} : hard techno, tekno, acid, bounce.`,
@@ -182,7 +196,7 @@ export function captionIncontournables({ variante, events, from, to, ch, r, peri
       // 27/12/2026 (comité) : « shatta » et « électro » annoncés sans aucune soirée de ce style sur sa fiche.
       ...(['afro', 'house', 'shatta', 'electro'].every((st) => events.some((e) => (vueStyles(e).tags || []).some((x) => sansAccents(x).includes(st))))
         ? [`Afro, house, shatta, électro…\n${Lmaj}, il y en a pour toutes les envies.`] : []),
-    ])]);
+    ])]));
   const question = nouvelAn ? ch.pick('question-nouvel-an', ['Tu passes le Nouvel An où ?', 'Le 31, on fait laquelle ?', 'Envoie-le au groupe : c\'est laquelle pour le 31 ?']) : ch.pick(`question-${variante}`, techno
     ? ['Tu seras à laquelle ?', 'On se retrouve où ?', 'Laquelle t\'attire le plus ?']
     : [`Tu sors où ${Lc} ?`, 'Laquelle on fait ensemble ?', 'Ta préférée, c\'est laquelle ?']);

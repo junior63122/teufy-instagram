@@ -5,6 +5,7 @@
 import { isTechno, isUnderground, vueStyles } from './genres.mjs';
 import { horsSoiree, dateContredite, URGENCE, PROMESSE } from './filtre-agenda.mjs';
 import { readFileSync } from 'node:fs';
+import { periodeDe } from './periode.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -71,9 +72,25 @@ export function promessePrixTitre(titre = '') {
   return null;
 }
 
+// 28/12/2026 (comité, avis simulés : « Où sortir cette semaine » refusé trois fois, soirées du 31 décembre au 2 janvier) : la
+// période écrite dans le titre est celle des dates réelles des soirées (src/periode.mjs). Rend le problème, ou '' si le titre la tient.
+export function periodeTitre(titre = '', soirees = [], now = new Date()) {
+  const t = normNom(String(titre || '').replace(/[[\]]/g, ''));
+  const dates = soirees.map((e) => e?.start || e?.debut).filter((d) => Number.isFinite(Date.parse(d)));
+  if (!t || !dates.length) return '';
+  const P = periodeDe(dates, now instanceof Date && !Number.isNaN(now.getTime()) ? now : new Date());
+  if (/\bcette semaine\b|\bta semaine\b|\bde la semaine\b/.test(t) && P.cle !== 'semaine') return `titre « ${titre} » : la période réelle est « ${P.label} »`;
+  if (/\bweek ?end\b/.test(t) && P.cle !== 'weekend') return `titre « ${titre} » : la période réelle est « ${P.label} »`;
+  if (/\bce mois\b/.test(t) && P.cle !== 'mois') return `titre « ${titre} » : la période réelle est « ${P.label} »`;
+  const m = t.match(/\ben (janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)\b/);
+  if (m && normNom(P.mois) !== m[1] && !normNom(P.label).includes(m[1])) return `titre « ${titre} » : la période réelle est « ${P.label} »`;
+  return '';
+}
+
 export function controlePost({ soirees = [], legende = '', titre = '', ...opts }) {
   const out = [];
   const vu = new Set();
+  { const pt = periodeTitre(titre, soirees, opts.now ? new Date(opts.now) : new Date()); if (pt) out.push(pt); }
   const promesse = promessePrixTitre(titre);
   if (promesse) for (const e of soirees) {
     const prix = e.price == null || e.price === '' ? NaN : Number(e.price);

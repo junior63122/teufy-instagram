@@ -201,7 +201,12 @@ export async function reviserLegende(pub, corrections, { config, ia = iaEquipe(c
       prompt: `Légende actuelle :\n${pub.legende}\n\nCorrections exigées par le comité :\n${corrections.map((c, i) => `${i + 1}. ${c}`).join('\n')}\n\nRéécris la légende complète en appliquant ces corrections.`, schema: SCHEMA_REVISION });
   } catch { return null; }
   const { tutoyer } = await import('./filtre-agenda.mjs');
-  const legende = reparerRevision(pub.legende, tutoyer(nettoyerLegende(String(r?.legende || ''))));
+  let legende = reparerRevision(pub.legende, tutoyer(nettoyerLegende(String(r?.legende || ''))));
+  // 28/12/2026 : la révision repasse par la vérification sans IA contre les fiches (prix, heure, style, chiffres).
+  if (pub.soirees?.length && ['incontournables', 'bonplan'].includes(pub.type)) {
+    const { verifierLegende } = await import('./legende-sourcee.mjs');
+    legende = verifierLegende(legende, pub.soirees, { now: pub.coherence?.now ? new Date(pub.coherence.now) : new Date() }).legende;
+  }
   if (!revisionSure(pub.legende, legende) || legende === pub.legende) return null;
   return legende;
 }

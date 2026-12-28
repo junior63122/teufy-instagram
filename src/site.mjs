@@ -34,6 +34,7 @@ import { photoLieuRefusee, photoLieuValidee, photoLieuPourSoiree, photoValideeDu
 import { sansFraisAnnexes, sourceOfficielle, texteAfficheProgramme, imagePartageInterdite, estAfterSoiree, BILLETTERIE_CONNUE, prixCitesDuTexte, sansGratuitContredit, lieuSansGratuit, estConcertAssis } from './qualite-soirees.mjs';
 import { afficheAutreDate, afficheInstaDouteuse, datesDeLAffiche, texteDeLAffiche, afficheLueProgramme } from './affiches-dates.mjs';
 import { organisateurDeLaSoiree, compteDuNom, creditOrganisateur, organisateurNonPrecise, lieuEnTeteDuTitre, compteVerifie, partenaireDuTitre, titreNomOfficiel } from './organisateur-texte.mjs';
+import { fourchetteFiche } from './legende-sourcee.mjs';
 // Panel tour 15 (lot données) : organisateur écrit dans la soirée (« X présente », « organisé par X », « le collectif X ») ou sur son
 // affiche (texte lu sans IA). Jamais à côté d'un compte Instagram qui ne lui correspond pas.
 export const orgaEcrit = (e, affiche = '') => { const n = organisateurDeLaSoiree(e, affiche ? texteDeLAffiche(path.join(ROOT, affiche)) : ''); const c = compteOrganisateur(e); return n && (!c || compteDuNom(c, n)) ? n : ''; };
@@ -3072,7 +3073,8 @@ export const reservationTelephone = (e, liste) => { if (!e) return false; if (e.
   liste ??= (RESA_TEL ??= (lire(FICHIER_RESA_TEL, {}).soirees || []));
   const n = String(e.name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, ''), j = nuitDiapo(e.start);
   return !!n && !!j && liste.some((c) => c && c.nom_cle === n && c.nuit === j && /^https:\/\//.test(String(c.source || ''))); };
-export const prixDiapo = (e) => (e?.price === 0 ? 'gratuit' : e?.price > 0 ? `dès ${String(Math.round(e.price * 100) / 100).replace('.', ',')} €` : lienBillet(e?.url) || (e?.offres || []).some((o) => lienBillet(o.url)) ? 'prix sur la billetterie' : reservationTelephone(e) ? 'réservation par téléphone' : 'prix non communiqué');
+// 28/12/2026 (comité, avis simulés) : fiche « Ticket 20/25€ » = « 20/25 € » (fourchette de la fiche), jamais « dès 25 € ».
+export const prixDiapo = (e) => (e?.price === 0 ? 'gratuit' : e?.price > 0 ? fourchetteFiche(e) || `dès ${String(Math.round(e.price * 100) / 100).replace('.', ',')} €` : lienBillet(e?.url) || (e?.offres || []).some((o) => lienBillet(o.url)) ? 'prix sur la billetterie' : reservationTelephone(e) ? 'réservation par téléphone' : 'prix non communiqué');
 // Contrôle terrain du 19/12/2026 (F-08, La Posada : « Gratuit » alors qu'Eventbrite dit « Entrée libre – consommation obligatoire ») :
 // la condition relevée sur la source suit le prix partout où il est écrit (fiche, cartes, barre des billets).
 export const prixAvecCondition = (s, t) => { const p = prixTexte(s.prix, t); return p && s.prixCondition ? `${p}${VIRG(langDe(t))}${trad(langDe(t), s.prixCondition)}` : p; };

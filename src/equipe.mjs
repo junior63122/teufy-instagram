@@ -18,6 +18,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { verdictSoiree, soireesContredites, lireRelecture } from './relecture.mjs';
+import { prixFiche, heureFiche, heureBoucheTrou, faitsLegende } from './legende-sourcee.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const DOSSIER = path.join(ROOT, 'equipe');
@@ -100,7 +101,13 @@ export function dossierPost(p = {}, { resultats = [], relecture = lireRelecture(
   const quand = (d) => { const t = heure(d); try { const h = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date(d)));
     if (h >= 6) return t; const veille = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(new Date(d).getTime() - 6 * 3600e3));
     return `soirée du ${veille} (nuit du ${veille} au ${t})`; } catch { return t; } };
-  const soirees = (p.soirees || []).map((s, i) => ({ n: i + 1, nom: s.name || s.nom, quand: quand(s.start || s.debut), lieu: [s.venue, s.city].filter(Boolean).join(', '), prix: s.price ?? null,
+  // 28/12/2026 (comité, avis simulés : « 25 € » contre « Ticket 20/25€ », « minuit » contre 23:59) : le prix et l'heure de la fiche
+  // sont ceux que la légende écrit (src/legende-sourcee.mjs) : la fourchette de la fiche, et aucune heure quand la source n'en donne
+  // pas (23 h 59 bouche-trou). `dans_la_legende` dit au journaliste ce que la légende écrit de chaque soirée.
+  const quandFiche = (s) => heureBoucheTrou({ start: s.start || s.debut }) && !heureFiche({ ...s, start: s.start || s.debut })
+    ? `${new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(s.start || s.debut))} (heure non donnée par la source)` : quand(s.start || s.debut);
+  const soirees = (p.soirees || []).map((s, i) => ({ n: i + 1, nom: s.name || s.nom, quand: quandFiche(s), lieu: [s.venue, s.city].filter(Boolean).join(', '), prix: prixFiche({ ...s, price: s.price }) || (s.price ?? null),
+    ...(s.start || s.debut ? { dans_la_legende: faitsLegende({ ...s, start: s.start || s.debut }) } : {}),
     styles_sur_la_fiche: s.styles_web === true ? [] : (s.tags || []).slice(0, 6), source: s.url || '', site_source: s.source_site || s.source || '', styles_confirmes_par_la_source: s.styles_web !== true, relecture: vueRelecture(s, relecture),
     ...(s.end ? { fin: heure(s.end) } : {}), ...(s.description ? { description_de_la_fiche: String(s.description).slice(0, 700) } : {}), ...(s.sources_officielles ? { sources_officielles: s.sources_officielles } : {}) }));
   // 19/12/2026 : le comité a fait retirer @lebaldesfous (« compte non attesté dans la fiche ») alors que le robot l'avait vérifié
@@ -110,7 +117,11 @@ export function dossierPost(p = {}, { resultats = [], relecture = lireRelecture(
   // 21/12/2026 : un reel tiré d'une actu vérifiée (Afrochella Mountain à Isola 2000) n'a pas de fiche de soirée : l'actu et sa
   // source officielle sont sa fiche.
   const actus = (p.actus || []).map((a) => ({ titre: a.titre, chapo: a.chapo || '', texte: String(a.texte || '').slice(0, 1500), source: a.source || '' }));
-  return { format: p.type, variante: p.variante, titre: p.titre, nb_images: p.images?.length || (p.video ? 1 : 0), video: !!p.video, legende: p.legende || '', soirees, ...(actus.length ? { actus_sources: actus } : {}),
+  // 28/12/2026 (comité : « nb_images annoncé à 10 alors que le post présente 8 soirées ») : un carrousel de soirées a une couverture
+  // et une diapo de fin en plus des soirées ; le dossier le dit.
+  const nbImages = p.images?.length || (p.video ? 1 : 0);
+  const composition = !p.video && soirees.length && nbImages > soirees.length ? { nb_soirees: soirees.length, composition_images: `${nbImages} images : 1 couverture, ${soirees.length} soirée(s)${nbImages - soirees.length - 1 > 0 ? `, ${nbImages - soirees.length - 1} diapo(s) de fin (appel à l'action, sans fait)` : ''}` } : soirees.length ? { nb_soirees: soirees.length } : {};
+  return { format: p.type, variante: p.variante, titre: p.titre, nb_images: nbImages, ...composition, video: !!p.video, legende: p.legende || '', soirees, ...(actus.length ? { actus_sources: actus } : {}),
     ...(comptes.length ? { comptes_instagram_verifies: comptes.map((h) => `@${h}`), note_comptes: "Comptes déjà vérifiés par le robot (existence et correspondance avec le lieu, l'organisateur ou l'artiste, via l'API Instagram). Les mentionner et les identifier est voulu (règle du directeur : taguer les comptes vérifiés) ; ne jamais demander de les retirer." } : {}),
     ...(p.corrections_appliquees?.length ? { corrections_demandees_au_tour_precedent: p.corrections_appliquees } : {}),
     resultats_recents: resultats.slice(-8) };

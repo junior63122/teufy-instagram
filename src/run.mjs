@@ -600,6 +600,21 @@ async function choisirParComite(j, id) {
   let memoire = refusDuJour({ jour: jourComite, id });
   const presentes = new Set();
   const assainir = async (c) => {
+    // 28/12/2026 (comité, avis simulés : « Où sortir cette semaine » refusé trois fois pour des faits absents des fiches) : sans IA,
+    // juste avant le comité, chaque prix, heure et style de la légende est remis d'après la fiche ou retiré (src/legende-sourcee.mjs).
+    if (c.pub?.legende && c.pub.soirees?.length && ['incontournables', 'bonplan'].includes(c.pub.type)) {
+      const { verifierLegende } = await import('./legende-sourcee.mjs');
+      const v = verifierLegende(c.pub.legende, c.pub.soirees, { now: c.pub.coherence?.now ? new Date(c.pub.coherence.now) : j.now });
+      if (v.legende !== c.pub.legende) {
+        console.log(`[${id}] « ${c.pub.titre || c.pub.type} » : légende vérifiée contre les fiches (${v.retraits.length} retrait(s)) : ${v.retraits.join(' ; ')}`);
+        c.pub = { ...c.pub, legende: v.legende, faits_verifies_sans_ia: v.retraits };
+        await writeFile(path.join(MEDIA_DIR, c.dossier, 'publication.json'), JSON.stringify(c.pub, null, 2));
+        await writeFile(path.join(MEDIA_DIR, c.dossier, 'legende.txt'), v.legende + '\n').catch(() => {});
+      }
+      const { periodeTitre } = await import('./coherence.mjs');
+      const pt = periodeTitre(c.pub.titre, c.pub.soirees, c.pub.coherence?.now ? new Date(c.pub.coherence.now) : j.now);
+      if (pt) { console.error(`[${id}] « ${c.pub.titre} » (${c.id}) : ${pt} ; pas présenté au comité.`); if (c.dossier !== id) await rm(path.join(MEDIA_DIR, c.dossier), { recursive: true, force: true }); return false; }
+    }
     const l = retirerPhrasesVisees(c.pub.legende, [], memoire.recurrentes);
     if (l) {
       c.pub = { ...c.pub, legende: l, phrases_retirees_sans_ia: true };
@@ -1621,7 +1636,7 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, alter
         : `du ${fmt(dts[0], { day: 'numeric', ...(fmt(dts[0], { month: 'long' }) === fmt(dts.at(-1), { month: 'long' }) ? {} : { month: 'long' }) })} au ${fmt(dts.at(-1), { day: 'numeric', month: 'long' })}`) : '';
       // 21/12/2026 : prix des diapos par prixDiapo (src/site.mjs) : « prix sur la billetterie » seulement s'il y a une billetterie.
       const entree = { photo: cheminCouv(edition === 'tekno' || edition === 'techno' ? ['lasers', 'dj', 'foule', 'danse'] : ['danse', 'foule', 'dj', 'rire', 'terrasse', 'plage', 'lasers']), sous, titre, titreFlash, rubrique, question, lieu: (villes.length === 1 ? villes[0] : "CÔTE D'AZUR").toUpperCase(), pied: villes.slice(0, 3).map((v) => v.replace(/-du-.*$/i, '')).join(' · ').toUpperCase(),
-        soirees: avecImage.map((e, i) => ({ id: `${i}-${hash(e.name)}`, vedette: vedettes(avecImage).includes(e), nom: nomDiapo(e, nomVignette), genre: (genresList(e).slice(0, 2).join(' & ') || 'soirée').toLowerCase(), jour: jourC(e.start), debut: e.start, heures: heureSi(e) ? `dès ${heureSi(e)}` : '', // « dès minuit » pour 23h59 (voir dates.mjs)
+        soirees: avecImage.map((e, i) => ({ id: `${i}-${hash(e.name)}`, vedette: vedettes(avecImage).includes(e), nom: nomDiapo(e, nomVignette), genre: (genresList(e).slice(0, 2).join(' & ') || 'soirée').toLowerCase(), jour: jourC(e.start), debut: e.start, heures: heureSi(e) ? `dès ${heureSi(e)}` : '', // 23h59 bouche-trou : aucune heure (voir dates.mjs, 28/12/2026)
           prix: prixDiapo(e), lieu: [e.venue, e.city && !String(e.venue || '').toLowerCase().includes(String(e.city).toLowerCase().split(/[\s-]/)[0]) ? e.city : ''].filter(Boolean).join(' · '), image: e.image })) };
       const fe = path.join(ROOT, 'out', `carrousel-${id}.json`);
       await mkdir(path.dirname(fe), { recursive: true });
