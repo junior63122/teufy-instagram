@@ -623,7 +623,8 @@
     "story soirees : rien de conforme à montrer aujourd'hui (rien publié plutôt qu'un visuel raté)",
     "story offre : 1 image(s) en ligne"
    ],
-   "problemes": []
+   "problemes": [],
+   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
   }
  ]
 }
