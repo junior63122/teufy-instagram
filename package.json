@@ -11,7 +11,8 @@
     "auto": "node src/run.mjs auto",
     "mois": "node src/run.mjs mois",
     "test": "node --test --test-concurrency=1 tests/*.test.mjs",
-    "a-la-une": "node studio/scripts/une.mjs"
+    "a-la-une": "node studio/scripts/une.mjs",
+    "test:seo": "node outils/verifier-seo.mjs --racine . --site https://teufyparty.com --exclure node_modules,studio,media,src,tests,outils,equipe,contenus,audits,decors,out"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.6.0",
