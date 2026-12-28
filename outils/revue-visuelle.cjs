@@ -29,7 +29,10 @@ const ECRANS = [['telephone', devices['iPhone 13']], ['ordinateur', { viewport: 
   const b = await chromium.launch();
   const soucis = [], fiches = [];
   for (const [ecran, opts] of ECRANS) {
-    const c = await b.newContext({ ...opts }); // animations gardées : la neige est désactivée en « mouvement réduit », on veut la voir comme le visiteur
+    // Veille du 28/12/2026 : sans langue, Chromium se présente en anglais (en-US) et chaque page française montrait le bandeau
+    // « This page exists in English », qui repoussait le contenu (fausses alertes « aucune affiche au premier écran »). On regarde le
+    // site comme le public visé : un visiteur français, à l'heure de Paris.
+    const c = await b.newContext({ ...opts, locale: 'fr-FR', timezoneId: 'Europe/Paris' }); // animations gardées : la neige est désactivée en « mouvement réduit », on veut la voir comme le visiteur
     const p = await c.newPage();
     for (const u of PAGES) {
       const nom = `${ecran}-${(u || 'accueil').replace(/\/$/, '').replace(/\//g, '_')}`;

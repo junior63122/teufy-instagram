@@ -80,7 +80,7 @@ export function groupeCritique(chemin = '') {
   if (!c) return 'accueil';
   if (/^soiree\//.test(c)) return 'fiche';
   if (/^(?:clubs-bars|restaurants|manger-tard)\//.test(c)) return 'lieux';
-  if (/^(?:ce-soir|ce-week-end)\//.test(c)) return 'ce-soir';
+  if (/^(?:ce-soir|ce-week-end|nouvel-an)\//.test(c)) return 'ce-soir'; // 28/12/2026 : /nouvel-an/ a la rangée d'affiches de /ce-week-end/ (même modèle de page)
   if (/^(?:soirees-[\w-]+|agenda|after|noel|nouvel-an|halloween|saint-valentin|fete-de-la-musique|france|occitanie|dates|bde)\//.test(c)) return 'agenda';
   return 'autres';
 }

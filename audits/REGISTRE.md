@@ -2,7 +2,7 @@
 
 > Tenu par la veille hebdomadaire (`outils/PROMPT-VEILLE-HEBDO.md`). Jamais de valeur de secret ici : seulement leur nom
 > et leur emplacement. « Vérifié le » = date du dernier contrôle réel ; « non vérifié » si le contrôle n'a pas pu être fait.
-> Créé le 20/11/2026. Mis à jour le 23/11/2026 (veille hebdomadaire S48), le 14/12/2026 (contrôle complet, section 3) et le 21/12/2026 (contrôle complet).
+> Créé le 20/11/2026. Mis à jour le 23/11/2026 (veille hebdomadaire S48), le 14/12/2026 (contrôle complet, section 3), le 21/12/2026 (contrôle complet) et le 28/12/2026 (veille hebdomadaire).
 
 ## 1. Site teufyparty.com
 
@@ -108,4 +108,19 @@ Rapport : `audits/2026-12-21.md` (parties : `audits/parties-2026-12-21-{veille,a
 - Corrigé à la fusion : le nom du club (mot présent dans le nom de deux autres soirées du lieu) n'est plus pris pour une autre soirée
   (`texteAutreSoiree`).
 - Contrôle complet désormais **un lundi sur deux** (directeur, 21/12/2026) : prochains le 04/01 et le 18/01/2027.
+- Toujours UNKNOWN : jeton Instagram, permissions Meta, double authentification, Search Console ; Lighthouse BLOCKED.
+
+## Veille hebdomadaire du 28/12/2026
+
+Rapport : `audits/2026-12-28-veille.md`. Version **2.12.12** (« Affiches du Nouvel an »). Captures : `audits/captures-2026-12-28/`.
+- Certificat Let's Encrypt renouvelé le 25/12/2026, valable jusqu'au 25/03/2027 (SUCCESS_VERIFIED) ; domaine jusqu'au 08/06/2027 (RDAP).
+- Sauvegardes : 30 étiquettes `sauvegarde-*`, dernière le 27/12 (SUCCESS_VERIFIED).
+- Robot Instagram : 122 passages du 21 au 28/12 (96 réussis, 18 en échec, 8 annulés) ; un post par jour du 21 au 26/12, **aucun le
+  27/12** (boucle d'urgence du comité, 36 présentations du même post refusé). Réparé le 28/12 : mémoire des refus du jour
+  (`refusDuJour`, archives `equipe/comites/`), retrait sans IA des phrases refusées (`retirerPhrasesVisees`), aucun post identique
+  représenté (`empreintePost`) ; test `tests/urgence-2812.test.mjs`. Premier vrai passage : PENDING_VERIFICATION.
+- IA : plafond mensuel Claude atteint le 27/12 (2 501 / 2 500 appels, 27,36 € sur le mois) ; non modifié, décision du directeur.
+  Jusqu'au 01/01, le comité ne tient que sur Groq et Gemini.
+- Outil `outils/revue-visuelle.cjs` : navigateur en fr-FR (fausses alertes du bandeau de langue anglais) ; test `tests/veille-2812.test.mjs`.
+- Page `nouvel-an/` : rangée d'affiches en tête, feuille critique du modèle « ce-soir » (`src/css-critique.mjs`).
 - Toujours UNKNOWN : jeton Instagram, permissions Meta, double authentification, Search Console ; Lighthouse BLOCKED.

@@ -591,10 +591,60 @@ async function choisirParComite(j, id) {
       catch (err) { console.error(`[${id}] candidat ${libelleSecours(sl)} impossible : ${err.message}`); await rm(path.join(MEDIA_DIR, cid), { recursive: true, force: true }); }
     }
   } finally { COMITE_DIFFERE = false; }
+  // 28/12/2026 (27/12 : 36 présentations du même post refusé pour les mêmes phrases, 1 894 appels à Claude Haiku, plafond mensuel
+  // atteint, aucun post) : mémoire des refus du jour (archives du comité, tous passages confondus). Avant chaque présentation, les
+  // phrases que le comité a refusées plusieurs fois sont retirées sans IA, et un post identique à un post déjà refusé n'est jamais
+  // représenté (aucun appel payé pour une réponse connue). La boucle ne s'arrête pas pour autant : autre format, autre tirage.
+  const { refusDuJour, empreintePost, retirerPhrasesVisees } = await import('./equipe-robot.mjs');
+  const jourComite = prevu?.date || jourParisDe(j.now);
+  let memoire = refusDuJour({ jour: jourComite, id });
+  const presentes = new Set();
+  const assainir = async (c) => {
+    const l = retirerPhrasesVisees(c.pub.legende, [], memoire.recurrentes);
+    if (l) {
+      c.pub = { ...c.pub, legende: l, phrases_retirees_sans_ia: true };
+      await writeFile(path.join(MEDIA_DIR, c.dossier, 'publication.json'), JSON.stringify(c.pub, null, 2));
+      await writeFile(path.join(MEDIA_DIR, c.dossier, 'legende.txt'), l + '\n').catch(() => {});
+    }
+    const e = empreintePost(c.pub);
+    if (memoire.empreintes.has(e) || presentes.has(e)) {
+      console.error(`[${id}] « ${c.pub.titre || c.pub.type} » (${c.id}) identique à un post déjà présenté ou refusé : pas représenté au comité.`);
+      if (c.dossier !== id) await rm(path.join(MEDIA_DIR, c.dossier), { recursive: true, force: true });
+      return false;
+    }
+    presentes.add(e);
+    return true;
+  };
+  const filtrerNeufs = async (liste) => { const ok = []; for (const c of liste) if (await assainir(c)) ok.push(c); return ok; };
+  const retenus = await filtrerNeufs(candidats);
+  candidats.splice(0, candidats.length, ...retenus);
+  // Tous déjà refusés tels quels (passage relancé) : un autre format, sans IA pour le préparer, plutôt qu'un comité pour rien.
+  if (!candidats.length) {
+    const dejaAutres = new Set([...genresDuJour(MEDIA_DIR, jourParisDe(j.now), id), ...famillesRecentes({ now: j.now, historique: hist, jourDe: (d) => slotOfDay(d).date })]);
+    COMITE_DIFFERE = true;
+    try {
+      for (const sl of secoursPossibles(j.slot, dejaAutres)) {
+        if (candidats.length >= N) break;
+        const cid = `${id}--choix${candidats.length + 1 + retenus.length + 10}`;
+        try { await prepare(sl, j.now, cid); const pub = lirePub(cid); const n = pub && { id: cid, dossier: cid, pub, format: libelleSecours(sl) }; if (n && await assainir(n)) candidats.push(n); }
+        catch (err) { console.error(`[${id}] candidat ${libelleSecours(sl)} impossible : ${err.message}`); await rm(path.join(MEDIA_DIR, cid), { recursive: true, force: true }); }
+      }
+    } finally { COMITE_DIFFERE = false; }
+  }
   console.log(`[${id}] ${candidats.length} post(s) préparé(s) pour le comité : ${candidats.map((c) => `« ${c.pub.titre || c.pub.type} »`).join(', ') || 'aucun'}`);
   try {
-    if (!candidats.length) throw new Error('Comité marketing : aucun post à examiner (tous les formats ont échoué)');
-    const examiner = (liste) => comiteChoisir(liste.map((c) => ({ ...c, pub: { ...c.pub, id: c.id }, dir: path.join(MEDIA_DIR, c.dossier) })), { config });
+    if (!candidats.length) throw new Error('Comité marketing : aucun post à examiner (tous les formats ont échoué ou ont déjà été refusés tels quels)');
+    const examinerBrut = (liste) => comiteChoisir(liste.map((c) => ({ ...c, pub: { ...c.pub, id: c.id }, dir: path.join(MEDIA_DIR, c.dossier) })), { config });
+    // Après chaque examen, la mémoire des refus est relue (archives) et complétée par la réponse (même sans archive).
+    const examiner = async (liste) => {
+      const r = await examinerBrut(liste);
+      memoire = refusDuJour({ jour: jourComite, id });
+      for (const x of r.candidats || []) {
+        if (x.decision !== 'refuse') continue;
+        const c = liste.find((y) => y.id === x.id); if (c) memoire.empreintes.add(empreintePost(c.pub));
+      }
+      return r;
+    };
     let res = await examiner(candidats);
     // Urgence (directeur, 16/12/2026 : « si le comité ne valide pas un post, ça doit être une urgence ; il faut ultra rapidement un
     // autre post avec les modifs, pour qu'en 10-15 min au plus il valide le post ») : dans le même passage, les posts refusés sont
@@ -606,6 +656,7 @@ async function choisirParComite(j, id) {
     const U = config.equipe || {}, t0 = Date.now(), finPassage = DEBUT_PASSAGE + (Number(process.env.URGENCE_FIN_MIN) || Number(U.urgence_fin_passage_min) || 75) * 60e3;
     const { reviserLegende } = await import('./equipe-robot.mjs');
     const delai = finPassage - t0;
+    const echoues = new Set();
     for (let tour = 1; !res.gagnant && Date.now() < finPassage; tour++) {
       const refuses = res.candidats.filter((r) => r.decision === 'refuse').sort((a, b) => (b.voix || 0) - (a.voix || 0)); // les mieux notés d'abord
       if (!refuses.length && res.candidats.every((r) => r.decision === 'absent')) {
@@ -620,29 +671,39 @@ async function choisirParComite(j, id) {
       const nouveaux = [];
       for (const r of refuses.slice(0, 2)) {
         const c = candidats.find((x) => x.id === r.id); if (!c || !r.corrections?.length) continue;
-        const legende = await reviserLegende(c.pub, r.corrections, { config });
+        // D'abord sans IA : retrait des phrases citées par le comité (et de celles refusées plusieurs fois aujourd'hui) ; l'IA ne
+        // réécrit que si ce retrait ne change rien.
+        const legende = retirerPhrasesVisees(c.pub.legende, r.corrections, memoire.recurrentes) || await reviserLegende(c.pub, r.corrections, { config });
         if (!legende) { console.error(`[${id}] urgence : « ${c.pub.titre || c.pub.type} » non corrigeable sans inventer (révision refusée).`); continue; }
         const cid = `${id}--choix${candidats.length + nouveaux.length + 1}`;
         await rm(path.join(MEDIA_DIR, cid), { recursive: true, force: true });
         await cp(path.join(MEDIA_DIR, c.dossier), path.join(MEDIA_DIR, cid), { recursive: true });
         const pub = { ...c.pub, legende, corrections_appliquees: r.corrections, corrige_de: c.id };
         await writeFile(path.join(MEDIA_DIR, cid, 'publication.json'), JSON.stringify(pub, null, 2));
-        nouveaux.push({ id: cid, dossier: cid, pub, format: `${c.format || c.pub.type} corrigé` });
+        const n = { id: cid, dossier: cid, pub, format: `${c.format || c.pub.type} corrigé` };
+        if (await assainir(n)) nouveaux.push(n);
       }
       // Un format pas encore présenté (type et variante), en dehors des genres déjà publiés aujourd'hui.
       const presente = (sl) => candidats.some((c) => c.pub?.type === sl.type && (c.pub?.variante || '') === (sl.variante || ''));
+      // 28/12/2026 : le type du post prévu n'écarte plus l'autre liste du même type (27/12 : « incontournables » prévu, donc la
+      // liste techno jamais essayée ; seul le post prévu était refait, 36 fois). Restent écartés les genres déjà publiés aujourd'hui
+      // ou la veille (famillesRecentes) et chaque format déjà présenté.
+      const dejaAutres = new Set([...genresDuJour(MEDIA_DIR, jourParisDe(j.now), id), ...famillesRecentes({ now: j.now, historique: hist, jourDe: (d) => slotOfDay(d).date })]);
+      const formats = [...secoursPossibles(j.slot, deja), ...secoursPossibles(j.slot, dejaAutres)].filter((sl, i, a) => a.findIndex((x) => x.type === sl.type && x.variante === sl.variante) === i);
       COMITE_DIFFERE = true;
       try {
-        for (const sl of secoursPossibles(j.slot, deja).filter((sl) => !presente(sl))) {
+        // Un format qui n'a pas pu se préparer dans ce passage n'est pas retenté à chaque tour (27/12 : petits prix et guide refaits 36 fois).
+        for (const sl of formats.filter((sl) => !presente(sl) && !echoues.has(libelleSecours(sl)))) {
           if (Date.now() - t0 > delai) break;
           const cid = `${id}--choix${candidats.length + nouveaux.length + 1}`;
-          try { await prepare(sl, j.now, cid); const pub = lirePub(cid); if (pub) { nouveaux.push({ id: cid, dossier: cid, pub, format: libelleSecours(sl) }); break; } }
-          catch (err) { console.error(`[${id}] urgence : ${libelleSecours(sl)} impossible : ${err.message}`); await rm(path.join(MEDIA_DIR, cid), { recursive: true, force: true }); }
+          try { await prepare(sl, j.now, cid); const pub = lirePub(cid); const n = pub && { id: cid, dossier: cid, pub, format: libelleSecours(sl) }; if (n && await assainir(n)) { nouveaux.push(n); break; } }
+          catch (err) { echoues.add(libelleSecours(sl)); console.error(`[${id}] urgence : ${libelleSecours(sl)} impossible : ${err.message}`); await rm(path.join(MEDIA_DIR, cid), { recursive: true, force: true }); }
         }
-        // Moins de 2 nouveaux posts : le post prévu est refait (autre tirage : titre, soirées, photo, mise en page).
+        // Moins de 2 nouveaux posts : le post prévu est refait (autre tirage : titre, soirées, photo, mise en page), phrases déjà
+        // refusées retirées ; identique à un post déjà refusé, il n'est pas présenté.
         if (nouveaux.length < 2 && Date.now() - t0 < delai) {
           const cid = `${id}--choix${candidats.length + nouveaux.length + 1}`;
-          try { await prepare(j.slot, j.now, cid); const pub = lirePub(cid); if (pub) nouveaux.push({ id: cid, dossier: cid, pub, format: 'post prévu refait' }); }
+          try { await prepare(j.slot, j.now, cid); const pub = lirePub(cid); const n = pub && { id: cid, dossier: cid, pub, format: 'post prévu refait' }; if (n && await assainir(n)) nouveaux.push(n); }
           catch (err) { console.error(`[${id}] urgence : post prévu refait impossible : ${err.message}`); await rm(path.join(MEDIA_DIR, cid), { recursive: true, force: true }); }
         }
       } finally { COMITE_DIFFERE = false; }

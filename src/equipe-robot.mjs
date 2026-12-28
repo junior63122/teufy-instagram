@@ -72,6 +72,91 @@ export function correctionsDuComite(d = {}, max = 8) {
   for (const c of brut) { const t = String(c || '').replace(/\s+/g, ' ').trim(); const k = t.toLowerCase(); if (t.length < 4 || vus.has(k)) continue; vus.add(k); out.push(t.slice(0, 300)); if (out.length >= max) break; }
   return out;
 }
+// 28/12/2026 (veille, cas du 27/12 : le post libre « 8 sorties qu'on valide » présenté 36 fois au comité, refusé chaque fois pour les
+// mêmes phrases absentes des fiches, « réveillon géant… Promenade des Anglais… 2 salles ouvertes », « La plus attendue », #dancehall ;
+// la révision par l'IA échouait et le post prévu refait reprenait les mêmes phrases ; 1 894 appels à Claude Haiku, plafond mensuel
+// atteint, aucun post). Sans IA : les phrases citées entre guillemets par le comité sont retirées de la légende, et un post identique
+// à un post déjà refusé le même jour n'est jamais représenté. La boucle continue (règle du directeur) mais ne paie plus deux fois.
+const normal = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘`´]/g, "'").replace(/[\u00a0\u202f]/g, ' ').toLowerCase().replace(/\s+/g, ' ').trim();
+/** Empreinte d'un post présenté au comité (format, titre, légende), insensible aux espaces, à la casse et aux accents. */
+export function empreintePost(pub = {}) { return normal([pub.type || '', pub.variante || '', pub.titre || '', pub.legende || ''].join(' | ')); }
+const MOT_FICHE = /\b(fiche|description|source|billetterie|programme)\b/g;
+const MOT_LEGENDE = /\b(l[ée]gende|annonce|affirme|cite|retir\w*|supprim\w*|enl[eè]v\w*|intro\w*|accroche|phrase|promesse|mention\w*|ecrit|écrit|dit)\b/g;
+const dernier = (re, t) => { let k = -1; for (const m of t.matchAll(re)) k = m.index; return k; };
+/** Phrases de la légende visées par le comité : citations « … » des corrections, sauf celles qui citent la fiche. Hashtags à retirer. */
+export function phrasesVisees(corrections = []) {
+  const phrases = new Set(), hashtags = new Set();
+  for (const c of corrections) {
+    const t = String(c || '');
+    let prec = 0, garder = true;
+    for (const m of t.matchAll(/«\s*([^»]{2,200}?)\s*»|“([^”]{2,200})”|"([^"]{2,200})"/g)) {
+      const avant = normal(t.slice(prec, m.index)).slice(-80);
+      const f = dernier(MOT_FICHE, avant), l = dernier(MOT_LEGENDE, avant);
+      if (f >= 0 || l >= 0) garder = l > f; // le mot le plus proche décide ; sinon on garde la décision de la citation précédente
+      prec = m.index + m[0].length;
+      const q = normal(m[1] || m[2] || m[3]).replace(/^[\s.,;:!?-]+|[\s.,;:!?-]+$/g, '');
+      if (garder && q.length >= 3 && !/^#/.test(q)) phrases.add(q);
+    }
+    // Hashtag retiré seulement si la même proposition dit de le retirer ou qu'il n'est pas sourcé (« garder #cannes, retirer #house »).
+    for (const prop of t.split(/[.;!?]\s|,\s|\s(?:et|mais)\s/)) {
+      if (!/retir|absent|aucun|n'?appara|non sourc|supprim|enl[eè]v|figure pas|n'?figure|pas sur la fiche|sans style/i.test(prop)) continue;
+      for (const h of prop.matchAll(/#([\p{L}\p{N}_]{2,40})/gu)) if (!/^teufy/i.test(h[1])) hashtags.add(h[1].toLowerCase());
+    }
+  }
+  return { phrases: [...phrases], hashtags: [...hashtags] };
+}
+/** Légende sans les phrases visées par le comité (aucun mot ajouté) ; null si rien ne change ou s'il ne reste presque rien.
+ *  `en_plus` : phrases et hashtags refusés plusieurs fois le même jour (refusDuJour). */
+export function retirerPhrasesVisees(legende, corrections = [], en_plus = {}) {
+  const pv = phrasesVisees(corrections);
+  const phrases = [...new Set([...pv.phrases, ...(en_plus.phrases || [])])], hashtags = [...new Set([...pv.hashtags, ...(en_plus.hashtags || [])])];
+  const avant = String(legende || '');
+  if (!avant.trim() || (!phrases.length && !hashtags.length)) return null;
+  const tous = normal(avant);
+  // Une citation courte (« minuit », « 25 € ») n'est retirée que si elle n'apparaît qu'une fois : on ne touche pas la mauvaise soirée.
+  // Mot entier seulement (« apero » ne vise pas @aperodesfrenchy).
+  const re = new Map(phrases.filter((q) => q.length >= 4).map((q) => [q, new RegExp(`(^|[^\\p{L}\\p{N}@#_])${q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}_])`, 'gu')]));
+  const compte = (t, r) => (t.match(r) || []).length;
+  const vise = (morceau) => { const m = normal(morceau); return [...re].some(([q, r]) => compte(m, r) > 0 && (q.length >= 12 || compte(tous, r) === 1)); };
+  const lignes = avant.split('\n').map((ligne) => {
+    if (/teufyparty\.com/i.test(ligne)) return ligne; // le lien du site reste toujours
+    if (/^\s*→/.test(ligne)) { // ligne d'une soirée : on retire le champ visé (heure, prix), jamais la date, le nom ni le lieu
+      const champs = ligne.split(' · ');
+      return champs.filter((x, i) => i < 3 || !vise(x)).join(' · ');
+    }
+    const phr = ligne.split(/(?<=[.!?…])\s+/);
+    const reste = phr.filter((p) => !vise(p));
+    return reste.length === phr.length ? ligne : reste.join(' ').trim();
+  });
+  let t = lignes.join('\n');
+  for (const h of hashtags) t = t.replace(new RegExp(`(^|\\s)#${h}(?![\\p{L}\\p{N}_])`, 'giu'), '$1');
+  t = t.split('\n').map((l) => l.replace(/[ \t]{2,}/g, ' ').replace(/\s+$/, '')).filter((l) => !/^\s*[-→]\s*[.:]?\s*$/.test(l)).join('\n').replace(/\n{3,}/g, '\n\n').trim();
+  if (!t || t === avant.trim() || t.length < avant.trim().length * 0.4 || !revisionSure(avant, t)) return null;
+  return t;
+}
+/** Posts déjà refusés aujourd'hui pour ce créneau (archives du comité, tous passages confondus) : empreintes, corrections, et
+ *  phrases ou hashtags de la légende cités par au moins deux refus (« les mêmes corrections reviennent »). */
+export function refusDuJour({ jour, id, dossier = path.join(DOSSIER, 'comites'), seuil = 2 } = {}) {
+  const empreintes = new Set(), corrections = [], nP = new Map(), nH = new Map();
+  const base = String(id || '').replace(/--choix\d+$/, '').replace(/[^a-z0-9-]/gi, '');
+  const vide = { empreintes, corrections, recurrentes: { phrases: [], hashtags: [] } };
+  if (!jour || !base || !existsSync(dossier)) return vide;
+  const re = new RegExp(`^${jour}-${base}(--choix\\d+)?\\.json$`);
+  for (const f of readdirSync(dossier).filter((x) => re.test(x))) {
+    for (const c of lire(path.join(dossier, f), [])) {
+      if (c?.decision !== 'refuse' || !c.post) continue;
+      empreintes.add(empreintePost(c.post));
+      const cs = correctionsDuComite(c, 20);
+      for (const x of cs) if (!corrections.includes(x)) corrections.push(x);
+      const leg = normal(c.post.legende);
+      const pv = phrasesVisees(cs);
+      for (const q of pv.phrases) if (leg.includes(q)) nP.set(q, (nP.get(q) || 0) + 1); // la légende citée, pas la fiche
+      for (const h of pv.hashtags) if (leg.includes(`#${h}`)) nH.set(h, (nH.get(h) || 0) + 1);
+    }
+  }
+  const garder = (m) => [...m].filter(([, n]) => n >= seuil).map(([k]) => k);
+  return { empreintes, corrections, recurrentes: { phrases: garder(nP), hashtags: garder(nH) } };
+}
 const NOMBRES = (t) => (String(t || '').match(/\d+(?:[.,:h]\d+)?/g) || []).map((x) => x.replace(/[.,:h]/g, ':'));
 /** Une révision n'ajoute aucun nombre (date, heure, prix) absent du texte d'origine : rien d'inventé. */
 export function revisionSure(avant, apres) {

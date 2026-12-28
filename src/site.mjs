@@ -5169,7 +5169,7 @@ const SELECTIONS = [
   { slug: 'fete-de-la-musique', unJour: true, etiquette: 'Fête de la musique', h1: '<em>Fête de la musique</em> sur la Côte d\'Azur', titre: 'Fête de la musique à Nice, Cannes, Monaco et Toulon · Teufy',
     intro: "Scènes en plein air, DJ sets et soirées du 21 juin : le programme de la Fête de la musique sur la Côte d'Azur et dans le Var.",
     garde: (x) => /f[eê]te de la musique|fete de la musique/i.test(x.nom) || /-06-21$/.test(x.jour) },
-  { slug: 'nouvel-an', unJour: true, etiquette: 'Nouvel an', h1: 'Réveillon du <em>Nouvel an</em> sur la Côte d\'Azur', titre: 'Soirées du Nouvel an à Nice, Cannes, Monaco et Saint-Tropez · Teufy',
+  { slug: 'nouvel-an', unJour: true, affichesTete: true /* veille du 28/12/2026 (revue visuelle, test des 15 000 personnes : 74 soirées du réveillon et aucune affiche au premier écran du téléphone) : la rangée d'affiches validée pour /ce-week-end/ */, etiquette: 'Nouvel an', h1: 'Réveillon du <em>Nouvel an</em> sur la Côte d\'Azur', titre: 'Soirées du Nouvel an à Nice, Cannes, Monaco et Saint-Tropez · Teufy',
     intro: "Où fêter le 31 décembre : soirées du réveillon dans les clubs, rooftops et beach clubs de la Côte d'Azur et du Var, ajoutées dès leur annonce.",
     garde: (x) => soireeNouvelAn(x) },
   // 20/12/2026 : l'agenda complet (toutes les soirées de la zone, jour par jour, filtres et recherche), l'accueil n'en montrant plus
