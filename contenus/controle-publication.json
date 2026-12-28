@@ -608,21 +608,22 @@
   },
   {
    "jour": "2026-12-28",
-   "le": "2026-12-28T15:44:43.269Z",
+   "le": "2026-12-28T17:12:18.725Z",
    "passages": [
     "01:00",
     "09:12",
     "11:33",
     "12:56",
     "14:20",
-    "15:44"
+    "15:44",
+    "17:12"
    ],
    "ok": [
-    "bonplan-petits-prix : pas encore publié (repris au prochain passage)",
-    "story soirees : rien de conforme à montrer aujourd'hui (rien publié plutôt qu'un visuel raté)"
+    "bonplan-petits-prix : EN RETARD (prévu à 17 h 07, repris au prochain passage)",
+    "story soirees : rien de conforme à montrer aujourd'hui (rien publié plutôt qu'un visuel raté)",
+    "story offre : 1 image(s) en ligne"
    ],
-   "problemes": [],
-   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+   "problemes": []
   }
  ]
 }
