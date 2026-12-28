@@ -1,0 +1,29 @@
+{
+  "_note": "Contrôle zéro IA (outils/anti-slop.mjs) des pages publiées de teufyparty.com et de site/. Règle du directeur : pas d'emoji (19/11/2026). Les noms officiels des soirées (souvent avec un tiret cadratin) et la DA violette de Teufy restent permis : ces règles ne sont qu'en avertissement. Les citations reprises telles quelles (bio d'artiste en <blockquote>) ne sont pas jugées.",
+  "racines": [
+    ".."
+  ],
+  "exclure": [
+    "/studio/",
+    "/media/",
+    "/contenus/",
+    "/equipe/",
+    "/tests/",
+    "/src/",
+    "/outils/",
+    "/audits/",
+    "/pilotage/",
+    "/node_modules/",
+    "/.git/",
+    "/out/"
+  ],
+  "extensions": [
+    "html",
+    "css"
+  ],
+  "citations": "autorisees",
+  "bloquant": [
+    "emoji"
+  ],
+  "avertissements": false
+}
