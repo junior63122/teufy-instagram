@@ -1,16 +1,10 @@
 {
-  "jour": "2026-12-28",
+  "jour": "2026-12-29",
   "plan": [
     {
-      "type": "question",
-      "cles": [
-        "q-style-musique"
-      ],
-      "frames": [
-        {
-          "image": "2026-12-28-question.jpg"
-        }
-      ]
+      "type": "soirees",
+      "cles": [],
+      "frames": []
     }
   ]
 }
