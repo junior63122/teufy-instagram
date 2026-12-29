@@ -1,5 +1,5 @@
 {
- "le": "2026-12-28T14:21:25.472Z",
+ "le": "2026-12-29T07:13:51.364Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -149,12 +149,12 @@
   },
   "https://www.bizouk.com/?region=provence-alpes-cote-d-azur": {
    "http": 200,
-   "soirees": 7,
+   "soirees": 8,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 23,
+   "soirees": 25,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
@@ -169,27 +169,27 @@
   },
   "https://allevents.in/monte-carlo/parties": {
    "http": 200,
-   "soirees": 12,
+   "soirees": 13,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 12,
+   "soirees": 18,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
    "http": 200,
-   "soirees": 16,
+   "soirees": 17,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/saint-tropez/parties": {
    "http": 200,
-   "soirees": 12,
+   "soirees": 11,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 16,
+   "soirees": 22,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
@@ -246,29 +246,29 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-28T08:18:04.617Z",
-  "lus": 42,
+  "maj": "2026-12-28T20:29:26.612Z",
+  "lus": 38,
   "avec_soirees": 1,
-  "total": 52
+  "total": 48
  },
  "donnees": {
-  "semaine": 110,
+  "semaine": 112,
   "sans_heure": 12,
-  "sans_prix": 30,
+  "sans_prix": 32,
   "sans_affiche": 22,
   "sans_billetterie": 7,
   "par_ville": {
-   "Toulon": 11,
+   "Hyères": 2,
+   "Toulon": 12,
    "Fréjus": 6,
    "Cannes": 9,
-   "Nice": 44,
+   "Nice": 45,
    "Paris": 1,
    "Mandelieu-la-Napoule": 4,
    "Mougins": 1,
    "Monaco": 9,
    "Roquebrune-sur-Argens": 1,
    "Valberg": 1,
-   "Hyères": 2,
    "Carqueiranne": 1,
    "Six-Fours-les-Plages": 1,
    "La Garde": 3,
@@ -288,7 +288,7 @@
   }
  },
  "images": {
-  "total": 134,
+  "total": 135,
   "sans_image": 38,
   "dans_7_jours": 20
  },
@@ -312,7 +312,7 @@
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-28T14:26:01.757Z",
+  "maj": "2026-12-29T07:19:48.688Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
@@ -351,22 +351,22 @@
     "nom": "Les meilleures soirées techno de décembre 2026 dans les Alpes-Maritimes",
     "type": "recherche-web",
     "soirees": 6,
-    "soirees_publiees": 5,
+    "soirees_publiees": 6,
     "trouvee_par": "Kylian Brémond"
    },
    {
     "url": "https://lupop.fr/sortir/nice/techno",
     "nom": "Les meilleures soirées techno à Nice en décembre 2026",
     "type": "recherche-web",
-    "soirees": 3,
-    "soirees_publiees": 3,
+    "soirees": 4,
+    "soirees_publiees": 4,
     "trouvee_par": "Kylian Brémond"
    },
    {
     "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
     "nom": "Que faire à Nice en décembre 2026 ? | BeeHive",
     "type": "recherche-web",
-    "soirees": 12,
+    "soirees": 14,
     "soirees_publiees": 12,
     "trouvee_par": "Bilal Haddouche"
    },
@@ -387,7 +387,7 @@
     "trouvee_par": "Hugo Mercadier"
    }
   ],
-  "rejetees": 277,
+  "rejetees": 282,
   "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [
@@ -399,35 +399,35 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-28T14:26:01.757Z",
-   "testes": 15,
-   "nouvelles": 0,
+   "le": "2026-12-29T07:19:48.688Z",
+   "testes": 14,
+   "nouvelles": 5,
    "activees": 0,
-   "rejetees": 0,
-   "a_retester": 6,
-   "soirees_en_plus": 38
+   "rejetees": 5,
+   "a_retester": 0,
+   "soirees_en_plus": 41
   }
  },
  "relecture": {
-  "maj": "2026-12-28T14:27:06.087Z",
-  "soirees_a_venir": 134,
-  "relues_ce_passage": 33,
+  "maj": "2026-12-29T07:20:39.766Z",
+  "soirees_a_venir": 135,
+  "relues_ce_passage": 44,
   "soirees": {
-   "source_illisible": 164,
-   "confirmee": 38,
+   "confirmee": 31,
+   "source_illisible": 141,
    "non_confirmee": 2,
    "contredite": 3,
    "corrigee": 1
   },
   "actus": {
-   "source_illisible": 91,
+   "source_illisible": 93,
    "non_confirmee": 3,
    "confirmee": 1
   },
   "manquants": {
-   "prix": 60,
+   "prix": 62,
    "affiche": 43,
-   "billetterie": 48,
+   "billetterie": 50,
    "heure": 27
   },
   "relecteurs": [
@@ -498,6 +498,14 @@
     "manque": [
      "prix",
      "affiche"
+    ]
+   },
+   {
+    "nom": "X MAS PARTY NICE",
+    "jour": "2026-12-29",
+    "lieu": "Unique event, Nice",
+    "manque": [
+     "prix"
     ]
    },
    {
@@ -839,16 +847,6 @@
     "lieu": "Naho, La Garde",
     "manque": [
      "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Naho Club New Year’s Eve Party",
-    "jour": "2026-12-31",
-    "lieu": "116 Av. de Digne, La Garde",
-    "manque": [
-     "prix",
-     "affiche",
      "billetterie"
     ]
    }

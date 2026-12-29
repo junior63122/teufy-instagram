@@ -1255,7 +1255,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
+   "teste_le": "2026-12-29T07:19:48.688Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2843,7 +2843,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
+   "teste_le": "2026-12-29T07:19:48.688Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2897,7 +2897,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
+   "teste_le": "2026-12-29T07:19:48.688Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4519,7 +4519,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
+   "teste_le": "2026-12-29T07:19:48.688Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -5512,7 +5512,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
+   "teste_le": "2026-12-29T07:19:48.688Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -5543,7 +5543,7 @@
      "lieu": "Je Dis Techno, Nice"
     }
    ],
-   "soirees_publiees": 5,
+   "soirees_publiees": 6,
    "activee_le": "2026-12-22"
   },
   {
@@ -5929,11 +5929,16 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
-   "soirees": 3,
-   "raison": "3 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-29T07:19:48.688Z",
+   "soirees": 4,
+   "raison": "4 soirée(s) future(s) dans la zone",
    "statut": "active",
    "exemples": [
+    {
+     "nom": "X MAS PARTY NICE",
+     "debut": "2026-12-29T19:00:00.000Z",
+     "lieu": "Unique event, Nice"
+    },
     {
      "nom": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
      "debut": "2026-12-31T21:00:00.000Z",
@@ -5950,7 +5955,7 @@
      "lieu": "Oma Club, Nice"
     }
    ],
-   "soirees_publiees": 3,
+   "soirees_publiees": 4,
    "activee_le": "2026-12-23"
   },
   {
@@ -5989,9 +5994,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
-   "soirees": 12,
-   "raison": "12 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-29T07:19:48.688Z",
+   "soirees": 14,
+   "raison": "14 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
@@ -6005,14 +6010,14 @@
      "lieu": "10 avenue Princesse Grace, Monaco"
     },
     {
-     "nom": "New Year 2027 · High Club",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "45 Promenade des Anglais, Nice"
-    },
-    {
      "nom": "Soirée du Nouvel An 2027 à La Môme Monte-Carlo",
      "debut": "2026-12-31T22:59:00.000Z",
      "lieu": "Port Palace, Monaco"
+    },
+    {
+     "nom": "Réveillon du Nouvel An : dîner 5 services & DJ set",
+     "debut": "2026-12-31T22:59:00.000Z",
+     "lieu": "6 quai Antoine Ier, Monaco"
     },
     {
      "nom": "New Year's Eve Party Francis Key",
@@ -6040,7 +6045,7 @@
     "poste": "Chef de pôle ingénieurs sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
+   "teste_le": "2026-12-29T07:19:48.688Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6066,7 +6071,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
+   "teste_le": "2026-12-29T07:19:48.688Z",
    "soirees": 7,
    "raison": "7 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6606,6 +6611,111 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.billetweb.fr/pro/barpublecirque",
+   "nom": "BAR PUB LE CIRQUE",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-29",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-29T07:19:48.688Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.billetweb.fr/pro/barpublecirque"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://onyvapp.com/concerts-spectacles-soirees/saint-tropez",
+   "nom": "Concerts, spectacles et soirées à Saint-Tropez, agenda de décembre 2026 · Onyvap",
+   "type": "recherche-web",
+   "requete": "agenda soirées Saint-Tropez décembre 2026",
+   "trouvee_le": "2026-12-29",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-29T07:19:48.688Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 429) : lecture refusée par prudence",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.saint-tropez.fr/telethon-2026-a-saint-tropez-decouvrez-le-programme-complet-des-animations",
+   "nom": "Téléthon 2026 : Saint-Tropez se mobilise pour trois jours de solidarité - Site o",
+   "type": "recherche-web",
+   "requete": "agenda soirées Saint-Tropez décembre 2026",
+   "trouvee_le": "2026-12-29",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-29T07:19:48.688Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.saint-tropez.fr/telethon-2026-a-saint-tropez-decouvrez-le-programme-complet-des-animations",
+    "https://www.saint-tropez.fr/decouvrir/agenda/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.pablo-saint-tropez.fr/evenements-programmation-musicale",
+   "nom": "Line-up et Dj Sets à Saint-Tropez - Pablo",
+   "type": "recherche-web",
+   "requete": "programmation club Saint-Tropez DJ",
+   "trouvee_le": "2026-12-29",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-29T07:19:48.688Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.pablo-saint-tropez.fr/evenements-programmation-musicale",
+    "https://www.pablo-saint-tropez.fr/en/line-up/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://akta.pro/company-profiles/005928e/saint-tropez-ocean-club",
+   "nom": "Saint Tropez Ocean Club company profile: firmographics, business model, customer",
+   "type": "recherche-web",
+   "requete": "programmation club Saint-Tropez DJ",
+   "trouvee_le": "2026-12-29",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-29T07:19:48.688Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -6941,14 +7051,23 @@
    "rejetees": 0,
    "a_retester": 6,
    "soirees_en_plus": 38
+  },
+  {
+   "le": "2026-12-29T07:19:48.688Z",
+   "testes": 14,
+   "nouvelles": 5,
+   "activees": 0,
+   "rejetees": 5,
+   "a_retester": 0,
+   "soirees_en_plus": 41
   }
  ],
- "tour": 295,
+ "tour": 300,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-28T14:26:01.757Z",
+ "maj": "2026-12-29T07:19:48.688Z",
  "resume": {
   "actives": 9,
-  "rejetees": 277,
+  "rejetees": 282,
   "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [
