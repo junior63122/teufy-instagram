@@ -857,3 +857,7 @@ Aucun point.
 - 2026-12-29 12:20 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre--choix2 refuse 0.5)
 - 2026-12-29 12:22 UTC · libre--choix3 « 8 sorties qu'on valide » : **valide** (pour 0, à corriger 8, contre 0) · Les faits de la légende concordent avec les fiches (vérification des faits positive, aucune information inventée, aucune fausse rareté, aucun emoji, aucun compte non vérifié tagué). Les points restants relèvent de la titraille, de la mention des prix et des styles, de la mise en forme et du contrôle · equipe/comites/2026-12-29-libre--choix3.json
 - 2026-12-29 12:22 UTC · choix entre 1 posts : **libre--choix3** « 8 sorties qu'on valide » retenu (libre--choix3 valide 0.5)
+
+## Questions tranchées par le comité, 2026-12-29 20:08 (avis simulés)
+
+- reveillon-31-post : pas tranchée ce passage (Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)), reprise au suivant.
