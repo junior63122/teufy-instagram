@@ -152,6 +152,15 @@ const P_DONNEES = L(
   '个人数据的处理方式以及本网站不使用 Cookie 的情况，详见隐私政策。',
   'تُشرح معالجة البيانات الشخصية وعدم استخدام ملفات تعريف الارتباط في سياسة الخصوصية.');
 
+const P_ANTERIEURES = L(
+  "Des versions antérieures de ce document ont été publiées sur les précédents sites de Teufy. Chaque contrat reste soumis à la version applicable à la date de sa signature, selon sa rédaction : en cas de litige ou de besoin, c'est à cette version qu'il faut se référer.",
+  "Earlier versions of this document were published on Teufy's previous websites. Each contract remains governed by the version applicable on the date it was signed, according to its wording: in the event of a dispute or need, that is the version to refer to.",
+  "Versioni precedenti di questo documento sono state pubblicate sui precedenti siti di Teufy. Ogni contratto resta soggetto alla versione applicabile alla data della sua firma, secondo la sua formulazione: in caso di controversia o di necessità, occorre fare riferimento a tale versione.",
+  'Versiones anteriores de este documento se publicaron en los sitios anteriores de Teufy. Cada contrato sigue sujeto a la versión aplicable en la fecha de su firma, según su redacción: en caso de litigio o de necesidad, hay que remitirse a esa versión.',
+  '本文件的早期版本曾发布于 Teufy 以前的网站。每份合同仍受其签署之日适用的版本约束，以其条款为准：如发生争议或有需要，应以该版本为准。',
+  'نُشرت إصدارات سابقة من هذه الوثيقة على مواقع Teufy السابقة. ويظل كل عقد خاضعًا للإصدار المعمول به في تاريخ توقيعه، وفق صياغته: وفي حال النزاع أو الحاجة، يجب الرجوع إلى ذلك الإصدار.',
+);
+
 const P_LANGUE = L(
   "Ce texte est publié en français, anglais, italien, espagnol, chinois et arabe. En cas de différence entre ces versions, la version française fait foi, sauf règle impérative plus favorable à un consommateur.",
   'This text is published in French, English, Italian, Spanish, Chinese and Arabic. In the event of any difference between these versions, the French version prevails, unless a mandatory rule more favourable to a consumer applies.',
@@ -260,6 +269,7 @@ const MENTIONS = {
         'Versión {version} del {date}: revisión completa (editor, alojamiento, clasificación, denuncias, ley aplicable). Versión anterior: {precedente}.',
         '第 {version} 版（{date}）：全面修订（出版者、托管、排序、举报、适用法律）。上一版：{precedente}。',
         'الإصدار {version} بتاريخ {date}: مراجعة شاملة (الناشر، والمستضيف، والترتيب، والإبلاغ، والقانون الواجب التطبيق). الإصدار السابق: {precedente}.'),
+      P_ANTERIEURES,
       P_LANGUE,
     ]],
   ],
@@ -418,6 +428,7 @@ const CGU_P = {
         'Versión {version} del {date}: revisión completa (clasificación, usos prohibidos, contenidos enviados, denuncias, responsabilidad, litigios). Versión anterior: {precedente}.',
         '第 {version} 版（{date}）：全面修订（排序、禁止的用途、发送的内容、举报、责任、争议）。上一版：{precedente}。',
         'الإصدار {version} بتاريخ {date}: مراجعة شاملة (الترتيب، والاستخدامات المحظورة، والمحتويات المرسلة، والإبلاغ، والمسؤولية، والنزاعات). الإصدار السابق: {precedente}.'),
+      P_ANTERIEURES,
       P_LANGUE,
     ]],
   ],
@@ -690,6 +701,7 @@ const CGV_P = {
         'Versión {version} del {date}: revisión completa (clientes, pago en línea, suscripciones, ejecución, resolución, garantías del socio, límite de responsabilidad, jurisdicción). Versión anterior: {precedente}.',
         '第 {version} 版（{date}）：全面修订（适用客户、在线支付、订阅、履行、终止、合作伙伴保证、责任上限、管辖）。上一版：{precedente}。',
         'الإصدار {version} بتاريخ {date}: مراجعة شاملة (العملاء المعنيون، والدفع عبر الإنترنت، والاشتراكات، والتنفيذ، والفسخ، وضمانات الشريك، وحد المسؤولية، والاختصاص القضائي). الإصدار السابق: {precedente}.'),
+      P_ANTERIEURES,
       P_LANGUE,
     ]],
   ],
@@ -926,6 +938,7 @@ const CONF_P = {
         'Esta política puede evolucionar con el sitio; toda modificación importante se indica en esta página con su fecha. Versión {version} del {date}: revisión completa (inventario de proveedores y del almacenamiento, bases jurídicas, plazos, transferencias, derechos). Versión anterior: {precedente}.',
         '本政策可能随网站更新；任何重要修改都会在本页面注明日期。第 {version} 版（{date}）：全面修订（服务商和存储清单、法律依据、保存期限、跨境传输、权利）。上一版：{precedente}。',
         'قد تتطور هذه السياسة مع الموقع، ويُشار في هذه الصفحة إلى كل تعديل مهم مع تاريخه. الإصدار {version} بتاريخ {date}: مراجعة شاملة (جرد مقدمي الخدمات والتخزين، والأسس القانونية، ومدد الحفظ، وعمليات النقل، والحقوق). الإصدار السابق: {precedente}.'),
+      P_ANTERIEURES,
       P_LANGUE,
     ]],
   ],
