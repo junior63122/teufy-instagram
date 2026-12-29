@@ -66,7 +66,9 @@ export function budgetOk(f, L = {}, secondaire = false) { // L est réaffecté p
   const exception = publication() && !secondaire;
   const b = lireBudget(), [dj, dm] = PLAFONDS[f] || [Infinity, Infinity];
   const okJ = (b.aujourdhui[f] || 0) < (L[`max_appels_${f}_jour`] ?? dj), okM = (b.total[f] || 0) < (L[`max_appels_${f}_mois`] ?? dm);
-  if (!okJ || !okM) console.error(`Budget IA : plafond ${okM ? 'du jour' : 'du mois'} atteint pour ${f}, appel évité.`);
+  // 29/12/2026 (veille quotidienne) : « appel évité » s'affichait aussi quand l'appel partait en exception pour publier (plafond du
+  // jour seul, publication) : le journal du 28/12 au soir faisait croire que le comité n'avait pas eu Claude. Message seulement si refusé.
+  if (!okM || (!okJ && !exception)) console.error(`Budget IA : plafond ${okM ? 'du jour' : 'du mois'} atteint pour ${f}, appel évité.`);
   // Plafond en euros (estimation, toutes IA confondues) : config.llm.budget_jour_eur / budget_mois_eur.
   // Budgets séparés par IA (11/11/2026) : Claude ne peut plus consommer la part de Gemini (et inversement).
   // Gemini : config.llm.budget_gemini_jour_eur (par défaut 2 €) ; Claude : budget_jour_eur / budget_mois_eur.
