@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:the-battle-2027-01-07@teufy
+DTSTAMP:20261229T073746Z
+DTSTART:20270107T230000Z
+DTEND:20270108T040000Z
+SUMMARY:The Battle
+LOCATION:Toulouse (lieu exact non précisé)
+DESCRIPTION:Infos : https://www.agendadanse.com/festival-hip-hop\nVia Teufy
+  @teufy_official
+URL:https://www.agendadanse.com/festival-hip-hop
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : The Battle
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : The Battle
+END:VALARM
+END:VEVENT
+END:VCALENDAR

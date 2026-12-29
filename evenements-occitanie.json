@@ -1,52 +1,54 @@
 {
-  "maj": "2026-12-27T07:18:07.278Z",
+  "maj": "2026-12-29T07:23:50.078Z",
   "evenements": [
     {
       "source": "web",
-      "source_site": "Bizouk",
-      "name": "Soirée Zoukkonpa avec Konvoi Exceptionnel et Garry Mizik",
-      "start": "2026-12-12T19:00:00.000Z",
-      "venue": "Le salon des indépendants",
+      "source_site": "[7]",
+      "name": "Nouvel An 2027 @ Antirouille",
+      "start": "2026-12-31T21:30:00.000Z",
+      "venue": "Antirouille – 12 Rue Anatole France",
       "city": "Montpellier",
       "address": "",
-      "url": "https://www.bizouk.com/sorties/montpellier/soirees#event-zoukkonpa-konvoi-exceptionnel-garry-mizik",
+      "url": "https://shotgun.live/en/events/nouvel-an-2027-antirouille-31-12-26",
       "image": "",
-      "price": 0,
+      "price": 25.99,
       "tags": [
-        "Zouk",
-        "Kompa",
-        "Afro-dance"
+        "Funk",
+        "Disco",
+        "House",
+        "Électro",
+        "Techno"
       ],
-      "description": "Le salon des indépendants accueille la Soirée Zoukkonpa avec le collectif Konvoi Exceptionnel et le DJ Garry Mizik. Ambiance tropicale, décor festif et danse collective au programme. Entrée libre, alors viens profiter d’une nuit de zouk, kompa et afro‑dance sans te ruiner. Pas de dress code imposé, l’essentiel c’est de bouger sur les rythmes chauds de la Caraïbe.",
-      "public_cible": 0.7,
-      "confiance": 0.9,
+      "description": "Le 31 décembre, l’Antirouille t’accueille pour le Nouvel An 2027. Le concept : groove et énergie, du funk au techno en passant par la house et la disco. SEBKA clôture la soirée, et un verre est offert à minuit pour trinquer. Lieu intimiste, ambiance chaleureuse, danse jusqu’à 5 h du matin. Entrée 25,99 € en prévente, dress‑code libre, réservé aux 18 +. Réserve vite, les places partent vite !",
+      "public_cible": 0.9,
+      "confiance": 0.95,
       "verifie": true,
-      "buzz": 0.5,
-      "accroche": "Une soirée tropicale où le zouk‑kompa te fait danser jusqu’au bout de la nuit.",
+      "buzz": 0.7,
+      "accroche": "Funk, disco et techno jusqu’au petit matin, avec un verre offert à minuit !",
       "instagram": [],
       "styles_web": true
     },
     {
       "source": "web",
-      "source_site": "Bizouk",
-      "name": "Afro‑Night « La Nuit De L’Élégance » – Showcase Lady Ponce",
-      "start": "2026-12-12T22:45:00.000Z",
-      "venue": "GOTHA CLUB",
-      "city": "Perpignan",
+      "source_site": "[1]",
+      "name": "Soirée Zoukkonpa Avec Konvoi Exceptionnel Et Garry Mizik",
+      "start": "2026-12-12T19:00:00.000Z",
+      "venue": "Le Salon des Indépendants",
+      "city": "Montpellier",
       "address": "",
-      "url": "https://www.bizouk.com/sorties/montpellier/soirees#event-afro-night-la-nuit-de-l-élégance-lady-ponce",
+      "url": "https://www.bizouk.com/sorties/montpellier/soirees",
       "image": "",
-      "price": 12.99,
+      "price": 7.5,
       "tags": [
-        "Afro",
-        "R&B"
+        "Zouk",
+        "Kompa"
       ],
-      "description": "GOTHA CLUB à Perpignan accueille Afro‑Night « La Nuit De L’Élégance », un showcase dédié à la voix féminine avec Lady Ponce. Ambiance élégante, décor raffiné et sons afro et R&B au programme. Entrée 12,99 €, dress code élégant recommandé. Une soirée idéale pour les amateurs de vibes smooth et de performances vocales.",
-      "public_cible": 0.6,
-      "confiance": 0.9,
+      "description": "Le 12 décembre, le Salon des Indépendants de Montpellier propose une soirée Zoukkonpa. Au programme : le solo de Garry Mizik et le collectif Konvoi, pour faire vibrer les amateurs de zouk et de kompa. Ambiance chaleureuse, danse et convivialité garantis. Entrée 7,50 € en prévente, dress‑code libre, soirée ouverte aux 18‑30 ans. Pas de billet limité indiqué, alors profite‑en !",
+      "public_cible": 0.8,
+      "confiance": 0.85,
       "verifie": true,
-      "buzz": 0.4,
-      "accroche": "Une nuit chic afro‑R&B avec la voix puissante de Lady Ponce.",
+      "buzz": 0.5,
+      "accroche": "Zouk‑Kompa en live avec Garry Mizik et le Konvoi exceptionnel !",
       "instagram": [],
       "styles_web": true
     },
@@ -63,16 +65,28 @@
       "price": 72.45,
       "tags": [
         "Carnaval",
-        "Musiques festives"
+        "Musiques festives",
+        "World‑music"
       ],
-      "description": "Le Parc des Expositions accueille le Montpel Carnival 2027, un événement festif avec activités familiales, spectacles et musique variée. Tarif à partir de 72,45 € pour accéder aux animations. Pas de line‑up précis, mais l’ambiance de carnaval promet diversité et couleur. Idéal pour une sortie entre amis ou en famille.",
+      "description": "Le 18 février, le Parc des Expositions de Pérols accueille le Montpel Carnival 2027. C’est un événement festif en plein air avec animations, stands et une programmation musicale variée, souvent world‑music. Entrée 72,45 € pour le pass journée, dress‑code libre, ouvert à tous les 18‑30 ans. Profite d’une ambiance carnavalesque et de spectacles en plein air.",
       "public_cible": 0.5,
       "confiance": 0.9,
       "verifie": true,
-      "buzz": 0.4,
+      "buzz": 0.5,
       "accroche": "Un carnaval grandiose avec spectacles et animations pour tous.",
       "instagram": [],
-      "styles_web": true
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "bizouk.com",
+          "url": "https://www.bizouk.com/sorties/montpellier/soirees#event-montpel-carnival-2027",
+          "prix": 72.45
+        }
+      ],
+      "sources_sites": [
+        "Bizouk",
+        "[1]"
+      ]
     },
     {
       "source": "web",
@@ -86,14 +100,235 @@
       "image": "",
       "price": 0,
       "tags": [
-        "Divers"
+        "Divers",
+        "Carnaval",
+        "Festive"
       ],
-      "description": "Le carnaval municipal de Montpellier 2027 transforme le centre‑ville en fête de rue avec défilés, fanfares, DJ et animations gratuites. Aucun line‑up indiqué, mais l’événement propose une ambiance festive et variée pour tous les âges. Entrée libre, profite d’une journée de musique et de spectacles en plein cœur de la ville.",
+      "description": "Le 18 février, le centre‑ville de Montpellier propose un programme gratuit pour le Carnaval de Montpellier 2027. Ambiance familiale et festive, avec des animations de rue et de la musique variée. Entrée gratuite, dress‑code libre, ouvert aux 18‑30 ans comme à tous les publics. Idéal pour découvrir la ville en fête sans frais.",
       "public_cible": 0.6,
       "confiance": 0.9,
       "verifie": true,
       "buzz": 0.55,
       "accroche": "Le carnaval municipal gratuit qui envahit les rues de Montpellier.",
+      "instagram": [],
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "bizouk.com",
+          "url": "https://www.bizouk.com/sorties/montpellier/soirees#event-carnaval-de-montpellier-2027",
+          "prix": 0
+        }
+      ],
+      "sources_sites": [
+        "Bizouk",
+        "[3]"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Bizouk – “Afro nights in Toulouse next week”",
+      "name": "Nye 2027",
+      "start": "2026-12-31T22:00:00.000Z",
+      "venue": "L'Urban Lab",
+      "city": "Toulouse",
+      "address": "",
+      "url": "https://www.bizouk.com/en/whats-on/toulouse/afro/next-week",
+      "image": "",
+      "price": 15.99,
+      "tags": [
+        "Afro",
+        "Kompa",
+        "Dancehall"
+      ],
+      "description": "Le 31 décembre, L'Urban Lab te propose une soirée New Year Eve aux rythmes afro‑caribéens, Kompa et Dancehall. L’entrée coûte 15,99 €, l’ambiance est festive et idéale pour danser jusqu’au petit matin. Pas de line‑up précis, mais la promesse d’une nuit chaude et dansante. Ouvert aux 18‑30 ans, prépare ton meilleur sourire et viens célébrer le Nouvel An en mode tropical.",
+      "public_cible": 0.7,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.6,
+      "accroche": "Fête le passage à 2027 avec des sons afro‑caribéens et dancehall au cœur de Toulouse.",
+      "instagram": [],
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "bizouk.com",
+          "url": "https://www.bizouk.com/en/whats-on/toulouse/afro/next-week",
+          "prix": 15.99
+        }
+      ],
+      "sources_sites": [
+        "Bizouk – “Afro nights in Toulouse next week”",
+        "https://www.bizouk.com/en/whats-on/toulouse"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Bizouk",
+      "name": "Happy New Year 2027",
+      "start": "2026-12-31T22:00:00.000Z",
+      "venue": "La Rivière Club (Le Bentleys)",
+      "city": "Toulouse",
+      "address": "",
+      "url": "https://www.bizouk.com/en/whats-on/toulouse/afro/next-week",
+      "image": "",
+      "price": 12.99,
+      "tags": [
+        "Zouk",
+        "Kompa"
+      ],
+      "description": "Le 31 décembre à 23 h, le Bentleys (La Rivière Club) accueille une soirée Nouvel An axée sur le Zouk et le Kompa. L’entrée est à 12,99 €, ambiance chaleureuse et dansante, parfaite pour les jeunes de 18‑30 ans qui veulent fêter le passage à 2027 avec des sons afro‑caribéens. Aucun artiste nommé, mais la soirée promet une vibe festive et conviviale.",
+      "public_cible": 0.7,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.55,
+      "accroche": "Commence 2027 en dansant le Zouk et le Kompa au Bentleys.",
+      "instagram": [],
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "bizouk.com",
+          "url": "https://www.bizouk.com/en/whats-on/toulouse/afro/next-week",
+          "prix": 12.99
+        }
+      ],
+      "sources_sites": [
+        "Bizouk",
+        "https://www.bizouk.com/en/whats-on/toulouse"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Bizouk",
+      "name": "Nye New Year Escape",
+      "start": "2026-12-31T16:00:00.000Z",
+      "venue": "Ibis Styles Toulouse Labège",
+      "city": "Labège",
+      "address": "",
+      "url": "https://www.bizouk.com/en/whats-on/toulouse/afro/next-week",
+      "image": "",
+      "price": 31.05,
+      "tags": [
+        "Afro",
+        "Zouk",
+        "Kompa"
+      ],
+      "description": "Le 31 décembre à 17 h, l’Ibis Styles Toulouse Labège organise le festival Nye New Year Escape avec plusieurs scènes, DJ sets et performances live. Le line‑up mentionne Shark, Neo et Achil. L’entrée coûte 31,05 €, style afro‑caribéen, Zouk et Kompa, ambiance de festival. Idéal pour les 18‑30 ans qui veulent une soirée riche en découvertes musicales.",
+      "public_cible": 0.8,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.6,
+      "accroche": "Festival afro‑caribéen multi‑scènes pour accueillir 2027 à Labège.",
+      "instagram": [],
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "bizouk.com",
+          "url": "https://www.bizouk.com/en/whats-on/toulouse/afro/next-week",
+          "prix": 31.05
+        }
+      ],
+      "sources_sites": [
+        "Bizouk",
+        "https://www.bizouk.com/en/whats-on/toulouse"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Bizouk",
+      "name": "After New Year 2027",
+      "start": "2027-01-02T22:00:00.000Z",
+      "venue": "L'Urban Lab",
+      "city": "Toulouse",
+      "address": "",
+      "url": "https://www.bizouk.com/en/whats-on/toulouse/afro/next-week",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "Dancehall",
+        "Shatta"
+      ],
+      "description": "Le 2 janvier à 23 h, L'Urban Lab accueille une after‑party gratuite dédiée au Dancehall et au Shatta. Aucun artiste indiqué, mais la soirée promet une ambiance post‑NYE énergique, idéale pour les jeunes qui veulent continuer à danser après le réveillon.",
+      "public_cible": 0.6,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.5,
+      "accroche": "After‑party dancehall et shatta pour prolonger les festivités du Nouvel An.",
+      "instagram": [],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "L’Agenda Danse",
+      "name": "The Battle",
+      "start": "2027-01-07T23:00:00.000Z",
+      "venue": "Toulouse (lieu exact non précisé)",
+      "city": "Toulouse",
+      "address": "",
+      "url": "https://www.agendadanse.com/festival-hip-hop",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Lindy Hop",
+        "Hip‑hop",
+        "Jazz urbain"
+      ],
+      "description": "Du 8 au 10 janvier, le Studio Hop organise The Battle, un festival de danse avec cours de Lindy Hop, battles 2 v 2 et soirées live. Aucun artiste de scène listé, mais l’événement réunit 500‑1000 danseurs. Prix non indiqué, styles variés entre Lindy Hop, hip‑hop et jazz urbain. Convient aux jeunes passionnés de danse et de culture urbaine.",
+      "public_cible": 0.5,
+      "confiance": 0.8,
+      "verifie": false,
+      "buzz": 0.4,
+      "accroche": "Festival de danse internationale avec battles et cours intensifs à Toulouse.",
+      "instagram": [],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Agenda culturel 31",
+      "name": "Festival des artistes émergents d’Occitanie",
+      "start": "2027-01-06T23:00:00.000Z",
+      "venue": "Divers lieux toulousains (non précisé)",
+      "city": "Toulouse",
+      "address": "",
+      "url": "https://31.agendaculturel.fr/festival",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Pop",
+        "Rock",
+        "Electro",
+        "Hip‑hop"
+      ],
+      "description": "Du 7 au 30 janvier, sept dates de concerts présentent des artistes émergents de la région dans divers lieux toulousains. Aucun artiste nommé, mais le programme couvre pop, rock, électro et hip‑hop. Prix non indiqué. Idéal pour les jeunes curieux de nouvelles scènes locales.",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "verifie": false,
+      "buzz": 0.5,
+      "accroche": "Série de concerts pour découvrir les talents émergents d’Occitanie.",
+      "instagram": [],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Route des Festivals",
+      "name": "DETOURS DE CHANT",
+      "start": "2027-01-25T23:00:00.000Z",
+      "venue": "Toulouse (lieux multiples)",
+      "city": "Toulouse",
+      "address": "",
+      "url": "https://www.routedesfestivals.com/en/festivals/city/toulouse-2991",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Techno",
+        "House",
+        "Hip‑hop",
+        "Electro"
+      ],
+      "description": "Du 26 janvier au 6 février, DETOURS DE CHANT propose un festival de musiques électroniques avec techno, house, hip‑hop et electro sur plusieurs scènes toulousaines. Aucun artiste listé, prix non indiqué. L’événement cible les jeunes amateurs de sons électroniques et de découvertes musicales.",
+      "public_cible": 0.7,
+      "confiance": 0.8,
+      "verifie": false,
+      "buzz": 0.6,
+      "accroche": "Festival électronique multi‑scènes à Toulouse, du 26 janvier au 6 février.",
       "instagram": [],
       "styles_web": true
     },
@@ -276,78 +511,6 @@
       "verifie": true,
       "buzz": 0.85,
       "accroche": "Réveille 2027 avec des rythmes latinos, buffet et champagne au Kaleido Bar.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "https://www.bizouk.com/en/whats-on/toulouse",
-      "name": "Nye 2027",
-      "start": "2026-12-31T22:00:00.000Z",
-      "venue": "L’Urban Lab",
-      "city": "Toulouse",
-      "address": "",
-      "url": "https://www.bizouk.com/en/whats-on/toulouse",
-      "image": "",
-      "price": 15.99,
-      "tags": [
-        "Kompa",
-        "Dancehall"
-      ],
-      "description": "Le 31 / 12 2026 à 23 h, l’Urban Lab t’invite à Nye 2027, une soirée mixant Kompa et Dancehall. Entrée 15,99 €, prévente en ligne. Ambiance festive, décor de fin d’année, dress code libre, idéal pour danser jusqu’au petit matin.",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.6,
-      "accroche": "Nouvel An explosif entre Kompa et Dancehall à l’Urban Lab.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "https://www.bizouk.com/en/whats-on/toulouse",
-      "name": "Happy New Year 2027",
-      "start": "2026-12-31T22:00:00.000Z",
-      "venue": "La Rivière Club (Le Bentleys)",
-      "city": "Toulouse",
-      "address": "",
-      "url": "https://www.bizouk.com/en/whats-on/toulouse",
-      "image": "",
-      "price": 12.99,
-      "tags": [
-        "Zouk",
-        "Kompa"
-      ],
-      "description": "Le 31 / 12 2026 à 23 h, La Rivière Club (Le Bentleys) propose Happy New Year 2027, soirée Zouk et Kompa. Prix 12,99 €, prévente obligatoire. Décor festif, ambiance chaleureuse, dress code libre, parfait pour fêter le passage à 2027.",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.55,
-      "accroche": "Réveillon festif Zouk‑Kompa au Bentleys pour bien commencer 2027.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "https://www.bizouk.com/en/whats-on/toulouse",
-      "name": "Nye New Year Escape",
-      "start": "2026-12-31T16:00:00.000Z",
-      "venue": "Ibis Styles Toulouse Labège",
-      "city": "Labège",
-      "address": "",
-      "url": "https://www.bizouk.com/en/whats-on/toulouse",
-      "image": "",
-      "price": 31.05,
-      "tags": [
-        "Zouk",
-        "Kompa"
-      ],
-      "description": "Le 31 / 12 2026 à 17 h, l’Ibis Styles Toulouse Labège accueille Nye New Year Escape, soirée premium Zouk‑Kompa. Entrée 31,05 €, dress code chic, ambiance lounge avant le grand réveillon. Réserve ta place rapidement, capacité limitée.",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.5,
-      "accroche": "Pré‑nouvel an premium Zouk‑Kompa dans un hôtel‑club.",
       "instagram": [],
       "styles_web": true
     },

@@ -1,10 +1,172 @@
 {
-  "maj": "2026-12-28T07:18:44.570Z",
-  "du": "2026-12-28",
-  "au": "2027-02-11",
-  "nb_bruts": 2,
-  "recherches_abouties": "2/12",
+  "maj": "2026-12-29T07:23:50.078Z",
+  "du": "2026-12-29",
+  "au": "2027-02-12",
+  "nb_bruts": 4,
+  "recherches_abouties": "3/12",
   "evenements": [
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Nouvel An : Je Dis Techno + After",
+      "start": "2026-12-31T22:00:00.000Z",
+      "venue": "Kosma Live Club",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
+      "image": "https://assets.shotgun.live/image/upload/c_limit,w_1920,fl_lossy,f_webp,q_auto:good/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+      "price": 12.99,
+      "tags": [
+        "Techno",
+        "Hard Techno",
+        "Hard Bounce",
+        "Acid Techno",
+        "Neorave",
+        "techno",
+        "hard techno",
+        "hard bounce",
+        "acid",
+        "acid techno",
+        "neorave",
+        "nouvel an",
+        "House",
+        "Electro"
+      ],
+      "description": "Le Kosma Club te donne rendez‑vous le 31 décembre 2026 à 23 h pour fêter le Nouvel An avec 12 heures de techno non‑stop jusqu’à 11 h du matin. Le sound system XXL promet des basses percutantes et une ambiance ultra‑hard. La line‑up familiale réunit Prost, Blakeys, Zep, Furious, Guizzblanc, Insolente et Joshy, tous prêts à faire vibrer la piste. L’entrée est limitée, alors prends vite ta place et prépare‑toi à danser jusqu’au petit matin, after inclus. Dress code libre, soirée réservée aux 17‑30 ans.",
+      "public_cible": 0.98,
+      "confiance": 0.96,
+      "buzz": 0.9,
+      "buzz_raison": "Le rendez-vous techno de référence pour les jeunes noctambules niçois.",
+      "accroche": "9 heures de rave non-stop et after inclus pour fêter 2027 à Nice.",
+      "instagram": [
+        "prostcrastination",
+        "je_dis_techno_nice",
+        "kosma_club"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
+          "prix": 12.99
+        }
+      ],
+      "sources_sites": [
+        "Shotgun.live",
+        "Shotgun",
+        "Instagram",
+        "instagram.com",
+        "shotgun.live"
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/v1795197080/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+        "https://assets.shotgun.live/image/upload/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_auto:good/production/artworks/16.02_3_fo2znq.png",
+        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+        "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/933408633_18078460817766120_2684546156133153018_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=52mtYo4j04gQ7kNvwE4ooLM&_nc_oc=AdqXK4BqhMXTCCS-pcoDZuwOYwfDKg8iDQ6_nyoFfJ_3NMSoQWFd4Hs6NO1iyT_y0X8&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=u6dBr5JOO_fYXPvSimQTuQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUkG49RBH999dgVdMbYhzhrufntAuu95LWYmDpmtWGKLA&oe=6B12E43A",
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958155145_18081473660766120_8921549526124224169_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=u3FwtXOGIuoQ7kNvwEqc_jw&_nc_oc=Adrt7Y7-LhIPCqNoyjWGU1saoWwJnCd8wGNX58S8O2k_FqUdQcjpDBnvTJ3BJO9TMU4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=8iZ_IApTfXwTklGgNhR85A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQW7YadA5NA8IgjWqoFCgwpJcUNfPcA1vq9Gzjd0q_-qtw&oe=6B3445D4",
+        "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958155145_18081473660766120_8921549526124224169_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=u3FwtXOGIuoQ7kNvwGKXUvi&_nc_oc=AdobpBZQ18SagW-5eit_DaEBgWLQVgw79uoingDVaEuvD_a7RK4uWHG9B0B3YO-VQmE&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=bA1KikNY_LpmzRoLd5iwkg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVcFsCBX3DiEvVFFj-XX96jOpy9KKqNGgsU-85XX4MXwQ&oe=6B3445D4",
+        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958155145_18081473660766120_8921549526124224169_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0XGltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=u3FwtXOGIuoQ7kNvwGbGAhz&_nc_oc=Adrl871tXhJ67OFzU5u1kNz1ZlufWy3zT2rbNEuDsj6GvqwIl1zGt0YPZEd5UMWJWAg&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://shotgun.live/fr/cities/cote-d-azur",
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
+      "offres_verifiees": [
+        "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after"
+      ],
+      "via_veille": true,
+      "age_min": 18
+    },
+    {
+      "source": "web",
+      "source_site": "shotgun.live",
+      "name": "REF Festival 2027",
+      "start": "2027-01-01T23:00:00.000Z",
+      "venue": "Théâtre de Verdure (Parc Phoenix)",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/en/events/ref-festival-2027",
+      "image": "",
+      "price": null,
+      "tags": [
+        "House",
+        "Tech‑House",
+        "Electro‑deep"
+      ],
+      "description": "REF Festival revient pour sa première édition hivernale : 5 scènes, 5 ambiances, 3 jours de house, tech‑house et electro‑deep dans le cadre du Théâtre de Verdure du Parc Phoenix. Food‑trucks, créateurs et espaces art‑&‑discovery complètent la programmation. Les passes sont vendues en plusieurs phases, aucune grille tarifaire affichée pour le moment. L’événement cible les 18‑30 ans avec une ambiance communautaire et un système cashless. Entrée 18 ans minimum, dress code libre.",
+      "public_cible": 0.9,
+      "confiance": 0.6,
+      "buzz": 0.6,
+      "buzz_raison": "Première édition hiver, 5 scènes dans un lieu emblématique, risque de sold‑out dès la première phase.",
+      "accroche": "Festival 3 jours de house & tech‑house dans le cadre verdoyant du Parc Phoenix.",
+      "instagram": [
+        "ref_festival",
+        "theatredeverdure_nice"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/en/events/ref-festival-2027",
+      "lien_verifie": "https://shotgun.live/en/events/ref-festival-2027"
+    },
+    {
+      "source": "web",
+      "source_site": "shotgun.live",
+      "name": "New Year’s Eve Bar Crawl Nice 2026",
+      "start": "2026-12-31T22:00:00.000Z",
+      "venue": "Riviera Bar Crawl (tour de 4 bars + 1 club)",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/en/events/new-year-s-eve-bar-crawl-nice-france-2026",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Pop",
+        "Electro",
+        "Hits du moment"
+      ],
+      "description": "Le New Year’s Eve Bar Crawl te fait découvrir 4 bars et un club du Vieux‑Nice en une nuit guidée, avec jeux, shots offerts et accès VIP. Aucun line‑up DJ fixe : l’ambiance se crée autour des hits pop, électro et du moment. Le ticket est généralement autour de 30‑40 €, mais le prix exact n’est pas indiqué sur la page Shotgun. L’événement est sold‑out chaque année, alors réserve vite. Dress code : festif, âge minimum 18 ans.",
+      "public_cible": 0.92,
+      "confiance": 0.6,
+      "buzz": 0.8,
+      "buzz_raison": "Historique sold‑out, tour Instagram‑friendly du Vieux‑Nice, forte visibilité sur les réseaux.",
+      "accroche": "Parcours de 4 bars & 1 club du Vieux‑Nice, jeux et shots gratuits pour fêter le Nouvel An.",
+      "instagram": [
+        "riviera_bar_crawl"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/en/events/new-year-s-eve-bar-crawl-nice-france-2026",
+      "lien_verifie": "https://shotgun.live/en/events/new-year-s-eve-bar-crawl-nice-france-2026"
+    },
+    {
+      "source": "web",
+      "source_site": "shotgun.live",
+      "name": "La Kermesse Festival 2027",
+      "start": "2027-01-05T23:00:00.000Z",
+      "venue": "Théâtre de Verdure (Parc Phoenix)",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/fr/festivals/la-kermesse-festival-2027-nice",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Electro",
+        "House",
+        "Pop‑dance"
+      ],
+      "description": "La Kermesse Festival propose 1, 2 ou 3 jours de passes cashless dans le cadre du Théâtre de Verdure du Parc Phoenix. Le line‑up met en avant EMMA DAUMAS et MARC ANTOINE comme têtes d’affiche, avec un mix d’électro, house et pop‑dance. Le prix du pass varie selon la phase de vente, aucune valeur précise affichée. L’événement mise sur une ambiance « hands‑up » et un système de paiement « Compte Picsou » sur place. Entrée 18 ans minimum, dress code libre.",
+      "public_cible": 0.88,
+      "confiance": 0.6,
+      "buzz": 0.65,
+      "buzz_raison": "Têtes d’affiche locales, format cashless tendance, risque de sold‑out sur la première phase.",
+      "accroche": "Festival cashless 3 jours avec EMMA DAUMAS & MARC ANTOINE en têtes d’affiche.",
+      "instagram": [
+        "la.kermesse",
+        "theatredeverdure_nice"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/fr/festivals/la-kermesse-festival-2027-nice",
+      "lien_verifie": "https://shotgun.live/fr/festivals/la-kermesse-festival-2027-nice"
+    },
     {
       "source": "web",
       "source_site": "Shotgun",
@@ -86,7 +248,9 @@
       "instagram": [
         "barpublecirque"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhNyNblDLZM/",
+      "lien_verifie": "https://www.instagram.com/p/DhNyNblDLZM/"
     },
     {
       "source": "web",
@@ -113,7 +277,9 @@
       "instagram": [
         "damnpeach__"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhdRPh6KR3D/",
+      "lien_verifie": "https://www.instagram.com/p/DhdRPh6KR3D/"
     },
     {
       "source": "web",
@@ -139,7 +305,9 @@
       "instagram": [
         "le_calypso_frejus"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhfPQhbpHWh/",
+      "lien_verifie": "https://www.instagram.com/p/DhfPQhbpHWh/"
     },
     {
       "source": "web",
@@ -165,7 +333,9 @@
       "instagram": [
         "le_calypso_frejus"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhfPQhbpHWh/",
+      "lien_verifie": "https://www.instagram.com/p/DhfPQhbpHWh/"
     },
     {
       "source": "web",
@@ -203,7 +373,9 @@
       ],
       "images_autres": [
         "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/982537783_18155353270552654_2741575346167854114_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=eVJjv8BzJVQQ7kNvwF8z44w&_nc_oc=AdqytM6y5Kz-_eYZJ3nowjGgnT8ZzlfPM0KLj_YoZtQi8cRg8y53li8gZuotfzNGF9U&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_hzEzkc1cbJuaWLX7zQVQA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaahVPV89pCnmKba3OOcGl0JbNg1T7gj9pKcNVWsMTaJg&oe=6B37E078"
-      ]
+      ],
+      "url_verifiee": "https://www.instagram.com/p/Dhdc6joMZ_V/",
+      "lien_verifie": "https://www.instagram.com/p/Dhdc6joMZ_V/"
     },
     {
       "source": "web",
@@ -233,7 +405,7 @@
         "bulldogpompeipub"
       ],
       "via_veille": true,
-      "url_verifiee": "https://www.instagram.com/reel/DhdhcAYoChw/",
+      "url_verifiee": "https://www.instagram.com/p/DhdfrYsDNyw/",
       "lien_verifie": "https://www.instagram.com/reel/DhdhcAYoChw/",
       "age_min": 18,
       "offres": [],
@@ -661,75 +833,6 @@
       "images_autres": [
         "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/2225FF9D-1678-49BD-AE9C-3254DDF3FC2B_acg0cz.png"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Nouvel An : Je Dis Techno + After",
-      "start": "2026-12-31T22:00:00.000Z",
-      "venue": "Kosma Live Club",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_1920,fl_lossy,f_webp,q_auto:good/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
-      "price": 12.99,
-      "tags": [
-        "Techno",
-        "Hard Techno",
-        "Hard Bounce",
-        "Acid Techno",
-        "Neorave",
-        "techno",
-        "hard techno",
-        "hard bounce",
-        "acid",
-        "acid techno",
-        "neorave",
-        "nouvel an"
-      ],
-      "description": "Le Kosma Club te donne rendez‑vous le 31 décembre 2026 à 23 h pour fêter le Nouvel An avec 12 heures de techno non‑stop jusqu’à 11 h du matin. Le sound system XXL promet des basses percutantes et une ambiance ultra‑hard. La line‑up familiale réunit Prost, Blakeys, Zep, Furious, Guizzblanc, Insolente et Joshy, tous prêts à faire vibrer la piste. L’entrée est limitée, alors prends vite ta place et prépare‑toi à danser jusqu’au petit matin, after inclus. Dress code libre, soirée réservée aux 17‑30 ans.",
-      "public_cible": 0.98,
-      "confiance": 0.96,
-      "buzz": 0.9,
-      "buzz_raison": "Le rendez-vous techno de référence pour les jeunes noctambules niçois.",
-      "accroche": "9 heures de rave non-stop et after inclus pour fêter 2027 à Nice.",
-      "instagram": [
-        "kosmaliveclub",
-        "prostcrastination",
-        "je_dis_techno_nice"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
-          "prix": 12.99
-        }
-      ],
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun",
-        "Instagram",
-        "instagram.com"
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/v1795197080/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
-        "https://assets.shotgun.live/image/upload/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
-        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_auto:good/production/artworks/16.02_3_fo2znq.png",
-        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
-        "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/933408633_18078460817766120_2684546156133153018_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=52mtYo4j04gQ7kNvwE4ooLM&_nc_oc=AdqXK4BqhMXTCCS-pcoDZuwOYwfDKg8iDQ6_nyoFfJ_3NMSoQWFd4Hs6NO1iyT_y0X8&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=u6dBr5JOO_fYXPvSimQTuQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUkG49RBH999dgVdMbYhzhrufntAuu95LWYmDpmtWGKLA&oe=6B12E43A",
-        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958155145_18081473660766120_8921549526124224169_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=u3FwtXOGIuoQ7kNvwEqc_jw&_nc_oc=Adrt7Y7-LhIPCqNoyjWGU1saoWwJnCd8wGNX58S8O2k_FqUdQcjpDBnvTJ3BJO9TMU4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=8iZ_IApTfXwTklGgNhR85A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQW7YadA5NA8IgjWqoFCgwpJcUNfPcA1vq9Gzjd0q_-qtw&oe=6B3445D4",
-        "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958155145_18081473660766120_8921549526124224169_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=u3FwtXOGIuoQ7kNvwGKXUvi&_nc_oc=AdobpBZQ18SagW-5eit_DaEBgWLQVgw79uoingDVaEuvD_a7RK4uWHG9B0B3YO-VQmE&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=bA1KikNY_LpmzRoLd5iwkg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVcFsCBX3DiEvVFFj-XX96jOpy9KKqNGgsU-85XX4MXwQ&oe=6B3445D4",
-        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958155145_18081473660766120_8921549526124224169_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0XGltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=u3FwtXOGIuoQ7kNvwGbGAhz&_nc_oc=Adrl871tXhJ67OFzU5u1kNz1ZlufWy3zT2rbNEuDsj6GvqwIl1zGt0YPZEd5UMWJWAg&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/fr/cities/cote-d-azur",
-      "styles_web": true,
-      "url_verifiee": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
-      "offres_verifiees": [
-        "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after"
-      ],
-      "via_veille": true
     },
     {
       "source": "web",
@@ -8503,7 +8606,9 @@
       "instagram": [
         "kontakt_6tem"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhdbVViF_zX/",
+      "lien_verifie": "https://www.instagram.com/p/DhdbVViF_zX/"
     },
     {
       "source": "web",
@@ -8528,7 +8633,9 @@
       "instagram": [
         "lebarathymtoulon"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhdQbpTuzaX/",
+      "lien_verifie": "https://www.instagram.com/p/DhdQbpTuzaX/"
     },
     {
       "source": "web",
@@ -8549,8 +8656,9 @@
       "accroche": "Beth Hart en live à Nice le 17 mars ! 🎤",
       "instagram": [
         "palaisnikaia"
-      ]
+      ],
+      "url_verifiee": "https://www.nikaia.fr",
+      "lien_verifie": "https://www.nikaia.fr"
     }
-  ],
-  "maj_instagram": "2026-12-28T22:21:20.559Z"
+  ]
 }

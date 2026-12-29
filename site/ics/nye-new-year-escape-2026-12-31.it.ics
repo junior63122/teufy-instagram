@@ -4,14 +4,14 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:nye-new-year-escape-2026-12-31@teufy
-DTSTAMP:20261229T005207Z
+DTSTAMP:20261229T073746Z
 DTSTART:20261231T160000Z
 DTEND:20261231T210000Z
 SUMMARY:Nye New Year Escape
 LOCATION:Ibis Styles Toulouse Labège
-DESCRIPTION:Biglietti : https://www.bizouk.com/en/whats-on/toulouse\nVia Te
- ufy @teufy_official
-URL:https://www.bizouk.com/en/whats-on/toulouse
+DESCRIPTION:Biglietti : https://www.bizouk.com/en/whats-on/toulouse/afro/ne
+ xt-week\nVia Teufy @teufy_official
+URL:https://www.bizouk.com/en/whats-on/toulouse/afro/next-week
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
