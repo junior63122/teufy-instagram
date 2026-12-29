@@ -3983,7 +3983,8 @@
       "offres_cherchees": true,
       "images_autres": [
         "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938275917_18661646944026487_1433676274228944674_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3VybGdlbi5DMyJ9&_nc_ohc=yfvVd3Nijm8Q7kNvwGWBEOM&_nc_oc=Adoc_Ta9zzVh6BUUCOT3e7nceA7mH3Q_CtLKxlCTGLUTurzWrfkbqycHdmrvcv71ktY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Vn9EgnhMt9gPR52_5-prIQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVkbhuce7RiXScnr-Kb8Z2QPOOMmm5PJQOJcMWPsBQHcw&oe=6B191359",
-        "https://twigaworld.com/wp-content/uploads/2026/12/MARCO-COCCIA-6.png"
+        "https://twigaworld.com/wp-content/uploads/2026/12/MARCO-COCCIA-6.png",
+        "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/946664125_18670601395026487_1519776593631366603_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=WZWF9hXZ-PsQ7kNvwHUeFhy&_nc_oc=AdpxYUYpnTVasoxKclIdKUFgMFM6lEEt8nqBcwRfB4jogysv2rNpvpgbG-vLpFu7nPY&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=pkJpiFHEhC1zhz5S59Q3Vg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQa6ZC0LF-P4yS5ii7jxwafefF9x2N8aUMI5Vyh6KiiGhw&oe=6B393861"
       ],
       "offres_verifiees": [
         "https://twigaworld.com/montecarlo/"
@@ -8663,6 +8664,30 @@
       ],
       "url_verifiee": "https://www.nikaia.fr",
       "lien_verifie": "https://www.nikaia.fr"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Mayel El Hajaoui – Il était une fois…",
+      "start": "2027-01-23T19:00:00.000Z",
+      "venue": "Le Dix‑Huit, 18 boulevard Carabacel, Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dhf4ajgqYr0/",
+      "image": "https://scontent-dfw5-3.cdninstagram.com/v/t39.30808-6/938591135_122132128989335208_117452515077536830_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JY3fy2sMglAQ7kNvwF9Hnm-&_nc_oc=AdrMy3nG1IdMY3zdgtPBuXV8ecyXjXoJf8zXwcGfMeeFDXJdvG8C_55P6Rx0ldQ9wn4&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=BCIhWuzhJHvEnod661HQOg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQY_5V64nGCO_yi5HG686RRGu-joQcAqljxVBMZZmA-O6A&oe=6B39658A",
+      "price": null,
+      "tags": [
+        "humour"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Spectacle d'humour de Mayel El Hajaoui au Dix‑Huit, Nice.",
+      "instagram": [
+        "ledixhuit_nice"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-29T08:21:38.359Z"
