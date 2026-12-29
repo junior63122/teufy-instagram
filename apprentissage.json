@@ -5382,7 +5382,8 @@
         "theme:debat",
         "auteur:bot"
       ],
-      "note": null
+      "note": null,
+      "mesure_finale_tentee": true
     },
     {
       "media": "18133844896833660",
@@ -5414,7 +5415,8 @@
         "hashtag:#streetfood",
         "auteur:bot"
       ],
-      "note": null
+      "note": null,
+      "mesure_finale_tentee": true
     },
     {
       "media": "17867837244695503",
@@ -5707,17 +5709,17 @@
       ],
       "note": 100,
       "metrics": {
-        "reach": 543,
-        "likes": 7,
+        "reach": 660,
+        "likes": 9,
         "comments": 1,
-        "saved": 5,
-        "shares": 12,
-        "total_interactions": 25,
+        "saved": 8,
+        "shares": 14,
+        "total_interactions": 32,
         "follows": 0,
-        "profile_visits": 2
+        "profile_visits": 4
       },
-      "mesure_le": "2026-12-27T09:12:45.155Z",
-      "score": 2.15
+      "mesure_le": "2026-12-29T02:55:55.830Z",
+      "score": 2.282
     },
     {
       "media": "18174556243463846",
@@ -5784,19 +5786,19 @@
         "theme:gratuit",
         "auteur:bot"
       ],
-      "note": 93,
+      "note": 100,
       "metrics": {
-        "reach": 317,
-        "likes": 6,
+        "reach": 342,
+        "likes": 7,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 8,
-        "follows": 3,
-        "profile_visits": 4
+        "total_interactions": 9,
+        "follows": 5,
+        "profile_visits": 6
       },
-      "mesure_le": "2026-12-27T09:12:45.155Z",
-      "score": 1.865
+      "mesure_le": "2026-12-29T02:55:55.830Z",
+      "score": 2.692
     },
     {
       "media": "18143809966730395",
@@ -5838,17 +5840,17 @@
       ],
       "note": 100,
       "metrics": {
-        "reach": 451,
+        "reach": 509,
         "likes": 10,
         "comments": 1,
         "saved": 1,
         "shares": 9,
         "total_interactions": 21,
-        "follows": 1,
-        "profile_visits": 4
+        "follows": 2,
+        "profile_visits": 6
       },
-      "mesure_le": "2026-12-27T09:12:45.155Z",
-      "score": 2.199
+      "mesure_le": "2026-12-29T02:55:55.830Z",
+      "score": 2.301
     },
     {
       "media": "18106645691402261",
@@ -5911,19 +5913,19 @@
         "theme:fetes",
         "auteur:bot"
       ],
-      "note": 19,
+      "note": 29,
       "metrics": {
-        "reach": 518,
+        "reach": 616,
         "likes": 3,
         "comments": 0,
-        "saved": 1,
+        "saved": 3,
         "shares": 0,
-        "total_interactions": 4,
+        "total_interactions": 6,
         "follows": 0,
-        "profile_visits": 3
+        "profile_visits": 8
       },
-      "mesure_le": "2026-12-27T09:12:45.155Z",
-      "score": 0.374
+      "mesure_le": "2026-12-29T02:55:55.830Z",
+      "score": 0.574
     },
     {
       "media": "18401074000162236",
@@ -5952,15 +5954,15 @@
       ],
       "note": 41,
       "metrics": {
-        "reach": 875,
+        "reach": 912,
         "likes": 16,
         "comments": 0,
         "saved": 3,
         "shares": 2,
         "total_interactions": 22
       },
-      "mesure_le": "2026-12-27T09:12:45.155Z",
-      "score": 0.827
+      "mesure_le": "2026-12-29T02:55:55.830Z",
+      "score": 0.816
     },
     {
       "media": "18032761403699060",
@@ -6056,19 +6058,19 @@
         "theme:fetes",
         "auteur:bot"
       ],
-      "note": 27,
+      "note": 30,
       "metrics": {
-        "reach": 444,
-        "likes": 6,
+        "reach": 486,
+        "likes": 8,
         "comments": 1,
         "saved": 0,
         "shares": 1,
-        "total_interactions": 8,
+        "total_interactions": 10,
         "follows": 0,
-        "profile_visits": 0
+        "profile_visits": 1
       },
-      "mesure_le": "2026-12-27T09:12:45.155Z",
-      "score": 0.536
+      "mesure_le": "2026-12-29T02:55:55.830Z",
+      "score": 0.591
     },
     {
       "media": "18486125281139589",
@@ -6137,19 +6139,19 @@
         "theme:debat",
         "auteur:bot"
       ],
-      "note": 28,
+      "note": 27,
       "metrics": {
-        "reach": 212,
-        "likes": 3,
+        "reach": 250,
+        "likes": 4,
         "comments": 0,
         "saved": 0,
         "shares": 1,
-        "total_interactions": 4,
+        "total_interactions": 5,
         "follows": 0,
         "profile_visits": 0
       },
-      "mesure_le": "2026-12-27T09:12:45.155Z",
-      "score": 0.553
+      "mesure_le": "2026-12-29T02:55:55.830Z",
+      "score": 0.549
     },
     {
       "media": "17920269213658952",
@@ -6219,19 +6221,19 @@
         "theme:debat",
         "auteur:bot"
       ],
-      "note": 36,
+      "note": 53,
       "metrics": {
-        "reach": 203,
+        "reach": 263,
         "likes": 1,
         "comments": 0,
         "saved": 1,
-        "shares": 1,
-        "total_interactions": 3,
+        "shares": 3,
+        "total_interactions": 5,
         "follows": 0,
-        "profile_visits": 2
+        "profile_visits": 3
       },
-      "mesure_le": "2026-12-27T09:12:45.155Z",
-      "score": 0.717
+      "mesure_le": "2026-12-29T02:55:55.830Z",
+      "score": 1.062
     },
     {
       "media": "18208368583375725",
@@ -6297,9 +6299,9 @@
         "theme:gratuit",
         "auteur:bot"
       ],
-      "note": 41,
+      "note": 36,
       "metrics": {
-        "reach": 214,
+        "reach": 249,
         "likes": 4,
         "comments": 1,
         "saved": 0,
@@ -6308,8 +6310,8 @@
         "follows": 0,
         "profile_visits": 2
       },
-      "mesure_le": "2026-12-27T09:12:45.155Z",
-      "score": 0.824
+      "mesure_le": "2026-12-29T02:55:55.830Z",
+      "score": 0.728
     },
     {
       "media": "18159405871526498",
@@ -6381,19 +6383,19 @@
         "theme:techno",
         "auteur:bot"
       ],
-      "note": 15,
+      "note": 17,
       "metrics": {
-        "reach": 179,
+        "reach": 227,
         "likes": 3,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 3,
         "follows": 0,
-        "profile_visits": 0
+        "profile_visits": 2
       },
-      "mesure_le": "2026-12-27T09:12:45.155Z",
-      "score": 0.303
+      "mesure_le": "2026-12-29T02:55:55.830Z",
+      "score": 0.33
     },
     {
       "media": "18036029474873630",
@@ -6462,7 +6464,7 @@
       ],
       "note": 9,
       "metrics": {
-        "reach": 163,
+        "reach": 206,
         "likes": 1,
         "comments": 0,
         "saved": 0,
@@ -6471,8 +6473,8 @@
         "follows": 0,
         "profile_visits": 1
       },
-      "mesure_le": "2026-12-27T09:12:45.155Z",
-      "score": 0.186
+      "mesure_le": "2026-12-29T02:55:55.830Z",
+      "score": 0.171
     },
     {
       "media": "18166501768513591",
@@ -6500,17 +6502,17 @@
         "hashtag:#teufyparty",
         "auteur:bot"
       ],
-      "note": 11,
+      "note": 13,
       "metrics": {
-        "reach": 569,
-        "likes": 2,
+        "reach": 612,
+        "likes": 3,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 2
+        "total_interactions": 3
       },
-      "mesure_le": "2026-12-28T00:57:33.613Z",
-      "score": 0.228
+      "mesure_le": "2026-12-29T02:55:55.830Z",
+      "score": 0.262
     }
   ],
   "abonnes": [
@@ -6717,6 +6719,10 @@
     {
       "date": "2026-12-28",
       "n": 14350
+    },
+    {
+      "date": "2026-12-29",
+      "n": 14348
     }
   ]
 }

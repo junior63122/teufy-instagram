@@ -439,6 +439,11 @@
         "titre": "1er janvier, 4 h : qui a trouvé un truc encore ouvert ?",
         "sous": "Tague celui qui avait faim",
         "ajout": "2026-12-27"
+      },
+      {
+        "titre": "Galette à 18 h. Dancefloor à minuit.",
+        "sous": "Envoie-le à ton groupe",
+        "ajout": "2026-12-29"
       }
     ],
     "techno": [
@@ -667,6 +672,11 @@
         "titre": "Premier kick de 2027 : t'étais au premier rang ?",
         "sous": "Tague ton binôme",
         "ajout": "2026-12-27"
+      },
+      {
+        "titre": "Janvier : tu révises les line-ups, pas tes fiches",
+        "sous": "Tague ton binôme",
+        "ajout": "2026-12-29"
       }
     ],
     "petits-prix": [
@@ -871,6 +881,11 @@
         "titre": "Janvier : l'entrée gratuite devient un sport de groupe",
         "sous": "Petits prix · Côte d'Azur",
         "ajout": "2026-12-27"
+      },
+      {
+        "titre": "Les soldes pour ta veste. L'entrée gratuite pour ta soirée.",
+        "sous": "Petits prix · Côte d'Azur",
+        "ajout": "2026-12-29"
       }
     ]
   },
@@ -960,7 +975,9 @@
       "Plus que quelques jours avant le 31 et le groupe attend encore « le bon plan ». Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui n'a toujours pas pris sa prévente.",
       "Le 1er janvier, tout le monde a juré « plus jamais ». Le 2, le groupe se réveille. Trois ambiances ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com et tague celui qui a craqué le premier.",
       "Premier week-end de 2027, le groupe est encore au complet. Lundi, chacun repart. Une soirée à Nice, une à Cannes, une à Monaco. Ta ville en com, et envoie-le à celui qui reprend le train dimanche.",
-      "Le 31 est passé, une seule question revient : on ressort quand ? Trois ambiances ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com."
+      "Le 31 est passé, une seule question revient : on ressort quand ? Trois ambiances ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com.",
+      "Dimanche, chacun repart : Paris, Lyon, Sophia. Samedi, le groupe est encore au complet. Une soirée à Nice, une à Cannes, une à Monaco. Ta ville en com, et envoie-le à ceux qui reprennent le train.",
+      "Celui qui a la fève choisit la soirée. Règle de janvier, pas négociable. Trois ambiances ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com et tague celui qui a toujours la fève."
     ],
     "techno": [
       "Les caissons tremblent déjà. Ce week-end, la scène underground du 06 ne fait aucun compromis sur les BPM.",
@@ -1033,11 +1050,13 @@
       "Dernier kick de 2026, premier kick de 2027 : même nuit, même binôme. Les dates qui tapent de Nice à Toulon pour le passage. Envoie-le à ton binôme et écris ton camp en un mot en com.",
       "Janvier, la ville dort. Les warehouses, non. Les soirées techno du premier week-end de 2027 sur la Côte, à envoyer à celui qui a déjà oublié ses résolutions.",
       "Pas juste une nouvelle année. Des nuits entières. Les premières dates qui tapent de Nice à Toulon. Envoie-le à ton binôme.",
-      "2026 a fini au premier rang. 2027 commence au même endroit. Les dates techno du week-end sur la Côte, à envoyer à celui qui ne rentre jamais avant le jour."
+      "2026 a fini au premier rang. 2027 commence au même endroit. Les dates techno du week-end sur la Côte, à envoyer à celui qui ne rentre jamais avant le jour.",
+      "Les partiels approchent, les line-ups de janvier aussi. Les dates qui tapent de Nice à Toulon, à envoyer à ton binôme qui révise avec un casque sur les oreilles.",
+      "Les touristes sont partis, les warehouses sont restées. Les soirées techno du week-end sur la Côte. Enregistre, et écris juste le nom de ta date en com."
     ]
   },
-  "objectif_semaine": 42,
-  "derniere_analyse": "2026-12-27T09:12:33.205Z",
+  "objectif_semaine": 40,
+  "derniere_analyse": "2026-12-29T02:55:42.951Z",
   "concurrents": {
     "_note": "Comptes concurrents ou similaires (guides de sorties, médias nightlife). Le bot regarde chaque jour ce qui marche chez eux (formats, accroches, hashtags, heures). Un nom inexistant est simplement ignoré.",
     "liste": [
@@ -1066,22 +1085,28 @@
   },
   "formats_a_tester": [
     {
-      "format": "Image question simple : « Quel DJ tu veux voir sur la Côte en 2027 ? »",
-      "pourquoi": "Fait commenter la famille techno sans débat blessant, et donne des idées de contenu pour janvier.",
-      "source": "https://www.instagram.com/p/DhWZLKYsj_f/ (dicefm, « Who do you want to see live in 2027? »)",
-      "ajout": "2026-12-27"
+      "format": "Reel « écris ta réponse en com » avec une réponse simple (ton mois, ta ville, ton heure de retour)",
+      "pourquoi": "Le reel Partiful « comment your birthday » atteint 96 134 de score. Un commentaire court et sans effort fait remonter le reel.",
+      "source": "partiful : https://www.instagram.com/reel/DhOKHC0MGVD/",
+      "ajout": "2026-12-29"
     },
     {
-      "format": "Fiche événement unique : nom, lieu et date dans le titre, une phrase sensorielle, publiée à 18 h UTC.",
-      "pourquoi": "Le Bal des Fous a fait 9 partages ; les posts de veille génériques en font 0.",
-      "source": "Compte : post du 18/12 Bal des Fous (Palais des Festivals), note 100.",
-      "ajout": "2026-12-27"
+      "format": "Reel situationnel du samedi, sans aucune autopromo, publié à 18 h UTC",
+      "pourquoi": "Situation vécue : 41/100 et 912 de portée. Autopromo : 13 à 16/100. Le créneau 18 h UTC colle au pic des autres comptes.",
+      "source": "Chiffres du compte (19/12 vs 26/12 et 05/12) + tendances_autres_comptes (heures)",
+      "ajout": "2026-12-29"
     },
     {
-      "format": "Reel situation en autodérision (« moi qui avais dit… ») publié à 17 h UTC le samedi.",
-      "pourquoi": "Meilleur reel récent en enregistrements ; les reels au ton promo s'effondrent.",
-      "source": "Compte : reel du 19/12, 875 de portée, 3 enregistrements, note 41.",
-      "ajout": "2026-12-27"
+      "format": "Trial Reel : 2 accroches pour le même reel, testées auprès de non-abonnés",
+      "pourquoi": "On garde l'accroche qui obtient le plus de partages avant de diffuser à tout le monde, sans gaspiller la portée du compte.",
+      "source": "https://comdigitale.blog/instagram-planifier-vos-trial-reels-pour-tester-et-croitre (non officiel)",
+      "ajout": "2026-12-29"
+    },
+    {
+      "format": "Incontournable « une soirée par ville » avec un titre daté (« Premier samedi de 2027 »)",
+      "pourquoi": "Les titres datés sur un moment précis (le 31) ont fait 100/100 et 14 partages. Les titres génériques plafonnent autour de 20.",
+      "source": "Chiffres du compte (16/12 vs titres fvehbq et 140lf6o)",
+      "ajout": "2026-12-29"
     }
   ],
   "inspirations_internationales": {
