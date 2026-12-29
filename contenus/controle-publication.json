@@ -625,7 +625,7 @@
   },
   {
    "jour": "2026-12-29",
-   "le": "2026-12-29T21:07:54.762Z",
+   "le": "2026-12-29T22:08:17.365Z",
    "passages": [
     "03:00",
     "09:12",
@@ -641,7 +641,8 @@
     "18:11",
     "19:12",
     "20:07",
-    "21:07"
+    "21:07",
+    "22:08"
    ],
    "ok": [
     "libre : en ligne et conforme (https://www.instagram.com/p/DhisODACXk0/)",
@@ -654,8 +655,7 @@
    "problemes": [],
    "facebook": [
     "Facebook libre|2026-12-29 : relais désactivé (désactivé (config facebook.actif))"
-   ],
-   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+   ]
   }
  ]
 }
