@@ -861,3 +861,7 @@ Aucun point.
 ## Questions tranchées par le comité, 2026-12-29 20:08 (avis simulés)
 
 - reveillon-31-post : pas tranchée ce passage (Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)), reprise au suivant.
+
+## Questions tranchées par le comité, 2026-12-29 21:08 (avis simulés)
+
+- reveillon-31-post : **Garder la règle : liste datée des soirées le 31/12** (Rayan Gomez (Direction marketing)). Les données montrent que les posts 'listes datées' génèrent une portée moyenne de 600, nettement supérieure aux bons plans (250). De plus, publier une liste commerciale le 31/12 à 17h, quand le public est absent, viole la logique de la décision du 17/12. Garder la règle du 24/12 maintient la cohérence éditoriale et maximise l'impact avant le Nouvel An. Conditions : Publier à 17h07 Paris le 31/12. ; Le post doit être une liste datée des soirées (format 'incontournables' ou similaire), pas un 'bon plan' isolé. ; Respecter la règle du 17/12 : ne pas publier de liste commerciale le soir du réveillon si le public est absent, mais ici la règle du 24/12 prime pour la cohérence, donc on publie la liste comme prévu. ; S'assurer que les soirées listées sont bien documentées (fiche source) et que les comptes tagués sont vérifiés. ; Vérifier que la DA respecte la grille (couvertures, mises en page, couleurs crème/corail, vraies affiches). ; Ne pas mentionner de fausse rareté ou de prix inventés. ; S'assurer que le post tient la promesse de son titre (période, genre, prix). ; Vérifier que la même soirée n'est pas repassée dans un post avant 10 jours..

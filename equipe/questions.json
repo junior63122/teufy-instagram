@@ -1999,7 +1999,85 @@
    "options": [
     "Garder la règle : liste datée des soirées le 31/12",
     "Petits prix le 31/12 aussi (deux bons plans d'affilée, exception à la règle du 24/12)"
-   ]
+   ],
+   "reponse": {
+    "choix": "Garder la règle : liste datée des soirées le 31/12",
+    "motif": "Les données montrent que les posts 'listes datées' génèrent une portée moyenne de 600, nettement supérieure aux bons plans (250). De plus, publier une liste commerciale le 31/12 à 17h, quand le public est absent, viole la logique de la décision du 17/12. Garder la règle du 24/12 maintient la cohérence éditoriale et maximise l'impact avant le Nouvel An.",
+    "conditions": [
+     "Publier à 17h07 Paris le 31/12.",
+     "Le post doit être une liste datée des soirées (format 'incontournables' ou similaire), pas un 'bon plan' isolé.",
+     "Respecter la règle du 17/12 : ne pas publier de liste commerciale le soir du réveillon si le public est absent, mais ici la règle du 24/12 prime pour la cohérence, donc on publie la liste comme prévu.",
+     "S'assurer que les soirées listées sont bien documentées (fiche source) et que les comptes tagués sont vérifiés.",
+     "Vérifier que la DA respecte la grille (couvertures, mises en page, couleurs crème/corail, vraies affiches).",
+     "Ne pas mentionner de fausse rareté ou de prix inventés.",
+     "S'assurer que le post tient la promesse de son titre (période, genre, prix).",
+     "Vérifier que la même soirée n'est pas repassée dans un post avant 10 jours."
+    ],
+    "votes": {
+     "Garder la règle : liste datée des soirées le 31/12": 8,
+     "Petits prix le 31/12 aussi (deux bons plans d'affilée, exception à la règle du 24/12)": 0
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Garder la règle : liste datée des soirées le 31/12",
+      "argument": "Les performances récentes montrent que les posts « listes datées » génèrent plus d'engagement (ex. 616 de portée le 19/12) que les bons plans isolés, et respecter la règle du 24/12 maintient la cohérence éditoriale pour le réveillon."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Garder la règle : liste datée des soirées le 31/12",
+      "argument": "Les performances récentes montrent que les posts « listes datées » génèrent la plus grande portée (ex. 616 le 19/12) ; conserver la règle maximise l’impact commercial avant le Nouvel An tout en respectant la cadence éditoriale."
+     },
+     {
+      "id": "heloise-pereira",
+      "nom": "Héloïse Pereira",
+      "poste": "Community manager",
+      "choix": "Garder la règle : liste datée des soirées le 31/12",
+      "argument": "Les performances récentes montrent que les posts de type « liste datée » génèrent une portée moyenne de 600, nettement supérieure aux bons plans qui plafonnent autour de 250, donc conserver la règle maximise l'impact avant le Nouvel An."
+     },
+     {
+      "id": "lea-laurent",
+      "nom": "Léa Laurent",
+      "poste": "Expert algorithmes",
+      "choix": "Garder la règle : liste datée des soirées le 31/12",
+      "argument": "Les données montrent que les posts « petits prix » génèrent moins d’engagement (portée moyenne 250) que les formats « incontournables » (portée moyenne 600), donc conserver la liste datée maximise la visibilité et respecte la règle du 24/12."
+     },
+     {
+      "id": "moussa-chaouch",
+      "nom": "Moussa Chaouch",
+      "poste": "Expert partenariats",
+      "choix": "Garder la règle : liste datée des soirées le 31/12",
+      "argument": "Les données montrent que le 31/12 a déjà un format \"incontournables\" commercial, donc rester cohérent avec la règle du 24/12 évite la confusion et respecte la cadence de publication."
+     },
+     {
+      "id": "nassim-marchetti",
+      "nom": "Nassim Marchetti",
+      "poste": "Ancien organisateur de soirées",
+      "choix": "Garder la règle : liste datée des soirées le 31/12",
+      "argument": "Les données montrent que les posts de type \"bonplan\" à 10 € max n’atteignent pas la portée attendue, tandis que les formats « incontournables » et « pret » génèrent plus d’engagement. Conserver la liste datée garantit une cohérence éditoriale et évite de diluer l’impact des bons plans consécutifs."
+     },
+     {
+      "id": "manon-barbier",
+      "nom": "Manon Barbier",
+      "poste": "Expert communication jeune public",
+      "choix": "Garder la règle : liste datée des soirées le 31/12",
+      "argument": "Les données montrent que les posts de type \"bonplan\" le 31/12 génèrent moins d’engagement que les formats incontournables, donc rester une liste datée maximise la visibilité et respecte la cadence de publication."
+     },
+     {
+      "id": "dylan-barbier",
+      "nom": "Dylan Barbier",
+      "poste": "Expert buzz",
+      "choix": "Garder la règle : liste datée des soirées le 31/12",
+      "argument": "Les petits prix plafonnent à 250 de portée alors que les formats 'prêt' ou 'incontournables' dépassent 600, et publier une liste commerciale le 31/12 à 17h quand le public est absent viole la règle du 17/12. On garde la règle : liste datée des soirées le 31/12."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-29"
+   }
   }
  ]
 }
