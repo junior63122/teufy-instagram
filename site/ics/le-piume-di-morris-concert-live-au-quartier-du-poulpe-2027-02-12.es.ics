@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:le-piume-di-morris-concert-live-au-quartier-du-poulpe-2027-02-12@teufy
+DTSTAMP:20261229T202313Z
+DTSTART:20270212T194500Z
+DTEND:20270212T225900Z
+SUMMARY:Le Piume di Morris – Concert live au Quartier du Poulpe
+LOCATION:Le Quartier du Poulpe\, 34 boulevard Auguste Raynaud 06100 Nice
+DESCRIPTION:Entradas : https://www.eventbrite.com/e/le-piume-di-morris-conc
+ ert-live-au-quartier-du-poulpe-tickets-2005529462610\nVia Teufy @teufy_off
+ icial
+URL:https://www.eventbrite.com/e/le-piume-di-morris-concert-live-au-quartie
+ r-du-poulpe-tickets-2005529462610
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Le Piume di Morris – Concert live au Quartier du Po
+ ulpe
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Le Piume di Morris – Concert live au Quartier du
+  Poulpe
+END:VALARM
+END:VEVENT
+END:VCALENDAR
