@@ -1254,11 +1254,13 @@
       "city": "Nice",
       "address": "",
       "url": "https://www.instagram.com/reel/DhQhWu1PpBU/",
-      "image": "",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/963111058_17984527698150926_5878441100850714673_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9-Y1XxYuwWcQ7kNvwHu990U&_nc_oc=AdpCzmw5F0abl5gpm7o4dsOrgMfsqRncEgGhpl-chR4hNLBYCVxrKUL-jgTQmk_oRpM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=tsqtwWA8Niv-eH3e2pHqGA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYZN4SLBJY2uwcKaC4Bdu88dHpsRyjPcrp9KzgipEk67A&oe=6B39906A",
       "price": 0,
       "tags": [
         "dance",
-        "house"
+        "house",
+        "pop",
+        "electro"
       ],
       "description": "Le 31 décembre, le restaurant DIVA ouvre ses portes pour un réveillon mêlant gastronomie et dance floor. Après un dîner raffiné, le DJ prend le relais pour enflammer la piste jusqu’à minuit et au-delà. Ambiance cosy, cocktails créatifs et son house/dance pour bien commencer 2027. L’entrée est libre, mais l’ambiance est plus lounge que club, idéale pour les groupes qui veulent combiner repas et soirée.",
       "public_cible": 0.6,
@@ -8686,6 +8688,31 @@
       "accroche": "Spectacle d'humour de Mayel El Hajaoui au Dix‑Huit, Nice.",
       "instagram": [
         "ledixhuit_nice"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Closing Season Club Sonore",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "Club Sonore, Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dhh65CSgDu0/",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/970806673_17963088960276924_3838571726604142370_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7AOkJGnTO-0Q7kNvwEUvaWx&_nc_oc=AdpGtt43exrtmp52NxGcKGdcpaxZxqNfoZq4Tk_eb9QUOdSvtp-pPnoWwmzu8xZ97x8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=jSRtvXb2i6HDbX_EdYO58Q&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbpbK9Oqc5IMZzzQnEs9vCgv2m1llJsIVKAHIORAGSmrg&oe=6B3988B9",
+      "price": null,
+      "tags": [
+        "electro",
+        "live"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Dîner + soirée club avec Shotgun pour clôturer la saison.",
+      "instagram": [
+        "club_sonore"
       ],
       "styles_web": true
     }
