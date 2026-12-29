@@ -1911,7 +1911,82 @@
     "Garder la liste commerciale le vendredi 1er janvier à l’heure habituelle (titre « Les premières soirées de 2027 »)",
     "Remplacer la liste du 1er janvier par un post libre (petits prix ou autre format qui marche), la liste commerciale revenant le vendredi 08/01",
     "Garder la liste commerciale mais à la dernière heure du créneau (18 h UTC, 19 h à Paris), quand le public du réveillon est réveillé"
-   ]
+   ],
+   "reponse": {
+    "choix": "Remplacer la liste du 1er janvier par un post libre (petits prix ou autre format qui marche), la liste commerciale revenant le vendredi 08/01",
+    "motif": "Les données récentes montrent une chute drastique de l'engagement des listes commerciales pendant les fêtes (206-227 comptes) comparées aux formats 'bon plan' ou 'prêt' (250-612 comptes avec partages). Le 1er janvier, le public est en mode récupération ; un format commercial lourd risque de ne pas passer le test des 15 000 personnes. Décaler la liste au 08/01 permet de cibler un public plus réceptif et d'éviter le chevauchement avec le post techno du 02/01, maximisant ainsi la portée globale de la semaine.",
+    "conditions": [
+     "Le post du 1er janvier doit respecter le test des 15 000 personnes : format léger (type 'bon plan' ou 'prêt'), visuel dynamique (pas de grille triste), aucune information inventée.",
+     "La liste commerciale des soirées du 1er au 7 janvier est reportée au vendredi 08/01 pour éviter la redondance avec le post techno du 02/01 et respecter le délai de 10 jours pour les soirées déjà listées.",
+     "Vérifier que les soirées proposées dans le post libre du 1er janvier ne sont pas déjà présentes dans le post techno du 02/01 pour éviter le doublon immédiat.",
+     "Maintenir la règle d'un post par jour : le 1er janvier est couvert par le post libre, le 02/01 par le post techno, etc."
+    ],
+    "votes": {
+     "Garder la liste commerciale le vendredi 1er janvier à l’heure habituelle (titre « Les premières soirées de 2027 »)": 1,
+     "Remplacer la liste du 1er janvier par un post libre (petits prix ou autre format qui marche), la liste commerciale revenant le vendredi 08/01": 6,
+     "Garder la liste commerciale mais à la dernière heure du créneau (18 h UTC, 19 h à Paris), quand le public du réveillon est réveillé": 1
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Remplacer la liste du 1er janvier par un post libre (petits prix ou autre format qui marche), la liste commerciale revenant le vendredi 08/01",
+      "argument": "Les précédents posts du 1er janvier ont généré très peu d'engagement, alors qu un format « bon plan » a prouvé son efficacité récemment ; décaler la liste commerciale à la semaine suivante maintient la régularité sans sacrifier la portée."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Garder la liste commerciale mais à la dernière heure du créneau (18 h UTC, 19 h à Paris), quand le public du réveillon est réveillé",
+      "argument": "Cette stratégie respecte la règle du directeur de publier chaque jour tout en maximisant la visibilité auprès du public qui est réveillé après le réveillon, et elle maintient la cohérence de la liste commerciale pour les premières soirées de 2027."
+     },
+     {
+      "id": "dylan-guerin",
+      "nom": "Dylan Guerin",
+      "poste": "Social media manager",
+      "choix": "Garder la liste commerciale le vendredi 1er janvier à l’heure habituelle (titre « Les premières soirées de 2027 »)",
+      "argument": "Le format commercial a déjà prouvé son efficacité en 2026 (3 821 comptes, 80 partages le 02/01) et la cohérence quotidienne du fil est cruciale pour maintenir l’engagement, surtout après le réveillon où le public est encore actif."
+     },
+     {
+      "id": "agathe-dupuis",
+      "nom": "Agathe Dupuis",
+      "poste": "Expert stories",
+      "choix": "Remplacer la liste du 1er janvier par un post libre (petits prix ou autre format qui marche), la liste commerciale revenant le vendredi 08/01",
+      "argument": "Les données montrent que les posts de type « petits prix » obtiennent un meilleur engagement que les listes commerciales, et le 1er janvier est un jour où le public est moins actif, donc un format plus léger maximise la portée et l’interaction."
+     },
+     {
+      "id": "maelys-garcia",
+      "nom": "Maëlys Garcia",
+      "poste": "Expert partenariats",
+      "choix": "Remplacer la liste du 1er janvier par un post libre (petits prix ou autre format qui marche), la liste commerciale revenant le vendredi 08/01",
+      "argument": "Le 1er janvier est un jour mort pour le format liste commerciale (227 comptes le 24/12, 206 le 25/12) alors que le public est encore en mode réveillon ; on joue la carte de l'instinct avec un format 'bon plan' ou 'prêt' qui a prouvé sa résilience (612 comptes le 26/12) pour maintenir l'engagement sans forcer la main sur une liste que personne ne consulte à cette date."
+     },
+     {
+      "id": "amine-santos",
+      "nom": "Amine Santos",
+      "poste": "Expert clubbing Côte d’Azur",
+      "choix": "Remplacer la liste du 1er janvier par un post libre (petits prix ou autre format qui marche), la liste commerciale revenant le vendredi 08/01",
+      "argument": "Le 1er janvier, le public est encore en mode récupération et les chiffres des fêtes (206-227 comptes) prouvent qu'une liste commerciale classique est morte ; on joue la carte du bon plan pour capter ceux qui veulent sortir sans se ruiner, et on laisse la liste techno du 2 janvier faire le travail de volume."
+     },
+     {
+      "id": "assia-torres",
+      "nom": "Assia Torres",
+      "poste": "Expert storytelling",
+      "choix": "Remplacer la liste du 1er janvier par un post libre (petits prix ou autre format qui marche), la liste commerciale revenant le vendredi 08/01",
+      "argument": "Les données montrent que les listes commerciales pendant les fêtes ont une portée faible (206-227) comparée aux formats 'prêt' ou 'bon plan', et que le public est encore en mode récupération le 1er janvier ; mieux vaut publier un format léger et engageant (type petits prix ou reel) pour maintenir l'engagement, et laisser la liste commerciale complète pour le 8 janvier où le rythme de sortie reprend son cours normal."
+     },
+     {
+      "id": "elsa-giraud",
+      "nom": "Elsa Giraud",
+      "poste": "Expert gestion de bad buzz",
+      "choix": "Remplacer la liste du 1er janvier par un post libre (petits prix ou autre format qui marche), la liste commerciale revenant le vendredi 08/01",
+      "argument": "Le 1er janvier est un jour creux où le public est encore en mode fêtes, donc il faut éviter le format commercial classique qui a déjà montré des performances faibles (227 comptes le 24/12). On mise sur un format bon plan ou libre qui répond à la demande de petits prix post-réveillon, comme les posts du 21 au 23/12 qui ont généré des partages, pour maintenir l'engagement sans forcer la main sur une liste commerciale trop tôt."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-29"
+   }
   }
  ]
 }
