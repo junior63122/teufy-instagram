@@ -6342,7 +6342,7 @@ function aPropos({ lang, t, tr, base, compte, T, chemin, nb, maj, partenaires, p
     // recherche web quand aucune billetterie n'est connue) : on écrit ce qui est fait.
     ['On trie', "Doublons retirés, soirées sans source écartées : chaque fiche indique où ses infos ont été relevées."],
   ];
-  const h1 = tr('On sort. On trie. <em>Tu profites.</em>'), chapo = esc(tr("Teufy, c'est une équipe qui écume chaque semaine les soirées de la Côte d'Azur, notre terrain de jeu, pour ne te garder que les meilleures. Et sur le site, l'Occitanie aussi."));
+  const h1 = tr('On sort, on trie, et <em>tu ne gardes que le meilleur.</em>') /* relecture du 29/12/2026 : plus de triplet de fragments */, chapo = esc(tr("Teufy, c'est une équipe qui écume chaque semaine les soirées de la Côte d'Azur, notre terrain de jeu, pour ne te garder que les meilleures. Et sur le site, l'Occitanie aussi."));
   // 09/12/2026 (panel tour 10 : en tête de l'a-propos de toutes les langues, une mosaïque de vignettes Instagram écrites en
   // français, « Les afters à Nice », « 4 soirées à ne pas rater ») : la mosaïque n'est montrée qu'en français ; les autres
   // langues ont le haut de page habituel, sans texte incrusté.
