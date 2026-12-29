@@ -1254,24 +1254,18 @@
     "nom": "Bilal Haddouche",
     "poste": "Développeur sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-29T07:19:48.688Z",
-   "soirees": 1,
-   "raison": "1 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-29T13:39:27.262Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 503) : lecture refusée par prudence",
    "pages": [
     "https://nouvelle-vague.com/evenements",
     "https://nouvelle-vague.com/evenements/",
     "https://nouvelle-vague.com/wp-json/tribe/events/v1/"
    ],
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "Thursday Live Sessions : THE SPITTERS",
-     "debut": "2027-01-14T17:30:00.000Z",
-     "lieu": "Grimaldi Forum, Monaco"
-    }
-   ],
-   "soirees_publiees": 1,
+   "exemples": [],
+   "soirees_publiees": 0,
    "activee_le": "2026-12-11"
   },
   {
@@ -2842,23 +2836,17 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-29T07:19:48.688Z",
-   "soirees": 1,
-   "raison": "1 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-29T13:39:27.262Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 503) : lecture refusée par prudence",
    "pages": [
     "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
     "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/",
     "https://www.sortir06.fr/agenda/par-mois/samedi-20-mars-2027-oria-2/"
    ],
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "Oria",
-     "debut": "2027-03-20T20:00:00.000Z",
-     "lieu": "Stockfish, Nice"
-    }
-   ],
+   "exemples": [],
    "soirees_publiees": 0,
    "activee_le": "2026-12-21"
   },
@@ -2896,23 +2884,17 @@
     "nom": "Bilal Haddouche",
     "poste": "Développeur sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-29T07:19:48.688Z",
-   "soirees": 1,
-   "raison": "1 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-29T13:39:27.262Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 503) : lecture refusée par prudence",
    "pages": [
     "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
     "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/",
     "https://www.sortir06.fr/agenda/par-mois/samedi-20-mars-2027-oria-2/"
    ],
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "Oria",
-     "debut": "2027-03-20T20:00:00.000Z",
-     "lieu": "Stockfish, Nice"
-    }
-   ],
+   "exemples": [],
    "soirees_publiees": 0,
    "activee_le": "2026-12-21"
   },
@@ -4519,7 +4501,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-29T07:19:48.688Z",
+   "teste_le": "2026-12-29T13:39:27.262Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -5511,39 +5493,13 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-29T07:19:48.688Z",
-   "soirees": 6,
-   "raison": "6 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-29T13:39:27.262Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (fetch failed)",
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "X MAS PARTY NICE",
-     "debut": "2026-12-29T19:00:00.000Z",
-     "lieu": "Unique event, Nice"
-    },
-    {
-     "nom": "AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 31.12",
-     "debut": "2026-12-31T18:00:00.000Z",
-     "lieu": "Aztek Ofc, Mandelieu-la-Napoule"
-    },
-    {
-     "nom": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
-     "debut": "2026-12-31T21:00:00.000Z",
-     "lieu": "Les Nuits Insolentes, Nice"
-    },
-    {
-     "nom": "31 · THE OTHER SIDE · NEW YEAR’S EVE · SKY CLUB",
-     "debut": "2026-12-31T22:00:00.000Z",
-     "lieu": "Casino de Beaulieu, Beaulieu-sur-Mer"
-    },
-    {
-     "nom": "Nouvel An : Je Dis Techno + After",
-     "debut": "2026-12-31T22:00:00.000Z",
-     "lieu": "Je Dis Techno, Nice"
-    }
-   ],
-   "soirees_publiees": 6,
+   "exemples": [],
+   "soirees_publiees": 0,
    "activee_le": "2026-12-22"
   },
   {
@@ -5845,7 +5801,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-26T11:47:20.841Z",
+   "teste_le": "2026-12-29T13:39:27.262Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -5928,34 +5884,13 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-29T07:19:48.688Z",
-   "soirees": 4,
-   "raison": "4 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-29T13:39:27.262Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (fetch failed)",
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "X MAS PARTY NICE",
-     "debut": "2026-12-29T19:00:00.000Z",
-     "lieu": "Unique event, Nice"
-    },
-    {
-     "nom": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
-     "debut": "2026-12-31T21:00:00.000Z",
-     "lieu": "Les Nuits Insolentes, Nice"
-    },
-    {
-     "nom": "Nouvel An : Je Dis Techno + After",
-     "debut": "2026-12-31T22:00:00.000Z",
-     "lieu": "Je Dis Techno, Nice"
-    },
-    {
-     "nom": "NYE 2027 - SPÉCIAL GUEST « DAVY »- OMA CLUB - 31.12",
-     "debut": "2026-12-31T22:30:00.000Z",
-     "lieu": "Oma Club, Nice"
-    }
-   ],
-   "soirees_publiees": 4,
+   "exemples": [],
+   "soirees_publiees": 0,
    "activee_le": "2026-12-23"
   },
   {
@@ -5993,44 +5928,18 @@
     "nom": "Bilal Haddouche",
     "poste": "Développeur sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-29T07:19:48.688Z",
-   "soirees": 14,
-   "raison": "14 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-29T13:39:27.262Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (fetch failed)",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
     "https://beehiveevents.app/fr/evenements/nice"
    ],
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "Club Francis Key",
-     "debut": "2026-12-30T22:59:00.000Z",
-     "lieu": "10 avenue Princesse Grace, Monaco"
-    },
-    {
-     "nom": "Soirée du Nouvel An 2027 à La Môme Monte-Carlo",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "Port Palace, Monaco"
-    },
-    {
-     "nom": "Réveillon du Nouvel An : dîner 5 services & DJ set",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "6 quai Antoine Ier, Monaco"
-    },
-    {
-     "nom": "New Year's Eve Party Francis Key",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "10 avenue Princesse Grace, Monaco"
-    },
-    {
-     "nom": "Réveillon Live & DJ",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "16 rue Benoit Bunico, Vieux Nice"
-    }
-   ],
-   "soirees_publiees": 12,
+   "exemples": [],
+   "soirees_publiees": 0,
    "activee_le": "2026-12-23"
   },
   {
@@ -6044,19 +5953,13 @@
     "nom": "Clara Delorme",
     "poste": "Chef de pôle ingénieurs sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-29T07:19:48.688Z",
-   "soirees": 1,
-   "raison": "1 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-29T13:39:27.262Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (fetch failed)",
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "HONEY CLUB - New Year Party",
-     "debut": "2026-12-31T22:00:00.000Z",
-     "lieu": "Honey Club, Antibes"
-    }
-   ],
-   "soirees_publiees": 1,
+   "exemples": [],
+   "soirees_publiees": 0,
    "activee_le": "2026-12-23"
   },
   {
@@ -6071,7 +5974,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-29T07:19:48.688Z",
+   "teste_le": "2026-12-29T13:39:27.262Z",
    "soirees": 7,
    "raison": "7 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6716,6 +6619,27 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "http://www.lagarconnieretatouage.fr",
+   "nom": "La Petite Garçonnière Tatouage",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-29",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-29T13:39:27.262Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "http://www.lagarconnieretatouage.fr"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -7060,14 +6984,23 @@
    "rejetees": 5,
    "a_retester": 0,
    "soirees_en_plus": 41
+  },
+  {
+   "le": "2026-12-29T13:39:27.262Z",
+   "testes": 11,
+   "nouvelles": 1,
+   "activees": 0,
+   "rejetees": 1,
+   "a_retester": 1,
+   "soirees_en_plus": 13
   }
  ],
- "tour": 300,
+ "tour": 301,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-29T07:19:48.688Z",
+ "maj": "2026-12-29T13:39:27.262Z",
  "resume": {
   "actives": 9,
-  "rejetees": 282,
+  "rejetees": 283,
   "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [
