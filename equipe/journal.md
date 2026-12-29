@@ -840,3 +840,10 @@ Aucun point.
 - 2026-12-28 20:36 UTC · bonplan-petits-prix--choix3 « Où sortir cette semaine » : **refuse** (pour 0, à corriger 6, contre 2) · faits non vérifiés : Titre « Où sortir cette semaine » : la période ne correspond pas aux soirées reprises (31 décembre et 2 janvier). Le titre doit être remplacé par une formule exacte de période, comme demandé au tour précédent. ; Clôture : « gratuit ou techno » reste dans la légende. Aucune fiche · equipe/comites/2026-12-28-bonplan-petits-prix--choix3.json
 - 2026-12-28 20:36 UTC · bonplan-petits-prix--choix3 « Où sortir cette semaine » : **refuse** (pour 0, à corriger 6, contre 2) · faits non vérifiés : Titre « Où sortir cette semaine » : la période réelle des soirées va du 31 décembre au 2 janvier, la promesse « cette semaine » n'est pas tenue par les fiches et la correction demandée n'est pas appliquée. ; nb_images annoncé à 10 alors que le post présente 8 soirées : le nombre · equipe/comites/2026-12-28-bonplan-petits-prix--choix3.json
 - 2026-12-28 20:36 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (bonplan-petits-prix--choix3 refuse 0.125)
+
+### 2026-12-29 · Vigie des publications
+
+- **Alerte** : 2 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-26) sans alerte de l'équipe. Jours vides sur 7 jours : 2026-12-28, 2026-12-27.
+- Avertissement (-5) aux managers responsables : Diego Sow (Rédaction en chef), Rayan Gomez (Direction marketing).
+- Réunion extraordinaire convoquée pour le prochain passage du robot. (Avis et personnages simulés.)
+

@@ -132,7 +132,7 @@
     "Le Bonbon"
    ],
    "statut": "avertissement",
-   "score": 25,
+   "score": 20,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -163,6 +163,12 @@
      "le": "2026-12-28",
      "type": "avertissement",
      "texte": "vigie des publications : 1 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-26) sans alerte de l'équipe",
+     "points": -5
+    },
+    {
+     "le": "2026-12-29",
+     "type": "avertissement",
+     "texte": "vigie des publications : 2 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-26) sans alerte de l'équipe",
      "points": -5
     }
    ],
@@ -7393,7 +7399,7 @@
     "Stratégies"
    ],
    "statut": "avertissement",
-   "score": 45,
+   "score": 40,
    "embauche": "2026-12-15",
    "remplace": "adam-renard",
    "historique": [
@@ -7406,6 +7412,12 @@
      "le": "2026-12-28",
      "type": "avertissement",
      "texte": "vigie des publications : 1 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-26) sans alerte de l'équipe",
+     "points": -5
+    },
+    {
+     "le": "2026-12-29",
+     "type": "avertissement",
+     "texte": "vigie des publications : 2 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-26) sans alerte de l'équipe",
      "points": -5
     }
    ],
