@@ -11218,7 +11218,7 @@
  "v2|4c3348ce6bcd": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-27T14:16:49.017Z",
+  "le": "2026-12-29T14:23:58.699Z",
   "nom": "La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez",
   "lu": {
    "titre": "",
@@ -13018,7 +13018,7 @@
  "og|https://my.weezevent.com/new-years-eve-la-compil-hits-90s-2000s-palais-de-la-mediterranee-nice": "https://weezevent-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2573581.jpg",
  "og-le|https://shotgun.co/boka-club/caribbean-royal-2027": "2026-12-20T12:01:32.261Z",
  "og|https://www.billetweb.fr/reveillon19": "https://www.billetweb.fr/files/page/thumb/reveillon19.png?v=1796834928",
- "og-le|https://twigaworld.com/montecarlo/": "2026-12-26T14:22:21.565Z",
+ "og-le|https://twigaworld.com/montecarlo/": "2026-12-29T14:24:06.703Z",
  "v2|3992f6f2b439": {
   "ok": true,
   "le": "2026-12-20T20:13:18.288Z",
@@ -16505,5 +16505,23 @@
   "commun": [
    "concert"
   ]
+ },
+ "v2|a85a46f6366b": {
+  "ok": true,
+  "le": "2026-12-29T14:24:15.764Z",
+  "nom": "Auditions Régionales iNOUïS 2027 du Printemps de Bourges",
+  "lu": {
+   "titre": "LES INOUI'S 2027",
+   "dates": [],
+   "artistes": [
+    "CATCHY PERIL",
+    "BRUIT BLEU",
+    "BABY SHARON",
+    "CREAMY G",
+    "GEISTE"
+   ],
+   "lieu": ""
+  },
+  "commun": []
  }
 }
