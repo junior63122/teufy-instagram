@@ -1,0 +1,242 @@
+[
+ {
+  "post": {
+   "id": "libre",
+   "titre": "8 sorties qu'on valide",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Pas encore de plan pour samedi ? Enregistre ce post. Ton groupe te dira merci.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule et Cannes du 31 décembre au 2 janvier\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le nouvel an des Frenchy · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\n@frenchy_prod @aperodesfrenchy\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30 · 14,69 €\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · 20/25 €\n@highclubnice\n\nTu sors où du 31 décembre au 2 janvier ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nightlifecotedazur #oldtownnice #teuf #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 : Le style 'club' est mentionné dans le champ 'dans_la_legende.styles' mais est absent de 'styles_sur_la_fiche' (vide) et non explicitement nommé comme tel dans la description (qui cite Afro House et Tech House). La règle interdit d'ajouter un style absent de la fiche. ; Soirée 5 : Le style 'club' est mentionné dans le champ 'dans_la_legende.styles' mais est absent de 'styles_sur_la_fiche' (vide). ; Soirée 8 : Le style 'club' est mentionné dans le champ 'dans_la_legende.styles' mais est absent de 'styles_sur_la_fiche' (vide).",
+  "le": "2026-12-29T12:16:51.383Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "erreurs": [
+    "Soirée 1 : Le style 'club' est mentionné dans le champ 'dans_la_legende.styles' mais est absent de 'styles_sur_la_fiche' (vide) et non explicitement nommé comme tel dans la description (qui cite Afro House et Tech House). La règle interdit d'ajouter un style absent de la fiche.",
+    "Soirée 5 : Le style 'club' est mentionné dans le champ 'dans_la_legende.styles' mais est absent de 'styles_sur_la_fiche' (vide).",
+    "Soirée 8 : Le style 'club' est mentionné dans le champ 'dans_la_legende.styles' mais est absent de 'styles_sur_la_fiche' (vide)."
+   ],
+   "faits_ok": false
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "Les faits écrits dans la légende (jours, heures, lieux, prix) correspondent aux fiches sources, et les relectures non faites ou sources illisibles ne sont pas des motifs de refus. Le style « club » figure seulement dans les métadonnées internes (dans_la_legende.styles), pas dans le texte publié, donc ce n'est pas une information inventée publiée. Le post reste à corriger sur la promesse du titre, la précision du prix de l'OMA, le tag manquant du stade et la vérification des visuels.",
+   "corrections": [
+    "Préciser le titre pour tenir la promesse de période, par exemple « 8 sorties du 31 décembre au 2 janvier » au lieu de « 8 sorties qu'on valide ».",
+    "Remplacer « 14,69 € » par « dès 14,69 € en prévente, 18 ans et plus » pour la soirée OMA, conformément à la fiche.",
+    "Ajouter le tag @allianzriviera à la soirée 2 (Le nouvel an des Frenchy), car le stade est le lieu de la soirée et le compte est vérifié.",
+    "Retirer le style « club » des métadonnées de toute soirée avant export et ne citer dans la légende que les styles présents sur la fiche.",
+    "Fournir les visuels réels (affiches officielles, vraies photos) et une couverture crème et corail pour contrôler la DA avant publication.",
+    "Vérifier à la main les fiches en source illisible (soirées 1, 3, 4, 6) avant publication, sans ajouter de style ou d'artiste absent de la fiche.",
+    "Contrôler que les soirées de ce post ne figuraient pas dans le post du 20/12 « Ça tape fort du 31 décembre au 16 janvier » moins de 10 jours avant publication."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "Rayan Gomez, Direction marketing : je valide, sans blocage sur les faits. Les jours, heures, lieux et prix écrits dans la légende correspondent aux fiches sources. Le style « club » n'apparaît que dans les métadonnées internes, pas dans le texte publié. Les fiches en « source_illisible » ne sont pas un motif de refus, et la légende n'invente ni heure ni prix pour la soirée du 2 janvier. Aucun emoji, aucune fausse rareté, aucun alcool mis en avant, et les comptes tagués sont vérifiés. Le reste relève de l'accroche et de la mise en forme : le titre doit annoncer la période, le prix OMA doit être précis, le tag du stade doit être ajouté, et les visuels doivent être contrôlés avant publication.",
+   "corrections": [
+    "Remplacer le titre « 8 sorties qu'on valide » par un titre qui annonce la période, par exemple « 8 sorties du 31 décembre au 2 janvier ».",
+    "Remplacer « 14,69 € » par « dès 14,69 € en prévente, 18 ans et plus » pour la soirée OMA, conformément à la fiche.",
+    "Ajouter le tag @allianzriviera à la soirée 2 (Le nouvel an des Frenchy), le stade étant le lieu de la soirée et le compte étant déjà vérifié.",
+    "Retirer le style « club » des métadonnées internes de toute soirée avant export, et ne citer dans la publication que les styles présents sur la fiche.",
+    "Fournir les vraies affiches officielles et une couverture dans la DA crème et corail, puis contrôler la mise en page avant publication.",
+    "Présenter les soirées en liste plus lisible, par exemple une ligne par soirée avec ville, prix et artiste, plutôt qu'un bloc continu.",
+    "Vérifier à la main les fiches en source illisible (soirées 1, 3, 4 et 6) avant publication, sans ajouter de style ou d'artiste absent de la fiche.",
+    "Contrôler que les soirées de ce post ne figuraient pas dans le post du 20/12 « Ça tape fort du 31 décembre au 16 janvier » moins de 10 jours avant publication."
+   ]
+  },
+  "avis": [
+   {
+    "id": "dylan-guerin",
+    "nom": "Dylan Guerin",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "amelioration": "Remplacer le titre par 'Le réveillon 2027 en 8 spots' pour coller à la réalité (7 sur 8 sont le 31/12). Supprimer le tag @allianzriviera (pas dans la légende) et ajouter la mention 'Tenue chic' pour le Twiga et le Jimmy'z pour éviter les retours négatifs des gens refusés à l'entrée. Mettre en avant le prix de 15,99 € du Glass Club dans la couverture pour casser le biais 'c'est trop cher' et booster les enregistrements.",
+    "arguments": [
+     "Le titre '8 sorties qu'on valide' est un mensonge éditorial : 7 soirées sur 8 sont le 31 décembre, la 8e est le 2 janvier. Le test des 15 000 personnes échoue : un jeune qui clique pour le réveillon se retrouve avec une soirée de janvier, c'est de la tricherie et ça tue la confiance.",
+     "La légende est un mur de texte illisible. Tu listes 8 événements avec des heures, des lieux et des prix sans hiérarchie. Sur Instagram, on ne lit pas ça. Il faut un format visuel clair (ex: '1. Monaco - 55€ - Cerrone') ou des stickers interactifs si c'était une story, mais en post, c'est illisible.",
+     "Le tag @allianzriviera est dans la liste des comptes vérifiés mais n'est pas mentionné dans la légende. Soit tu le mentionnes (le stade est le lieu), soit tu ne le mets pas. L'incohérence entre la liste technique et la légende publiée est un bug de production qui fait amateur."
+    ],
+    "note": 4,
+    "risque": "Perte de crédibilité et baisse des enregistrements. Le public de Teufy est là pour l'info fiable. Si on mélange les dates dans le titre, on se fait remonter le marché sur les stories. De plus, le format 'liste de courses' sans visuel fort ne performe pas, on va encore avoir moins de 200 de portée.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "agathe-dupuis",
+    "nom": "Agathe Dupuis",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende inclut des informations non confirmées (prix, horaires) pour plusieurs soirées, ce qui viole la règle de non-invention",
+     "Le post mélange plusieurs formats (incontournables et commercial) sans respecter la promesse de titre ni la grille visuelle (couverture, diapo)",
+     "Il manque la mention obligatoire des comptes vérifiés pour chaque soirée, ce qui contrevient aux directives du directeur"
+    ],
+    "risque": "Publication d’informations erronées pouvant nuire à la crédibilité de Teufy et entraîner des plaintes utilisateurs",
+    "amelioration": "Valider chaque donnée (date, heure, lieu, prix) via la source officielle avant de publier, et structurer le carrousel en 1 couverture + 8 images + 1 diapo, en taguant les comptes vérifiés correspondants."
+   },
+   {
+    "id": "maelys-garcia",
+    "nom": "Maëlys Garcia",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "amelioration": "Remplace le titre par 'Réveillon 2027 : les 8 spots qui claquent' et supprime la soirée 'Le nouvel an des Frenchy' (karaoké au stade, hors cible 17-30 ans) pour ne garder que les 7 soirées clubbing réelles. Ajoute les styles 'Afro House' et 'French Touch' dans la légende des soirées 1 et 3, car ils sont explicitement cités dans les descriptions des fiches sources, ce qui manque cruellement de précision.",
+    "arguments": [
+     "Le titre '8 sorties qu'on valide' est un mensonge commercial : on ne valide pas 8 soirées dont une est un karaoké familial au stade et une autre sans heure précise. C'est de la dilution de la crédibilité.",
+     "La légende omet les styles musicaux présents dans les fiches (Afro House, French Touch, Rap). Pour un expert comme moi, c'est inacceptable : on vend de la musique, pas juste des adresses. Sans style, le post est vide de sens pour la cible.",
+     "Le post du 20/12 sur le même format 'incontournables' a fait 486 de portée et 0 enregistrement. Ce post est encore plus faible car il mélange des cibles (fête du stade vs clubbing) et manque de punch visuel/éditorial. Il ne passera pas le test des 15 000 personnes : un jeune de 20 ans ne veut pas d'un karaoké au stade pour le réveillon."
+    ],
+    "note": 4,
+    "risque": "Le post sera perçu comme du remplissage générique. L'absence de styles musicaux précis et la présence d'une soirée hors cible (karaoké stade) vont tuer l'engagement et la confiance des abonnés qui cherchent de la musique et de la vibe, pas de l'agenda scolaire.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Plusieurs fiches sont marquées « source_illisible » ; les informations essentielles (styles, artistes, heures précises) ne sont pas vérifiables, ce qui contrevient à la règle de ne publier que des données confirmées.",
+     "Le post mentionne des prix et des styles qui ne figurent pas sur les sources (ex. \"club\" pour la soirée AZTEK alors que le style n’est pas confirmé), ce qui crée une incohérence vis‑à‑vis de la charte de transparence.",
+     "La légende utilise le ton commercial « Enregistre ce post » et incite à partager, mais ne respecte pas la contrainte de ne pas mettre en avant de fausse rareté ou de créer un sentiment d’urgence artificiel."
+    ],
+    "risque": "Publier avec des données non confirmées ou erronées pourrait nuire à la crédibilité de Teufy, entraîner des réclamations d’utilisateurs et enfreindre les règles internes de véracité.",
+    "amelioration": "Vérifier chaque soirée dont les sources sont illisibles : soit obtenir une confirmation officielle (site, billetterie), soit retirer la soirée du carrousel. Ajouter les styles musicaux confirmés (ex. techno, house) uniquement lorsqu’ils sont présents sur la fiche, et reformuler la légende en mode informatif sans appel à l’urgence."
+   },
+   {
+    "id": "assia-torres",
+    "nom": "Assia Torres",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 7,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de 15 000 jeunes : aucune preuve de 15 000 participants pour ces soirées, donc le contenu ne génère pas l’effet de buzz attendu.",
+     "Les styles musicaux ne sont pas confirmés par les fiches sources ; plusieurs soirées listent « club » sans preuve, ce qui viole la règle d’information exacte.",
+     "Le texte mentionne des prix pour des soirées dont la fiche ne précise pas le tarif (ex. Le nouvel an des Frenchy), créant une incohérence qui peut dérouter le public cible."
+    ],
+    "risque": "Mauvaise réputation auprès des 25‑30 ans, perte de confiance et risque de désabonnement si les informations se révèlent inexactes.",
+    "amelioration": "Ajouter une vérification des prix et des styles pour chaque soirée, inclure une mention de la source confirmée, et limiter les promesses à des données vérifiables (ex. « 15 000 participants confirmés » uniquement si disponible)."
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La fiche de la première soirée indique un style Afro House/Tech House, mais la légende ne mentionne que « club ». Le style doit correspondre à la source.",
+     "2. La soirée « Le Crime Tickets High Club » ne précise pas d’heure, ce qui viole la règle de la précision. Il faut ajouter l’heure exacte ou retirer la soirée.",
+     "3. Le post contient des emojis dans la légende (« 🎉 ») qui sont interdits dans les visuels selon les règles de Teufy."
+    ],
+    "risque": "La publication risque d’être jugée non conforme par le comité de conformité, entraînant un retrait et une perte de confiance des abonnés.",
+    "amelioration": "Mettre à jour la légende pour refléter les styles exacts de chaque soirée, ajouter l’heure manquante pour « Le Crime Tickets High Club » et retirer tout emoji de la légende avant publication."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le style « club » apparaît dans la légende pour les soirées 1 (NYE Party AZTEK & CLUB SONORE), 5 (NEW YEAR HIGH CLUB) et 8 (LE CRIME TICKETS). Or styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false pour toutes les soirées. C'est exactement l'information inventée que la règle du directeur interdit, donc à retirer avant publication.",
+     "Le prix de l'OMA (14,69 €) est écrit comme un prix fixe alors que la fiche dit « Les billets démarrent à 14,69 € en prévente réservée aux 18 ans et plus ». Il faut écrire « dès 14,69 € » et préciser la prévente, sinon le post ne tient pas sa promesse de prix.",
+     "Je n'ai pas reçu les visuels joints : je ne peux donc pas valider la couverture, les vraies affiches ni la DA. Sans ça, le test des 15 000 personnes ne peut pas être passé. Il faut aussi vérifier que les soirées de ce post ne repassent pas avant 10 jours après la publication du 20/12 « Ça tape fort du 31 décembre au 16 janvier », qui couvrait probablement les mêmes soirées."
+    ],
+    "risque": "Publier tel quel, c'est diffuser un style (« club ») et un prix (14,69 €) qui ne figurent pas dans les fiches, et le faire sous le nom de Teufy avec des comptes tagués : atteinte à la crédibilité et non-conformité directe à la règle du directeur. Le risque secondaire est une répétition de soirées dans un post récent, ce qui viole la règle des 10 jours.",
+    "amelioration": "Retirer « club » des soirées 1, 5 et 8 ; écrire « dès 14,69 € (prévente 18+) » pour l'OMA ; fournir les vraies affiches officielles pour la couverture et les diapos, avec une lumière et des couleurs crème/corail plutôt qu'un fond sombre ; vérifier dans l'historique que ces soirées n'ont pas été publiées il y a moins de 10 jours. Ensuite, le post peut repasser en relecture."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Remplacer la couverture par une photo de foule lumineuse ou une affiche officielle haute définition (Cerrone ou High Club) pour casser la monotonie de la grille et déclencher le save.",
+    "arguments": [
+     "Le format 'incontournables' commercial a généré 0 enregistrement sur les 3 derniers posts (24-25 déc), il faut un hook visuel plus fort que du texte.",
+     "La mention 'source_illisible' sur 4 soirées est un risque juridique et de crédibilité si les prix ou horaires sont erronés, à vérifier manuellement avant publication.",
+     "L'absence de styles musicaux confirmés dans les fiches empêche un ciblage précis, ce qui dilue la pertinence pour l'audience 17-30 ans."
+    ],
+    "note": 6,
+    "risque": "Faible taux d'enregistrement et de partage dû à une couverture visuelle trop terne et à une surcharge d'informations sans hiérarchie claire.",
+    "verdict": "corriger"
+   }
+  ],
+  "debat": [
+   {
+    "id": "dylan-guerin",
+    "repond_a": "samy-garcia",
+    "argument": "Je reprends ton point sur le style « club » et le prix de l'OMA : c'est retiré avant publication, et « dès 14,69 € en prévente, 18 ans et plus » doit remplacer le prix fixe. En revanche je ne suis pas d'accord que le titre soit un mensonge : la légende dit bien « du 31 décembre au 2 janvier », donc la promesse de période tient. Le vrai problème du titre est qu'il ne dit pas la période, ce qui laisse le doute, et il faut le corriger pour ça.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "agathe-dupuis",
+    "repond_a": "dylan-guerin",
+    "argument": "Dylan a raison sur le tag @allianzriviera, et je corrige mon propre argument : je disais que les comptes vérifiés manquent pour chaque soirée, c'est faux. Chaque soirée de la légende porte ses tags, sauf le stade, qui est le lieu de la soirée 2. Il faut donc l'ajouter, et la règle du directeur sur les comptes vérifiés est respectée pour le reste.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "maelys-garcia",
+    "repond_a": "samy-garcia",
+    "argument": "Samy a raison sur le fond : « club » n'est pas confirmé par la source et doit sortir de la légende. Je maintiens en revanche que les styles présents dans les descriptions des fiches (Afro House et Tech House pour AZTEK, French Touch pour Cerrone, hip-hop et rap pour OMA) peuvent être cités, puisqu'ils viennent du texte de la fiche. Mais « karaoké familial » est un ajout que personne n'a écrit : je retire ce mot de ma critique. Le post reste à corriger parce qu'il faut un ciblage par style clair et une seule cible.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "samy-garcia",
+    "argument": "Je rejoins Samy : « club » sur les soirées 1, 5 et 8 n'est pas dans les fiches et doit disparaître. Je retire en revanche mon point sur « Enregistre ce post », qui est un appel à l'action normal et non une fausse rareté. Le post reste à corriger tant que les soirées sans heure ou sans prix confirmé ne sont pas vérifiées à la main.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "assia-torres",
+    "repond_a": "elsa-giraud",
+    "argument": "Elsa dit qu'il y a un emoji « 🎉 » dans la légende, je ne le vois pas dans le texte publié, donc je n'utilise pas ce point. Je dois en revanche corriger mon argument : la soirée Frenchy n'a pas de prix dans la légende, c'est donc moi qui me trompais. Quant au test des 15 000 personnes, il porte sur le ressenti du public cible, pas sur une preuve de fréquentation, donc ma critique sur les 15 000 participants est mal posée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "repond_a": "assia-torres",
+    "argument": "Assia a raison de dire que je me suis trompée sur l'emoji : la légende n'en contient pas, je retire ce point. Je maintiens en revanche que « Le Crime Tickets High Club » n'a pas d'heure dans la source et que la légende le publie quand même : il faut ajouter l'heure confirmée ou retirer la soirée. Et le style de la soirée 1 doit être aligné sur la fiche, ce qui renvoie au même problème du style « club ».",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "maelys-garcia",
+    "argument": "Maëlys a raison que les soirées sont mélangées en cibles, mais « karaoké familial » ne vient d'aucune fiche : la fiche de la soirée 2 parle de DJ set classiques français, karaoké en live et photobox, rien de familial. Je demande de vérifier aussi la règle des 10 jours : le post du 20/12 « Ça tape fort du 31 décembre au 16 janvier » était publié il y a moins de 10 jours, et il faut contrôler quelles soirées il contenait avant de republier. Sans ce contrôle et sans les visuels, je ne valide pas.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "dylan-guerin",
+    "argument": "Je soutiens Dylan : une légende qui liste huit soirées avec heures, lieux et prix sans hiérarchie est illisible sur Instagram. Il faut une couverture avec de vraies affiches et une mise en page qui tourne dans la grille crème et corail, plutôt qu'un texte en liste. Je demande aussi la vérification manuelle des quatre fiches en « source_illisible » avant tout nouveau passage.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "dylan-guerin",
+    "agathe-dupuis",
+    "maelys-garcia",
+    "amine-santos",
+    "assia-torres",
+    "elsa-giraud"
+   ]
+  }
+ }
+]

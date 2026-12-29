@@ -1,0 +1,244 @@
+[
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "8 sorties qu'on valide",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Pas encore de plan pour samedi ? Enregistre ce post. Ton groupe te dira merci.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule et Cannes du 31 décembre au 2 janvier\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le nouvel an des Frenchy · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\n@frenchy_prod @aperodesfrenchy\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · 20/25 €\n@highclubnice\n\nTu sors où du 31 décembre au 2 janvier ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nightlifecotedazur #oldtownnice #teuf #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre « 8 sorties qu'on valide » : il n'annonce pas la période alors que la légende promet « du 31 décembre au 2 janvier ». Le titre doit tenir la promesse de période. ; Soirée 1 (NYE Party – AZTEK & CLUB SONORE) : le style « club » figure dans les métadonnées du post alors qu'il n'est pas sur la fiche (styles_sur_la_fiche vide) et n'est pas confirmé par la source. À retirer avant export. ; Soirée 5 (NEW YEAR HIGH CLUB) : le style « club » figure dans les métadonnées alors qu'il n'est pas sur la fiche (styles_sur_la_fiche vide). À retirer avant export. ; Soirée 8 (LE CRIME TICKETS HIGH CLUB) : le style « club » figure dans les métadonnées alors qu'il n'est pas sur la fiche (styles_sur_la_fiche vide). À retirer avant export. ; Soirée 2 (Le nouvel an des Frenchy) : le tag @allianzriviera demandé au tour précédent n'a pas été ajouté alors que le lieu est le stade Allianz Riviera et que le compte est vérifié.",
+  "le": "2026-12-29T12:20:48.998Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre « 8 sorties qu'on valide » : il n'annonce pas la période alors que la légende promet « du 31 décembre au 2 janvier ». Le titre doit tenir la promesse de période.",
+    "Soirée 1 (NYE Party – AZTEK & CLUB SONORE) : le style « club » figure dans les métadonnées du post alors qu'il n'est pas sur la fiche (styles_sur_la_fiche vide) et n'est pas confirmé par la source. À retirer avant export.",
+    "Soirée 5 (NEW YEAR HIGH CLUB) : le style « club » figure dans les métadonnées alors qu'il n'est pas sur la fiche (styles_sur_la_fiche vide). À retirer avant export.",
+    "Soirée 8 (LE CRIME TICKETS HIGH CLUB) : le style « club » figure dans les métadonnées alors qu'il n'est pas sur la fiche (styles_sur_la_fiche vide). À retirer avant export.",
+    "Soirée 2 (Le nouvel an des Frenchy) : le tag @allianzriviera demandé au tour précédent n'a pas été ajouté alors que le lieu est le stade Allianz Riviera et que le compte est vérifié."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "Tous les faits écrits dans la légende (dates, heures, lieux, prix, noms de soirées, villes) correspondent aux fiches. Les seules erreurs relevées concernent des formulations et des tags, sans fait inventé. Le prix de la soirée OMA (14,69 €) figure bien sur la fiche, mais il est donné sans « dès », sans « prévente » ni « 18 ans et plus », ce qui doit être corrigé. Les métadonnées « club » ne sont pas écrites dans la légende, donc ce n'est pas un motif de refus, mais elles doivent être retirées avant export. Les visuels ne sont pas joints, donc la DA et le test des 15 000 personnes restent à contrôler avant publication. Le contrôle de non-répétition avec le post du 20/12 reste à faire.",
+   "corrections": [
+    "Ajouter le tag @allianzriviera à la soirée 2 (Le nouvel an des Frenchy), le stade étant le lieu de la soirée et le compte étant vérifié.",
+    "Remplacer « 14,69 € » par « dès 14,69 € en prévente, 18 ans et plus » pour la soirée OMA, conformément à la fiche.",
+    "Retirer le style « club » des métadonnées des soirées 1, 5 et 8 avant export, et ne citer dans la légende que les styles présents sur la fiche.",
+    "Vérifier à la main les fiches en source illisible (soirées 1, 3, 4 et 6) avant publication, sans ajouter de style ou d'artiste absent de la fiche.",
+    "Contrôler que les soirées de ce post ne figurent pas dans le post du 20/12 « Ça tape fort du 31 décembre au 16 janvier » à moins de 10 jours de la publication, et publier au plus tôt le 30/12 si nécessaire.",
+    "Remplacer l'accroche « Pas encore de plan pour samedi ? » par une formulation qui couvre la période du 31 décembre au 2 janvier.",
+    "Fournir les visuels réels (affiches officielles, vraies photos) et une couverture crème et corail pour contrôler la DA et le test des 15 000 personnes avant publication."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "Rédaction en chef valide : les faits de la légende (dates, heures, lieux, prix, noms de soirées, villes) correspondent aux fiches, sans information inventée ni fausse rareté ni alcool mis en avant. Les écarts relevés (style « club » dans les métadonnées, tag @allianzriviera manquant, prix OMA sans « dès » ni « prévente, 18 ans et plus », titre qui ne tient pas la période, accroche « samedi ») sont des corrections de formulation ou d'export, à appliquer avant publication. Les fiches en source illisible ne sont pas un motif de refus, elles seront vérifiées à la main. Le contrôle de non-répétition avec le post du 20/12 et le contrôle de la DA avec des visuels réels restent à faire avant publication.",
+   "corrections": [
+    "Renommer le titre en « 8 sorties du 31 décembre au 2 janvier » pour tenir la promesse de période.",
+    "Ajouter le tag @allianzriviera à la soirée 2 (Le nouvel an des Frenchy), le stade étant le lieu de la soirée et le compte étant vérifié.",
+    "Remplacer « 14,69 € » par « dès 14,69 € en prévente, 18 ans et plus » pour la soirée OMA, conformément à la fiche.",
+    "Retirer le style « club » des métadonnées des soirées 1, 5 et 8 avant export, et ne citer dans la légende que les styles présents sur la fiche.",
+    "Remplacer l'accroche « Pas encore de plan pour samedi ? » par une formulation qui couvre la période du 31 décembre au 2 janvier.",
+    "Vérifier à la main les fiches en source illisible (soirées 1, 3, 4 et 6) avant publication, sans ajouter de style ou d'artiste absent de la fiche.",
+    "Contrôler que les soirées de ce post ne figurent pas dans le post du 20/12 « Ça tape fort du 31 décembre au 16 janvier » à moins de 10 jours de la publication, et publier au plus tôt le 30/12 si nécessaire.",
+    "Fournir les visuels réels (affiches officielles, vraies photos) et une couverture crème et corail pour contrôler la DA et le test des 15 000 personnes avant publication."
+   ]
+  },
+  "avis": [
+   {
+    "id": "enzo-caron",
+    "nom": "Enzo Caron",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « 8 sorties qu'on valide » ne tient pas la promesse de période alors que la légende annonce du 31 décembre au 2 janvier. La correction demandée au tour précédent n'a pas été faite. Le test des 15 000 jeunes ne dit pas quand sortir, donc personne n'enregistre.",
+     "La fiche de la soirée 6 indique des billets dès 14,69 € en prévente réservée aux 18 ans et plus. La légende affiche « 14,69 € » nu, ce qui trompe sur le prix. Le style « club » apparaît aussi dans les métadonnées de plusieurs soirées alors que styles_sur_la_fiche est vide : c'est un style inventé, interdit par la règle du directeur. Enfin, @allianzriviera n'est toujours pas tagué à la soirée 2 alors que le compte est vérifié.",
+     "Le post des résultats récents montre que les posts « incontournables » commerciaux plafonnent à 200-250 de portée sans enregistrement. Le post du 20/12 « Ça tape fort du 31 décembre au 16 janvier » contient probablement plusieurs de ces mêmes soirées. Si elles reviennent avant 10 jours, la règle de répétition est violée et l'audience est saturée. Le robot n'a pas contrôlé ce point."
+    ],
+    "risque": "Publier en l'état expose Teufy à une annonce de prix tronquée (soirée 6, réduction 18+ en prévente) et à un style inventé (« club ») sur des fiches qui ne le confirment pas, ce qui contredit la règle « aucune information inventée ». Si des soirées figurent déjà dans le post du 20/12, la répétition sous 10 jours grille en plus l'audience de cette semaine.",
+    "amelioration": "Remplacer le titre par « 8 sorties du 31 décembre au 2 janvier ». Écrire « dès 14,69 € en prévente, 18 ans et plus » pour la soirée OMA. Retirer « club » de toutes les métadonnées et de la légende, et ne garder que les styles présents sur la fiche (la soirée 1 n'en a aucun). Ajouter @allianzriviera à la soirée 2. Vérifier à la main les soirées 1, 3, 4 et 6 (source illisible), sans ajouter d'artiste ou de style absent de la fiche. Contrôler la liste des soirées contre le post du 20/12 et retirer celles qui y figurent si la publication tombe avant le 30/12. Fournir les affiches officielles et une couverture crème et corail pour valider la DA avant publication."
+   },
+   {
+    "id": "paul-bertrand",
+    "nom": "Paul Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « 8 sorties qu'on valide » ne dit pas la période alors que la légende annonce du 31 décembre au 2 janvier : c'est une promesse non tenue, et la correction demandée au tour précédent n'est pas appliquée. Le post doit être renommé « 8 sorties du 31 décembre au 2 janvier ».",
+     "Trois soirées sont en source illisible (1, 3, 4 et 6 au total) : ce n'est pas un motif de refus, mais il faut les vérifier à la main avant publication. La soirée OMA doit devenir « dès 14,69 € en prévente, 18 ans et plus », et le tag @allianzriviera manque sur la soirée 2 alors que le compte est vérifié. Les métadonnées « club » ne figurent pas sur les fiches et doivent être retirées.",
+     "Le post du 20/12 « Ça tape fort du 31 décembre au 16 janvier » a probablement déjà présenté ces soirées il y a moins de 10 jours, ce qui viole la règle de non-répétition. Sans visuels réels (affiches officielles, vraie photo) et sans couverture crème et corail, la DA et le test des 15 000 ne peuvent pas être contrôlés."
+    ],
+    "risque": "Publier en l'état expose à une répétition de soirées dans un délai de moins de 10 jours après le post du 20/12, à une promesse de titre non tenue, et à des informations non vérifiées sur quatre fiches illisibles, avec en plus une légende qui fait la promotion d'une soirée à 150 € et d'un DJ sans visuel contrôlé.",
+    "amelioration": "Renommer le titre en « 8 sorties du 31 décembre au 2 janvier », corriger le prix OMA en « dès 14,69 € en prévente, 18 ans et plus », ajouter @allianzriviera sur la soirée 2, retirer les styles « club » des métadonnées, vérifier à la main les fiches 1, 3, 4 et 6, joindre les affiches officielles avec une couverture crème et corail, et reporter la publication si une soirée figure dans le post du 20/12 de moins de 10 jours."
+   },
+   {
+    "id": "amira-ricci",
+    "nom": "Amira Ricci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "amelioration": "Remplacer le titre par '8 sorties du 31 décembre au 2 janvier' pour tenir la promesse de la période, corriger le prix de l'OMA en 'dès 14,69 €' et ajouter le tag @allianzriviera à la soirée 2.",
+    "arguments": [
+     "Le titre actuel '8 sorties qu'on valide' ne respecte pas la règle de cohérence titre/contenu : il doit impérativement annoncer la période (31 déc - 2 jan) comme demandé lors du tour précédent.",
+     "La soirée OMA (n°6) affiche un prix de 14,69 € alors que la fiche indique 'dès 14,69 € en prévente', ce qui est une erreur factuelle majeure sur l'offre commerciale.",
+     "Le tag @allianzriviera est manquant pour la soirée 2 (Le nouvel an des Frenchy), alors que le compte est vérifié et que le lieu est le stade, ce qui viole la règle de taguage des comptes vérifiés."
+    ],
+    "note": 4,
+    "risque": "Erreur factuelle sur le prix de l'OMA et non-respect des corrections demandées au tour précédent (titre, tag stade), ce qui nuit à la crédibilité de l'agenda et aux performances (enregistrements/partages).",
+    "verdict": "corriger"
+   },
+   {
+    "id": "emma-bouzid",
+    "nom": "Emma Bouzid",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « 8 sorties qu'on valide » ne tient pas la promesse de période que la légende annonce (31 décembre au 2 janvier) et la correction demandée n'a pas été appliquée. Le carrousel est aussi générique, alors que la règle de la maison est de tenir la promesse du titre.",
+     "Les styles « club » apparaissent dans les métadonnées des soirées 1, 5 et 8 alors que la fiche n'en mentionne aucun (styles_sur_la_fiche vide, styles_confirmes_par_la_source faux). C'est une invention, ça viole la règle non négociable et ça doit sortir avant export.",
+     "La soirée OMA est affichée à 14,69 € sans la mention « dès, prévente, 18 ans et plus » qui figure sur la fiche, et @allianzriviera n'est pas tagué sur la soirée des Frenchy alors que le compte est vérifié. Deux corrections demandées restent donc ouvertes."
+    ],
+    "risque": "Publier en l'état expose Teufy à une information incomplète ou inventée sur des prix et des styles, et à une repetition possible : le post du 20/12 « Ça tape fort du 31 décembre au 16 janvier » date de moins de 10 jours et couvre les mêmes soirées. Quatre fiches (1, 3, 4, 6) restent en source illisible et doivent être vérifiées à la main avant publication.",
+    "amelioration": "Renommer le titre en « 8 sorties du 31 décembre au 2 janvier » et retirer les styles « club » non présents sur les fiches. Préciser « dès 14,69 € en prévente, 18 ans et plus » pour OMA, ajouter @allianzriviera à la soirée 2, vérifier à la main les fiches 1, 3, 4 et 6, et contrôler le délai de 10 jours par rapport au post du 20/12. Pour aller plus loin, je propose trois idées : un reel brut filmé au téléphone sur le compte à rebours de minuit (en veillant aux vraies affiches), une série « qui fait quoi le 31 » par type de sortie, et un carrousel de couvertures crème et corail avec les vraies affiches officielles pour respecter la DA du flux."
+   },
+   {
+    "id": "justine-caron",
+    "nom": "Justine Caron",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « 8 sorties qu'on valide » ne tient pas la promesse de période : la légende annonce du 31 décembre au 2 janvier, et la correction demandée au tour précédent n'a pas été appliquée. Le test des 15 000 jeunes tombe sur un titre qui ne dit ni quand ni quoi.",
+     "Plusieurs corrections déjà demandées restent en suspens : « 14,69 € » sans « dès » ni « 18 ans et plus » pour la soirée OMA, le tag @allianzriviera absent de la soirée 2 alors que le compte est vérifié, et le style « club » encore présent dans les métadonnées et la légende des soirées 1, 5 et 8 alors qu'il n'est pas sur les fiches. Ce sont des règles non négociables de Teufy.",
+     "Les fiches 1, 3, 4 et 6 sont en source illisible : la relecture ne les contredit pas, mais elles doivent être vérifiées à la main avant publication. Il faut aussi contrôler que les soirées ne figurent pas dans le post du 20/12 « Ça tape fort du 31 décembre au 16 janvier » à moins de 10 jours, et fournir les visuels réels pour valider la DA."
+    ],
+    "risque": "Publier tel quel expose à une annonce qui ne tient pas sa promesse de période, à un prix ou un style non conforme à la fiche (« club » sans source, 14,69 € sans la mention prévente 18+), et à une soirée repostée trop tôt, avec une perte de confiance de l'audience et une règle du directeur enfreinte.",
+    "amelioration": "Renommer le titre en « 8 sorties du 31 décembre au 2 janvier », écrire « dès 14,69 € en prévente, 18 ans et plus » pour la soirée OMA, ajouter @allianzriviera à la soirée 2, retirer « club » des soirées 1, 5 et 8 et de la légende, vérifier à la main les fiches 1, 3, 4 et 6 et la date du post 20/12, puis soumettre la couverture crème et corail et les vraies affiches pour contrôle avant publication."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le champ styles_sur_la_fiche est vide pour les 8 soirées, et le style 'club' apparaît pourtant dans les métadonnées des soirées 1, 5 et 8. C'est une règle non négociable du directeur : aucun style absent de la fiche ne doit apparaître. Cela bloque la publication en l'état.",
+     "Le titre '8 sorties qu'on valide' ne tient pas la promesse de période, alors que la légende annonce du 31 décembre au 2 janvier. Trois corrections demandées au tour précédent ne sont pas appliquées : le titre, le 'dès 14,69 € en prévente, 18 ans et plus' pour l'OMA, et le tag @allianzriviera sur la soirée 2 qui n'a pas de prix. La soirée 2 n'a d'ailleurs pas de prix dans la fiche et la légende ne le donne pas, ce qui est correct, mais le tag manque.",
+     "Les soirées 1, 3, 4 et 6 sont en source illisible : la relecture ne les confirme pas, même si ce n'est pas un motif de refus, les corrections demandaient une vérification manuelle avant publication. Surtout, le post du 20/12 'Ça tape fort du 31 décembre au 16 janvier' a pu contenir ces mêmes soirées : si on publie avant le 30/12, on tombe dans la règle des 10 jours. Pas de visuel fourni non plus, donc impossible de contrôler la DA ni le test des 15 000 personnes."
+    ],
+    "risque": "Publier avec un style 'club' inventé et des soirées déjà passées dans le post du 20/12 nous exposerait à une faute directe au règlement du directeur, avec en plus une image de flou sur les infos pour un public de 17 à 30 ans qui compare déjà Teufy à Shotgun. Côté performance, les derniers posts 'incontournables commercial' plafonnent à 206 à 227 de portée sans aucun enregistrement : un post répété et mal titré n'attirera personne.",
+    "amelioration": "Retirer le style 'club' des métadonnées des soirées 1, 5 et 8 ainsi que de la légende. Remplacer le titre par '8 sorties du 31 décembre au 2 janvier', ajouter 'dès 14,69 € en prévente, 18 ans et plus' pour l'OMA et le tag @allianzriviera sur la soirée 2. Vérifier à la main les soirées 1, 3, 4 et 6 auprès des billetteries, et contrôler dans le post du 20/12 que ces soirées n'y figurent pas, ou décaler la publication après le 30/12. Joindre de vraies affiches ou photos de foule et une couverture crème et corail avant de revenir me le soumettre."
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections demandées au tour précédent ne sont pas appliquées : le titre reste « 8 sorties qu'on valide » sans annoncer la période, la ligne OMA affiche encore « 14,69 € » sans « dès » ni « prévente, 18 ans et plus », et @allianzriviera n'est pas tagué sur la soirée 2 alors que le compte est vérifié.",
+     "Quatre fiches (soirées 1, 3, 4 et 6) sont en source illisible et n'ont pas été vérifiées à la main, alors que la correction le demandait. Les soirées 1, 5 et 8 portent encore le style « club » dans les métadonnées alors que leur fiche ne cite aucun style. Je ne peux pas valider ce post comme conforme à la règle de la fiche.",
+     "Ce post reprend probablement des soirées du post du 20/12 « Ça tape fort du 31 décembre au 16 janvier » publié il y a moins de 10 jours : la règle des 10 jours n'est pas respectée tant que ce contrôle n'est pas fait. Côté visuels, aucune couverture ni affiche n'est jointe au dossier, donc je ne peux ni juger la DA crème et corail, ni la lisibilité, ni l'envie : je ne valide rien à l'aveugle."
+    ],
+    "risque": "Publier en l'état expose Teufy à une information non vérifiée (prix, heure, artistes sur quatre fiches illisibles), à une promesse de titre non tenue et à un doublon avec le post du 20/12, ce qui peut faire chuter la portée sur un compte qui fait déjà 206 à 612 de portée par post.",
+    "amelioration": "Renommer le titre en « 8 sorties du 31 décembre au 2 janvier », corriger la ligne OMA en « dès 14,69 € en prévente, 18 ans et plus », ajouter @allianzriviera à la soirée 2, retirer le style « club » des métadonnées, vérifier à la main les soirées 1, 3, 4 et 6 sur leur page officielle, contrôler le chevauchement avec le post du 20/12, puis fournir une couverture crème et corail avec de vraies affiches pour validation avant publication."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « 8 sorties qu'on valide » ne dit ni la période ni la promesse du post, alors que la légende parle du 31 décembre au 2 janvier et que la règle impose que le post tienne la promesse de son titre. Il faut annoncer la période dans le titre.",
+     "La légende reste fautive sur des points déjà signalés : la soirée OMA affiche « 14,69 € » au lieu de « dès 14,69 € en prévente, 18 ans et plus », et le Stade Allianz Riviera n'est pas tagué (@allianzriviera est vérifié et doit figurer à la soirée 2). Elle contient aussi « Pas encore de plan pour samedi ? » alors que le post couvre trois jours.",
+     "Quatre fiches (soirées 1, 3, 4 et 6) n'ont pas pu être relues par le robot. Elles ne sont pas un motif de refus, mais elles doivent être vérifiées à la main, et le contrôle de non-répétition avec le post du 20/12 reste à faire. Le « club » présent dans les métadonnées n'est pas sur la fiche : il doit être retiré avant export."
+    ],
+    "risque": "Publier tel quel donne une promesse de période non tenue par le titre, un prix OMA inexact et une tag manquante, ce qui fait perdre la confiance de l'audience et peut renvoyer une image peu sérieuse face aux organisateurs. Le risque de répétition avec le post du 20/12 et les visuels non fournis (je ne peux pas juger la couverture sans les voir) s'ajoute. Une couverture sombre ou terne dans la grille serait un vrai problème : elle doit être crème et corail, avec de vraies affiches et de la lumière.",
+    "amelioration": "Titre : « 8 sorties du 31 décembre au 2 janvier ». Corriger la soirée OMA en « dès 14,69 € en prévente, 18 ans et plus », ajouter @allianzriviera à la soirée 2, remplacer « Pas encore de plan pour samedi ? » par une accroche sur les trois jours, retirer le style club des métadonnées, vérifier à la main les fiches illisibles, contrôler le délai de 10 jours avec le post du 20/12, et fournir la couverture crème et corail avec les vraies affiches avant publication."
+   }
+  ],
+  "debat": [
+   {
+    "id": "enzo-caron",
+    "repond_a": "nina-amrani",
+    "argument": "Je suis d'accord avec Nina sur le fond : le style « club » sans source sur les soirées 1, 5 et 8 bloque la publication. Je précise que ce n'est pas seulement une métadonnée. Si le style sort de l'export mais reste dans la légende, la règle est enfreinte. Il faut le retirer partout, puis vérifier que les autres styles cités respectent styles_sur_la_fiche.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "paul-bertrand",
+    "repond_a": "emma-bouzid",
+    "argument": "Emma a raison de dire que le carrousel est générique, mais ce n'est pas le point qui bloque. Pour moi, le vrai risque est la répétition : le post du 20/12 couvre le 31 décembre au 16 janvier et il a eu 486 de portée. Si les soirées 1, 3, 4, 6 ou 8 y figurent, on les remontre moins de 10 jours après. Je veux un contrôle ligne par ligne avant de parler de design.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "amira-ricci",
+    "repond_a": "enzo-caron",
+    "argument": "Je reprends l'argument d'Enzo sur la soirée 6 : une annonce de prix tronquée est une erreur commerciale, pas une simple coquille. « 14,69 € » sans « dès », sans « prévente » et sans « 18 ans et plus » laisse croire à un billet accessible à tous. Tant que la légende ne reprend pas la formulation exacte de la fiche, la ligne doit rester bloquée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "emma-bouzid",
+    "repond_a": "camille-dupuis",
+    "argument": "Camille a raison : sans affiche officielle ni vraie photo, on ne peut ni juger la DA crème et corail ni appliquer le test des 15 000 jeunes. J'ajoute que les soirées 1, 3, 4 et 6 sont en source illisible, donc l'image seule ne suffit pas à valider le fond. Je ne veux pas d'un visuel qui habille une information non vérifiée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "justine-caron",
+    "repond_a": "enzo-caron",
+    "argument": "Enzo a raison sur le titre : « 8 sorties qu'on valide » ne dit ni quand ni quoi, alors que la légende annonce du 31 décembre au 2 janvier. Je propose « 8 sorties du 31 décembre au 2 janvier », conforme à la correction déjà demandée. Un titre qui promet une période doit la tenir, sinon le test des 15 000 jeunes décroche dès la première ligne.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "paul-bertrand",
+    "argument": "Paul a raison de pointer la répétition. Le post du 20/12 a été publié il y a 6 jours, donc on ne peut pas republier avant le 30/12. Ce n'est pas une question de politesse : la règle des 10 jours protège l'audience. Il faut croiser chaque soirée avec ce post avant toute nouvelle validation.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-dupuis",
+    "repond_a": "justine-caron",
+    "argument": "Justine a raison sur les quatre fiches illisibles. La relecture ne les contredit pas, mais elle ne les confirme pas non plus, et nos corrections demandaient une vérification à la main. Je n'accepte pas un post où un prix, une heure ou un artiste reste non vérifié. Je veux les quatre fiches contrôlées avant de regarder le visuel.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "amira-ricci",
+    "argument": "Amira a raison sur le tag : @allianzriviera est vérifié, le lieu est le stade, et la soirée 2 doit le porter. Je rappelle aussi que la légende dit « Pas encore de plan pour samedi ? » alors que le post couvre trois jours. Il faut corriger cette accroche pour qu'elle tienne la promesse de période.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "enzo-caron",
+    "paul-bertrand",
+    "amira-ricci",
+    "emma-bouzid",
+    "justine-caron",
+    "nina-amrani"
+   ]
+  }
+ }
+]
