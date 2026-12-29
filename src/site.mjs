@@ -555,6 +555,18 @@ export function copieAffiche(e, { index = lire(F_INDEX_AFFICHES, {}), dossier = 
   return '';
 }
 
+/** 29/12/2026 (Groq épuisé, Gemini sans crédit) : l'affiche a déjà été LUE par une IA (titre, artistes, dates) lors de la
+ *  reconstruction du site, et cette lecture la juge conforme à la soirée (jugerAffiche), ou elle a été fournie par l'équipe.
+ *  Le contrôle du carrousel (studio/scripts/affiches.mjs) reprend ce verdict au lieu de rappeler une IA. Une affiche gardée
+ *  seulement par la règle de la source (jamais lue) n'est pas « déjà lue ». */
+export function afficheDejaLue(e, cache = lire(VERIF, {})) {
+  if (!e?.image) return false;
+  if (e.manuel) return true;
+  const c = cache[`v2|${h(`${e.image}|${e.name}`)}`];
+  const lu = c?.lu;
+  if (!lu || c.vide || (!String(lu.titre || '').trim() && !(lu.artistes || []).length && !(lu.dates || []).length)) return false;
+  return jugerAffiche(e, lu) === true;
+}
 export function afficheFiable(e) {
   if (e.manuel) return true;
   const cache = lire(VERIF, {});

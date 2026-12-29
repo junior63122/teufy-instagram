@@ -1586,7 +1586,7 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, alter
       // Contrôle qualité des affiches (12/11/2026, sans IA) : seulement des affiches dont on est sûr qu'elles annoncent
       // CETTE soirée (mêmes règles que le site : saisie de l'équipe, affiche lue et conforme, ou billetterie/organisateur),
       // jamais la même image pour deux soirées, et en haute définition (vignettes Shotgun 384 px floues remplacées).
-      const { afficheFiable } = await import('./site.mjs');
+      const { afficheFiable, afficheDejaLue } = await import('./site.mjs');
       const hd = (u) => String(u || '').replace(/(assets\.shotgun\.live\/image\/upload\/)[^/]*\//, '$1c_limit,w_1920,fl_lossy,f_jpg,q_auto/');
       // Image partagée par plusieurs soirées : gardée seulement pour celle dont elle est vraiment l'affiche (vérifiée),
       // et pour aucune si plusieurs passent (ambigu).
@@ -1610,7 +1610,10 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, alter
           if (existsSync(path.join(ROOT, 'site', 'affiches', `${createHash('sha1').update(String(e.image)).digest('hex').slice(0, 12)}.jpg`)) || copieAffiche(e)) continue;
           const u = await imageFraiche(e, { ig: igF, businessDiscovery }).catch(() => '');
           if (u) { fraiches.set(e, u); console.log(`Affiche « ${e.name} » : lien Instagram expiré, image du même post relue sur le compte du lieu.`); } } }
-      const avecImage = chosen.filter((e) => e.image && !refus.includes(e)).map((e) => ({ ...e, image: locale(e) || fraiches.get(e) || hd(e.image) })).slice(0, 8);
+      // 29/12/2026 : affiche déjà lue et jugée conforme par la reconstruction du site (afficheDejaLue) : le studio reprend ce verdict
+      // sans rappeler d'IA (Groq épuisé le 28/12, Gemini sans crédit). Calculé sur l'adresse d'origine de l'image (clé du cache).
+      const dejaLue = new Set(chosen.filter((e) => e.image && afficheDejaLue(e)));
+      const avecImage = chosen.filter((e) => e.image && !refus.includes(e)).map((e) => ({ ...e, image: locale(e) || fraiches.get(e) || hd(e.image), _affiche_lue: dejaLue.has(e) })).slice(0, 8);
       const villes = [...new Set(avecImage.map((e) => e.city).filter(Boolean))];
       // Titres calculés sur les dates RÉELLES des soirées gardées (jamais « cette semaine » pour des dates du mois).
       const { periodeDe } = await import('./periode.mjs');
@@ -1637,7 +1640,7 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, alter
       // 21/12/2026 : prix des diapos par prixDiapo (src/site.mjs) : « prix sur la billetterie » seulement s'il y a une billetterie.
       const entree = { photo: cheminCouv(edition === 'tekno' || edition === 'techno' ? ['lasers', 'dj', 'foule', 'danse'] : ['danse', 'foule', 'dj', 'rire', 'terrasse', 'plage', 'lasers']), sous, titre, titreFlash, rubrique, question, lieu: (villes.length === 1 ? villes[0] : "CÔTE D'AZUR").toUpperCase(), pied: villes.slice(0, 3).map((v) => v.replace(/-du-.*$/i, '')).join(' · ').toUpperCase(),
         soirees: avecImage.map((e, i) => ({ id: `${i}-${hash(e.name)}`, vedette: vedettes(avecImage).includes(e), nom: nomDiapo(e, nomVignette), genre: (genresList(e).slice(0, 2).join(' & ') || 'soirée').toLowerCase(), jour: jourC(e.start), debut: e.start, heures: heureSi(e) ? `dès ${heureSi(e)}` : '', // 23h59 bouche-trou : aucune heure (voir dates.mjs, 28/12/2026)
-          prix: prixDiapo(e), lieu: [e.venue, e.city && !String(e.venue || '').toLowerCase().includes(String(e.city).toLowerCase().split(/[\s-]/)[0]) ? e.city : ''].filter(Boolean).join(' · '), image: e.image })) };
+          prix: prixDiapo(e), lieu: [e.venue, e.city && !String(e.venue || '').toLowerCase().includes(String(e.city).toLowerCase().split(/[\s-]/)[0]) ? e.city : ''].filter(Boolean).join(' · '), image: e.image, ...(e._affiche_lue ? { affiche_lue: true } : {}) })) };
       const fe = path.join(ROOT, 'out', `carrousel-${id}.json`);
       await mkdir(path.dirname(fe), { recursive: true });
       entree.mise = miseCouv();
@@ -1678,7 +1681,7 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, alter
           gardesIds = new Set(JSON.parse(await readFile(path.join(dir, 'carrousel.json'), 'utf8')).soirees);
           if (gardesIds.size !== gardees.length && (titreApresRetrait(entree.titreFlash, gardees.length, gardesIds.size) !== entree.titreFlash || !entree.titreFlash)) throw new Error('Carrousel : le nombre de soirées du titre ne correspond toujours pas aux diapos, rien n\'est publié.');
         }
-        chosen.splice(0, chosen.length, ...avecImage.filter((e, i) => gardesIds.has(`${i}-${hash(e.name)}`)));
+        chosen.splice(0, chosen.length, ...avecImage.filter((e, i) => gardesIds.has(`${i}-${hash(e.name)}`)).map(({ _affiche_lue, ...e }) => e));
         return fichiers;
       }
       throw new Error('Carrousel non conforme à la DA (contrôle visuel en échec ou moins de 2 affiches officielles) : rien n\'est publié plutôt qu\'un visuel raté.');
