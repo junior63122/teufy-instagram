@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reveillon-du-nouvel-an-diner-5-services-et-dj-set-2026-12-31@teufy
+DTSTAMP:20261229T092745Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon du Nouvel An : dîner 5 services & DJ set
+LOCATION:6 quai Antoine Ier\, 6 quai Antoine Ier\, 98000 Monaco
+DESCRIPTION:详情 : https://beehiveevents.app/fr/evenements/nice\nVia Teuf
+ y @teufy_official
+URL:https://beehiveevents.app/fr/evenements/nice
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Réveillon du Nouvel An : dîner 5 services & DJ set
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Réveillon du Nouvel An : dîner 5 services & DJ 
+ set
+END:VALARM
+END:VEVENT
+END:VCALENDAR

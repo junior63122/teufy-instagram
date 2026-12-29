@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T20:29:41.500Z",
+ "maj": "2026-12-29T09:23:09.714Z",
  "evenements": [
   {
    "source": "source-auto",
@@ -248,14 +248,14 @@
   },
   {
    "source": "source-auto",
-   "name": "31 · THE OTHER SIDE · NEW YEAR’S EVE · SKY CLUB",
+   "name": "Nouvel An : Je Dis Techno + After",
    "start": "2026-12-31T22:00:00.000Z",
    "end": null,
-   "venue": "Casino de Beaulieu",
-   "city": "Beaulieu-sur-Mer",
+   "venue": "Je Dis Techno",
+   "city": "Nice",
    "address": "",
-   "url": "https://lupop.fr/sortir/beaulieu-sur-mer/evenement/31-the-other-side-new-years-eve-sky-club",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/4E3484E1-9F4E-46A5-9DC4-17CFF7B7A8B8_hwu4tq.png",
+   "url": "https://lupop.fr/sortir/nice/evenement/nouvel-an-je-dis-techno-after",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
    "price": null,
    "tags": [],
    "description": "",
@@ -266,14 +266,14 @@
   },
   {
    "source": "source-auto",
-   "name": "Nouvel An : Je Dis Techno + After",
+   "name": "31 · THE OTHER SIDE · NEW YEAR’S EVE · SKY CLUB",
    "start": "2026-12-31T22:00:00.000Z",
    "end": null,
-   "venue": "Je Dis Techno",
-   "city": "Nice",
+   "venue": "Casino de Beaulieu",
+   "city": "Beaulieu-sur-Mer",
    "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/nouvel-an-je-dis-techno-after",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+   "url": "https://lupop.fr/sortir/beaulieu-sur-mer/evenement/31-the-other-side-new-years-eve-sky-club",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/4E3484E1-9F4E-46A5-9DC4-17CFF7B7A8B8_hwu4tq.png",
    "price": null,
    "tags": [],
    "description": "",
@@ -405,28 +405,6 @@
   },
   {
    "source": "source-auto",
-   "name": "New Year 2027 · High Club",
-   "start": "2026-12-31T22:59:00.000Z",
-   "venue": "45 Promenade des Anglais",
-   "city": "Nice",
-   "address": "45 Promenade des Anglais, Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaq7wMnsIIv4hYMUeF1bXtlowZWadQPK7AiSVT",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "45 Promenade des Anglais, Nice",
-   "_titre_source": "New Year 2027 @ High Club"
-  },
-  {
-   "source": "source-auto",
    "name": "Soirée du Nouvel An 2027 à La Môme Monte-Carlo",
    "start": "2026-12-31T22:59:00.000Z",
    "venue": "Port Palace",
@@ -445,6 +423,27 @@
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
    "_lieu_source": "Port Palace, 7 avenue John F. Kennedy, 98000 Monaco"
+  },
+  {
+   "source": "source-auto",
+   "name": "Réveillon du Nouvel An : dîner 5 services & DJ set",
+   "start": "2026-12-31T22:59:00.000Z",
+   "venue": "6 quai Antoine Ier",
+   "city": "Monaco",
+   "address": "6 quai Antoine Ier, 98000 Monaco",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaVwSuepBLTYNv6ZEpJ3bQhy4w7o9tlMrO5gia",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "6 quai Antoine Ier, 98000 Monaco"
   },
   {
    "source": "source-auto",
@@ -528,7 +527,7 @@
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
    "images_autres": [
-    "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaQATynFlrQCanD0JhNL63oMHjIRFTtqf2OesZ"
+    "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCanTMKbGV965xRfKAeamtgL10V24WhsZo8jFpr"
    ],
    "doublons": [
     "https://beehiveevents.app/fr/evenements/nice"
@@ -557,6 +556,28 @@
   },
   {
    "source": "source-auto",
+   "name": "New Year 2027 · High Club",
+   "start": "2026-12-31T22:59:00.000Z",
+   "venue": "45 Promenade des Anglais",
+   "city": "Nice",
+   "address": "45 Promenade des Anglais, Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaq7wMnsIIv4hYMUeF1bXtlowZWadQPK7AiSVT",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "45 Promenade des Anglais, Nice",
+   "_titre_source": "New Year 2027 @ High Club"
+  },
+  {
+   "source": "source-auto",
    "name": "Nouvel An : Je Dis Techno + After",
    "start": "2026-12-31T22:59:00.000Z",
    "venue": "8 Rue Sacha-Guitry",
@@ -575,6 +596,27 @@
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
    "_lieu_source": "8 Rue Sacha-Guitry, Nice"
+  },
+  {
+   "source": "source-auto",
+   "name": "Concert : Los Liiiicos",
+   "start": "2027-01-02T22:59:00.000Z",
+   "venue": "Port Hercule – quai Albert Ier",
+   "city": "Monaco",
+   "address": "98000 Monaco",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaNlot9bgJbWxevE2ZO7TIgdu1CNlhcwafD8Ui",
+   "price": null,
+   "tags": [
+    "concert"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "Port Hercule, quai Albert Ier, 98000 Monaco"
   },
   {
    "source": "source-auto",
@@ -825,7 +867,7 @@
    "soirees": 4
   },
   "https://beehiveevents.app/fr/evenements/nice/decembre-2026": {
-   "soirees": 12
+   "soirees": 14
   },
   "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing": {
    "soirees": 1

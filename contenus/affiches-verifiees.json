@@ -15728,7 +15728,7 @@
  "v2|d0e95912a3db": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-27T08:21:08.956Z",
+  "le": "2026-12-29T09:25:02.222Z",
   "nom": "AKEEM GARRISON – Live Reggae from Jamaica",
   "lu": {
    "titre": "",
@@ -16446,5 +16446,64 @@
    "lieu": ""
   },
   "commun": []
+ },
+ "v2|591f6de92fc6": {
+  "ok": false,
+  "le": "2026-12-29T09:24:00.304Z",
+  "nom": "Réveillon du Nouvel An : dîner 5 services & DJ set",
+  "lu": {
+   "titre": "THE BEST SPOT TO KICK OFF 2027",
+   "dates": [],
+   "artistes": [
+    "DJ LAYALI"
+   ],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "og|https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaVwSuepBLTYNv6ZEpJ3bQhy4w7o9tlMrO5gia": "",
+ "og-le|https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaVwSuepBLTYNv6ZEpJ3bQhy4w7o9tlMrO5gia": "2026-12-29T09:24:00.304Z",
+ "v2|b4018129df0c": {
+  "ok": false,
+  "le": "2026-12-29T09:24:01.055Z",
+  "nom": "Réveillon du Nouvel An : dîner 5 services & DJ set",
+  "lu": {
+   "titre": "LES ÉVÉNEMENTS PRÈS DE CHEZ TOI",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|97fb6e204cc5": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-29T09:24:18.768Z",
+  "nom": "NEW YEAR'S EVE 2026",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|9a08caf796b1": {
+  "ok": true,
+  "le": "2026-12-29T09:24:41.881Z",
+  "nom": "Concert : Los Liiiicos",
+  "lu": {
+   "titre": "CONCERT : LOS LIIICOS",
+   "dates": [
+    "2026-01-02"
+   ],
+   "artistes": [
+    "LOS LIIICOS"
+   ],
+   "lieu": "MAIRIE DE MONACO"
+  },
+  "commun": [
+   "concert"
+  ]
  }
 }

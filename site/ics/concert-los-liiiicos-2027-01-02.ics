@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:concert-los-liiiicos-2027-01-02@teufy
+DTSTAMP:20261229T092745Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Concert : Los Liiiicos
+LOCATION:Port Hercule\, Monaco
+DESCRIPTION:Infos : https://beehiveevents.app/fr/evenements/nice\nVia Teufy
+  @teufy_official
+URL:https://beehiveevents.app/fr/evenements/nice
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Concert : Los Liiiicos
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Concert : Los Liiiicos
+END:VALARM
+END:VEVENT
+END:VCALENDAR
