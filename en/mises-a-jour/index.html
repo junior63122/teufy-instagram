@@ -38,7 +38,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <script>(function(){var d=document,ouvreur=null,inertes=[];function fond(on){var k;if(!on){for(k=0;k<inertes.length;k++){inertes[k].inert=false;inertes[k].removeAttribute('aria-hidden')}inertes=[];return}var b=d.body,c=d.getElementById('couche-rech');if(!b||!c)return;for(k=0;k<b.children.length;k++){var e=b.children[k];if(e!==c&&!e.inert&&e.tagName!=='SCRIPT'){e.inert=true;e.setAttribute('aria-hidden','true');inertes.push(e)}}}function fermer(rendre){var c=d.getElementById('couche-rech');if(!c||c.hidden)return;c.hidden=true;d.documentElement.classList.remove('rech-ouverte');fond(false);var o=ouvreur;ouvreur=null;if(rendre!==false&&o&&o.focus&&d.contains(o)){try{o.focus({preventScroll:true})}catch(x){o.focus()}}}function ouvrir(par){var c=d.getElementById('couche-rech'),i=d.getElementById('couche-q');if(!c||!i)return false;var m=d.getElementById('menu');if(m&&!m.hidden){m.hidden=true;d.documentElement.classList.remove('menu-ouvert')}if(c.hidden)ouvreur=par||d.activeElement||null;c.hidden=false;d.documentElement.classList.add('rech-ouverte');fond(true);i.focus();if(window.teufyCouche)window.teufyCouche();return true}function focusables(c){return [].filter.call(c.querySelectorAll('a[href],button:not([disabled]),input:not([type=hidden])'),function(e){return e.getClientRects().length>0})}d.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button)return;if(t.closest('.couche-x')){e.preventDefault();fermer();return}if(t.id==='couche-rech'){fermer();return}var a=t.closest('[data-chercher],a.loupe');if(a&&ouvrir(a)){e.preventDefault();e.stopPropagation()}},true);d.addEventListener('keydown',function(e){var c=d.getElementById('couche-rech');if(!c||c.hidden)return;if(e.key==='Escape'){e.preventDefault();fermer();return}if(e.key!=='Tab')return;var l=focusables(c);if(!l.length)return;var p=l[0],u=l[l.length-1],a=d.activeElement;if(e.shiftKey&&(a===p||!c.contains(a))){e.preventDefault();u.focus()}else if(!e.shiftKey&&(a===u||!c.contains(a))){e.preventDefault();p.focus()}});window.teufyOuvrirRecherche=ouvrir;window.teufyFermerRecherche=fermer})()</script>
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.(ics|mp4|jpg|png|webp|xml|json)"}},{"not":{"selector_matches":"[target=_blank], [download], [rel~=nofollow]"}}]},"eagerness":"moderate"}],"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.(ics|mp4|jpg|png|webp|xml|json)"}},{"not":{"selector_matches":"[target=_blank], [download], [rel~=nofollow]"}}]},"eagerness":"conservative"}]}</script>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","@id":"https://teufyparty.com/en/mises-a-jour/#page","url":"https://teufyparty.com/en/mises-a-jour/","name":"What's new | Teufy","inLanguage":"en","dateModified":"2026-12-28"}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","@id":"https://teufyparty.com/en/mises-a-jour/#page","url":"https://teufyparty.com/en/mises-a-jour/","name":"What's new | Teufy","inLanguage":"en","dateModified":"2026-12-29"}]</script>
 </head>
 <body>
 <div class="couche-rech" id="couche-rech" role="dialog" aria-modal="true" aria-label="Search" hidden><form class="couche-tete" action="../../en/" method="get" role="search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input id="couche-q" type="search" name="q" placeholder="e.g. techno tonight Cannes, artist, venue…" aria-label="Search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" class="couche-x" aria-label="Close search">×</button></form><div class="couche-res"></div><p class="couche-statut vh" role="status"></p></div>
@@ -62,17 +62,17 @@
 <section class="maj maj-derniere" id="maj-2-12-14">
 <p class="maj-tete"><span class="maj-num">Version 2.12.14</span><span class="maj-neuf">New</span><time datetime="2026-12-28">December 28, 2026</time></p>
 <h2>Exact price and hours</h2>
-<ul><li>Les prix des soirées sont affichés tels que les organisateurs les donnent, fourchettes comprises, et une heure inconnue n’est plus remplacée par « minuit ».</li></ul>
+<ul><li>The prices of parties are displayed as the organizers give them, ranges included, and an unknown hour is no longer replaced by “midnight”.</li></ul>
 </section>
 <section class="maj" id="maj-2-12-13">
 <p class="maj-tete"><span class="maj-num">Version 2.12.13</span><time datetime="2026-12-28">December 28, 2026</time></p>
 <h2>Agenda without gaps</h2>
-<ul><li>Sur ordinateur, une soirée seule du jour, sans affiche, remplit maintenant toute la hauteur de sa rangée à côté des prochaines soirées du week-end.</li></ul>
+<ul><li>On computer, a single day party, no poster, now fills the entire height of its row next to the upcoming weekend parties.</li></ul>
 </section>
 <section class="maj" id="maj-2-12-12">
 <p class="maj-tete"><span class="maj-num">Version 2.12.12</span><time datetime="2026-12-28">December 28, 2026</time></p>
 <h2>New Year&#39;s Posters</h2>
-<ul><li>La page du Nouvel an montre dès l&#39;ouverture les vraies affiches des soirées du réveillon, comme la page du week-end.</li></ul>
+<ul><li>The New Year&#39;s page shows the real posters for the New Year&#39;s Eve parties right from the start, just like the weekend page.</li></ul>
 </section>
 <section class="maj" id="maj-2-12-11">
 <p class="maj-tete"><span class="maj-num">Version 2.12.11</span><time datetime="2026-12-26">December 26, 2026</time></p>

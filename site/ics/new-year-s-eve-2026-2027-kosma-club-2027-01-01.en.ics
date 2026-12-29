@@ -4,12 +4,14 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:new-year-s-eve-2026-2027-kosma-club-2027-01-01@teufy
-DTSTAMP:20261229T073746Z
+DTSTAMP:20261229T082906Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:New Year’s Eve 2026/2027 – Kosma Club
 LOCATION:Le Kosma\, 1 Rue des Anges\, 06300 Nice
-DESCRIPTION:Via Teufy @teufy_official
+DESCRIPTION:Info : https://www.instagram.com/p/DhgHgddgGYe/\nVia Teufy @teu
+ fy_official
+URL:https://www.instagram.com/p/DhgHgddgGYe/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

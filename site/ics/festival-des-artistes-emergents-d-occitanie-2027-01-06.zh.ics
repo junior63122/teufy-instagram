@@ -4,13 +4,13 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:festival-des-artistes-emergents-d-occitanie-2027-01-06@teufy
-DTSTAMP:20261229T073746Z
+DTSTAMP:20261229T082906Z
 DTSTART:20270106T230000Z
 DTEND:20270107T040000Z
 SUMMARY:Festival des artistes émergents d’Occitanie
 LOCATION:Divers lieux toulousains (non précisé)\, Toulouse
-DESCRIPTION:详情 : https://31.agendaculturel.fr/festival\nVia Teufy @teuf
- y_official
+DESCRIPTION:奥克西塔尼地区的演出系列，发现新兴人才。\n
+ 详情 : https://31.agendaculturel.fr/festival\nVia Teufy @teufy_official
 URL:https://31.agendaculturel.fr/festival
 BEGIN:VALARM
 ACTION:DISPLAY
