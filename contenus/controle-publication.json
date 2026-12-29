@@ -625,20 +625,20 @@
   },
   {
    "jour": "2026-12-29",
-   "le": "2026-12-29T13:13:15.395Z",
+   "le": "2026-12-29T14:13:03.809Z",
    "passages": [
     "03:00",
     "09:12",
     "10:13",
     "11:12",
     "12:23",
-    "13:13"
+    "13:13",
+    "14:13"
    ],
    "ok": [
     "libre : pas encore publié (repris au prochain passage)"
    ],
-   "problemes": [],
-   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+   "problemes": []
   }
  ]
 }
