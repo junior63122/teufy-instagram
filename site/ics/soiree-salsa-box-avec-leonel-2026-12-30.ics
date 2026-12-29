@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:soiree-salsa-box-avec-leonel-2026-12-30@teufy
+DTSTAMP:20261229T223109Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Soirée Salsa Box avec Leonel
+LOCATION:Corsic'Havana\, avenue de l'Église Saint-Christophe Villeneuve-Lo
+ ubet
+DESCRIPTION:Infos : https://www.facebook.com/events/1678837507202458/\nVia 
+ Teufy @teufy_official
+URL:https://www.facebook.com/events/1678837507202458/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Soirée Salsa Box avec Leonel
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Soirée Salsa Box avec Leonel
+END:VALARM
+END:VEVENT
+END:VCALENDAR

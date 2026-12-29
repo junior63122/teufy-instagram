@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T09:16:15.295Z",
+ "maj": "2026-12-29T22:27:59.793Z",
  "evenements": [
   {
    "source": "source-auto",
@@ -193,24 +193,6 @@
   },
   {
    "source": "source-auto",
-   "name": "X MAS PARTY NICE",
-   "start": "2026-12-29T19:00:00.000Z",
-   "end": null,
-   "venue": "Unique event",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/x-mas-party-nice",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/A083CC57-E013-46A7-8E61-86F3DD424279_wkterc.png",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
    "name": "AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 31.12",
    "start": "2026-12-31T18:00:00.000Z",
    "end": null,
@@ -305,24 +287,6 @@
   },
   {
    "source": "source-auto",
-   "name": "X MAS PARTY NICE",
-   "start": "2026-12-29T19:00:00.000Z",
-   "end": null,
-   "venue": "Unique event",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/x-mas-party-nice",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/A083CC57-E013-46A7-8E61-86F3DD424279_wkterc.png",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/nice/techno",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
    "name": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
    "start": "2026-12-31T21:00:00.000Z",
    "end": null,
@@ -385,7 +349,7 @@
    "venue": "10 avenue Princesse Grace",
    "city": "Monaco",
    "address": "10 avenue Princesse Grace, 98000 Monaco",
-   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCauNQtZj2P1Kp6ktWYodTbVQZqezyLg4Ujnr3M",
    "price": null,
    "tags": [
@@ -686,6 +650,27 @@
   },
   {
    "source": "source-auto",
+   "name": "DJ K-NET (résident) - Techno Hypnotique - AFTER",
+   "start": "2027-01-09T22:59:00.000Z",
+   "venue": "22 bis rue Benoît Bunico",
+   "city": "Vieux-Nice",
+   "address": "22 bis rue Benoît Bunico, 06300 Vieux-Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaTQcZCjhwNZJozbhx5i3Gy2rQTCwg7aBEPHuq",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
+  },
+  {
+   "source": "source-auto",
    "name": "HONEY CLUB - New Year Party",
    "start": "2026-12-31T22:00:00.000Z",
    "end": null,
@@ -740,6 +725,28 @@
    "confiance": 0.85,
    "artistes": [
     "Benjamin"
+   ],
+   "_artistes_du_titre": true
+  },
+  {
+   "source": "source-auto",
+   "name": "Soirée Salsa Box avec Leonel",
+   "start": "2026-12-30T22:59:00.000Z",
+   "venue": "Corsic'Havana",
+   "city": "Villeneuve-Loubet",
+   "address": "avenue de l'Église Saint-Christophe Villeneuve-Loubet",
+   "url": "https://www.facebook.com/events/1678837507202458/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "salsa06.com",
+   "source_auto": "https://www.salsa06.com",
+   "confiance": 0.85,
+   "artistes": [
+    "Leonel"
    ],
    "_artistes_du_titre": true
   },
@@ -861,19 +868,19 @@
    "soirees": 6
   },
   "https://lupop.fr/sortir/departement/alpes-maritimes/techno": {
-   "soirees": 6
+   "soirees": 5
   },
   "https://lupop.fr/sortir/nice/techno": {
-   "soirees": 4
+   "soirees": 3
   },
   "https://beehiveevents.app/fr/evenements/nice/decembre-2026": {
-   "soirees": 14
+   "soirees": 15
   },
   "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing": {
    "soirees": 1
   },
   "https://www.salsa06.com": {
-   "soirees": 7
+   "soirees": 8
   }
  }
 }

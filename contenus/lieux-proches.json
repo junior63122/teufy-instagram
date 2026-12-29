@@ -14648,5 +14648,59 @@
    "nom": "",
    "m": 169
   }
+ },
+ "43.69743,7.27692": {
+  "le": "2026-12-29T22:30:04.854Z",
+  "parkings": [
+   {
+    "nom": "Palais de Justice",
+    "type": "underground",
+    "payant": true,
+    "m": 250
+   },
+   {
+    "nom": "Parking Corvésy",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 392
+   },
+   {
+    "nom": "Promenade des Arts",
+    "type": "underground",
+    "payant": true,
+    "m": 406
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Cathédrale - Vieille Ville",
+    "type": "tram",
+    "m": 115,
+    "lignes": ""
+   },
+   {
+    "nom": "Cathédrale - Vieille Ville",
+    "type": "bus",
+    "m": 119,
+    "lignes": "33;33S;98"
+   },
+   {
+    "nom": "Lycée Masséna",
+    "type": "bus",
+    "m": 228,
+    "lignes": "8+;12+;57"
+   },
+   {
+    "nom": "Opéra - Vieille Ville",
+    "type": "tram",
+    "m": 319,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Scoty",
+   "m": 70
+  },
+  "taxi": null
  }
 }

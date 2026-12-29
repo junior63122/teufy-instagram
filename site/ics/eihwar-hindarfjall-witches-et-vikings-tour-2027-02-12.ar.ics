@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eihwar-hindarfjall-witches-et-vikings-tour-2027-02-12@teufy
+DTSTAMP:20261229T223110Z
+DTSTART:20270212T193000Z
+DTEND:20270213T003000Z
+SUMMARY:EIHWAR + Hindarfjäll – Witches & Vikings Tour
+LOCATION:Le Live\, Toulon
+DESCRIPTION:معلومات : https://tandem83.com/evenement/eihwar-hingarfj
+ all-witches_and_vikings_tour-le_live-toulon-concerts-2027/\nVia Teufy @teu
+ fy_official
+URL:https://tandem83.com/evenement/eihwar-hingarfjall-witches_and_vikings_t
+ our-le_live-toulon-concerts-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : EIHWAR + Hindarfjäll – Witches & Vikings Tour
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : EIHWAR + Hindarfjäll – Witches & Vikin
+ gs Tour
+END:VALARM
+END:VEVENT
+END:VCALENDAR

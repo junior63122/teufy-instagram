@@ -1,16 +1,7 @@
 {
- "le": "2026-12-29T20:20:50.048Z",
- "total": 139,
+ "le": "2026-12-29T22:24:28.633Z",
+ "total": 140,
  "sans_image": [
-  {
-   "id": "music-live-by-kev-o-2026-12-29",
-   "nom": "Music Live By Kev’O",
-   "jour": "2026-12-29",
-   "lieu": "Les Incompris",
-   "ville": "Menton",
-   "instagram": "",
-   "url": "https://www.lesincompris.com/event/music-live-by-kevo-17/"
-  },
   {
    "id": "afro-love-kizomba-3-ans-du-monkeys-2026-12-29",
    "nom": "Afro Love Kizomba - 3 ans du Monkeys",
@@ -37,6 +28,15 @@
    "ville": "Golfe-Juan",
    "instagram": "",
    "url": "https://www.facebook.com/events/1152337317720864/"
+  },
+  {
+   "id": "soiree-salsa-box-avec-leonel-2026-12-30",
+   "nom": "Soirée Salsa Box avec Leonel",
+   "jour": "2026-12-30",
+   "lieu": "Corsic'Havana",
+   "ville": "Villeneuve-Loubet",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/1678837507202458/"
   },
   {
    "id": "pre-party-reveillon-2026-12-30",
@@ -82,6 +82,15 @@
    "ville": "Draguignan",
    "instagram": "",
    "url": "https://www.billetweb.fr/soiree-du-31-decembre-2026-avec-repas-et-dj-soiree"
+  },
+  {
+   "id": "fabula-2026-12-31",
+   "nom": "Fābŭla",
+   "jour": "2026-12-31",
+   "lieu": "Fort Napoléon",
+   "ville": "La Seyne-sur-Mer",
+   "instagram": "",
+   "url": "https://shotgun.live/fr/events/fabula"
   },
   {
    "id": "reveillon-du-nouvel-an-au-port-hercule-2026-12-31",
@@ -201,15 +210,6 @@
    "url": "https://www.highclub.fr/events/care-yourself/"
   },
   {
-   "id": "sugar-mama-2027-01-09",
-   "nom": "SUGAR MAMA",
-   "jour": "2027-01-09",
-   "lieu": "L'Antre",
-   "ville": "Nice",
-   "instagram": "lantretechno",
-   "url": "https://shotgun.live/events/sugar-mama"
-  },
-  {
    "id": "french-rap-2027-01-09",
    "nom": "French Rap",
    "jour": "2027-01-09",
@@ -271,6 +271,15 @@
    "ville": "Nice",
    "instagram": "highclubnice",
    "url": "https://www.highclub.fr/events/whats-up-nice/"
+  },
+  {
+   "id": "dj-k-net-house-techno-after-2027-01-23",
+   "nom": "DJ K-NET - House/Techno After",
+   "jour": "2027-01-23",
+   "lieu": "L'Antre",
+   "ville": "Nice",
+   "instagram": "lantretechno",
+   "url": "https://shotgun.live/events/dj-k-net-house-techno"
   },
   {
    "id": "electric-pyramid-2027-01-23",
