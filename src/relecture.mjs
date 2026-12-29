@@ -82,6 +82,17 @@ const prixDuTexte = (html) => {
   if (/\b(gratuit|gratuite|entree libre|free entry|entree offerte)\b/.test(sansAccent(t))) r.add(0);
   return r;
 };
+// Contrôle du soir du 29/12/2026 : Twiga (Xceed) affiché à 150 € et « confirmé » alors que ce tarif (« FIRST RELEASE ») était
+// épuisé et que la billetterie vendait à 175 € : un prix qui n'existe plus que sur des offres « SoldOut » n'est pas confirmé.
+export function tarifsParDispo(html) {
+  const epuises = new Set(), enVente = new Set();
+  for (const m of String(html).matchAll(/\{[^{}]*"price"\s*:\s*"?(\d{1,5}(?:\.\d{1,2})?)"?[^{}]*\}/g)) {
+    const dispo = /"availability"\s*:\s*"[^"]*?(SoldOut|OutOfStock|Discontinued|InStock|LimitedAvailability|PreOrder|OnlineOnly)"/i.exec(m[0])?.[1];
+    if (!dispo) continue;
+    (/SoldOut|OutOfStock|Discontinued/i.test(dispo) ? epuises : enVente).add(Number(m[1]));
+  }
+  return { epuises, enVente };
+}
 const MOTS_LIEU_VIDES = new Set(['les', 'des', 'the', 'club', 'bar', 'pub', 'salle', 'cafe', 'restaurant', 'beach', 'plage', 'rooftop', 'lounge', 'nice', 'cannes', 'monaco', 'antibes', 'toulon', 'monte', 'carlo', 'saint', 'rue', 'avenue', 'boulevard', 'place', 'quai', 'port', 'france', 'disco', 'discotheque', 'nightclub']);
 const motsLieu = (v) => [...new Set(sansAccent(v).split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !MOTS_LIEU_VIDES.has(w) && !/^\d+$/.test(w)))];
 const VILLES_EGALES = [['monaco', 'monte carlo'], ['antibes', 'juan les pins'], ['saint raphael', 'agay'], ['frejus', 'saint aygulf']];
@@ -158,7 +169,9 @@ export function relireSoiree(e, html, url = e.url) {
   // Prix (seulement s'il est affiché).
   if (typeof e.price === 'number') {
     const egal = (p) => Math.abs(p - e.price) < 0.01;
-    if ([...prixPage].some(egal) || (fiche && typeof fiche.price === 'number' && egal(fiche.price))) v.prix = 'confirme';
+    const { epuises, enVente } = tarifsParDispo(html);
+    if ([...epuises].some(egal) && enVente.size && ![...enVente].some(egal)) { v.prix = 'contredit'; details.prix = { notre: e.price, source: Math.min(...enVente), raison: 'tarif épuisé' }; }
+    else if ([...prixPage].some(egal) || (fiche && typeof fiche.price === 'number' && egal(fiche.price))) v.prix = 'confirme';
     else if (fiche && seule && sourceUnique && typeof fiche.price === 'number') { v.prix = 'contredit'; details.prix = { notre: e.price, source: fiche.price }; }
     else v.prix = 'absent_de_la_source';
   }

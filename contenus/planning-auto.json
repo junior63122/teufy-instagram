@@ -29,6 +29,14 @@
       "raison": "Même décision : la liste techno n’est pas publiée le jeudi 31/12 (soir du réveillon, public absent des réseaux) pour garder les grosses dates techno de début janvier pour le 02/01 (règle des 10 jours sans répéter une soirée). Post libre ce jour-là.",
       "cree_le": "2026-12-25T19:41:33.455Z",
       "remplace": "post"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "bonplan",
+      "variante": "petits-prix",
+      "raison": "Décision du comité marketing simulé du 29/12/2026 (question premier-janvier-post) : pas de liste commerciale le vendredi 01/01 (lendemain du réveillon, listes des fêtes à 206-227 comptes) ; post léger « petits prix » à la place, la liste commerciale revient le vendredi 08/01 (calendrier habituel). Les soirées du 01/01 ne sont pas reprises le 02/01 (règle des 10 jours).",
+      "cree_le": "2026-12-29T19:55:00.000Z",
+      "remplace": "post"
     }
   ],
   "jours": {

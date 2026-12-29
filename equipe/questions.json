@@ -1986,7 +1986,20 @@
     ],
     "par": "Rayan Gomez (Direction marketing)",
     "le": "2026-12-29"
-   }
+   },
+   "applique_le": "2026-12-29",
+   "application": "Contrôle du soir (Claude) : contenus/planning-auto.json, carrousel bon plan « petits prix » le vendredi 01/01/2027 à la place de la liste commerciale (post léger, aucun fait ajouté) ; la liste commerciale reste au calendrier du vendredi 08/01. La règle des 10 jours (src/repetition.mjs) empêche la liste techno du 02/01 de reprendre une soirée du 01/01. Planning recalculé : 01/01 bonplan-petits-prix, 08/01 incontournables-commercial."
+  },
+  {
+   "id": "reveillon-31-post",
+   "posee_le": "2026-12-29",
+   "par": "Claude (contrôle du soir, 29/12)",
+   "question": "Le jeudi 31/12, que devient le post libre maintenant que le 01/01 est un « petits prix » ?",
+   "contexte": "Règle du 24/12 (question libre-trois-bons-plans) : un bon plan prévu le lendemain fait du post libre la liste datée des soirées. Le 31/12 deviendrait donc une liste commerciale (« Les premières soirées de 2027 »), le lendemain de la dernière liste du Nouvel An du 30/12 (décision du 17/12), à 17 h 07 Paris le soir du réveillon, quand le public est peu sur les réseaux (motif de la décision techno-debut-janvier). Listes des fêtes : 206 et 227 comptes touchés (24 et 25/12).",
+   "options": [
+    "Garder la règle : liste datée des soirées le 31/12",
+    "Petits prix le 31/12 aussi (deux bons plans d'affilée, exception à la règle du 24/12)"
+   ]
   }
  ]
 }
