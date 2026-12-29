@@ -2258,7 +2258,7 @@ const blocPromo = (c, t, tr, s) => `<div class="code-promo">
   <p class="pied-titre">${esc(t.codePromo)}${c.partenaire ? ` ${esc(tr('offert par'))} <a href="https://www.instagram.com/${esc(c.partenaire)}/" target="_blank" rel="noopener">${esc(c.partenaire_nom || `@${c.partenaire}`)}</a>` : ''}</p>
   <p class="code-ligne"><b dir="ltr">${esc(c.remise)}</b><button type="button" class="code" data-copier="${esc(c.code)}">${esc(c.code)} <span>${esc(t.copier)}</span></button></p>
   ${(() => { const e = s && economie(c, s.prix); return e ? `<p class="code-economie"><span>${esc(tr('Tu économises'))} <b>${esc(euros(e.eco, t))}</b> ${esc(tr('par place'))}</span><small>${esc(tr('Exemple : place à'))} ${esc(euros(s.prix, t))} → <b>${esc(euros(e.apres, t))}</b> ${esc(tr('avec le code'))}</small></p>` : ''; })()}
-  <p class="code-valable">✓ ${esc(tr(s ? 'Valable pour cette soirée' : 'Valable sur les soirées éligibles'))}${c.jusqu_au ? ` ${esc(tr("jusqu'au"))} ${esc(paris(`${c.jusqu_au}T12:00:00Z`, { day: 'numeric', month: 'long', year: 'numeric' }, t.locale))}` : ''}</p>
+  <p class="code-valable">${esc(tr(s ? 'Valable pour cette soirée' : 'Valable sur les soirées éligibles'))}${c.jusqu_au ? ` ${esc(tr("jusqu'au"))} ${esc(paris(`${c.jusqu_au}T12:00:00Z`, { day: 'numeric', month: 'long', year: 'numeric' }, t.locale))}` : ''}</p>
   <p>${esc(tr(c.description))}</p>
   <ol class="code-etapes"><li>${esc(tr('Copie le code'))}</li><li>${esc(etapeBillet(s, t, tr))}</li><li>${esc(tr('Colle-le au moment du paiement : la réduction s\'applique'))}</li></ol>
   <p class="petit"><b>${esc(t.conditions)} :</b> ${esc(tr(c.conditions))}</p>
@@ -3359,7 +3359,7 @@ const HASH_LANGUE = createHash('sha256').update(SCRIPT_LANGUE).digest('base64');
 // de page. Rubriques groupées par intention (Sortir, Villes, Lieux, Styles, Pros, Teufy) : on trouve en un geste.
 // Typographie : espace insécable avant ? ! et dans les guillemets « » (jamais un « ? » seul en début de ligne).
 // Seulement dans le texte entre les balises (jamais dans les attributs, scripts ou styles).
-const typo = (html, lang) => (lang === 'fr' ? html.replace(/(<(script|style)[\s\S]*?<\/\2>)|>([^<]+)</g, (m, bloc, _b, txt) => (bloc ? bloc : `>${txt.replace(/ ([?!»:])(?=\s|$|<|&)/g, '\u00a0$1').replace(/« /g, '«\u00a0')}<`)) : html);
+const typo = (html, lang) => (lang === 'fr' ? html.replace(/(<(script|style)[\s\S]*?<\/\2>)|>([^<]+)</g, (m, bloc, _b, txt) => (bloc ? bloc : `>${txt.replace(/ ([?!»:;])(?=[\s.,;:!?)<&]|$)/g, '\u00a0$1').replace(/« /g, '«\u00a0')}<`)) : html);
 const LIB_NAV = {
   fr: { avantages: 'Avantages', sortir: 'Sortir', villes: 'Villes', lieux: 'Lieux', styles: 'Styles', pros: 'Organisateurs', teufy: 'À propos', devenir: 'Devenir partenaire', tarifs: 'Nos tarifs', menu: 'Menu', chercher: 'Chercher', favoris: 'Favoris', fermer: 'Fermer le menu', ceWe: 'Ce week-end', gratuit: 'Gratuit et bons plans', etud: 'Soirées étudiantes', agenda: 'Agenda', raccourcis: 'Raccourcis', occitanie: 'Occitanie' },
   en: { avantages: 'Perks', sortir: 'Going out', villes: 'Cities', lieux: 'Places', styles: 'Styles', pros: 'Pros', teufy: 'Teufy', devenir: 'Become a partner', tarifs: 'Pricing', menu: 'Menu', chercher: 'Search', favoris: 'Saved', fermer: 'Close menu', ceWe: 'This weekend', gratuit: 'Free and cheap', etud: 'Student nights', agenda: 'Events', raccourcis: 'Shortcuts', occitanie: 'Occitanie' },
@@ -3775,14 +3775,14 @@ function blocTeufy({ t, T, base, lang }, nb) {
 // Bloc « Tu fais vivre la nuit ? » : partenaires, ambassadeurs, BDE.
 // « Travaille avec Teufy » : trois portes d'entrée en photo, avec ce que chacun y gagne et un vrai bouton.
 const PROS = [
-  ['partenaires/', 0, 'Clubs · Organisateurs · Artistes', 'Fais connaître tes soirées', "Ta soirée mise en avant sur le site et sur Instagram, devant ceux qui cherchent où sortir ce soir.", 'Devenir partenaire'],
+  ['partenaires/', 0, 'Clubs, organisateurs, artistes', 'Fais connaître tes soirées', "Ta soirée mise en avant sur le site et sur Instagram, devant ceux qui cherchent où sortir ce soir.", 'Devenir partenaire'],
   ['ambassadeurs/', 1, 'Ambassadeurs', 'Rejoins la team', "Tu connais toutes les soirées avant tout le monde ? Représente Teufy dans ta ville ou ton école.", 'Postuler'],
   ['bde/', 2, 'BDE et associations', 'Des soirées étudiantes en grand', "On t'aide à faire connaître et à organiser vos soirées, avec notre réseau de clubs partenaires.", 'Organiser avec Teufy'],
 ];
 const blocPros = ({ tr, base, lang }) => `<section class="pros reveal">
   <p class="etiquette">${esc(tr('Pros'))}</p>
   <h2>${tr('Travaille avec <em>Teufy</em>')}</h2>
-  <div class="pros-cartes">${PROS.map(([c, k, et, titre, texte, bouton], i) => { const a = AFFICHES_COLLAGE.length >= 6 ? AFFICHES_COLLAGE[k] : ''; return `<a class="pro${a ? '' : ' sans-photo'}" href="${base}${pre(lang)}${c}#contact" style="--i:${i}">${a ? `<img src="${base}${a.replace(/\.jpg$/, '-800.webp')}" alt="" width="800" height="1000" loading="lazy" decoding="async">` : ''}<span><i class="pro-et">${esc(tr(et))}</i><strong>${esc(tr(titre))}</strong><em class="pro-texte">${esc(tr(texte))}</em><b class="pro-bouton">${esc(tr(bouton))} →</b></span></a>`; }).join('')}</div>
+  <div class="pros-cartes">${PROS.map(([c, k, et, titre, texte, bouton], i) => { const a = AFFICHES_COLLAGE.length >= 6 ? AFFICHES_COLLAGE[k] : ''; return `<a class="pro${a ? '' : ' sans-photo'}" href="${base}${pre(lang)}${c}#contact" style="--i:${i}">${a ? `<img src="${base}${a.replace(/\.jpg$/, '-800.webp')}" alt="" width="800" height="1000" loading="lazy" decoding="async">` : ''}<span><i class="pro-et">${esc(tr(et))}</i><strong>${esc(tr(titre))}</strong><em class="pro-texte">${esc(tr(texte))}</em><b class="pro-bouton">${esc(tr(bouton))}</b></span></a>`; }).join('')}</div>
 </section>`;
 
 const blocFaq = (titre, faq) => `<section class="qui faq reveal"><h2>${titre}</h2>${faq.map(([q, r]) => `<details><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('')}</section>`;
@@ -5805,7 +5805,7 @@ export const blocBilanPremium = (f, lang = 'fr') => {
     <dl class="bilan-quand">${B.quand.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
     <details class="bilan-modele"><summary>${esc(B.voir)}</summary>
     <p>${esc(B.p)}</p>
-    <div class="bilan-table"><table><thead><tr>${B.cols.map((c) => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${B.lignes.map((l) => `<tr><th scope="row">${esc(l)}</th>${B.cols.slice(1).map((c) => `<td data-label="${esc(c)}">—</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+    <div class="bilan-table"><table><thead><tr>${B.cols.map((c) => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${B.lignes.map((l) => `<tr><th scope="row">${esc(l)}</th>${B.cols.slice(1).map((c) => `<td data-label="${esc(c)}">…</td>`).join('')}</tr>`).join('')}</tbody></table></div>
     <p class="bilan-note">${esc(B.note)}</p></details></div>`;
 };
 const blocTarifs = ({ tr, T, base, lang, t }) => {
@@ -5821,7 +5821,7 @@ const blocTarifs = ({ tr, T, base, lang, t }) => {
   // 08/12/2026 (panel tour 3 : 2 tuiles dans une grille de 3 colonnes laissaient un trou sur ordinateur) : « 200+ partenaires »,
   // affiché sur ordre du directeur, complète la rangée.
   const preuves = [abonnes && moisAbonnes && [abonnesCompact(abonnes, loc), `${tr('abonnés sur Instagram')} (${moisAbonnes})`], ['200+', t.preuvePartenaires], ['6', tr('langues sur le site')]].filter(Boolean);
-  const bouton = (f, texte, cls = 'bouton') => (/^https:\/\//.test(f.paiement || '') ? `<a class="${cls}" href="${esc(f.paiement)}" target="_blank" rel="noopener">${esc(texte)} →</a>` : `<a class="${cls}" href="#contact" data-formule="${esc(`${tr(f.nom)} (${fmt(f.prix)} ${tr('HT')}${per[f.periode] ? ` ${per[f.periode]}` : ''})`)}">${esc(texte)} →</a>`);
+  const bouton = (f, texte, cls = 'bouton') => (/^https:\/\//.test(f.paiement || '') ? `<a class="${cls}" href="${esc(f.paiement)}" target="_blank" rel="noopener">${esc(texte)}</a>` : `<a class="${cls}" href="#contact" data-formule="${esc(`${tr(f.nom)} (${fmt(f.prix)} ${tr('HT')}${per[f.periode] ? ` ${per[f.periode]}` : ''})`)}">${esc(texte)}</a>`);
   const abo = (f) => f && `<article class="abo${f.vedette ? ' vedette' : ''}">
     ${f.badge ? `<span class="abo-badge">${esc(tr(f.badge))}</span>` : ''}
     <h3>${esc(tr(f.nom))}</h3><p class="abo-accroche">${esc(tr(accrocheFormule(f)))}</p>
@@ -5837,14 +5837,14 @@ const blocTarifs = ({ tr, T, base, lang, t }) => {
   ${preuves.length ? `<ul class="tarifs-preuves" style="--n:${preuves.length === 4 ? 2 : Math.min(3, preuves.length)}">${preuves.map(([n, l]) => `<li><b>${esc(n)}</b><span>${esc(l)}</span></li>`).join('')}</ul>` : ''}
   <div class="abos">${abos.map(abo).join('')}${blocBilanPremium(F('premium'), lang) /* panel tour 28 : dans la grille, juste après Premium sur téléphone */}</div>
   ${unites.length ? `<h3 class="tarifs-sous">${esc(tr('Sans abonnement'))}</h3><div class="unites">${unites.map(unite).join('')}</div>` : ''}
-  ${F('gratuit') ? `<p class="offre-gratuite">${esc(tr("Pas de budget ? L'ajout de ta soirée dans l'agenda du site reste gratuit."))} <a href="#contact">${esc(tr('Envoyer ma soirée'))} →</a></p>` : ''}
+  ${F('gratuit') ? `<p class="offre-gratuite">${esc(tr("Pas de budget ? L'ajout de ta soirée dans l'agenda du site reste gratuit."))} <a href="#contact">${esc(tr('Envoyer ma soirée'))}</a></p>` : ''}
   ${C.etapes?.length ? `<ol class="tarifs-etapes">${C.etapes.map((e, k) => `<li><b>${k + 1}</b><span>${esc(tr(e))}</span></li>`).join('')}</ol>` : ''}
-  ${C.portail ? `<p class="tarifs-portail">${esc(tr('Déjà partenaire ?'))} <a href="${esc(C.portail)}" target="_blank" rel="noopener">${esc(tr('Gérer mon abonnement (résiliation, factures)'))} →</a></p>` : ''}
-  <p class="merci-paiement" hidden role="status">✓ ${esc(tr("Paiement reçu, merci ! Écris-nous ton nom d'établissement et tes dates juste en dessous : on te répond sous 24 h pour caler tes contenus."))}</p>
+  ${C.portail ? `<p class="tarifs-portail">${esc(tr('Déjà partenaire ?'))} <a href="${esc(C.portail)}" target="_blank" rel="noopener">${esc(tr('Gérer mon abonnement (résiliation, factures)'))}</a></p>` : ''}
+  <p class="merci-paiement" hidden role="status">${esc(tr("Paiement reçu, merci ! Écris-nous ton nom d'établissement et tes dates juste en dessous : on te répond sous 24 h pour caler tes contenus."))}</p>
   <p class="tarifs-note">${tva ? `${esc(tr(`Prix hors taxes, TVA de ${tva} % en sus.`))} ` : ''}${esc(tr(C.mention || ''))} ${esc(tr('Les contenus payants sont signalés « partenariat rémunéré ». Aucune formule ne garantit un nombre de vues ou de ventes.'))} <a href="${base}${pre(lang)}cgv/">${esc(tr('Conditions de vente'))}</a></p>
 </section>`;
 };
-const ctaForm = (tr, handle) => `<p class="cta"><a class="bouton" href="#contact">${esc(tr('Remplir le formulaire'))} ↑</a><a class="bouton contour" href="https://ig.me/m/${esc(handle)}" target="_blank" rel="noopener">${ICO_IG}<span>${esc(tr('Écrire sur Instagram'))}</span></a></p>`;
+const ctaForm = (tr, handle) => `<p class="cta"><a class="bouton" href="#contact">${esc(tr('Remplir le formulaire'))}</a><a class="bouton contour" href="https://ig.me/m/${esc(handle)}" target="_blank" rel="noopener">${ICO_IG}<span>${esc(tr('Écrire sur Instagram'))}</span></a></p>`;
 const ctaIg = (handle, texte, email) => `<p class="cta"><a class="bouton" href="https://ig.me/m/${esc(handle)}" target="_blank" rel="noopener">${esc(texte)}</a>${email ? `<a class="bouton contour" href="mailto:${esc(email)}">${esc(email)}</a>` : ''}</p>`;
 
 // FAQ de la page Partenaires : les prix du post et de la story viennent des formules affichées (config.json), jamais d'un texte figé.
