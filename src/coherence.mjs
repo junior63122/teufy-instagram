@@ -74,10 +74,27 @@ export function promessePrixTitre(titre = '') {
 
 // 28/12/2026 (comité, avis simulés : « Où sortir cette semaine » refusé trois fois, soirées du 31 décembre au 2 janvier) : la
 // période écrite dans le titre est celle des dates réelles des soirées (src/periode.mjs). Rend le problème, ou '' si le titre la tient.
+// 29/12/2026 (revue de croissance) : « premières soirées de l'année » seulement si toutes les soirées tombent dans les 15 premiers
+// jours de janvier (nuit comptée jusqu'à 5 h, heure de Paris) ; année écrite = année de ces soirées.
+const ymdParis = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(Date.parse(d) - 5 * 3600e3)).split('-').map(Number);
+export function anneeDebut(dates = []) {
+  const l = dates.filter((d) => Number.isFinite(Date.parse(d))).map(ymdParis);
+  if (!l.length || !l.every(([y, m, j]) => m === 1 && j <= 15 && y === l[0][0])) return null;
+  return l[0][0];
+}
+export function titresDebutAnnee(dates = [], edition = 'commercial') {
+  const y = anneeDebut(dates);
+  if (!y || edition === 'tekno') return [];
+  return edition === 'techno' ? [`Les premières dates techno de [${y}]`] : [`Les premières soirées de [${y}]`];
+}
 export function periodeTitre(titre = '', soirees = [], now = new Date()) {
   const t = normNom(String(titre || '').replace(/[[\]]/g, ''));
   const dates = soirees.map((e) => e?.start || e?.debut).filter((d) => Number.isFinite(Date.parse(d)));
   if (!t || !dates.length) return '';
+  if (/\bpremier(?:e|es|s)?\b.*\b(?:de l ?annee|de (\d{4}))\b/.test(t)) {
+    const y = anneeDebut(dates), ecrite = t.match(/\bde (\d{4})\b/)?.[1];
+    if (!y || (ecrite && Number(ecrite) !== y)) return `titre « ${titre} » : les soirées ne sont pas toutes dans les premiers jours de l'année`;
+  }
   const P = periodeDe(dates, now instanceof Date && !Number.isNaN(now.getTime()) ? now : new Date());
   if (/\bcette semaine\b|\bta semaine\b|\bde la semaine\b/.test(t) && P.cle !== 'semaine') return `titre « ${titre} » : la période réelle est « ${P.label} »`;
   if (/\bweek ?end\b/.test(t) && P.cle !== 'weekend') return `titre « ${titre} » : la période réelle est « ${P.label} »`;

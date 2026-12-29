@@ -528,6 +528,6 @@ export function resumeConcurrence({ racine = ROOT } = {}) {
   return {
     maj: t.maj, formats: t.formats,
     meilleures_accroches: (t.accroches || []).slice(0, 12).map((a) => ({ compte: a.compte, format: a.format, accroche: String(a.accroche || '').slice(0, 160) })),
-    comptes: Object.fromEntries(Object.entries(t.reperes || {}).slice(0, 15).map(([k, v]) => [k, { abonnes: v.abonnes, posts_par_semaine: v.posts_par_semaine, taux_pour_cent: v.taux_pour_cent, part_reels: v.part_reels, meilleur: (v.meilleurs || [])[0]?.accroche?.slice(0, 140) }])),
+    comptes: Object.fromEntries(Object.entries(t.reperes || {}).sort((a, b) => (b[1].taux_pour_cent ?? -1) - (a[1].taux_pour_cent ?? -1)).slice(0, 15).map(([k, v]) => [k, { abonnes: v.abonnes, posts_par_semaine: v.posts_par_semaine, taux_pour_cent: v.taux_pour_cent, ...(v.likes_masques ? { likes_masques: true } : {}), part_reels: v.part_reels, meilleur: (v.meilleurs || [])[0]?.accroche?.slice(0, 140) }])),
   };
 }

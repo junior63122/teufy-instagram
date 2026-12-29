@@ -121,12 +121,35 @@ export function reperes(detail, now = new Date()) {
     out[h] = {
       abonnes: d.abonnes, posts_par_semaine: +(P.length / semaines).toFixed(1),
       likes: mediane(P.map((p) => p.likes)), commentaires: mediane(P.map((p) => p.comm)),
-      taux_pour_cent: +((100 * mediane(P.map((p) => p.likes + p.comm))) / Math.max(d.abonnes, 1)).toFixed(2),
+      // 29/12/2026 (revue de croissance) : @partiful, @dicefm et @jokerplay17 sortaient avec un taux de 0 % (likes masqués par le
+      // compte : médiane à 0 alors que leurs meilleurs posts ont des milliers de likes). Au moins la moitié des posts à 0 like =
+      // likes masqués : pas de taux (null), rangés en fin de tableau, jamais comparés comme des comptes qui n'engagent pas.
+      likes_masques: P.filter((p) => !(p.likes > 0)).length * 2 >= P.length,
+      taux_pour_cent: P.filter((p) => !(p.likes > 0)).length * 2 >= P.length ? null : +((100 * mediane(P.map((p) => p.likes + p.comm))) / Math.max(d.abonnes, 1)).toFixed(2),
       part_reels: +(P.filter((p) => p.format === 'reel').length / P.length).toFixed(2),
       meilleurs: [...P].sort((a, b) => (b.likes + 3 * b.comm) - (a.likes + 3 * a.comm)).slice(0, 3).map((p) => ({ format: p.format, likes: p.likes, comm: p.comm, accroche: p.accroche, lien: p.lien })),
     };
   }
   return out;
+}
+
+// Comptes rangés par taux d'interaction, likes masqués à la fin (taux null).
+export const parTaux = (reperesParCompte = {}) => Object.entries(reperesParCompte).sort((a, b) => (b[1].taux_pour_cent ?? -1) - (a[1].taux_pour_cent ?? -1));
+
+// 29/12/2026 (revue de croissance) : le tableau des concurrents ne montrait pas Teufy, on ne pouvait pas se situer. Même calcul
+// pour nos 20 derniers posts mesurés (apprentissage.json : likes, commentaires, abonnés du dernier relevé).
+export function repereTeufy(appr = {}, now = new Date()) {
+  const P = (appr.posts || []).filter((p) => p.metrics && p.metrics.reach >= 0 && p.date).slice(-20);
+  const ab = (appr.abonnes || []).at(-1)?.n;
+  if (P.length < 3 || !(ab > 0)) return null;
+  const dates = P.map((p) => Date.parse(`${p.date}T12:00:00Z`)).filter(Boolean).sort((a, b) => a - b);
+  const semaines = Math.max(1, (now - dates[0]) / (7 * 864e5));
+  return {
+    abonnes: ab, posts_par_semaine: +(P.length / semaines).toFixed(1),
+    likes: mediane(P.map((p) => p.metrics.likes || 0)), commentaires: mediane(P.map((p) => p.metrics.comments || 0)),
+    taux_pour_cent: +((100 * mediane(P.map((p) => (p.metrics.likes || 0) + (p.metrics.comments || 0)))) / ab).toFixed(2),
+    portee: mediane(P.map((p) => p.metrics.reach)),
+  };
 }
 
 export function rapportTendances() {
@@ -147,6 +170,6 @@ ${Object.keys(t.reperes || {}).length ? `
 
 | Compte | Abonnés | Posts/sem. | Likes | Comm. | Taux | Part de reels | Meilleur post |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-${Object.entries(t.reperes).sort((a, b) => b[1].taux_pour_cent - a[1].taux_pour_cent).map(([h, r]) => `| @${h} | ${r.abonnes} | ${r.posts_par_semaine} | ${r.likes} | ${r.commentaires} | ${r.taux_pour_cent} % | ${Math.round(r.part_reels * 100)} % | ${r.meilleurs[0] ? `${r.meilleurs[0].format}, ${r.meilleurs[0].likes} likes : « ${r.meilleurs[0].accroche.replace(/\|/g, '/').slice(0, 70)} »` : '-'} |`).join('\n')}
+${(() => { const n = repereTeufy((() => { try { return JSON.parse(readFileSync(path.join(ROOT, 'apprentissage.json'), 'utf8')); } catch { return {}; } })()); return n ? `| **Teufy (nous, 20 derniers posts)** | ${n.abonnes} | ${n.posts_par_semaine} | ${n.likes} | ${n.commentaires} | ${n.taux_pour_cent} % | - | portée médiane ${n.portee} comptes |\n` : ''; })()}${parTaux(t.reperes).map(([h, r]) => `| @${h} | ${r.abonnes} | ${r.posts_par_semaine} | ${r.likes_masques ? 'masqués' : r.likes} | ${r.commentaires} | ${r.taux_pour_cent == null ? 'likes masqués' : `${r.taux_pour_cent} %`} | ${Math.round(r.part_reels * 100)} % | ${r.meilleurs[0] ? `${r.meilleurs[0].format}, ${r.meilleurs[0].likes} likes : « ${r.meilleurs[0].accroche.replace(/\|/g, '/').slice(0, 70)} »` : '-'} |`).join('\n')}
 ` : ''}`;
 }

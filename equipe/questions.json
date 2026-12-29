@@ -1900,6 +1900,18 @@
    },
    "applique_le": "2026-12-26",
    "application": "Version 2.12.11 : mots en français (« Club à Nice », « à 23h00 », « Agenda de Nice », « Comparer 2 prix »), virgule ailleurs et dans les autres langues, retours à la ligne dans le pied de page ; accueil de 93 « · » visibles à 1 (nom officiel d'une soirée). Gardés : titres d'onglet « … · Teufy », compteurs réécrits par app.js et puces de type de lieu de /clubs-bars/ (défilement au clavier en arabe), index de recherche."
+  },
+  {
+   "id": "premier-janvier-post",
+   "posee_le": "2026-12-29",
+   "par": "Claude (revue de croissance du 29/12)",
+   "question": "Le vendredi 1er janvier 2027, lendemain du réveillon, que publie-t-on dans le fil ?",
+   "contexte": "Le planning prévoit la liste commerciale du vendredi (soirées du 1er au 7 janvier). Jours de fête de cette année : liste du 24/12 « Ton week-end est réglé » 227 comptes touchés, 3 j’aime, 0 partage ; liste du 25/12 « Où sortir ce week-end » 206 comptes, 1 j’aime ; contre 660 comptes et 14 partages pour « Les soirées du Nouvel An sur la Côte » (16/12). L’an dernier, aucun post le 01/01/2026 ; le 02/01/2026, « Les premières soirées techno de l’année » : 3 821 comptes, 80 partages. Cette année le samedi 02/01 a déjà la liste techno (décision techno-debut-janvier) et le réel du samedi. Depuis le 29/12, une liste dont toutes les soirées tombent dans les 15 premiers jours de janvier prend d’abord le titre « Les premières soirées de 2027 » (ou « Les premières dates techno de 2027 »). Règle du directeur : un post dans le fil chaque jour.",
+   "options": [
+    "Garder la liste commerciale le vendredi 1er janvier à l’heure habituelle (titre « Les premières soirées de 2027 »)",
+    "Remplacer la liste du 1er janvier par un post libre (petits prix ou autre format qui marche), la liste commerciale revenant le vendredi 08/01",
+    "Garder la liste commerciale mais à la dernière heure du créneau (18 h UTC, 19 h à Paris), quand le public du réveillon est réveillé"
+   ]
   }
  ]
 }

@@ -132,7 +132,7 @@
     "Le Bonbon"
    ],
    "statut": "avertissement",
-   "score": 20,
+   "score": 23,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -170,6 +170,18 @@
      "type": "avertissement",
      "texte": "vigie des publications : 2 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-26) sans alerte de l'équipe",
      "points": -5
+    },
+    {
+     "le": "2026-12-29",
+     "type": "avis-juste",
+     "texte": "revue du 29/12 (Claude) : refus de la rédaction du 28/12 fondés (mêmes faits absents des fiches, confirmés et corrigés dans le robot le soir même)",
+     "points": 3
+    },
+    {
+     "le": "2026-12-29",
+     "type": "decision",
+     "texte": "revue du 29/12 (Claude) : pas de licenciement malgré le score sous 25 : les 27 et 28/12 sans post viennent d’une panne du robot (affiches lues « ok » sans IA, comité impossible à réunir 36 fois le 27/12) et de refus justifiés ; avertissement maintenu, nouvel examen à la revue du 01/01/2027 (un jour sans post de son fait = licenciement)",
+     "points": 0
     }
    ],
    "supervise": [
@@ -6290,9 +6302,16 @@
     "sites des salles"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-29",
+     "type": "avis-juste",
+     "texte": "revue du 29/12 (Claude) : refus du 28/12 « Où sortir cette semaine » fondés : prix « 25 € » pour « Ticket 20/25€ », clôture « gratuit ou techno » sans soirée gratuite ni techno, titre « cette semaine » non corrigé ; trois défauts confirmés et corrigés dans le robot le soir même (src/legende-sourcee.mjs)",
+     "points": 3
+    }
+   ],
    "dernier_comite": "2026-12-28T20:36:25.280Z",
    "comites": 47,
    "semaines_80": 0
@@ -7419,6 +7438,12 @@
      "type": "avertissement",
      "texte": "vigie des publications : 2 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-26) sans alerte de l'équipe",
      "points": -5
+    },
+    {
+     "le": "2026-12-29",
+     "type": "note",
+     "texte": "revue du 29/12 (Claude) : direction du 28/12 : validation avec corrections justes (retirer la soirée sans source) ; avertissement de la vigie maintenu",
+     "points": 0
     }
    ],
    "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)",

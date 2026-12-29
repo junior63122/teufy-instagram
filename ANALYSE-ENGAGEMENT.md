@@ -1,5 +1,92 @@
 # Journal des revues de croissance
 
+## Revue du 29/12/2026 (mardi, tâche programmée)
+Sources : apprentissage.json (mesures du 29/12 à 2 h 55), RAPPORT.md, contenus/controle-publication.json, equipe/ (comités des
+26 au 28/12, réunions du 28/12, propositions, questions, site, fonctionnement, effectif), tendances-auto.json (relevé du 29/12,
+61 comptes, tous lisibles). Avis de l'équipe : personnages simulés, pas de vraies personnes.
+
+**En bref** : semaine la plus faible du mois. Les trois posts mesurés depuis la dernière revue font 206 à 612 comptes, aucun
+partage, aucun abonné gagné. Aucun post dans le fil les 27 et 28/12 (panne, voir plus bas). Les abonnés reculent à nouveau :
+14 355 (25/12) → 14 348 (29/12).
+
+| Post (date) | Comptes touchés | J'aime | Comm. | Partages | Enreg. | Abonnés gagnés | Note /100 |
+|---|---|---|---|---|---|---|---|
+| « Ton week-end est réglé » 24/12 | 227 | 3 | 0 | 0 | 0 | 0 | 17 |
+| « Où sortir ce week-end » 25/12 | 206 | 1 | 0 | 0 | 0 | 0 | 9 |
+| Réel « Après 3 jours de repas de famille » 26/12 | 612 | 3 | 0 | 0 | 0 | - | 13 |
+| 27/12 et 28/12 | aucun post | | | | | | |
+
+| Repère | 17-23/12 (8 posts) | 24-26/12 (3 posts) | Évolution |
+|---|---|---|---|
+| Comptes touchés par post (moyenne) | 453 | 348 | en baisse |
+| Partages | 17 | 0 | en baisse |
+| Abonnés gagnés (posts mesurés) | 7 | 0 | en baisse |
+| Interactions / comptes touchés (j'aime + comm. + partages) | 2,0 % | 0,7 % | en baisse |
+| Abonnés en fin de période | 14 355 (23/12) | 14 348 (29/12) | −7 |
+
+- **Points ouverts de la revue du 25/12** :
+  1. Posts des 24, 25 et 26/12 : tous faibles. Le réel du samedi garde la portée (612, au-dessus de 600 de justesse) mais n'engage
+     plus du tout (3 j'aime contre 16 pour celui du 19/12, 912 comptes). Les deux listes de fête (veille et jour de Noël) à titre
+     générique sont nos plus mauvais posts du mois. Hypothèses : public absent des réseaux les 24-25/12, et titres sans moment
+     (« Ton week-end est réglé ») ; les listes à moment précis du mois (« Les soirées du Nouvel An sur la Côte », 660 comptes et
+     14 partages ; « Ton 31 décembre sur la Côte », 616) font deux à trois fois mieux. On ne peut pas séparer les deux causes.
+  2. Abonnés : la stabilité n'a pas tenu (−7 en 4 jours, dont deux jours sans post).
+  3. Vote contre pour « source_illisible » : réglé. 5 avis sur 2 168 l'ont encore cité du 26 au 28/12. Les refus du 28/12 portaient
+     sur de vrais faits absents des fiches (prix « 25 € » pour « Ticket 20/25€ », clôture « gratuit ou techno » sans soirée gratuite
+     ni techno, titre « cette semaine » non corrigé) : fondés, corrigés dans le robot le soir même (`src/legende-sourcee.mjs`).
+  4. Liste techno de début janvier : tranchée le 25/12 (`techno-debut-janvier`), au planning le samedi 02/01. Liste du Nouvel An du
+     30/12 : au planning (`nouvel_an_listes`), 8 soirées du 31/12 avec affiche étaient prêtes le 28/12, non montrées depuis 10 jours.
+- **Panne des 27 et 28/12** : le 27/12, comité « impossible à réunir » 36 fois (IA indisponible) ; le 28/12, Gemini sans crédit lu
+  comme « affiche conforme », trop peu de soirées avec affiche, puis trois refus fondés de « Où sortir cette semaine ». Corrigé le
+  28/12 au soir (légendes vérifiées contre les fiches, 642eef4d043) et le 29/12 au matin (contrôle des affiches sans IA, 99058b78a4d).
+  Le commit « Teufy Instagram : publié (auto) » du 28/12 à 20 h 38 n'a rien publié (le contrôle du soir note « PAS PUBLIÉ »).
+- **Post du 29/12** (libre, prévu vers 18 h UTC) : à 10 h 13 UTC, pas encore préparé, ce qui est normal : la fenêtre du comité
+  (6 h avant) s'ouvre au passage de 12 h UTC. Aucun problème persistant trouvé dans la chaîne de préparation ; état
+  PENDING_VERIFICATION, relu au contrôle du soir (20 h 37).
+
+**Concurrents** (relevé du 29/12, 61 comptes, aucun illisible) : les réels restent en tête (score 202 contre 97 aux carrousels et 40
+aux images). Les clubs et collectifs locaux engagent 0,5 à 4 % de leurs abonnés par post (@la_techno_toulonnaise 4,19 %,
+@prizmeconcept 3,66 %, @downtown.nice 2,16 %, @le_bonbon_nice 0,61 %) ; Teufy, sur ses 20 derniers posts : 4 j'aime et 0
+commentaire en médiane, soit 0,03 % de ses 14 348 abonnés. Nos abonnés sont très peu actifs : la croissance passera par les
+partages et la portée hors abonnés, pas par la base actuelle. Leurs meilleurs posts de la période : la grosse date du réveillon
+avec son affiche (@sowetolesprit « Caribbean Royal 2027, le 31 »), les annonces de programmation, les concours. Rien de neuf à
+copier sans inventer. Compétence `marketing:performance-report` utilisée pour la structure de cette revue ;
+`marketing:competitive-brief` non lancée (relevé automatique suffisant, aucune nouvelle source).
+
+**Mesures prises** :
+1. **Titre « premières … de l'année »** : toute liste dont toutes les soirées tombent dans les 15 premiers jours de janvier prend
+   d'abord le titre « Les premières dates techno de 2027 » (techno) ou « Les premières soirées de 2027 » (commerciale), sur le modèle
+   du meilleur post hors concours de l'an dernier (« Les premières soirées techno de l'année », 02/01/2026 : 3 821 comptes,
+   80 partages). Le contrôle de cohérence refuse ce titre si une soirée sort de cette période ou si l'année écrite n'est pas la
+   bonne (`titresDebutAnnee`, `periodeTitre`, `src/coherence.mjs` ; `src/run.mjs` ; test `tests/revue-2912.test.mjs`). Concerne la
+   liste techno du 02/01 et la liste commerciale du 01/01.
+2. **Tableau des concurrents** (`src/tendances.mjs`) : une ligne « Teufy (nous) » pour se situer, et les comptes aux likes masqués
+   (@partiful, @dicefm, @jokerplay17 sortaient à 0 %) marqués « likes masqués » et rangés en fin de tableau ; le comité reçoit les
+   15 comptes les mieux classés au lieu de 15 pris au hasard (`src/equipe-robot.mjs`). Test `tests/tendances-reperes.test.mjs`.
+3. Question posée au comité (`premier-janvier-post`) : que publier le vendredi 1er janvier, lendemain du réveillon (garder la
+   liste, la remplacer par un post libre, ou la garder à 19 h à Paris) ; chiffres des 24 et 25/12 et de l'an dernier joints.
+4. Planning gardé : 29/12 post libre, 30/12 dernière liste du Nouvel An (titre « Les soirées du Nouvel An », le meilleur du mois),
+   31/12 post libre, 02/01 liste techno et réel du samedi. Propositions retenues de la salle de rédaction : les listes techno du
+   31/12 au 16/01 (Léa Laurent, Diego Colombo, Lilou Mercier) sont couvertes par la liste du 02/01 ; « 31/12 : 3 plans, 3 budgets,
+   zéro regret » (Agathe Dupuis) et « 31/12 : La Techno ou le Dancefloor ? » (Arthur Guerin) non reprises : la liste du 30/12
+   montre jusqu'à 8 soirées, un titre à « 3 plans » serait faux, et la liste mêle des soirées sans style techno sur leur fiche.
+   Aucune question ni point du site ou du fonctionnement retenu en attente d'application.
+
+**Équipe marketing** (avis simulés, pas de vraies personnes) :
+- Justine Torres (vérification) +3 et Diego Sow (rédaction en chef) +3 : refus du 28/12 fondés, avis justes ;
+- Diego Sow reste sous avertissement (score 23) : pas de licenciement, les deux jours sans post viennent de la panne du robot et de
+  refus justifiés ; nouvel examen vendredi 01/01, un jour sans post de son fait vaudra licenciement ;
+- Rayan Gomez (direction) : validation du 28/12 avec des corrections justes ; avertissement de la vigie maintenu ;
+- les avis sur les posts des 24, 25 et 26/12 (validés par le comité, mesurés le 29/12) seront notés par le bilan automatique de la
+  prochaine réunion (`noterAvis`) : pas de double notation à la main ;
+- 186 personnages en poste : 181 actifs, 3 sous avertissement, 2 suspendus jusqu'au 03/01 (Quentin Diallo, Emma Diallo) ; 1 licencié (remplacé).
+
+**Prochaine revue (vendredi 01/01/2027)** :
+1. posts des 29, 30 et 31/12 : un post chaque jour, sans panne ? la liste du Nouvel An du 30/12 refait-elle au moins 600 comptes ?
+2. abonnés : la baisse (−7 en 4 jours) continue-t-elle ?
+3. réponse du comité sur le 1er janvier (`premier-janvier-post`) et titre réel de la liste techno du 02/01 ;
+4. tableau des concurrents : likes masqués bien repérés au relevé du 30/12 ; écart de taux Teufy / clubs locaux.
+
 ## Revue du 25/12/2026 (vendredi, tâche programmée)
 Sources : apprentissage.json (mesures du 25/12 à 2 h 28), RAPPORT.md, historique.json, equipe/ (comités du 24/12, réunion
 d'amélioration du 24/12, questions, site, fonctionnement), tendances-auto.json (relevé du 25/12, 61 comptes).

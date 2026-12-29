@@ -1626,8 +1626,14 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, alter
           : P.cle === 'mois' ? [`Où sortir en [${P.mois}]`, `${nb} dates à ne pas rater en [${P.mois}]`]
           : [`${nb} soirées à ne pas [rater]`, `${nb} sorties qu'on [valide]`];
         if (edition === 'techno') T.splice(0, T.length, ...(P.cle === 'mois' ? [`La techno en [${P.mois}]`, `Les dates techno de [${P.mois}]`, `${nb} soirées techno en [${P.mois}]`] : [`${nb} dates techno à ne pas [rater]`, `Les dates techno à [bloquer]`, `Ça tape [fort] ${P.label}`]));
+        // 29/12/2026 (revue de croissance) : l'an dernier, « Les premières soirées techno de l'année » (02/01/2026) a touché 3 821
+        // comptes avec 80 partages, et nos titres génériques de fin décembre (« Ton week-end est réglé », « Où sortir ce week-end »)
+        // 206 à 227. Toutes les soirées gardées dans les 15 premiers jours de janvier : titre « premières … de l'année » d'abord
+        // (contrôlé par periodeTitre, src/coherence.mjs).
+        const { titresDebutAnnee } = await import('./coherence.mjs');
+        const annee = titresDebutAnnee(avecImage.map((e) => e.start), edition);
         // 17/12/2026 : jamais le titre d'une des 9 dernières cases de la grille (src/titres.mjs).
-        titreFlash = titreFrais([titreFlash, ...alternatives, ...(alternatives.length ? [] : [...T.slice(sem % T.length), ...T])], hist);
+        titreFlash = titreFrais([titreFlash, ...alternatives, ...(alternatives.length ? [] : [...annee, ...T.slice(sem % T.length), ...T])], hist);
         question ||= edition === 'tekno' ? `Tu vas raver [où] ${P.label} ?` : `Tu vas [où] ${P.label} ?`;
         rubrique ||= edition === 'tekno' ? "Édition Tekno · Côte d'Azur" : undefined;
         chosen.titrePost = titreFlash.replace(/[[\]]/g, '');
