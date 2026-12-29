@@ -32,7 +32,7 @@ test('panel8 : page de soirée retirée : nom dans le titre et le h1, même vill
   assert.deepEqual(soireesProches({ soirees, id: 'x', ville: 'Nice', lieu: 'Le Dix-Huit', styles: ['techno'], now }).map((x) => x.id), ['nice-meme-lieu', 'nice-autre']);
   for (const l of LANGUES) {
     const r = pageAncienneFiche({ lang: l, rel: '../../', id: 'afterwork-06-nice-2026-12-16', nom: 'Afterwork 06', ville: 'Nice', soirees, now }).replace(/\u00a0/g, ' ');
-    const t = TXT[l].retireeNom('Afterwork 06').replace(/'/g, '&#39;');
+    const t = TXT[l].retireeNom('Afterwork 06').replace(/'/g, /^(fr|en|it|es)$/.test(l) ? '’' : '&#39;');
     assert.ok(r.includes(`<h1>${t}</h1>`), l);
     assert.ok(r.includes(`<title>${t}, Nice | Teufy</title>`), `${l} titre`); // tour 9 : le lieu aussi
     assert.doesNotMatch(r, /soiree\/cannes\//, l);

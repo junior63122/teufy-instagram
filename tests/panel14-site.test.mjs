@@ -156,7 +156,7 @@ test('panel14 (coordination) : affiche-programme : texte alternatif et légende 
   assert.equal(altProgramme("L'Antre", 'fr'), txt);
   assert.match(m, /alt="Programme de L&#39;Antre"/);
   assert.doesNotMatch(m, /alt="Affiche : X-Mas Party/);
-  assert.match(m, /<figcaption class="legende-programme">Programme de L&#39;Antre<br><a class="lien" [^>]*>Voir le programme en grand<\/a><\/figcaption><\/figure><p class="envoie-affiche">/); // panel tour 15 : petit programme sous le billet);
+  assert.match(m, /<figcaption class="legende-programme">Programme de L’Antre<br><a class="lien" [^>]*>Voir le programme en grand<\/a><\/figcaption><\/figure><p class="envoie-affiche">/); // panel tour 15 : petit programme sous le billet);
   for (const l of LANGUES) assert.ok(altProgramme("L'Antre", l).includes("L'Antre"), l);
   assert.doesNotMatch(P.carte(s, { t, base: '../', lang: 'fr' }), /0214d976558b/); // panel tour 15 : jamais dans une carte
 });

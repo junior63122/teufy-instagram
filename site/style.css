@@ -111,6 +111,7 @@ img.hero-photo{animation:zoom 22s ease-in-out infinite alternate}
 .groupe button{flex:none;font:inherit;font-size:0.875rem;font-weight:700;color:var(--creme);background:var(--nuit2);border:1.5px solid #ffffff22;border-radius:999px;padding:7px 14px;cursor:pointer;transition:background .2s,color .2s,transform .15s}
 .groupe button:hover{border-color:#ffffff55}
 .groupe button:active{transform:scale(.95)}
+.ico-fav{vertical-align:-3px;margin-inline-end:6px}
 .groupe button.actif{background:var(--creme);color:var(--nuit);border-color:var(--creme)}
 @media(min-width:760px){.filtres{position:sticky;top:var(--barre)}}
 

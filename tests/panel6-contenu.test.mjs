@@ -45,7 +45,7 @@ test('panel6 : accès fauteuil, jamais « appelle le lieu » sans numéro ; cont
   const L = { nom: 'Le Club Test', slug: 'le-club-test', instagram: 'leclubtest', type: 'club', ville: 'Nice' };
   assert.match(main(fiche(SA, 'fr', [L])), /infos-nc acces-court">[^]*?<a href="https:\/\/www\.instagram\.com\/leclubtest\/"[^>]*title="@leclubtest" aria-describedby="acces-etat">demander au lieu<\/a>/);
   assert.match(main(fiche(SA, 'fr', [{ ...L, instagram: '' }])), /infos-nc acces-court">[^]*?<a href="\.\.\/\.\.\/clubs-bars\/le-club-test\/"[^>]*>demander au lieu/);
-  assert.match(main(fiche({ ...SA, instagram: 'orga_x' })), /infos-nc acces-court">[^]*?<a href="https:\/\/www\.instagram\.com\/orga_x\/"[^>]*>demander à l&#39;organisateur/);
+  assert.match(main(fiche({ ...SA, instagram: 'orga_x' })), /infos-nc acces-court">[^]*?<a href="https:\/\/www\.instagram\.com\/orga_x\/"[^>]*>demander à l’organisateur/);
   assert.match(ligneAcces(S0, { t: TXT.en, lang: 'en', base: '../../' }), /infos-nc acces-court"><span class="acces-etat" id="acces-etat">Wheelchair access: not checked by Teufy yet<\/span>[^]*?<a href="(?:mailto:[^"]+|\.\.\/\.\.\/en\/accessibilite\/)"[^>]*>(?:ask us|learn more)</);
 });
 
@@ -62,7 +62,7 @@ test('panel6 : ancienne fiche retirée = vraie page (titre, message, bouton), 6 
     const r = pageAncienneFiche({ lang: l, rel: l === 'fr' ? '../../' : '../../../', cible: '#agenda', nom: 'Soirée Test', ville: 'Nice', id: 'soiree-test-2026-12-12' });
     assert.doesNotMatch(r, /<title>Teufy<\/title>/, l);
     assert.match(r, /<title>[^<]{12,} \| Teufy<\/title>/, l);
-    assert.ok(r.replace(/\u00a0/g, ' ').includes(`<h1>${TXT[l].retireeNom('Soirée Test').replace(/'/g, '&#39;')}</h1>`), l); // panel tour 8 : la soirée est nommée
+    assert.ok(r.replace(/\u00a0/g, ' ').includes(`<h1>${TXT[l].retireeNom('Soirée Test').replace(/'/g, /^(fr|en|it|es)$/.test(l) ? '’' : '&#39;')}</h1>`), l); // panel tour 8 : la soirée est nommée
     assert.ok(r.includes(TXT[l].retireeAgenda), l);
     assert.match(r, /<meta name="robots" content="noindex">/);
     assert.doesNotMatch(r, /http-equiv="refresh"/); // panel tour 7 : plus de renvoi automatique (axe meta-refresh)
@@ -75,7 +75,7 @@ test('panel6 : ancienne fiche retirée = vraie page (titre, message, bouton), 6 
   const ren = pageAncienneFiche({ cible: 'soiree/autre-2026-12-31/' });
   assert.match(ren, /http-equiv="refresh" content="0; url=\.\.\/\.\.\/soiree\/autre-2026-12-31\/"/);
   assert.match(ren, /<link rel="canonical" href="https:\/\/[^"]+\/soiree\/autre-2026-12-31\/">/); // panel tour 7 : adresse complète
-  assert.equal(nomAncienneFiche(main(fiche({ ...S, nom: "L'Antre & co" })).replace(/^/, '')), "L'Antre & co");
+  assert.equal(nomAncienneFiche(main(fiche({ ...S, nom: "L'Antre & co" })).replace(/^/, '')), 'L’Antre & co'); // 29/12/2026 : apostrophe typographique dans le titre affiché
   assert.equal(cibleRedirection('autre-soiree-2026-12-12', { ville: 'Toulon' }), '#agenda');
   assert.match(site, /const html = pageAncienneFiche\(\{ lang: l, rel, cible: c0/);
 });

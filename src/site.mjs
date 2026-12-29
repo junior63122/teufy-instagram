@@ -3387,6 +3387,9 @@ const ICO_ONGLET = {
   chercher: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>', favoris: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
   menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
 };
+// 29/12/2026 (décision du fondateur) : le « ♥ » du filtre « Favoris » devient une petite icône de cœur au trait (même tracé que
+// l'onglet Favoris), cachée des lecteurs d'écran : le bouton est nommé par son texte et son aria-label.
+const ICO_FAV = `<svg class="ico-fav" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICO_ONGLET.favoris}</svg>`;
 // 08/12/2026 (panel tour 4) : « Terms : », « Getting there : », « Save : » : l'espace avant les deux-points est de la
 // typographie française, appliquée par erreur aux autres langues (gabarits communs et traductions du cache). Sur les pages
 // étrangères, l'espace avant « : » est retiré du HTML (textes et attributs), jamais dans les scripts ni les styles.
@@ -3406,7 +3409,12 @@ export const SAUT_SOIREES = { fr: 'Aller aux soirées', en: 'Skip to the parties
 export const compacterBlancs = (h) => String(h).replace(/>\n[ \t]+</g, '>\n<');
 // Année du « © » du pied de page (heure de Paris, au moment de la construction du site).
 const ANNEE_DROITS = Number(new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric' }).format(new Date()));
-function gabarit(o) { return mutualiserSvg(deuxPointsEtrangers(compacterBlancs(gabarit0(o)), o.lang)); }
+// 29/12/2026 (relecture des textes affichés, décision du fondateur « okay go ») : apostrophes typographiques « ’ » dans le texte
+// affiché (entre les balises), en français, anglais, italien et espagnol. Jamais dans les attributs, les scripts, les styles,
+// les champs de saisie ni le code : seuls les nœuds de texte changent.
+export const apostrophesCourbes = (html, lang) => (!/^(fr|en|it|es)$/.test(lang) ? html : String(html).split(/(<(script|style|textarea|pre|code)\b[\s\S]*?<\/\2>)/i)
+  .map((x, i) => (i % 3 === 1 ? x : i % 3 === 2 ? '' : x.replace(/(^|>)([^<]+)/g, (m, a, txt) => `${a}${txt.replace(/&#39;|&#x27;|&apos;|'/g, '’')}`))).join(''));
+function gabarit(o) { return mutualiserSvg(apostrophesCourbes(deuxPointsEtrangers(compacterBlancs(gabarit0(o)), o.lang), o.lang)); }
 // 09/12/2026 (panel tour 11 : /ce-soir/ trop lourde, 414 icônes identiques recopiées) : une icône SVG répétée au moins 3 fois
 // est écrite une seule fois (symbole en tête de page) puis appelée par <use>. Rendu identique, page bien plus légère.
 export function mutualiserSvg(html, { min = 3 } = {}) {
@@ -3711,7 +3719,7 @@ function agenda(soirees, { t, base, lang, filtresVille = true, filtreStyle = tru
   const jours = (une ? `<section class="jour jour-une" data-jour="${une.jour}"><h2>${esc(`${A_L_AFFICHE[lang] || A_L_AFFICHE.fr}${DEUXP(lang)}${dateLongue(`${une.jour}T12:00:00Z`, t)}`)}</h2><div class="grille">${carte(une, { t, base, lang, enListe: true })}</div></section>\n` : '') + entrees.map(([jour, l, j2]) => `<section class="jour${j2 ? ' jours-ouverture' : ''}" data-jour="${jour}"${j2 ? ` data-jours="${jour} ${j2}"` : ''}><h2>${esc(titreJours(jour, j2))}</h2><div class="grille">${l /* panel tour 19 : deux jours ouverts ensemble (« Jeudi 10 et vendredi 11 ») : la 1re carte est aussi une carte avec visuel ; les autres gardent l'ordre des jours, chaque carte porte sa date */.map((s) => carte(s, { t, base, lang, enListe: true })).join('\n')}</div></section>`).join('\n');
   // Chaque filtre est un menu déroulant (une seule barre sur ordinateur) ; dans la feuille mobile, ils sont tous ouverts.
   const TITRES = { quand: t.quandL, moment: t.momentL, ville: t.ou, style: t.stylesL, prix: t.prixL, acces: t.accesL, tri: t.trierL };
-  const groupe = (f, valeurs, libelles) => `<details class="filtre" data-bloc="${f}"><summary><span>${esc(TITRES[f])}</span><b class="choix">${esc(libelles[0])}</b></summary><div class="groupe" data-filtre="${f}">${valeurs.map((v, i) => `<button type="button"${i ? '' : ' class="actif"'} data-v="${v}">${esc(libelles[i])}</button>`).join('')}</div></details>`;
+  const groupe = (f, valeurs, libelles) => `<details class="filtre" data-bloc="${f}"><summary><span>${esc(TITRES[f])}</span><b class="choix">${esc(libelles[0])}</b></summary><div class="groupe" data-filtre="${f}">${valeurs.map((v, i) => `<button type="button"${i ? '' : ' class="actif"'} data-v="${v}"${v === 'favoris' ? ` aria-label="${esc(libelles[i])}">${ICO_FAV}` : '>'}${esc(libelles[i])}</button>`).join('')}</div></details>`;
   const styles = STYLES_MUSIQUE.map((x) => x.cle).filter((k) => soirees.some((s) => s.styles.includes(k)));
   return `<section id="agenda" class="agenda">
   <div class="filtres-place"><div class="filtres" role="toolbar" aria-label="${esc(t.js.filtres)}">
@@ -6215,13 +6223,18 @@ export function aliasActus(lues = [], { actus = [], ecartees = [] } = {}) {
     for (const id of [a.id, ...(a.anciens || [a.ancien])]) if (id && !gardees.has(id) && !m.has(id)) m.set(id, cible); }
   return m;
 }
+// 29/12/2026 (relecture des textes affichés : « WAZA™ 👻 » dans l'actu Multi Prizme II, nom d'un compte vérifié repris dans la
+// liste des artistes) : aucun emoji dans les actus générées, même règle que les légendes (src/captions.mjs, directeur, 19/11/2026).
+// Le filtre passe après le remplacement des pseudos par les noms des comptes ; l'espace laissé avant une virgule est retiré.
+const EMOJI_ACTU = /(\p{Extended_Pictographic}|\p{Regional_Indicator}|[\u{1F3FB}-\u{1F3FF}\u{FE0F}\u{20E3}\u{200D}])/gu;
+export const sansEmojiActu = (t) => String(t).replace(EMOJI_ACTU, '').replace(/[ \t]{2,}/g, ' ').replace(/[ \t]+([,.)])/g, '$1').trim();
 export function actuSure(a = {}, noms = {}) {
-  const txt = (v, n = 400) => (typeof v === 'string' ? v.slice(0, n) : ''), lisible = (v, n) => sansPseudo(txt(v, n), noms);
+  const txt = (v, n = 400) => (typeof v === 'string' ? v.slice(0, n) : ''), lisible = (v, n) => sansEmojiActu(sansPseudo(txt(v, n), noms));
   return {
     cle: txt(a.cle, 200), date: txt(a.date, 40), ajout: txt(a.ajout, 40), type: txt(a.type, 40),
     importance: Number.isFinite(a.importance) ? a.importance : 0, source: /^https?:\/\//.test(a.source || '') ? txt(a.source, 500) : '',
     image: /^https:\/\//.test(a.image || '') ? txt(a.image, 1000) : '', titre: sansAdjectifCreux(lisible(a.titre, 200)), titreOrigine: lisible(a.titre, 200), chapo: sansRemplissage(lisible(a.chapo, 600)),
-    paragraphes: Array.isArray(a.paragraphes) ? a.paragraphes.filter((x) => typeof x === 'string').slice(0, 6).map((x) => phrasesSures(sansPseudo(x.slice(0, 1500), noms), a)).filter(Boolean) : [],
+    paragraphes: Array.isArray(a.paragraphes) ? a.paragraphes.filter((x) => typeof x === 'string').slice(0, 6).map((x) => phrasesSures(sansEmojiActu(sansPseudo(x.slice(0, 1500), noms)), a)).filter(Boolean) : [],
     ville: txt(a.ville, 60),
   };
 }
@@ -6365,7 +6378,7 @@ ${blocPros(ctx)}`;
 function page404(t) {
   const B = new URL(URL_SITE).pathname; // « / » sur le domaine propre, « /teufy-instagram/ » sur GitHub Pages
   return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(t.e404)} | Teufy</title><meta name="robots" content="noindex"><link rel="icon" type="image/png" sizes="64x64" href="${B}site/img/favicon-fond-64.png"><link rel="stylesheet" href="${B}site/style.min.css"></head>
-<body><main class="page-404"><a href="${B}"><img src="${B}site/img/logo-200.webp" alt="Teufy" width="96" height="79"></a><h1>4<em>0</em>4</h1>${LANGUES.map((l) => `<div class="l404" lang="${l}"${l === 'ar' ? ' dir="rtl"' : ''} data-titre="${esc(`${TXT[l].e404 || t.e404} · Teufy`)}"${l === 'fr' ? '' : ' hidden'}><p>${esc(TXT[l].e404p || t.e404p)}</p><p><a class="bouton" href="${B}${pre(l)}#agenda">${esc(TXT[l].e404b || t.e404b)}</a></p></div>`).join('')}
+<body><main class="page-404"><a href="${B}"><img src="${B}site/img/logo-200.webp" alt="Teufy" width="96" height="79"></a><h1>4<em>0</em>4</h1>${LANGUES.map((l) => `<div class="l404" lang="${l}"${l === 'ar' ? ' dir="rtl"' : ''} data-titre="${esc(`${TXT[l].e404 || t.e404} | Teufy`)}"${l === 'fr' ? '' : ' hidden'}><p>${esc(TXT[l].e404p || t.e404p)}</p><p><a class="bouton" href="${B}${pre(l)}#agenda">${esc(TXT[l].e404b || t.e404b)}</a></p></div>`).join('')}
 <p class="langues-pied">${LANGUES.map((l) => `<a href="${B}${pre(l)}" hreflang="${l}" lang="${l}">${esc(TXT[l].nom)}</a>`).join(', ')}</p></main><script src="${B}site/page-404.js" defer></script></body></html>
 `;
 }

@@ -36,7 +36,7 @@ test('panel10 1 : /nouvel-an/ (page d\'un seul jour) : réservables avec vraie a
 test('panel10 2 : jamais de gros bouton corail sans billetterie : « Billets pas encore annoncés » en contour, compte du lieu, pas de barre collante', () => {
   const sans = fiche(S({ affiche: '', lieu: 'Le Dix-Huit' }), [{ nom: 'Le Dix-Huit', slug: 'le-dix-huit', instagram: 'leclub_nice', ville: 'Nice' }]);
   assert.doesNotMatch(sans, /Rechercher sur le web|google\.com\/search/);
-  assert.match(sans, /<p class="fiche-cle-actions"><span class="pas-billets">Billets pas encore annoncés<\/span><a class="lien-orga" href="https:\/\/www\.instagram\.com\/leclub_nice\/"[^>]*>Suivre l&#39;annonce sur @leclub_nice<\/a>/);
+  assert.match(sans, /<p class="fiche-cle-actions"><span class="pas-billets">Billets pas encore annoncés<\/span><a class="lien-orga" href="https:\/\/www\.instagram\.com\/leclub_nice\/"[^>]*>Suivre l’annonce sur @leclub_nice<\/a>/);
   assert.doesNotMatch(sans, /class="barre-billets"/);
   // Publication Instagram connue : « Infos » en contour (plus en corail), pas de barre collante.
   const infos = fiche(S({ url: 'https://www.instagram.com/p/abc/' }));
@@ -68,7 +68,7 @@ test('panel10 3 : « Tu organises » prérempli (organisateur, Instagram, ville)
   assert.doesNotMatch(fiche(s), /envoie-affiche/);
   const s2 = { ...s, organisateur: 'Collectif Test', instagram: 'collectif_test_31' };
   const sansAff = fiche(s2);
-  assert.match(sansAff, /<p class="envoie-affiche">Tu as l&#39;affiche[\s\u00a0]\? <a href="\.\.\/\.\.\/partenaires\/\?soiree=X-Mas\+Party[^"]*&amp;affiche=1#contact">Envoie-la<\/a><\/p>/);
+  assert.match(sansAff, /<p class="envoie-affiche">Tu as l’affiche[\s\u00a0]\? <a href="\.\.\/\.\.\/partenaires\/\?soiree=X-Mas\+Party[^"]*&amp;affiche=1#contact">Envoie-la<\/a><\/p>/);
   assert.doesNotMatch(fiche({ ...s, affiche: 'site/affiches/x.jpg', dims: [1080, 1350] }), /envoie-affiche/);
   for (const lg of LANGUES) { assert.equal(ENVOIE_AFFICHE[lg].length, 2, lg); assert.ok(F.MESSAGE_AFFICHE[lg], lg); assert.match(lienEnvoieAffiche(s2, { lang: lg }), /affiche=1#contact/); assert.equal(lienEnvoieAffiche(s, { lang: lg }), ''); }
   assert.match(app, /if \(q\.get\('affiche'\) === '1'\) mettre\('message'/);

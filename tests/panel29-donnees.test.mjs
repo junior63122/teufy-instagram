@@ -90,7 +90,7 @@ test('panel29 2b : actu d\'une date absente de l\'agenda : lien vers le lieu et 
   assert.ok(datesAVenirSansFiche(a, new Date('2026-12-09T12:00:00Z')).includes('2026-12-11'));
   assert.deepEqual(datesAVenirSansFiche({ ...a, soiree: 'x' }, new Date('2026-12-09T12:00:00Z')), []);
   const html = P.pageActu({ ...ctx(), a, actus: [a], lieux, now: new Date('2026-12-09T12:00:00Z') });
-  assert.match(html, /actu-agenda[^>]*>Cette date n&#39;est pas encore dans l&#39;agenda Teufy/, 'phrase « pas encore dans l\'agenda »');
+  assert.match(html, /actu-agenda[^>]*>Cette date n’est pas encore dans l’agenda Teufy/, 'phrase « pas encore dans l\'agenda »');
   assert.match(html, /href="\.\.\/clubs-bars\/naya-club-cannes\/"/);
   assert.match(P.pageActu({ ...ctx('en'), a, actus: [a], lieux, now: new Date('2026-12-09T12:00:00Z') }), /not in the Teufy listings yet/);
 });

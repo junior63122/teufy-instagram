@@ -34,7 +34,7 @@ test('panel7 : soirée retirée = page du site (menu, pied de page), nom, date, 
     assert.match(r, /<meta name="teufy-ancienne-fiche" content="retiree">/, l);
     assert.match(r, /<header class="barre">/, l);
     assert.match(r, /<footer>/, l);
-    assert.ok(r.replace(/\u00a0/g, ' ').includes(`<h1>${esc(TXT[l].retireeNom('Vieille Soirée'))}</h1>`), l); // panel tour 8 : nom dans le titre
+    assert.ok(r.replace(/\u00a0/g, ' ').includes(`<h1>${esc(TXT[l].retireeNom('Vieille Soirée')).replace(/&#39;/g, /^(fr|en|it|es)$/.test(l) ? '’' : '&#39;')}</h1>`), l); // panel tour 8 : nom dans le titre
     assert.match(r, /class="retiree-infos">[^<]*19[^<]*Le Club, Nice</, l);
     assert.equal((r.match(/<article class="carte/g) || []).length, 2, l);
     assert.ok(r.includes(`soiree/b-2026-12-14/`), l);
@@ -68,7 +68,7 @@ test('panel7 : « CGU · CGV » traduits dans le pied de page des 5 autres langu
   for (const l of LANGUES) {
     const g = P.gabarit({ lang: l, t: TXT[l], titre: 'T', description: 'D', chemin: 'x/', base: '../', corps: '<p>c</p>', compte: '@teufy_official' });
     const pied = g.slice(g.indexOf('<footer>'), g.indexOf('</footer>'));
-    assert.ok(pied.includes(`cgu/">${CGU_CGV[l][0].replace(/'/g, '&#39;')}</a>`), l);
+    assert.ok(pied.includes(`cgu/">${CGU_CGV[l][0].replace(/'/g, /^(fr|en|it|es)$/.test(l) ? '’' : '&#39;')}</a>`), l);
     if (l !== 'fr') assert.doesNotMatch(pied, />CGU<|>CGV</, l);
   }
 });
