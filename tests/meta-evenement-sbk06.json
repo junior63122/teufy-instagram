@@ -1,0 +1,10 @@
+{
+ "_note": "Réponse type de l'API officielle de Meta (nœud Event) pour l'événement « Pre Party REVEILLON » de SBK06 Latin Dance School, reconstituée d'après les captures du fondateur du 29/12/2026 (heure, titre, description). L'adresse de l'image est fictive : le test ne télécharge rien.",
+ "id": "1216613057601222",
+ "name": "Pre Party REVEILLON",
+ "description": "3 jours de fête 🎉\n1 salle, 3 ambiances : salsa, bachata, kizomba\nDJ toute la soirée",
+ "start_time": "2026-12-30T19:30:00+0100",
+ "cover": { "source": "https://scontent.xx.fbcdn.net/v/t39.30808-6/exemple-affiche-hollywood-night.jpg" },
+ "place": { "name": "SBK06 Latin Dance School", "location": { "city": "Antibes", "street": "111 voie Marie Fischer" } },
+ "is_canceled": false
+}

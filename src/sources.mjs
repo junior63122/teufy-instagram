@@ -120,8 +120,16 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
   const garde = dansZoneCollecte(all, config.villes).filter((e) => e.source !== 'eventbrite' || !HORS_SOIREE_EB.test(`${e.name} ${e.description || ''}`));
   const { nettoyerSoirees } = await import('./qualite-soirees.mjs');
   const { contactDuLieu } = await import('./recherche.mjs');
-  const events = nettoyerSoirees(fusionner(dedupe(garde)), { log: (m) => report.push({ source: 'qualite', evenements: 0, url: m.trim() }) })
+  let events = nettoyerSoirees(fusionner(dedupe(garde)), { log: (m) => report.push({ source: 'qualite', evenements: 0, url: m.trim() }) })
     .map((e) => { if (e.contact_lieu) return e; const c = contactDuLieu(e); return c ? { ...e, contact_lieu: c } : e; });
+  // 29/12/2026 (fondateur, captures « Pré-Party Réveillon ») : soirées connues seulement par un événement Facebook (salsa06.com)
+  // complétées par l'API officielle de Meta (affiche, heure, description), jamais par la page (robots.txt de facebook.com).
+  if (!fixturesDir && root) {
+    try { const { completerDepuisFacebook } = await import('./facebook-evenements.mjs');
+      const r = await completerDepuisFacebook(events, { root, log: (m) => report.push({ source: 'facebook-api', evenements: 0, url: m }) });
+      events = r.events; }
+    catch (err) { report.push({ source: 'facebook-api', erreur: String(err.message || err) }); }
+  }
   // Relecture contre la source (directeur, 11/12/2026, src/relecture.mjs) : date ou lieu contredit = soirée retirée de l'agenda
   // et des posts ; prix, heure ou style contredit = ce champ retiré (jamais remplacé par une valeur devinée).
   if (root) {
