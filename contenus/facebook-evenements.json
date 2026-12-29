@@ -1,0 +1,20 @@
+{
+ "evenements": {
+  "1157920890251618": {
+   "le": "2026-12-29T11:21:33.548Z",
+   "refus": "Meta Unsupported get request. Object with ID '1157920890251618' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
+  }
+ },
+ "_note": "Événements Facebook lus par l'API officielle de Meta (jamais la page : robots.txt de facebook.com), src/facebook-evenements.mjs. acces.refuse_le : Meta refuse la lecture des événements des autres pages (fonctionnalité « Page Public Content Access » à obtenir) ; nouvel essai après 3 jours.",
+ "acces": {
+  "refuse_le": "2026-12-29T11:21:33.548Z",
+  "raison": "Meta Unsupported get request. Object with ID '1157920890251618' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
+ },
+ "maj": "2026-12-29T11:21:33.548Z",
+ "dernier": {
+  "lus": 0,
+  "completees": 0,
+  "refus": 1,
+  "champs": {}
+ }
+}
