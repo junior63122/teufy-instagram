@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.13.03",
+   "date": "2026-12-30",
+   "titre": "Agenda plus fiable",
+   "public": [
+    "Cliquer sur l'affiche d'une soirée ouvre bien sa fiche, et le bouton Retour te ramène là où tu étais.",
+    "Des soirées annulées, en double ou mal placées ont été retirées de l'agenda."
+   ],
+   "notes": "Contrôle terrain du 30/12/2026 (6 testeurs simulés, défauts rejoués avant correction). Retirées (contenus/soirees-retirees.json, sources relues le 30/12) : Keen V le 01/01 (date inventée, vraie date 13/02/2027 au Zénith de Toulon), Bal Pop' (Saint-Herblain, pas Toulon), feu d'artifice de Saint-Tropez (annulé), Studio 87 (billetterie suspendue), doublons Aztek (lupop, « Gratuit ») et So Floyd (le-mensuel). Données : Valberg (source cotedazurfrance.fr, fin 2 h), Céleste (fin 5 h). Relecture : source annulée / reportée / suspendue = soirée retirée ; code postal hors zone = lieu contredit. Site : clic souris sur l'affiche (opacité :active du lien étiré), Retour (overflow-anchor sur les pages d'agenda), aria-expanded du bouton Menu, « Tout effacer » vide la date, « Voir N de plus » = un paquet, onglet repris le lendemain rechargé, recherche humour/comedy/one man show, message vide de l'accueil, offices de tourisme jamais « Billets », « joue à l'Aztek », « Le même soir » des villes éparses par distance, WhatsApp « (nuit du 31 au 1er) », soirée de l'après-midi jusqu'après minuit = soirée, doublons Le Pam Pam et rooftop Méditerranée, actus au même chapô fusionnées, lieux et collectifs exclus des artistes. Contrôle : controle-donnees signale les fiches sans aucune source. Tests : tests/terrain-3012.test.mjs, scénarios T30-01 à T30-06."
+  },
+  {
    "numero": "2.13.02",
    "date": "2026-12-30",
    "titre": "Petites corrections",

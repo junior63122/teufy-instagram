@@ -1614,6 +1614,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   const maintenant = Date.now();
   // la nuit continue jusqu'à 6h du matin
   const auj = jourParis(new Date(maintenant - 6 * 3600e3));
+  document.onvisibilitychange=()=>document.hidden||jourParis(new Date(Date.now()-216e5))==auj||location.reload();
   const jPlus = (n) => jourParis(new Date(Date.parse(auj + 'T12:00:00Z') + n * 864e5));
   // 0 = dimanche
   const dow = new Date(auj + 'T12:00:00Z').getUTCDay();
@@ -1890,7 +1891,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
         if (el.dataset.saison && plages && dansSaison) txt += ` · ${T.saison}`;
         // terrain 12/12 : « ouverture non garantie » rangé avec les horaires non confirmés, pas avec les fermés
         st.textContent = txt; st.className = `lieu-statut ${cls}`; st.hidden = false; el.dataset.statut = r.cle === 'horsSaisonFlou' ? 'inconnu' : cls;
-        if (cls == 'ouvert' && r.fin >= 720 && r.fin < 1200 && el.closest('.lieux-ce-soir')) el.dataset.statut = 'ferme'; // CL-03 : ferme de 12 à 20 h
+        if (cls == 'ouvert' && r.fin >= 720 && r.fin < 1200 && el.closest('.lieux-ce-soir')) el.dataset.statut = 'ferme';
       }
     }
     // Compteur « ouverts / total » de la ville choisie (ou de partout).
@@ -1900,7 +1901,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       if (o) o.textContent = String(l.filter(OUV).length);
       // « 1 ouvert sur 10 »
       { const n = l.filter(OUV).length, sp = o?.parentElement?.querySelector('[data-accord-ouverts]'); if (sp) { sp.dataset.plur ||= sp.textContent; sp.textContent = n <= 1 && sp.dataset.un ? sp.dataset.un : sp.dataset.plur; } }
-      if (tt) tt.textContent = String(l.filter((x) => x.dataset.statut != 'inconnu').length); // terrain 19/12 (D-12) : « sur N aux horaires publiés »
+      if (tt) tt.textContent = String(l.filter((x) => x.dataset.statut != 'inconnu').length);
       // contrôle terrain 09/12 : jamais « 0 ouvert sur 0 »
       { const c = (o || tt)?.closest('.compte-ce-soir'); if (c) c.hidden = !l.length; }
       // Bouton « Voir les lieux fermés » : le nombre suit la ville et le type choisis ; caché s'il n'y en a aucun.
@@ -2630,10 +2631,10 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     cartes.filter((c) => c.hidden).forEach((c) => c.classList.remove('plus-loin'));
     liste.querySelectorAll('.jour').forEach((j) => { j.hidden = !j.querySelector('.carte:not([hidden]):not(.plus-loin)'); });
     let b = qs('.voir-plus');
-    const reste = vis.length - limite;
+    const reste = Math.min(vis.length - limite, PAQ);
     if (reste > 0) {
       if (!b) { b = mk('button'); b.type = 'button'; b.className = 'bouton contour voir-plus'; b.addEventListener('click', () => { limite += PAQ; paginer(); animerCartes(); ajusterStyles(); }); liste.after(b); }
-      // panel tour 7 : plus de « 1 left » (lu comme une place restante) ; contrôle terrain 09/12 : b.hidden = false était tombé dans ce commentaire, le bouton ne revenait plus
+      // panel tour 7 : plus de « 1 left » ; terrain 30/12 : le bouton annonce un paquet (ce qu'il ajoute vraiment)
       b.textContent = texteVoirPlus(langueCourte(), reste); b.hidden = false;
     } else if (b) b.hidden = true;
   };
@@ -2651,7 +2652,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   document.addEventListener('click', (e) => {
     if (!e.target.closest('.reinit-filtres')) return;
     Object.assign(etat, { quand: 'tout', date: '', tri: 'date', prix: 'tout', moment: 'tout', ville: new Set(), style: new Set(), acces: new Set(), q: '', qBrut: '' });
-    compris = prixMaxTape = null; avantAuto.fait = reponseSeule = false; // B-01 (terrain 24/12)
+    compris = prixMaxTape = null; avantAuto.fait = reponseSeule = false;
     champs.forEach((c) => { c.value = ''; const x = c.parentElement.querySelector('.effacer'); if (x) x.hidden = true; });
     // 28/11/2026 : la recherche ne revient plus au rechargement (« ?q= » retiré de l'adresse).
     try { const u = new URL(location.href); if (u.searchParams.has('q')) { u.searchParams.delete('q'); history.replaceState(history.state, '', u.pathname + (u.search || '') + u.hash); } } catch {}
@@ -2659,6 +2660,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   });
   const appliquer = () => {
     garderFiltres();
+    qsa('.choix-date input').forEach((x)=>{x.value=etat.quand=='date'?etat.date:''});
     qsa('.reinit-filtres').forEach((b) => { b.hidden = !filtresActifs(); });
     // Pendant une recherche ou avec des filtres, l'encadré « pas de soirée ce soir » de l'accueil n'a plus de sens.
     // Exception (panel tour 3) : seule une ville est choisie → les lieux ouverts de cette ville restent affichés.
@@ -3652,7 +3654,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   }
 
   // --- Panel tour 17 (09/12/2026) : au texte agrandi (200 %), l'en-tête et la barre « Billets » (ou « Je cherche ») prenaient
-  // 31 % de l'écran. Au-delà d’environ 20 % de la hauteur (22 %, pour qu’un téléphone de 640 px garde sa barre au texte normal), ces barres ne collent plus (classe « collants-lourds », style.css).
+  // 31 % de l'écran. Au-delà de 22 % de la hauteur, ces barres ne collent plus (« collants-lourds », style.css).
   const collants = ['.barre', '.je-cherche', '.barre-billets'].map((s) => qs(s)).filter(Boolean);
   if (collants.length) {
     const hauteur = (el) => {
@@ -3725,8 +3727,9 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   const menu = byId('menu');
   let avantMenu = null;
   // terrain 12/12 : le bouton Retour du téléphone ferme le menu plein écran au lieu de quitter la page
-  const fermerMenu = () => { if (!menu || menu.hidden) return; menu.hidden = true; DE.classList.remove('menu-ouvert'); if (history.state?.menu) history.back(); else if (location.hash === '#menu') history.replaceState(null, '', location.pathname + location.search); avantMenu?.focus(PSC); };
-  const ouvrirMenu = () => { if (!menu) return; avantMenu = document.activeElement; menu.hidden = false; DE.classList.add('menu-ouvert'); menu.querySelector('.menu-corps').scrollTop = 0; menu.querySelector('.menu-x').focus(PSC); history.state?.menu || history.pushState({ menu: 1 }, ''); };
+  const ex=(v)=>qsa('[data-menu]').forEach((b)=>b.setAttribute('aria-expanded',v));
+  const fermerMenu = () => { if (!menu || menu.hidden) return; menu.hidden = true; ex(!1); DE.classList.remove('menu-ouvert'); if (history.state?.menu) history.back(); else if (location.hash === '#menu') history.replaceState(null, '', location.pathname + location.search); avantMenu?.focus(PSC); };
+  const ouvrirMenu = () => { if (!menu) return; avantMenu = document.activeElement; menu.hidden = false; ex(!0); DE.classList.add('menu-ouvert'); menu.querySelector('.menu-corps').scrollTop = 0; menu.querySelector('.menu-x').focus(PSC); history.state?.menu || history.pushState({ menu: 1 }, ''); };
   addEventListener('popstate', () => history.state?.menu || fermerMenu());
   // terrain 16/12 : retour sur l'entrée du menu après un lien suivi : une seule pression sur Retour
   const revenir = () => (history.state?.menu || location.hash == '#menu') && (menu?.hidden ? history.back() : fermerMenu()); addEventListener('pageshow', revenir);

@@ -196,6 +196,10 @@ for (const [f, rub] of [['evenements-france.json', 'france'], ['evenements-occit
   const { sourceSansRapport } = await import('../src/qualite-soirees.mjs');
   for (const [id, h] of parId) { if (!/class="fiche carte-donnees"/.test(h)) continue; const u = ((h.match(/Infos relevées sur <a href="([^"]+)"/) || [])[1] || '').replace(/&amp;/g, '&');
     if (u && sourceSansRapport({ nom: ((h.match(/<h1>([^<]*)<\/h1>/) || [])[1] || '').replace(/&#39;/g, "'"), lieu: (h.match(/class="fc-ou">([^<]*)/) || [])[1] || '', url: u })) alerte(`soiree/${id}/`, `source sans rapport apparent avec la soirée (${u}) : page générale ou autre événement, à relire sur la source officielle`); }
+  // Contrôle terrain du 30/12/2026 (Keen V « le 1er janvier » : seule source, la page d'accueil de Ticketmaster ; la vraie date est le
+  // 13/02/2027) : une fiche qui ne cite aucune source (ni « Infos relevées sur », ni bouton Billets ou Infos) est à relire.
+  for (const [id, h] of parId) { if (!/class="fiche carte-donnees"/.test(h) || /name="robots" content="noindex/.test(h)) continue;
+    if (!/Infos relevées sur <a href="https:/.test(h) && !/class="bouton[^"]*billets?[^"]*" href="https:/.test(h)) alerte(`soiree/${id}/`, 'aucune source citée sur la fiche (ni « Infos relevées sur », ni billetterie) : date et prix à relire sur la source officielle, sinon démentir dans contenus/soirees-retirees.json'); }
 }
 
 // --- 2 bis. Contrôle terrain du 12/12/2026 ------------------------------------------------------------------------

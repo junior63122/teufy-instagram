@@ -2123,7 +2123,11 @@ let SIGLES_ORGAS = new Map();
 export const siglesConnus = (soirees = []) => new Map((soirees || []).map((x) => [sigleNom(x?.organisateur), sansAccent(x?.organisateur).replace(/^@/, '').replace(/[^a-z0-9]+/g, ' ').trim()]).filter(([sg, n]) => sg && n.includes(' ')));
 export const fixerSiglesOrgas = (soirees) => { SIGLES_ORGAS = siglesConnus(soirees); };
 // Contrôle terrain du 16/12/2026 : « reckless », « skeno » (artistes du line-up de L'Antre) ne trouvaient rien : le line-up est cherché.
-export const texteRechercheSoiree = (s, t = TXT.fr, lang = 'fr', sigles = SIGLES_ORGAS) => { const x = sansAccent([s.nom, s.lieu, s.ville, s.organisateur || '', s.instagram || '', s.genres, (s.tags || []).join(' '), (Array.isArray(s.artistes) ? s.artistes : []).map((a) => a?.nom || a).join(' '), (s.styles || []).map((k) => `${nomStyle(k, t, 'fr')} ${nomStyle(k, t, lang)}`).join(' '), s.accroche, s.etudiant || RE_ETUDIANT.test(`${s.nom} ${(s.tags || []).join(' ')}`) ? 'teufyetudiant' : '', soireeNouvelAn(s) ? 'teufynouvelan' : '', estAfterSoiree(s.nom, s.debut) ? 'teufyafter' : '', motsDomaines(s), ...(sigleNom(s.organisateur) ? [sigleNom(s.organisateur)] : [])].join(' ')).replace(/\s+/g, ' ');
+// Contrôle terrain du 30/12/2026 (« humour », « one man show », « comedy » : 0 résultat et « les spectacles n'ont pas de rubrique »,
+// alors que le stand-up d'Ana Godefroy est au programme) : le stand-up et l'humour répondent aussi à ces mots.
+export const RE_HUMOUR = /stand[ -]?up|one[ -](wo)?man[ -]show|humoriste|\bhumou?r\b|\bcomedy\b|comedy club/;
+export const MOTS_HUMOUR = 'humour humor comedy spectacle one man show stand up';
+export const texteRechercheSoiree = (s, t = TXT.fr, lang = 'fr', sigles = SIGLES_ORGAS) => { const x = sansAccent([s.nom, s.lieu, s.ville, s.organisateur || '', s.instagram || '', s.genres, (s.tags || []).join(' '), (Array.isArray(s.artistes) ? s.artistes : []).map((a) => a?.nom || a).join(' '), (s.styles || []).map((k) => `${nomStyle(k, t, 'fr')} ${nomStyle(k, t, lang)}`).join(' '), s.accroche, s.etudiant || RE_ETUDIANT.test(`${s.nom} ${(s.tags || []).join(' ')}`) ? 'teufyetudiant' : '', soireeNouvelAn(s) ? 'teufynouvelan' : '', estAfterSoiree(s.nom, s.debut) ? 'teufyafter' : '', RE_HUMOUR.test(sansAccent(`${s.nom} ${(s.tags || []).join(' ')} ${s.genres || ''} ${s.accroche || ''} ${s.description || ''}`)) ? MOTS_HUMOUR : '', motsDomaines(s), ...(sigleNom(s.organisateur) ? [sigleNom(s.organisateur)] : [])].join(' ')).replace(/\s+/g, ' ');
   const n = ` ${x.replace(/[^a-z0-9]+/g, ' ')} `, plus = [...(sigles || [])].filter(([sg, nom]) => n.includes(` ${nom} `) && !n.includes(` ${sg} `)).map(([sg]) => sg);
   return plus.length ? `${plus.join(' ')} ${x}` : x; };
 // Index léger des soirées à venir pour la couche de recherche (loupe) des pages sans agenda (fiche, /ce-soir/, /clubs-bars/…),
@@ -3045,7 +3049,9 @@ export const PUBLICATION_INSTA = /^https?:\/\/(www\.)?instagram\.com\/(?:[A-Za-z
 export const ENTREE_LIBRE = { fr: 'Entrée libre', en: 'Free entry', it: 'Ingresso libero', es: 'Entrada libre', zh: '免费入场', ar: 'دخول حر' };
 // Panel tour 16 (Bandol : « Réserver (gratuit) » vers une fiche d'office de tourisme où l'on ne réserve rien) : un agenda ou un site
 // d'information (office de tourisme, OpenAgenda, Allevents, Infoconcert, Songkick, Bandsintown) n'est pas une billetterie : « Infos ».
-export const SITE_INFO_SEULE = /(?:^|\.)(?:provence-alpes-cotedazur\.com|openagenda\.com|allevents\.in|infoconcert\.com|songkick\.com|bandsintown\.com)$/i;
+// Contrôle terrain du 30/12/2026 (Sheraton, Pamela's : « Billets » ouvrait la fiche anglaise de l'office de tourisme, qui ne vend rien) :
+// offices de tourisme et agendas d'information, jamais présentés comme une billetterie.
+export const SITE_INFO_SEULE = /(?:^|\.)(?:provence-alpes-cotedazur\.com|explorenicecotedazur\.com|cotedazurfrance\.(?:fr|com)|sainttropeztourisme\.com|esterel-cotedazur\.com|beehiveevents\.app|lupop\.fr|le-mensuel\.com|openagenda\.com|allevents\.in|infoconcert\.com|songkick\.com|bandsintown\.com)$/i;
 export const estPlateforme = (u) => { const p = nomPlateforme(u); return !!p && Object.values(PLATEFORMES).includes(p) && !SITE_INFO_SEULE.test(nomDomaine(u)); };
 // Contrôle terrain du 19/12/2026 (V4, La Grande Vadrouille : entrée libre, mais « Réserver (gratuit) » ouvrait une billetterie qui ne vend
 // qu'une formule repas à 25 €) : une fiche marquée reservation_payante (entrée libre, réservation payante facultative) n'a pas de lien de
@@ -3111,7 +3117,9 @@ export const prixInconnu = (s, t) => !prixTexte(s.prix, t) && !aBilletterie(s);
 export const prepLieu = (lieu, ville = '') => { const l = String(lieu || '').trim(); if (!l) return ville ? `à ${ville}` : '';
   if (/^(église|eglise|place|salle|maison|halle|villa|chapelle|cave|plage|terrasse|péniche|peniche|scène|scene)\b/i.test(l)) return `à ${l}`;
   if (/^les\s/i.test(l)) return `aux ${l.slice(4)}`; if (/^le\s/i.test(l)) return `au ${l.slice(3)}`; if (/^(la\s|l['’])/i.test(l)) return `à ${l}`;
-  if (ville && sansAccent(l) === sansAccent(ville)) return `à ${l}`; return `au ${l}`; };
+  if (ville && sansAccent(l) === sansAccent(ville)) return `à ${l}`;
+  // Contrôle terrain du 30/12/2026 (« joue au Aztek Ofc », « au Inda House », « au Espace Indigo ») : devant une voyelle, « à l' ».
+  if (/^[aeiouyàâäéèêëîïôöùûü]/i.test(l)) return `à l'${l}`; return `au ${l}`; };
 // Disponibilité d'une offre : seulement celle relevée sur la billetterie (champ « disponibilite »), jamais supposée.
 export const DISPO_OFFRE = { en_vente: 'https://schema.org/InStock', complet: 'https://schema.org/SoldOut', bientot: 'https://schema.org/PreOrder' };
 // Panel tour 28 (autres : 10 Event sans organizer alors que Ben Carter, au même lieu, a organizer = Le Dix-Huit) : sans organisateur
@@ -3504,7 +3512,7 @@ ${coucheRecherche({ t, lang, accueil })}
       // Téléphone : plus de barre d'onglets en bas (effet « appli web ») ; les raccourcis passent dans l'en-tête.
       // Comité, 19/12/2026 (« bouton-haut-telephone ») : l'onglet de la page en cours (« Ce soir » sur Ce soir, logo sur l'agenda) mène à
       // « #top » : un appui remonte en haut de la page, sans la recharger ni perdre les filtres (doux sauf mouvement réduit, sans script).
-      return `${chemin === 'ce-soir/' ? `<a class="tete-soir seul-mobile" href="#top" aria-current="page"><i class="point"></i>${esc(t.js.ceSoir)}</a>` : `<a class="tete-soir seul-mobile" href="${accueil}ce-soir/"><i class="point"></i>${esc(t.js.ceSoir)}</a>`}<a class="tete-btn seul-mobile" href="${agendaIci ? '' : accueil}#recherche" data-chercher aria-label="${esc(L.chercher)}">${ic('chercher')}</a><a class="tete-btn seul-mobile" href="${agendaIci ? '' : accueil}#favoris" data-favoris aria-label="${esc(L.favoris)}">${ic('favoris')}<b class="nb-fav" hidden></b></a><a class="tete-btn seul-mobile" href="#menu" data-menu aria-haspopup="dialog" aria-controls="menu" aria-label="${esc(L.menu)}">${ic('menu')}<b class="nb-fav nb-actus" hidden></b></a>`; })()}
+      return `${chemin === 'ce-soir/' ? `<a class="tete-soir seul-mobile" href="#top" aria-current="page"><i class="point"></i>${esc(t.js.ceSoir)}</a>` : `<a class="tete-soir seul-mobile" href="${accueil}ce-soir/"><i class="point"></i>${esc(t.js.ceSoir)}</a>`}<a class="tete-btn seul-mobile" href="${agendaIci ? '' : accueil}#recherche" data-chercher aria-label="${esc(L.chercher)}">${ic('chercher')}</a><a class="tete-btn seul-mobile" href="${agendaIci ? '' : accueil}#favoris" data-favoris aria-label="${esc(L.favoris)}">${ic('favoris')}<b class="nb-fav" hidden></b></a><a class="tete-btn seul-mobile" href="#menu" data-menu aria-haspopup="dialog" aria-controls="menu" aria-expanded="false" aria-label="${esc(L.menu)}">${ic('menu')}<b class="nb-fav nb-actus" hidden></b></a>`; })()}
     <details class="langues"><summary><span class="vh">${esc(t.langue)} : </span>${lang.toUpperCase()}</summary><div>${LANGUES.map((l) => `<a href="${base}${pre(l)}${chemin}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${esc(TXT[l].nom)}</a>`).join('')}</div></details>
     <a class="ig" href="https://www.instagram.com/${esc(handle)}/" target="_blank" rel="noopener" aria-label="Instagram ${esc(compte)}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></a>
   </div>
@@ -3622,7 +3630,9 @@ export const motsDomaines = (s) => [...new Set([s?.url, ...(s?.offres || []).map
   .filter((x) => /[a-z]/.test(x) && /\d/.test(x)).map((x) => x.replace(/([a-z])(\d)/g, '$1 $2').replace(/(\d)([a-z])/g, '$1 $2')))].join(' ');
 // Panel tour 21 (concurrents : l'after Kosma de 6 h à 11 h du 1er janvier marqué « En journée ») : une soirée qui se dit « after » et
 // commence entre 6 h et 8 h du matin est la fin de la nuit, pas un événement de journée.
-export const duSoir = (s) => { const h = heureParis(s.debut); return Number.isNaN(h) || h >= 17 || h < 6 || (h < 8 && /\bafter\b|afterparty|after-party/i.test(`${s.nom || ''} ${(s.tags || []).join(' ')}`)); };
+// Contrôle terrain du 30/12/2026 (réveillon de Valberg, de 16 h 30 à 2 h, DJ set, rangé « En journée ») : commencer l'après-midi et finir
+// après minuit, c'est une soirée.
+export const duSoir = (s) => { const h = heureParis(s.debut); return Number.isNaN(h) || h >= 17 || h < 6 || (h >= 14 && finConnue(s) && heureParis(s.fin) < 6) || (h < 8 && /\bafter\b|afterparty|after-party/i.test(`${s.nom || ''} ${(s.tags || []).join(' ')}`)); };
 // Événement de journée (commence entre 6 h et 17 h) : gardé, avec une pastille et un menu « Moment » pour le distinguer de la nuit.
 export const enJournee = (s) => !s.heureInconnue && !duSoir(s);
 export const soireesCeSoir = (soirees = []) => {
@@ -4015,8 +4025,11 @@ export const selectionAccueil = (l = [], max = MAX_CARTES_ACCUEIL) => {
   const garde = new Set(l.map((s, i) => [s, i]).sort((a, b) => String(a[0].jour || '9999').localeCompare(String(b[0].jour || '9999')) || (debutTri(a[0]) - debutTri(b[0]) || 0) || a[1] - b[1]).slice(0, max).map(([s]) => s));
   return l.filter((s) => garde.has(s));
 };
+// Contrôle terrain du 30/12/2026 (accueil, « Ce week-end » : « 0 soirée » alors que l'agenda en a 13) : l'accueil ne montre que les
+// prochains jours (MAX_CARTES_ACCUEIL) ; quand ses filtres ne trouvent rien, le message le dit et le bouton de l'agenda complet suit.
+export const AUCUNE_ACCUEIL = { fr: "L'accueil ne montre que les prochains jours : l'agenda complet va plus loin.", en: 'The home page only shows the next few days: the full agenda goes further.', it: "La home mostra solo i prossimi giorni: l'agenda completa va oltre.", es: 'La portada solo muestra los próximos días: la agenda completa va más allá.', zh: '首页只显示接下来几天：完整日历包含更多。', ar: 'الصفحة الرئيسية تعرض الأيام القادمة فقط: الأجندة الكاملة تذهب أبعد.' };
 export const VOIR_AGENDA = { fr: 'Voir toutes les soirées', en: 'See all events', it: 'Vedi tutte le serate', es: 'Ver todas las fiestas', zh: '查看全部活动', ar: 'عرض كل الحفلات' };
-export const lienAgendaComplet = (html, { base = '', lang = 'fr' } = {}) => { const k = html.lastIndexOf('</section>'); const lien = `<p class="retour voir-agenda"><a class="bouton contour" href="${base}${pre(lang)}agenda/">${esc(VOIR_AGENDA[lang] || VOIR_AGENDA.fr)}</a></p>\n`; return k < 0 ? `${html}${lien}` : `${html.slice(0, k)}${lien}${html.slice(k)}`; };
+export const lienAgendaComplet = (html0, { base = '', lang = 'fr' } = {}) => { const html = String(html0).replace(/(<p class="vide" id="aucune"[^>]*>)([^<]*)</, (m, a, b) => `${a}${b} ${esc(AUCUNE_ACCUEIL[lang] || AUCUNE_ACCUEIL.fr)}<`); const k = html.lastIndexOf('</section>'); const lien = `<p class="retour voir-agenda"><a class="bouton contour" href="${base}${pre(lang)}agenda/">${esc(VOIR_AGENDA[lang] || VOIR_AGENDA.fr)}</a></p>\n`; return k < 0 ? `${html}${lien}` : `${html.slice(0, k)}${lien}${html.slice(k)}`; };
 function page({ lang, t, tr, base, compte, T, soirees, posts, now, maj, partenaires, lieux }) {
   const handle = compte.replace(/^@/, '');
   const semaine = soirees.filter((s) => Date.parse(s.debut) < now.getTime() + 8 * 864e5);
@@ -4424,7 +4437,7 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
       for (const y0 of x.split(/\s*,\s*/)) { const y = y0.replace(/\bFrance\b/gi, '').replace(/\s{2,}/g, ' ').trim().replace(/^(.{3,}?)\s+\1$/u, '$1').replace(/(\d{5}\s+)?(\p{Lu}[\p{L}'-]+)\s+\2$/u, '$1$2'); /* 03/12/2026 : « 06000 Nice Nice », « 13006 Marseille 13006 Marseille » */ const k = sa(y); if (k && !parts.some((p) => sa(p).includes(k))) parts.push(y); }
     return parts.join(', '); })();
   // La même ville d'abord (puis le reste de la région), pour que les suggestions soient utiles.
-  const villeDabord = (l) => [...l.filter((x) => x.filtreVille === s.filtreVille), ...l.filter((x) => x.filtreVille !== s.filtreVille)];
+  const villeDabord = (l) => (s.filtreVille === 'autres' ? l : [...l.filter((x) => x.filtreVille === s.filtreVille), ...l.filter((x) => x.filtreVille !== s.filtreVille)]);
   // Suggestions dans la même zone (23/11/2026 : une soirée à Marseille proposait Lille, Grenoble, Rennes) : sur la Côte, toute la
   // Côte ; ailleurs en France ou en Occitanie, la même ville seulement.
   const proche = (x) => (s.zone === 'cote' || !s.zone ? (x.zone || 'cote') === 'cote' : x.zone === s.zone && x.filtreVille === s.filtreVille);
@@ -4439,7 +4452,9 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
   // 100-126 km dans « Même style ») : une suggestion est à 40 km au plus (KM_SUGGESTION : Toulon-Bandol 18 km, Nice-Cannes 27 km,
   // Fréjus-Saint-Tropez 30 km, Nice-Monaco 14 km, soit 40 à 50 min de route au plus le soir) ; distance inconnue : même commune
   // seulement. Rien d'assez proche : le bloc n'est pas affiché (mini), plutôt que de proposer loin.
-  const memeSecteur = (x) => x.filtreVille === s.filtreVille;
+  // Contrôle terrain du 30/12/2026 (Menton → Beaulieu, Tourrette-Levens et Grasse avant Monaco à 10 km) : « autres » n'est pas un
+  // secteur (villes éparses) ; ces fiches prennent les plus proches d'abord.
+  const memeSecteur = (x) => s.filtreVille !== 'autres' && x.filtreVille === s.filtreVille;
   const assezPres = (x) => suggestionAssezProche(kmDe(x), x, s);
   const meme = villeDabord(soirees.filter((x) => x.jour === s.jour && x.id !== s.id && proche(x) && assezPres(x)))
     .sort((a, b) => Number(memeSecteur(b)) - Number(memeSecteur(a)) || (kmDe(a) ?? 25) - (kmDe(b) ?? 25)); // panel tour 11 : les 6 plus proches, puis affiches d'abord et ordre des heures
@@ -4488,7 +4503,7 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
         <a class="bouton contour sombre" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(lieu)}" target="_blank" rel="noopener">${esc(t.itineraire)}</a>
         ${boutonPartage(t.partager)}
         <button type="button" class="bouton contour sombre story" data-story="${esc(JSON.stringify((() => { const n = parseInt(h(s.nom), 16), te = [[255, 90, 60], [255, 46, 110], [130, 80, 255], [40, 170, 255], [61, 255, 138], [255, 200, 60]]; return { nom: s.nom, quand: `${dateLongue(s.debut, t)}${avecHeure(s, t)}`, lieu, genres: genresLangue((s.genres || '').split(' · ').slice(0, 3).join(' · '), lang), affiche: s.affiche ? `${base}${s.affiche}` : '', a: te[n % 6], b: te[(Math.floor(n / 7) % 5 + 1 + n % 6) % 6], site: URL_SITE.replace(/^https?:\/\//, '').replace(/\/$/, ''), compte, fichier: `teufy-${s.id}.png` }; })()))}">${ICO_IG}<span>${esc(tr('Story Instagram'))}</span></button>
-        <a class="bouton contour sombre whatsapp" href="https://wa.me/?text=${encodeURIComponent(`${tr('On y va ?')} ${s.nom}${VIRG(lang)}${dateLongue(s.debut, t)}${avecHeure(s, t)}${VIRG(lang)}${lieu}\n${URL_SITE}${pre(lang)}soiree/${s.id}/`)}" target="_blank" rel="noopener">${esc(tr('Proposer à mes potes'))}</a>
+        <a class="bouton contour sombre whatsapp" href="https://wa.me/?text=${encodeURIComponent(`${tr('On y va ?')} ${s.nom}${VIRG(lang)}${dateLongue(s.debut, t)}${avecHeure(s, t)}${precisionMinuit(s, t) /* terrain 30/12 : « à minuit (nuit du 31 au 1er) », comme la fiche */}${VIRG(lang)}${lieu}\n${URL_SITE}${pre(lang)}soiree/${s.id}/`)}" target="_blank" rel="noopener">${esc(tr('Proposer à mes potes'))}</a>
         <button type="button" class="coeur grand"${nomAcc(t.ajouterFav, s)} aria-pressed="false"></button>
       </p>
       ${promoDe(s) ? blocPromo(promoDe(s), t, tr, s) : ''}

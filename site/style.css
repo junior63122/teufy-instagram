@@ -1070,7 +1070,7 @@ a,button,summary,label,select,[role=button]{-webkit-tap-highlight-color:transpar
 :is(.bouton,.puce,.tete-btn,.tete-soir,.nav a,.onglets a,details.filtre>summary,.nav-groupe summary,.nav-villes summary,.ouvrir-filtres,.plus-filtres,.reinit-filtres,.fermer-filtres,.partager,.loupe,.haut,.pro-bouton,.menu-cherche,.menu-x,.effacer,.code):is(:active,.appui){scale:.96}
 :is(.carte-texte,.actu,.fiche-lieu,.vitrine-item,.spot-carte,.orga-carte,.hp-soiree,.carrousel,.av-bandeau-lieu,.bandeau-saison,.reel):is(:active,.appui),.carte.appui{scale:.985}
 .carte:has(>a.affiche:active,h3 a:active){scale:.985}
-a:not([class]):active,a:not([class]).appui{opacity:.65}
+a:not([class],h3 a):is(:active,.appui){opacity:.65}
 /* Barre de chargement : n'apparaît qu'après 150 ms (rien pour une page déjà prête), finie à l'arrivée sur la page suivante. */
 html.en-route::before,html.arrive::before{content:"";position:fixed;inset:0 auto auto 0;height:3px;width:100%;z-index:9999;background:linear-gradient(90deg,var(--corail),#ff9a5c);transform-origin:0 50%;pointer-events:none}
 html[dir=rtl].en-route::before,html[dir=rtl].arrive::before{transform-origin:100% 50%}
@@ -1799,7 +1799,7 @@ a.retour:hover{border-color:var(--corail)}
 .je-cherche .jc-ou{font-weight:800;margin-inline-end:4px}
 .je-cherche .jc-villes .puce small{opacity:.7;font-weight:700;margin-inline-start:2px}
 .je-cherche .jc-villes .puce.actif{background:var(--creme);color:var(--nuit)}
-/* Contrôle terrain du 16/12/2026 : sur tablette, la rangée « Où ? » passait de 2 lignes à 1 après le calcul des villes ouvertes (CLS 0,12) : une seule ligne qui défile, comme sur téléphone. */
+/* Terrain 16/12 : sur tablette, la rangée « Où ? » passait de 2 lignes à 1 après le calcul des villes ouvertes (CLS 0,12) : une ligne qui défile. */
 @media(max-width:1023px){.je-cherche .jc-villes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding:2px 16px 4px}.je-cherche .jc-villes .puce,.je-cherche .jc-ou{flex:none}}
 .je-cherche:not(.jc-tout) .jc-plus{display:none}
 @media(max-width:759px){.je-cherche .jc-plus:not([hidden]){display:inline-flex!important}.je-cherche .jc-voir-plus{display:none}} /* panel tour 19 : « Mougins 0 » restait visible (le [hidden] du script était écrasé) */
@@ -3049,3 +3049,4 @@ button.code::after{content:"";position:absolute;inset-inline-end:26px;top:50%;wi
 button.code.copie{background:var(--corail)}
 button.code.copie span{opacity:0;filter:blur(2px)}
 button.code.copie::after{opacity:1;transform:translateY(-60%) rotate(45deg) scale(1)}
+html:has(#agenda){overflow-anchor:none}

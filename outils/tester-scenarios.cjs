@@ -18,7 +18,8 @@ const B = process.env.BASE || 'http://localhost:8765/';
   // 12/12/2026 : indépendant des soirées du moment : « this weekend techno » = les soirées de « this weekend » qui sont aussi dans
   // « techno » (ni plus ni moins), et autant qu'en français (« ce week-end techno »).
   { const ids = async (url, q) => { await p.goto(B + url, { waitUntil: 'networkidle' }); await p.locator('.filtres .recherche input, .hero-recherche input').first().fill(q); await p.waitForTimeout(900);
-      return p.evaluate(() => [...document.querySelectorAll('.liste .carte')].filter((c) => c.offsetParent).map((c) => c.dataset.id)); };
+      // 30/12/2026 : les cartes au-delà du premier paquet (« Voir plus », .plus-loin) comptent aussi (36 résultats « this weekend » le 30/12).
+      return p.evaluate(() => [...document.querySelectorAll('.liste .carte')].filter((c) => c.offsetParent || (!c.hidden && c.classList.contains('plus-loin'))).map((c) => c.dataset.id)); };
     const we = await ids('en/', 'this weekend'), te = await ids('en/', 'techno'), both = await ids('en/', 'this weekend techno'), fr = await ids('', 'ce week-end techno');
     const attendu = we.filter((x) => te.includes(x));
     ok('EN « this weekend techno » comprend (week-end ET techno, comme en français)', we.length > 0 && both.length === attendu.length && both.every((x) => attendu.includes(x)) && fr.length === both.length,
@@ -329,6 +330,43 @@ const B = process.env.BASE || 'http://localhost:8765/';
     { const [c, x] = await ouvrir('#favoris', aParis(15), () => { localStorage.setItem('teufy-favoris', JSON.stringify(['soiree-test-2020-01-04'])); localStorage.setItem('teufy-favoris-info', JSON.stringify({ 'soiree-test-2020-01-04': { nom: 'Soirée test', url: '/', jour: '2020-01-04' } })); });
       await x.waitForTimeout(500); const t = await x.evaluate(() => [document.querySelector('.toast')?.textContent || '', document.getElementById('aucune')?.textContent || ''].join(' | '));
       ok('D-10 : le favori terminé est nommé (« Soirée test » est terminée)', /Soirée test/.test(t) && /terminée/.test(t), t.slice(0, 160)); await c.close(); } }
+  // Contrôle terrain du 30/12/2026.
+  { const c = await b.newContext({ viewport: { width: 1440, height: 900 } }); const x = await c.newPage();
+    // Clic à la souris au centre d'une affiche de carte : la fiche s'ouvre (le lien étiré du titre passait sous l'affiche à l'appui).
+    await x.goto(B + 'soirees-nice/', { waitUntil: 'networkidle' });
+    const a = x.locator('article.carte > a.affiche:not(.sans)').first();
+    if (await a.count()) { await a.scrollIntoViewIfNeeded(); await x.waitForTimeout(300); const bb = await a.boundingBox(); const avant = x.url();
+      await x.mouse.move(bb.x + bb.width / 2, bb.y + bb.height / 2); await x.mouse.down(); await x.waitForTimeout(150); await x.mouse.up(); await x.waitForTimeout(1200);
+      ok('T30-01 : clic souris sur l’affiche d’une carte = la fiche s’ouvre', x.url() !== avant && /\/soiree\//.test(x.url()), x.url()); }
+    else ok('T30-01 : clic souris sur l’affiche d’une carte = la fiche s’ouvre', true, 'aucune carte avec affiche');
+    // « Voir N soirées de plus » annonce ce que le bouton ajoute vraiment.
+    await x.goto(B + 'agenda/', { waitUntil: 'networkidle' });
+    { const r = await x.evaluate(() => { const b = document.querySelector('.voir-plus:not([hidden])'); if (!b) return null; const n = +(b.textContent.match(/\d+/) || [0])[0]; const v = () => [...document.querySelectorAll('.liste .carte')].filter((c) => c.offsetParent).length; const a = v(); b.click(); return [n, a, v()]; });
+      ok('T30-02 : « Voir N de plus » ajoute bien N cartes', !r || r[2] - r[1] === r[0], JSON.stringify(r)); }
+    // « Tout effacer » vide aussi le champ de date précise.
+    await x.evaluate(() => { const i = document.querySelector('.choix-date input'); const d = new Date(Date.now() + 10 * 864e5).toISOString().slice(0, 10); i.value = d; i.dispatchEvent(new Event('change', { bubbles: true })); });
+    await x.waitForTimeout(300); await x.evaluate(() => document.querySelector('.reinit-filtres')?.click()); await x.waitForTimeout(300);
+    ok('T30-03 : « Tout effacer » vide la date précise', await x.evaluate(() => [...document.querySelectorAll('.choix-date input')].every((i) => !i.value)));
+    await c.close(); }
+  { const c = await b.newContext({ viewport: { width: 390, height: 844 } }); const x = await c.newPage(); await x.goto(B, { waitUntil: 'networkidle' });
+    const e0 = await x.getAttribute('a.tete-btn[data-menu]', 'aria-expanded'); await x.click('a.tete-btn[data-menu]'); await x.waitForTimeout(300);
+    const e1 = await x.getAttribute('a.tete-btn[data-menu]', 'aria-expanded'); await x.keyboard.press('Escape'); await x.waitForTimeout(300);
+    const e2 = await x.getAttribute('a.tete-btn[data-menu]', 'aria-expanded');
+    ok('T30-04 : bouton Menu aria-expanded false / true / false', e0 === 'false' && e1 === 'true' && e2 === 'false', `${e0} ${e1} ${e2}`); await c.close(); }
+  // Retour depuis une fiche : on revient sur la carte quittée (l'accueil sautait 6 000 px plus bas, dans la grille Instagram).
+  { const c = await b.newContext({ viewport: { width: 1440, height: 900 } }); const x = await c.newPage(); await x.goto(B, { waitUntil: 'networkidle' }); await x.waitForTimeout(400);
+    await x.evaluate(() => scrollTo(0, 2500)); await x.waitForTimeout(500);
+    const r = await x.evaluate(() => { const a = [...document.querySelectorAll('.carte h3 a')].find((y) => { const q = y.getBoundingClientRect(); return q.top > 50 && q.bottom < innerHeight; }); if (!a) return null; a.dataset.t30 = 1; return [a.getAttribute('href'), Math.round(a.getBoundingClientRect().top)]; });
+    if (r) { await x.goto(new URL(r[0], B).href, { waitUntil: 'networkidle' }); await x.goBack({ waitUntil: 'load' }); await x.waitForTimeout(1500);
+      const t = await x.evaluate((h) => { const l = [...document.querySelectorAll('.carte h3 a')].filter((y) => y.getAttribute('href') === h).map((y) => Math.round(y.getBoundingClientRect().top)); return l.sort((m, n) => Math.abs(m) - Math.abs(n))[0]; }, r[0]);
+      ok('T30-06 : Retour depuis une fiche = même carte à l’écran (accueil, ordinateur)', t != null && Math.abs(t - r[1]) < 300, `avant ${r[1]} px, après ${t} px`); }
+    await c.close(); }
+  // Onglet repris le lendemain sans rechargement : la page se recharge (« Ce soir » de la veille).
+  { const c = await b.newContext({ viewport: { width: 390, height: 844 }, timezoneId: 'Europe/Paris' }); const x = await c.newPage(); const t0 = new Date(); t0.setUTCHours(22, 30, 0, 0);
+    await x.clock.install({ time: t0 }); await x.goto(B + 'ce-soir/', { waitUntil: 'networkidle' }); await x.evaluate(() => { window.__pasRecharge = 1; });
+    await x.clock.setSystemTime(new Date(+t0 + 16 * 3600e3)); await x.evaluate(() => { Object.defineProperty(document, 'hidden', { value: false, configurable: true }); document.dispatchEvent(new Event('visibilitychange')); });
+    await x.waitForTimeout(1500); ok('T30-05 : onglet repris le lendemain = page rechargée', !(await x.evaluate(() => window.__pasRecharge).catch(() => undefined)));
+    await c.close(); }
   console.log(out.join('\n')); await b.close();
   const ko = out.filter((x) => x.startsWith('KO')).length;
   console.log(ko ? `✗ ${ko} scénario(s) en échec.` : `✓ ${out.length} scénarios rejoués, tous bons.`);

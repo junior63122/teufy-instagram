@@ -129,6 +129,17 @@ export function manquants(e = {}) {
 
 // --- Relecture d'une soirée (page déjà lue) -----------------------------------------------------------------------------
 /** Verdicts d'une soirée contre le HTML de sa source. */
+// Contrôle terrain du 30/12/2026 (feu d'artifice de Saint-Tropez annulé, « Annulation du feu d'artifice du 31 décembre », confirmé la
+// veille ; billetterie Billetweb du Studio 87 « suspended by the organizer ») : une source qui annonce l'annulation, le report ou la
+// suspension de sa page retire la soirée. Seuls le titre de la page, le statut schema.org et l'avis de suspension comptent (jamais un
+// bouton « Annuler »).
+export function sourceAnnulee(html) {
+  const h = String(html || ''), titre = sansAccent((h.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '');
+  if (/(^|[^a-z])(annulation|annulee?s?|cancell?ed|reportee?s?|postponed)([^a-z]|$)/.test(titre)) return 'titre';
+  if (/schema\.org\/Event(Cancelled|Postponed)|"eventStatus"\s*:\s*"(https?:\/\/schema\.org\/)?Event(Cancelled|Postponed)"/i.test(h)) return 'statut';
+  if (/publication of this page was suspended|page suspendue par l'organisateur|publication de cette page a ete suspendue/i.test(sansAccent(h))) return 'suspendue';
+  return '';
+}
 export function relireSoiree(e, html, url = e.url) {
   const evs = extractEvents(String(html || ''), { source: 'relecture', baseUrl: url });
   let { fiche, seule } = ficheCorrespondante(evs, e);
@@ -162,8 +173,13 @@ export function relireSoiree(e, html, url = e.url) {
   const mots = motsLieu(e.venue);
   if (mots.length || e.city) {
     const lieuSource = fiche ? sansAccent(`${fiche.venue} ${fiche.address} ${fiche.city}`).replace(/[^a-z0-9]+/g, ' ') : '';
-    if (fiche && mots.some((w) => contient(lieuSource, w))) v.lieu = 'confirme';
-    else if (fiche && seule && (fiche.city || fiche.address) && memeVille(e.city || e.address, `${fiche.city} ${fiche.address}`) === false) { v.lieu = 'contredit'; details.lieu = { notre: [e.venue, e.city].filter(Boolean).join(', '), source: [fiche.venue, fiche.city || fiche.address].filter(Boolean).join(', ') }; }
+    // Contrôle terrain du 30/12/2026 (« Le Bal Pop' » annoncé à Toulon, la billetterie dit Saint-Herblain, près de Nantes : le nom du lieu
+    // suffisait à le « confirmer ») : une autre ville sur la fiche de la source contredit le lieu, même si le nom du lieu y est.
+    // Code postal de la source hors de la zone (Alpes-Maritimes, Var, Monaco : 06, 83, 98000) : autre ville (Weezevent n'écrit que « 44800 »).
+    const cpHors = (x) => { const m = String(x || '').match(/(?:^|\D)(\d{5})(?:\D|$)/); return !!m && !/^(06|83|980)/.test(m[1]); };
+    const autreVille = fiche && seule && ((fiche.city && memeVille(e.city || e.address, `${fiche.city} ${fiche.address}`) === false) || (cpHors(`${fiche.address} ${fiche.city}`) && !cpHors(e.address)));
+    if (fiche && !autreVille && mots.some((w) => contient(lieuSource, w))) v.lieu = 'confirme';
+    else if (autreVille || (fiche && seule && (fiche.city || fiche.address) && memeVille(e.city || e.address, `${fiche.city} ${fiche.address}`) === false)) { v.lieu = 'contredit'; details.lieu = { notre: [e.venue, e.city].filter(Boolean).join(', '), source: [fiche.venue, fiche.city || fiche.address].filter(Boolean).join(', ') }; }
     else v.lieu = mots.some((w) => contient(hay, w)) ? 'confirme' : 'absent_de_la_source';
   }
   // Prix (seulement s'il est affiché).
@@ -185,13 +201,14 @@ export function relireSoiree(e, html, url = e.url) {
   // Artistes.
   const art = (Array.isArray(e.artistes) ? e.artistes : []).map((a) => (typeof a === 'string' ? a : a?.nom || '')).filter(Boolean);
   if (art.length) { const absents = art.filter((a) => !contient(hay, a)); v.artistes = absents.length ? 'absent_de_la_source' : 'confirme'; if (absents.length) details.artistes_absents = absents; }
+  { const an = sourceAnnulee(html); if (an) { v.annulation = 'contredit'; details.annulation = an; } }
   return { verdicts: v, details, fiche_trouvee: !!fiche, page_une_seule_soiree: !!seule };
 }
 
 export function statutSoiree(verdicts = {}) {
   const vals = Object.values(verdicts);
   if (vals.includes('source_illisible')) return 'source_illisible';
-  if (verdicts.date === 'contredit' || verdicts.lieu === 'contredit') return 'contredite';
+  if (verdicts.date === 'contredit' || verdicts.lieu === 'contredit' || verdicts.annulation === 'contredit') return 'contredite';
   if (['prix', 'heure', 'styles'].some((k) => verdicts[k] === 'contredit')) return 'corrigee';
   if (verdicts.date === 'confirme') return 'confirmee';
   return 'non_confirmee';
@@ -237,6 +254,7 @@ export function appliquerRelecture(events = [], relecture = lireRelecture()) {
     const r = verdictSoiree(e0, relecture);
     if (!r) { soirees.push(e0); continue; }
     const v = r.verdicts || {};
+    if (v.annulation === 'contredit') { retirees.push({ name: e0.name, start: e0.start, raison: `relecture (${r.relecteur || 'relecteur'}) : la source annonce l'annulation, le report ou la suspension (${r.details?.annulation || '?'})` }); continue; }
     if (v.date === 'contredit' || v.lieu === 'contredit') { retirees.push({ name: e0.name, start: e0.start, raison: `relecture (${r.relecteur || 'relecteur'}) : ${v.date === 'contredit' ? `date contredite par la source (${r.details?.date?.source || '?'})` : `lieu contredit par la source (${r.details?.lieu?.source || '?'})`}` }); continue; }
     // Veille du 18/12/2026 (« Jimmy'z – Friday Night DJ Set (DJ Karl Hannaberg) », 18/12, 150 € : source = la page générale du club, qui
     // ne donne ni cette date ni cette heure ; programme officiel arrêté en septembre) : source lisible sans la date NI l'heure de la
@@ -253,7 +271,7 @@ export function appliquerRelecture(events = [], relecture = lireRelecture()) {
 }
 export const sansDateNiHeure = (v = {}) => v.date === 'absent_de_la_source' && v.heure === 'absent_de_la_source';
 /** Soirées d'un post contredites par la relecture (date ou lieu), ou sans date ni heure sur leur source : le post ne peut pas partir avec elles. */
-export const soireesContredites = (liste = [], relecture = lireRelecture()) => liste.filter((s) => { const v = verdictSoiree({ ...s, name: s.name || s.nom, start: s.start || s.debut }, relecture)?.verdicts || {}; return v.date === 'contredit' || v.lieu === 'contredit' || sansDateNiHeure(v); });
+export const soireesContredites = (liste = [], relecture = lireRelecture()) => liste.filter((s) => { const v = verdictSoiree({ ...s, name: s.name || s.nom, start: s.start || s.debut }, relecture)?.verdicts || {}; return v.date === 'contredit' || v.lieu === 'contredit' || v.annulation === 'contredit' || sansDateNiHeure(v); });
 export const actuContredite = (a, relecture = lireRelecture()) => relecture?.actus?.[cleActu(a)]?.statut === 'contredite';
 
 // --- Passage quotidien --------------------------------------------------------------------------------------------------

@@ -7,14 +7,18 @@
 // mélange jamais deux horaires), les champs qui lui manquent viennent des autres, et l'adresse des autres pages devient un alias
 // (page de redirection sans index, hors plan du site et hors recherche).
 const sansAccent = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
-const GENERIQUES = new Set(['le', 'la', 'les', 'l', 'de', 'del', 'du', 'des', 'd', 'the', 'club', 'bar', 'pub', 'discotheque', 'disco', 'boite', 'nuit', 'nightclub', 'lounge', 'et', 'and']);
+const GENERIQUES = new Set(['le', 'la', 'les', 'l', 'de', 'del', 'du', 'des', 'd', 'the', 'club', 'bar', 'pub', 'discotheque', 'disco', 'boite', 'nuit', 'nightclub', 'lounge', 'et', 'and', 'hotel']);
 // Monaco et Monte-Carlo : une seule ville pour les lieux.
-const villeCle = (v) => { const k = sansAccent(v).replace(/[^a-z]+/g, ' ').trim(); return /^(monaco|monte carlo)$/.test(k) ? 'monaco' : k; };
-const motsVille = (v) => new Set([...sansAccent(v).split(/[^a-z0-9]+/), ...(villeCle(v) === 'monaco' ? ['monaco', 'monte', 'carlo'] : [])].filter(Boolean));
+// Contrôle terrain du 30/12/2026 (Le Pam Pam : une fiche « Antibes », une « Juan-les-Pins », même adresse) : Juan-les-Pins est un quartier
+// d'Antibes, une seule ville pour comparer.
+const villeCle = (v) => { const k = sansAccent(v).replace(/[^a-z]+/g, ' ').trim(); return /^(monaco|monte carlo)$/.test(k) ? 'monaco' : /^(juan les pins|antibes juan les pins)$/.test(k) ? 'antibes' : k; };
+const motsVille = (v) => new Set([...sansAccent(v).split(/[^a-z0-9]+/), ...(villeCle(v) === 'monaco' ? ['monaco', 'monte', 'carlo'] : []), ...(villeCle(v) === 'antibes' ? ['antibes', 'juan', 'pins'] : [])].filter(Boolean));
 /** Mots qui distinguent un lieu : sans accents, apostrophes collées (« jimmy’z » → « jimmyz »), lettres répétées réduites (« stresss » = « stress »). */
 export function motsDuLieu(nom, ville = '') {
   const v = motsVille(ville);
-  return [...new Set(sansAccent(nom).replace(/['’`´]/g, '').split(/[^a-z0-9]+/).filter(Boolean)
+  // Contrôle terrain du 30/12/2026 (« Le Roof Top du Méditerranée » / « Le Rooftop (Hôtel Méditerranée) », Menton) : « roof top » = « rooftop »,
+  // et « hôtel » ne distingue pas un bar d'hôtel.
+  return [...new Set(sansAccent(nom).replace(/['’`´]/g, '').replace(/\broof[\s-]+top\b/g, 'rooftop').split(/[^a-z0-9]+/).filter(Boolean)
     .filter((m) => !GENERIQUES.has(m) && !v.has(m)).map((m) => m.replace(/(.)\1+/g, '$1')))];
 }
 const distanceM = (a, b) => {
@@ -32,6 +36,8 @@ export function memeLieu(a, b) {
   if (!A.length || !B.length) return false;
   const [p, g] = A.length <= B.length ? [A, B] : [B, A];
   // Le nom le plus court doit être entièrement contenu dans l'autre, avec au moins un mot qui distingue vraiment (4 lettres et plus).
+  // Même nom exact (« Le Pam Pam », mots courts) : même lieu.
+  { const n = (x) => sansAccent(x.nom).replace(/[^a-z0-9]+/g, ''); if (n(a) === n(b) && n(a).length >= 6) return true; }
   return p.every((m) => g.includes(m)) && p.some((m) => m.length >= 4);
 }
 /** Fiche la plus complète : vérifiée par l'équipe, partenaire, horaires sourcés, photo, coordonnées, site, Instagram, soirées. */

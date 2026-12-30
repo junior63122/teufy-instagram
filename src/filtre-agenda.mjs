@@ -1565,7 +1565,9 @@ export function filtrerActus(actus = [], { retirees = [], now = null } = {}) {
     if (!a.paragraphes.length) { ecarte('texte vide une fois nettoyé'); continue; }
     // Doublons : même publication source, ou même titre (aux mots vides près) le même jour. On garde la plus complète.
     const k1 = cleSource(a.source), k2 = `${[...motsActu(titre)].filter((m) => m.length >= 4).slice(0, 6).join(' ')}|${String(a.date || '').slice(0, 10)}`;
-    const deja = (k1 && vues.get(`s|${k1}`)) || vues.get(`t|${k2}`) || gardees.find((g) => memeSujet(g, a, frequents));
+    // Contrôle terrain du 30/12/2026 (audit SEO : deux actus Mix Party, deux reels différents, même chapô mot pour mot) : même chapô = même actu.
+    const chapoCle = (x) => sansAccent(x.chapo || '').replace(/[^a-z0-9]+/g, ' ').trim();
+    const deja = (k1 && vues.get(`s|${k1}`)) || vues.get(`t|${k2}`) || gardees.find((g) => memeSujet(g, a, frequents) || (chapoCle(a).length >= 60 && chapoCle(g) === chapoCle(a)));
     if (deja) {
       const long = (x) => [x.chapo, ...x.paragraphes].join(' ').length;
       // Panel tour 30 : l'actu écartée garde son adresse, qui renvoie vers celle gardée (vers : id de l'actu gardée).

@@ -131,6 +131,59 @@
       "raison": "Doublon : même réveillon que « Platurne – New Year Techno Blast » (Shotgun, Gare Croisette, port de Cannes, 31/12) ; le reel Instagram tague @garecroisette et Platurne. La billetterie (28,25 €, frais compris) passe devant le texte du reel (30 €), règle du comité du 19/12. Une seule carte.",
       "signale_par": "veille quotidienne du 30/12/2026 (Claude)",
       "le": "2026-12-30"
+    },
+    {
+      "nom": "Keen V",
+      "date": "2027-01-01",
+      "lieu": "Zénith de Toulon",
+      "raison": "Date inventée : la seule source est la page d'accueil « https://ticketmaster.com/ ». L'agenda officiel du Zénith de Toulon (zenith-toulon.com/programmation/keenv/, relu le 30/12) annonce Keen'V le samedi 13 février 2027 à 20 h 30, rien le 1er janvier.",
+      "signale_par": "contrôle terrain du 30/12/2026 (Claude)",
+      "le": "2026-12-30"
+    },
+    {
+      "url": "https://my.weezevent.com/nouvel-an-ange-demon",
+      "nom": "Ange ou Démon ? Nouvel An 2026 au Bal Pop'",
+      "date": "2026-12-31",
+      "lieu": "Le Bal Pop'",
+      "raison": "Mauvaise ville : la billetterie Weezevent (relue le 30/12) place la soirée au Bal Pop', 91 route de Vannes, 44800 Saint-Herblain (près de Nantes), 35 €. Rien à Toulon.",
+      "signale_par": "contrôle terrain du 30/12/2026 (Claude)",
+      "le": "2026-12-30"
+    },
+    {
+      "url": "https://www.sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decembre-7137640",
+      "nom": "La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez",
+      "date": "2026-12-31",
+      "lieu": "Port de Saint-Tropez",
+      "raison": "Annulée : la fiche de l'office de tourisme (relue le 30/12) s'intitule « Annulation du feu d'artifice du 31 décembre » (« annulé en raison des conditions météorologiques défavorables »).",
+      "signale_par": "contrôle terrain du 30/12/2026 (Claude)",
+      "le": "2026-12-30"
+    },
+    {
+      "url": "https://www.billetweb.fr/soiree-du-31-decembre-2026-avec-repas-et-dj-soiree",
+      "nom": "Soirée du Réveillon avec Repas & DJ KLN'S au Studio 87",
+      "date": "2026-12-31",
+      "lieu": "Studio 87",
+      "raison": "Billetterie suspendue par l'organisateur : Billetweb (relu le 30/12) affiche « Page suspended. The publication of this page was suspended by the organizer ». Aucune autre source.",
+      "signale_par": "contrôle terrain du 30/12/2026 (Claude)",
+      "le": "2026-12-30"
+    },
+    {
+      "url": "https://lupop.fr/sortir/mandelieu-la-napoule/evenement/aztek-x-club-sonore-x-playa-chica-new-year-eve-3112",
+      "nom": "Aztek × Club Sonore × Playa Chica - New Year Eve 31.12",
+      "date": "2026-12-31",
+      "lieu": "Playa Chica, Mandelieu-la-Napoule",
+      "raison": "Doublon de « NYE Party – AZTEK & CLUB SONORE » (Shotgun, même soirée, 31/12, 19 h). La fiche lupop affichait « Gratuit » et « Aztek Ofc » comme lieu alors que la billetterie est payante ; et le robots.txt de lupop.fr interdit ce chemin (/sortir/*/evenement/). Une seule carte : la billetterie.",
+      "signale_par": "contrôle terrain du 30/12/2026 (Claude)",
+      "le": "2026-12-30"
+    },
+    {
+      "url": "https://www.le-mensuel.com/evenement/%e2%98%85-palais-nikaia-so-floyd-pink-floyd-show/",
+      "nom": "★ Palais Nikaia : So Floyd \"Pink Floyd Show\"",
+      "date": "2027-01-31",
+      "lieu": "Palais Nikaïa, Nice",
+      "raison": "Doublon de « So Floyd - The Pink Floyd Show » (Ticketmaster, Palais Nikaïa, 31/01/2027, dès 29,50 €) ; la fiche du Mensuel collait un texte brut et n'affichait ni lieu ni prix.",
+      "signale_par": "contrôle terrain du 30/12/2026 (Claude)",
+      "le": "2026-12-30"
     }
   ]
 }

@@ -2080,6 +2080,18 @@
    },
    "applique_le": "2026-12-30",
    "application": "Rien à changer dans le planning : le 31/12 reste « libre » (contenus/planning-instagram.json) et choixLibre (src/coherence.mjs, règle du 24/12) en fait la liste datée des soirées (carrousel « weekend ») puisque le bon plan « petits prix » est prévu le 01/01. Heure 17 h 07 Paris inchangée. Vérifié par la veille quotidienne du 30/12."
+  },
+  {
+   "id": "menu-telephone-rubriques",
+   "posee_le": "2026-12-30",
+   "par": "Claude (contrôle terrain du 30/12)",
+   "question": "Faut-il ajouter les styles (Techno en tête) et d'autres rubriques au menu plein écran du téléphone ?",
+   "contexte": "Contrôle terrain du 30/12 (visiteurs simulés) : le menu du téléphone a 26 liens de rubriques contre 31 dans la barre de l'ordinateur ; il n'y a ni Techno, House, Afro, Shatta, Latino ou Rap, ni Soirées étudiantes, Festivals, Artistes & DJ, Avantages, Actus, Activités. Sur téléphone, on ne les trouve que dans le pied de page. Les soirées techno et Tekno sont celles qui marchent le mieux (décision du 20/11). Le menu avait été raccourci par le panel du 08/12 (tour 2) pour rester lisible.",
+   "options": [
+    "Ajouter un groupe « Styles » (Techno, House, Afro, Shatta, Latino, Rap) au menu du téléphone",
+    "Ajouter seulement Techno dans « Sortir »",
+    "Garder le menu court (le pied de page suffit)"
+   ]
   }
  ]
 }

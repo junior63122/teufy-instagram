@@ -3271,13 +3271,13 @@
     },
     {
       "source": "web",
-      "source_site": "provence-alpes-cotedazur.com",
+      "source_site": "cotedazurfrance.fr",
       "name": "Réveillon de la Saint Sylvestre",
       "start": "2026-12-31T15:30:00.000Z",
       "venue": "Front de neige du Garibeuil",
       "city": "Valberg",
       "address": "",
-      "url": "",
+      "url": "https://cotedazurfrance.fr/offres/reveillon-de-la-saint-sylvestre-valberg-peone-fr-6156154/",
       "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/188/131/43942844.jpg",
       "price": 0,
       "tags": [
@@ -3297,7 +3297,10 @@
       "styles_web": true,
       "offres": [],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "end": "2027-01-01T01:00:00.000Z",
+      "verifie_le": "2026-12-30",
+      "verification": "Fiche de l'office de tourisme relue le 30/12/2026 : 16:30-19:30 puis 22:00-02:00, « En accès libre »."
     },
     {
       "source": "web",
@@ -5636,7 +5639,7 @@
         "house",
         "melodic techno"
       ],
-      "description": "Le collectif Céleste prend possession du Méridien Beach Plaza à Monaco pour installer un club éphémère de 600 m2 face à la mer de 22h00 à 06h00. En tête d'affiche, la Britannique Lindsey Matthews passée par Ibiza et Elrow, accompagnée de Malone, Twins et Objectif sur un système son L-Acoustics avec mapping vidéo 360°. Prévente early bird à 20 euros avec entrée obligatoire avant 23h00.",
+      "description": "Le collectif Céleste prend possession du Méridien Beach Plaza à Monaco pour installer un club éphémère de 600 m2 face à la mer de 22h00 à 05h00. En tête d'affiche, la Britannique Lindsey Matthews passée par Ibiza et Elrow, accompagnée de Malone, Twins et Objectif sur un système son L-Acoustics avec mapping vidéo 360°. Prévente early bird à 20 euros avec entrée obligatoire avant 23h00.",
       "public_cible": 0.95,
       "confiance": 0.95,
       "buzz": 0.8,
@@ -5666,7 +5669,9 @@
       "lien_verifie": "https://ra.co/events/2050946",
       "offres_verifiees": [
         "https://www.billetweb.fr/c-leste-new-year-s-eve-monaco"
-      ]
+      ],
+      "end": "2027-01-01T04:00:00.000Z",
+      "verification": "Billetweb relu le 30/12/2026 : « 22:00 — 05:00 »."
     },
     {
       "source": "web",
