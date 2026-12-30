@@ -19,6 +19,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { verdictSoiree, soireesContredites, lireRelecture } from './relecture.mjs';
 import { prixFiche, heureFiche, heureBoucheTrou, faitsLegende } from './legende-sourcee.mjs';
+import { stylesSurFiche } from './genres.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const DOSSIER = path.join(ROOT, 'equipe');
@@ -93,6 +94,17 @@ export function actusDeSource(url, fichier = path.join(path.dirname(fileURLToPat
     .map((a) => ({ titre: a.titre, chapo: a.chapo || '', texte: [].concat(a.texte || a.paragraphes || a.corps || []).join('\n').slice(0, 1500), source: a.source || String(url).trim(), date: a.date || a.le || undefined }));
 }
 
+// 30/12/2026 (comité, avis simulés : « Les soirées du Nouvel An » refusé 10 fois entre 11 h 19 et 11 h 51 UTC) : pour une soirée sans
+// style sur la fiche, `dans_la_legende.styles` donnait les mots du NOM (« techno » de « Platurne – New Year Techno Blast », « club »
+// de « Honey Club ») ; le journaliste y lisait un style annoncé par la légende contre « styles_sur_la_fiche » vide. Les mots du nom
+// sont donnés à part : ils font partie du nom officiel, la légende n'annonce aucun style.
+export function dansLaLegende(s = {}) {
+  const e = { ...s, start: s.start || s.debut };
+  const f = faitsLegende(e);
+  if (stylesSurFiche(e) || !f.styles.length) return f;
+  return { ...f, styles: [], mots_de_style_dans_le_nom: f.styles, note_nom: "Ces mots font partie du nom officiel de la soirée (écrit tel quel) : ce n'est pas un style annoncé par la légende, ni un motif de refus." };
+}
+
 export function dossierPost(p = {}, { resultats = [], relecture = lireRelecture() } = {}) {
   const heure = (d) => { try { return new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(d)); } catch { return ''; } };
   // 17/12/2026 (Afro Experience au Boka Club, vendredi 18 à minuit) : le comité lisait « samedi 19 décembre à 00:00 » et a fait
@@ -107,7 +119,7 @@ export function dossierPost(p = {}, { resultats = [], relecture = lireRelecture(
   const quandFiche = (s) => heureBoucheTrou({ start: s.start || s.debut }) && !heureFiche({ ...s, start: s.start || s.debut })
     ? `${new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(s.start || s.debut))} (heure non donnée par la source)` : quand(s.start || s.debut);
   const soirees = (p.soirees || []).map((s, i) => ({ n: i + 1, nom: s.name || s.nom, quand: quandFiche(s), lieu: [s.venue, s.city].filter(Boolean).join(', '), prix: prixFiche({ ...s, price: s.price }) || (s.price ?? null),
-    ...(s.start || s.debut ? { dans_la_legende: faitsLegende({ ...s, start: s.start || s.debut }) } : {}),
+    ...(s.start || s.debut ? { dans_la_legende: dansLaLegende(s) } : {}),
     styles_sur_la_fiche: s.styles_web === true ? [] : (s.tags || []).slice(0, 6), source: s.url || '', site_source: s.source_site || s.source || '', styles_confirmes_par_la_source: s.styles_web !== true, relecture: vueRelecture(s, relecture),
     ...(s.end ? { fin: heure(s.end) } : {}), ...(s.description ? { description_de_la_fiche: String(s.description).slice(0, 700) } : {}), ...(s.sources_officielles ? { sources_officielles: s.sources_officielles } : {}) }));
   // 19/12/2026 : le comité a fait retirer @lebaldesfous (« compte non attesté dans la fiche ») alors que le robot l'avait vérifié

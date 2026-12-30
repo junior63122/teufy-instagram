@@ -237,8 +237,9 @@ export async function json({ config, system, prompt, schema, nom = 'reponse', gr
   // Gemini d'abord, Claude en secours (Claude est gardé pour l'analyse et la stratégie), puis Groq.
   let liste = fournisseurs(config, { gratuit });
   if (marketing) liste = [...liste].sort((a, b) => ORDRE_MARKETING.indexOf(a) - ORDRE_MARKETING.indexOf(b));
+  const essais = []; // 30/12/2026 : le message disait « secret absent » alors que Groq était au quota du jour et Gemini sans crédit
   for (const f of liste.filter((x) => !sansGroq || x !== 'groq')) {
-    if (!budgetOk(f, L, secondaire)) continue;
+    if (!budgetOk(f, L, secondaire)) { essais.push(`${f} : budget gardé`); continue; }
     try {
       if (f === 'gemini') {
         const base = { systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: [{ text: prompt }] }] };
@@ -256,9 +257,9 @@ export async function json({ config, system, prompt, schema, nom = 'reponse', gr
       if (f === 'github') return conforme(schema, await githubModels({ L, system, prompt, schema, nom }), 'GitHub Models');
       if (f === 'groq') { const r = await groqJson({ L, system, prompt, schema, nom }); compter(f); return conforme(schema, r, 'Groq'); }
       if (f === 'anthropic') { const r = JSON.parse(await claude({ system, prompt, schema, L })); compter(f, /haiku/.test(L.modele_claude || '') ? 'appel_leger' : 'appel'); return conforme(schema, r, 'Claude'); }
-    } catch (err) { marquerASec(f, err); console.error(`IA ${f} impossible : ${err.message.slice(0, 160)}`); }
+    } catch (err) { marquerASec(f, err); essais.push(`${f} : ${err.message.slice(0, 60)}`); console.error(`IA ${f} impossible : ${err.message.slice(0, 160)}`); }
   }
-  throw new Error('Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)');
+  throw new Error(essais.length ? `Aucune IA disponible (${essais.join(' ; ')})` : 'Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)');
 }
 
 // --- GitHub Models (gratuit, dernier secours quand Gemini et Claude n'ont plus de crédit) ----------------------------

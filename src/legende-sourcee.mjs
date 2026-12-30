@@ -141,6 +141,13 @@ function reparerLigne(l, e, retraits) {
     }
     // « Nom (style) » : un style absent de la fiche est retiré.
     const m = x.match(/^(.*?)\s*\(([^()]*)\)$/);
+    // 30/12/2026 : « Platurne – New Year Techno Blast (Techno) » (style repris du nom par la révision, fiche sans style) restait, et le
+    // comité refusait le post pour un style absent de la fiche. Sans style sur la fiche, la parenthèse qui répète le nom est retirée
+    // (le nom officiel, lui, est gardé tel quel, parenthèses comprises).
+    if (m && motsStyleDe(m[2]).length && !stylesSurFiche(e) && norm(x) !== norm(e.name)) {
+      retraits.push(`${e.name} : style « ${m[2]} » retiré (seulement dans le nom, pas sur la fiche)`); out.push(m[1]);
+      continue;
+    }
     if (m && motsStyleDe(m[2]).length && !motsStyleDe(e.name).some((w) => m[2].toLowerCase().includes(w))) {
       if (motsStyleDe(m[2]).every((w) => permis.has(w))) out.push(x);
       else { retraits.push(`${e.name} : style « ${m[2]} » absent de la fiche`); out.push(m[1]); }
