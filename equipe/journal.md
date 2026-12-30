@@ -899,3 +899,7 @@ Aucun point.
 ## Questions tranchées par le comité, 2026-12-30 17:16 (avis simulés)
 
 - menu-telephone-rubriques : pas tranchée ce passage (question menu-telephone-rubriques : comité impossible à réunir (0 avis)), reprise au suivant.
+
+## Questions tranchées par le comité, 2026-12-30 18:08 (avis simulés)
+
+- menu-telephone-rubriques : pas tranchée ce passage (Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)), reprise au suivant.
