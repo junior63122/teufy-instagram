@@ -2,13 +2,13 @@
   "jour": "2026-12-30",
   "plan": [
     {
-      "type": "offre",
+      "type": "question",
       "cles": [
-        "code-TEUFYxPANDA20"
+        "q-lendemain"
       ],
       "frames": [
         {
-          "image": "2026-12-30-offre.jpg"
+          "image": "2026-12-30-question.jpg"
         }
       ]
     }
