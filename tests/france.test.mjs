@@ -5,7 +5,9 @@ import { mkdtempSync, writeFileSync, readFileSync, existsSync, mkdirSync } from 
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { analyserCsv, estSoireeNuit, prochaineDate, regionDuCodePostal, lienDesContacts, dedoublonner, villePropre, texteBrut, collecter,
-  ecrirePages, depuisGabarit, carteFrance, genreCase, SEUIL_REGION_INDEX, REGIONS } from '../src/france.mjs';
+  ecrirePages, depuisGabarit, carteFrance, genreCase, SEUIL_REGION_INDEX, REGIONS, franceActive, pagesSiActive } from '../src/france.mjs';
+import { readdirSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
 
 const TETE = 'Nom_du_POI,Categories_de_POI,Latitude,Longitude,Adresse_postale,Code_postal_et_commune,Periodes_regroupees,Covid19_mesures_specifiques,Createur_de_la_donnee,SIT_diffuseur,Date_de_mise_a_jour,Contacts_du_POI,Classements_du_POI,Description,URI_ID_du_POI';
 const C = (...k) => k.map((x) => `https://www.datatourisme.fr/ontology/core#${x}`).join('|');
@@ -187,4 +189,53 @@ test('pages : soirées jeunes en avant, autres reléguées, indexation sur les s
   assert.ok(h.indexOf('Soirée house 0') < h.indexOf('Réveillon dansant 0'));
   assert.match(h, /<details class="autres-france">/); assert.match(h, /23h30/); assert.match(h, /Source : site de Club/);
   assert.equal(pages.find((p) => p.chemin === 'france/normandie/').indexer, false);
+});
+
+// Pause du 30/12/2026 (directeur : « tant que teufy france c'est pas parfait ne le met pas en ligne stp ») : config.json france.actif.
+test('interrupteur éteint : aucune page régionale, /france/ et plan du site identiques, robot nocturne sans planification', () => {
+  const racine = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+  const cfg = JSON.parse(readFileSync(path.join(racine, 'config.json'), 'utf8'));
+  assert.equal(cfg.france?.actif, false, 'Teufy France doit rester en pause tant que le directeur ne le relance pas');
+  assert.equal(franceActive(racine), false);
+  // Absent ou illisible = éteint ; true explicite seulement = allumé.
+  const t = mkdtempSync(path.join(tmpdir(), 'teufy-france-cfg-'));
+  assert.equal(franceActive(t), false);
+  writeFileSync(path.join(t, 'config.json'), '{"france":{"actif":"oui"}}'); assert.equal(franceActive(t), false);
+  writeFileSync(path.join(t, 'config.json'), '{"france":{"actif":true}}'); assert.equal(franceActive(t), true);
+  // Dossier publié : /france/ (faite par src/site.mjs) et sitemap.xml ne doivent pas changer d'un octet.
+  const d = mkdtempSync(path.join(tmpdir(), 'teufy-france-pause-'));
+  mkdirSync(path.join(d, 'france'), { recursive: true });
+  const hub = '<!doctype html><html lang="fr"><head><title>T</title><meta name="description" content="avant"><meta name="robots" content="index, follow"></head><body><main id="contenu"><section class="hero">h</section><section><a href="../france/paris/">Paris <span class="nb-puce">3</span></a></section></main></body></html>';
+  const sm = '<?xml version="1.0"?><urlset>\n  <url><loc>https://teufyparty.com/france/</loc></url>\n</urlset>';
+  writeFileSync(path.join(d, 'france', 'index.html'), hub); writeFileSync(path.join(d, 'sitemap.xml'), sm);
+  const evenements = Array.from({ length: SEUIL_REGION_INDEX + 2 }, (_, i) => ({ nom: `Soirée techno ${i}`, debut: '2027-01-15', ville: 'Grenoble', cp: '38000', region: 'auvergne-rhone-alpes', lieu: 'Salle', description: '', url: '', producteur: 'OT' }));
+  const releve = { maj: new Date().toISOString(), evenements };
+  const r = pagesSiActive(releve, d, { actif: false, log: () => {} });
+  assert.equal(r.pause, true); assert.deepEqual(r.pages, []);
+  const verifier = () => {
+    assert.deepEqual(readdirSync(path.join(d, 'france')), ['index.html'], 'aucun dossier /france/<region>/');
+    assert.equal(readFileSync(path.join(d, 'france', 'index.html'), 'utf8'), hub);
+    assert.equal(readFileSync(path.join(d, 'sitemap.xml'), 'utf8'), sm);
+    assert.doesNotMatch(readFileSync(path.join(d, 'france', 'index.html'), 'utf8'), /teufy-regions|Toutes les <em>régions/);
+  };
+  verifier();
+  // Même chose par la ligne de commande du workflow de mise en ligne (lit le vrai config.json).
+  const f = path.join(d, 'releve.json'); writeFileSync(f, JSON.stringify(releve));
+  const cli = spawnSync(process.execPath, [path.join(racine, 'src', 'france.mjs'), 'pages', f, d], { encoding: 'utf8' });
+  assert.equal(cli.status, 0); assert.match(cli.stdout, /en pause/);
+  verifier();
+  const cli2 = spawnSync(process.execPath, [path.join(racine, 'src', 'france.mjs'), 'collecter', path.join(d, 'nouveau.json')], { encoding: 'utf8' });
+  assert.equal(cli2.status, 0); assert.match(cli2.stdout, /en pause/); assert.equal(existsSync(path.join(d, 'nouveau.json')), false);
+  // Contrôle : allumé, les mêmes données produisent bien des pages (le test ci-dessus n'est pas vide par construction).
+  const d2 = mkdtempSync(path.join(tmpdir(), 'teufy-france-on-'));
+  mkdirSync(path.join(d2, 'france'), { recursive: true }); writeFileSync(path.join(d2, 'france', 'index.html'), hub); writeFileSync(path.join(d2, 'sitemap.xml'), sm);
+  assert.ok(pagesSiActive(releve, d2, { actif: true, log: () => {} }).pages.length > 0);
+  // Workflows : robot nocturne sans planification active, et étapes France de la mise en ligne gardées par l'interrupteur.
+  const wf = readFileSync(path.join(racine, '.github', 'workflows', 'teufy-france.yml'), 'utf8');
+  assert.doesNotMatch(wf, /^\s*schedule:/m); assert.doesNotMatch(wf, /^\s*- cron:/m);
+  assert.match(wf, /steps\.actif\.outputs\.actif == 'oui'/);
+  const wp = readFileSync(path.join(racine, '.github', 'workflows', 'teufy-pages.yml'), 'utf8');
+  const etape = wp.slice(wp.indexOf('- name: Pages France par région'), wp.indexOf('node src/france.mjs pages'));
+  assert.match(etape, /if: steps\.france_actif\.outputs\.actif == 'oui'/);
+  assert.match(wp, /rsync -a --delete/); assert.match(wp, /actions\/deploy-pages@/);
 });

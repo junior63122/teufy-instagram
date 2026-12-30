@@ -568,11 +568,26 @@ ${attribution(releve)}</section>`;
   return { pages, octets };
 }
 
+// --- Interrupteur (30/12/2026) ---------------------------------------------------------------------------------------------
+// Directeur, 30/12/2026 : « tant que teufy france c'est pas parfait ne le met pas en ligne stp ça sert à rien pour le moment, on
+// attend la validation des différentes plateformes potentielles partenaires ». config.json `france.actif` : false = ni collecte, ni
+// page régionale, ni bloc « Toutes les régions », ni ajout au plan du site ; /france/ reste la page faite par src/site.mjs (avant 2.13.01).
+// Absent ou illisible = éteint (jamais de mise en ligne par défaut).
+export function franceActive(root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')) {
+  try { return JSON.parse(readFileSync(path.join(root, 'config.json'), 'utf8'))?.france?.actif === true; } catch { return false; }
+}
+/** Pages France seulement si l'interrupteur est allumé ; sinon le dossier publié n'est pas touché. */
+export function pagesSiActive(releve, dossier, { actif = franceActive(), log = console.log } = {}) {
+  if (!actif) { log('France : en pause (config.json france.actif = false), aucune page régionale générée.'); return { pages: [], octets: 0, pause: true }; }
+  return ecrirePages(releve, dossier, { log });
+}
+
 // --- Ligne de commande (workflow de mise en ligne) ------------------------------------------------------------------------
 if (import.meta.url === `file://${process.argv[1]}`) {
   const [cmd, fichier, dossier] = process.argv.slice(2);
   const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
   try {
+    if ((cmd === 'collecter' || cmd === 'pages') && !franceActive(root)) { console.log('France : en pause (config.json france.actif = false), rien à faire.'); process.exit(0); }
     if (cmd === 'collecter') {
       const ancien = (() => { try { return JSON.parse(readFileSync(fichier, 'utf8')); } catch { return null; } })();
       const minutes = Number(process.env.FRANCE_MINUTES || 10);
@@ -592,7 +607,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       if (!(age <= 7)) { console.log(`::warning::France : relevé trop ancien (${Math.round(age)} j), pages régionales non générées.`); process.exit(0); }
       const jour = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date());
       r.evenements = (r.evenements || []).filter((e) => (e.fin || e.debut) >= jour);
-      ecrirePages(r, dossier);
+      pagesSiActive(r, dossier, { actif: true });
     } else { console.log('Usage : node src/france.mjs collecter <relevé.json> | pages <relevé.json> <dossier>'); process.exit(2); }
   } catch (err) { console.log(`::warning::France : ${err.message}`); } // jamais bloquant pour la mise en ligne du site
 }

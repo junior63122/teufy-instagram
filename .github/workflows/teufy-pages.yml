@@ -75,8 +75,18 @@ jobs:
           du -sh _site; test -f _site/index.html && test -f _site/CNAME
       # Teufy France (30/12/2026) : pages /france/<region>/ faites ici, à partir du relevé du robot « Teufy - France » gardé dans le
       # cache des actions (rien de généré n'est committé). Français seulement, sans IA. Jamais bloquant : sans relevé, le site part tel quel.
+      # EN PAUSE (directeur, 30/12/2026 : « tant que teufy france c'est pas parfait ne le met pas en ligne ») : avec config.json
+      # `france.actif: false`, ces deux étapes sont sautées ; comme _site est refait de zéro (rsync --delete vers un dossier neuf) et
+      # que deploy-pages remplace tout le site, aucune page /france/<region>/ d'un déploiement précédent ne reste en ligne.
+      - name: Interrupteur Teufy France (config.json france.actif)
+        id: france_actif
+        run: |
+          A=$(node -e "try{console.log(require('./config.json').france?.actif===true?'oui':'non')}catch{console.log('non')}")
+          echo "actif=$A" >> "$GITHUB_OUTPUT"
+          [ "$A" = oui ] || echo "Teufy France en pause : pages régionales non générées, /france/ telle que faite par le site."
       - name: Relevé France (cache)
         id: france
+        if: steps.france_actif.outputs.actif == 'oui'
         continue-on-error: true
         uses: actions/cache/restore@v4
         with:
@@ -84,6 +94,7 @@ jobs:
           key: france-releve-${{ github.run_id }}
           restore-keys: france-releve-
       - name: Pages France par région
+        if: steps.france_actif.outputs.actif == 'oui'
         continue-on-error: true
         run: |
           if [ -f src/france.mjs ] && [ -f out/france/releve.json ]; then

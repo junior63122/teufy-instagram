@@ -4,9 +4,13 @@ name: Teufy - France (soirées par région)
 # (le dépôt fait déjà 8,4 Go) : le relevé est gardé dans le cache des actions, et les pages /france/<region>/ sont faites au moment
 # de la mise en ligne (teufy-pages.yml). Sources : sites des clubs et salles (liste OpenStreetMap, ODbL), DATAtourisme (Licence
 # Ouverte 2.0), Ticketmaster si la clé gratuite TICKETMASTER_KEY existe. robots.txt et mentions légales respectés (src/france.mjs).
+# EN PAUSE (directeur, 30/12/2026 : « tant que teufy france c'est pas parfait ne le met pas en ligne stp ça sert à rien pour le
+# moment, on attend la validation des différentes plateformes potentielles partenaires ») : planification commentée (aucune minute
+# consommée) et config.json `france.actif: false`. Pour relancer, sur décision du directeur seulement : remettre `actif: true` et
+# décommenter les deux lignes « schedule ».
 on:
-  schedule:
-    - cron: "43 3 * * *" # chaque nuit, avant la première mise en ligne de la journée
+  # schedule:
+  #   - cron: "43 3 * * *" # chaque nuit, avant la première mise en ligne de la journée
   workflow_dispatch: {}
 
 permissions:
@@ -24,16 +28,25 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 1
-      - uses: actions/setup-node@v7
+      - name: Interrupteur Teufy France (config.json france.actif)
+        id: actif
+        run: |
+          A=$(node -e "try{console.log(require('./config.json').france?.actif===true?'oui':'non')}catch{console.log('non')}")
+          echo "actif=$A" >> "$GITHUB_OUTPUT"
+          [ "$A" = oui ] || echo "Teufy France en pause (config.json france.actif = false) : aucune collecte."
+      - if: steps.actif.outputs.actif == 'oui'
+        uses: actions/setup-node@v7
         with:
           node-version: 22
       - name: Relevé précédent (cache)
+        if: steps.actif.outputs.actif == 'oui'
         uses: actions/cache/restore@v4
         with:
           path: out/france/releve.json
           key: france-releve-${{ github.run_id }}
           restore-keys: france-releve-
       - name: Collecte France (sans IA)
+        if: steps.actif.outputs.actif == 'oui'
         env:
           TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY || '' }} # clé gratuite à créer par le directeur ; sans clé, source sautée
           DATATOURISME_FLUX: ${{ secrets.DATATOURISME_FLUX || '' }} # flux gratuit du diffuseur DATAtourisme, à créer par le directeur
@@ -43,7 +56,7 @@ jobs:
           ls -la out/france/ || true
           cat out/france/bilan.json 2>/dev/null | head -c 3000 || true
       - name: Garder le relevé (cache)
-        if: always() && hashFiles('out/france/releve.json') != ''
+        if: always() && steps.actif.outputs.actif == 'oui' && hashFiles('out/france/releve.json') != ''
         uses: actions/cache/save@v4
         with:
           path: out/france/releve.json
