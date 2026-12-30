@@ -63,7 +63,8 @@ test('poids : les lieux de l\'accueil n\'emportent que leurs soirées proches (s
   assert.equal(soirsProches(s), s, 'sans date : tout est gardé (autres pages)');
   const lieu = { nom: 'Le Club', slug: 'le-club-nice', ville: 'Nice', type: 'club', photo: 'site/lieux/x.jpg', score: 1, details: { horaires: 'jeu–sam 23h–5h' }, soirs: s };
   const h = lieuxSoirAccueil([lieu], { tr, now: new Date('2026-12-20T18:00:00Z') });
-  assert.match(h, /ce-soir/); assert.doesNotMatch(h, /nouvel-an/);
+  // 30/12/2026 : data-soirs ne garde que [jour, heure] (seuls lus par la page) : les soirées gardées se lisent à leur date.
+  assert.match(h, /data-soirs='\[\["2026-12-19","23:00"\],\["2026-12-20","23:00"\],\["2026-12-22","23:00"\]\]'/); assert.doesNotMatch(h, /2026-12-31/);
   assert.doesNotMatch(lieuxSoirAccueil([{ ...lieu, soirs: [s[3]] }], { tr, now: new Date('2026-12-20T18:00:00Z') }), /data-soirs/);
 });
 

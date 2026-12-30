@@ -58,11 +58,30 @@ test('accueil : data-soirs de la veille au surlendemain, débuts en minutes, lus
 });
 
 import { createRequire } from 'node:module';
-test('budget de l\'accueil : listes par soirée (data-fins, data-soirs) comptées à part, avec leur plafond', () => {
+// Correction du 30/12/2026 : les listes par soirée (data-fins, data-soirs) restent dans la partie fixe de l'accueil (aucun plafond à
+// part, budget jamais relevé) ; la partie fixe tient son budget par de vraies économies (plages compactes, data-soirs réduit).
+test('budget de l\'accueil : data-fins et data-soirs comptés dans la partie fixe, budget inchangé', () => {
   const { poidsAccueil, BUDGET_ACCUEIL } = createRequire(import.meta.url)('../outils/tester-site.cjs');
-  const a = poidsAccueil(`<html>${'f'.repeat(100)}<small class="nb-nav" data-fins="29977890,90,,239">3</small><div data-soirs='[["2026-12-30",[1260,1440]]]'></div></html>`);
-  assert.equal(a.listes, Buffer.byteLength(` data-fins="29977890,90,,239"`) + Buffer.byteLength(` data-soirs='[["2026-12-30",[1260,1440]]]'`));
-  assert.equal(a.fixe, a.total - a.listes);
-  assert.equal(BUDGET_ACCUEIL.fixe, 113864, 'budget de la partie fixe jamais relevé');
-  assert.ok(BUDGET_ACCUEIL.listes <= 4000);
+  const html = `<html>${'f'.repeat(100)}<small class="nb-nav" data-fins="29977890,90,,239">3</small><div data-soirs='[["2026-12-30","21:00"]]'></div></html>`;
+  const a = poidsAccueil(html);
+  assert.equal(a.fixe, Buffer.byteLength(html), 'aucune liste retirée du compte');
+  assert.equal(a.listes, undefined);
+  assert.deepEqual(BUDGET_ACCUEIL, { fixe: 113864, carte: 2452, total: 360000 }, 'budget jamais relevé ni découpé');
+});
+
+test('plages compactes du bloc « ouvert ce soir » : mêmes plages lues par la page, JSON toujours lu', async () => {
+  const { horairesCompacts, lieuxSoirAccueil } = await import('../src/site.mjs');
+  const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
+  const lirePlages = new Function(`${app.match(/^const lirePlages = [\s\S]*?\|\| null; \};/m)[0]}; return lirePlages;`)();
+  const P = [{ j: [4, 5, 6], de: '20:00', a: '04:30' }, { j: [7], de: '24:00', a: '05:00' }, { j: [1, 2, 3, 4, 5, 6, 7], de: '00:00', a: '24:00' }];
+  assert.equal(horairesCompacts(P), '456,2000,0430 7,2400,0500 1234567,0000,2400');
+  assert.deepEqual(lirePlages(horairesCompacts(P)), P);
+  assert.deepEqual(lirePlages(JSON.stringify(P)), P, 'ancien format (autres pages) toujours lu');
+  for (const v of ['', '[]', undefined, 'n,importe,quoi', '[x']) assert.equal(lirePlages(v), null);
+  const h = lieuxSoirAccueil([{ nom: 'Club', slug: 'club', ville: 'Nice', type: 'club', photo: 'site/lieux/x.jpg', score: 1, details: { horaires: 'ven–sam 23h–5h' }, soirs: [['2026-12-31', '23:00', 'nouvel-an-club-2026-12-31', 'Nouvel An au Club']] }], { tr: (x) => x, now: new Date('2026-12-30T18:00:00Z') });
+  assert.match(h, /data-horaires="56,2300,0500"/);
+  assert.match(h, /data-soirs='\[\["2026-12-31","23:00"\]\]'/);
+  assert.doesNotMatch(h, /Nouvel An au Club/);
+  assert.match(app, /const plages = lirePlages\(el\.dataset\.horaires\);/);
+  assert.match(app, /plages: lirePlages\(l\.dataset\.horaires\) \|\| \[\]/);
 });

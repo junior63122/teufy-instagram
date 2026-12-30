@@ -3984,6 +3984,10 @@ export const escJsonAttr = (v) => JSON.stringify(v).replace(/[&'<>]/g, (c) => ({
 // 20/12/2026 (poids, même contrôle : la partie fixe grossissait avec le nombre de soirées) : le navigateur ne lit dans data-soirs que la
 // soirée du jour (app.js, statut « ouvert ce soir ») ; avec `now`, l'accueil n'y écrit plus que les soirées de la veille au surlendemain
 // (la page est reconstruite plusieurs fois par jour).
+// 30/12/2026 (budget de la partie fixe de l'accueil, sans le relever) : plages du bloc « ouvert ce soir » de l'accueil en forme compacte,
+// lue par lirePlages (site/app.js) : « 56,2400,0500 » = { j: [5, 6], de: '24:00', a: '05:00' }, plages séparées par une espace.
+// Ses data-soirs ne gardent que [jour, heure] : les seuls champs lus par la page (statut « Soirée à 23 h », prochaine ouverture).
+export const horairesCompacts = (plages = []) => (plages || []).map((p) => `${(p.j || []).join('')},${String(p.de || '').replace(':', '')},${String(p.a || '').replace(':', '')}`).join(' ');
 export const soirsProches = (soirs = [], now = null) => { if (!now) return soirs; const t = +now, de = jourParis(new Date(t - 864e5)), a = jourParis(new Date(t + 2 * 864e5)); return soirs.filter((x) => x?.[0] >= de && x[0] <= a); };
 export function lieuxSoirAccueil(lieux, { tr = (x) => x, base = '', lang = 'fr', max = 40, now = null } = {}) {
   // Panel tour 13 (jeunes : Le Six et Opera sans aucun visuel au milieu de logos ronds) : la vraie photo du lieu (relue, jamais une
@@ -3997,7 +4001,7 @@ export function lieuxSoirAccueil(lieux, { tr = (x) => x, base = '', lang = 'fr',
   // plus tard) passent avant les lounges et bars qui ferment tôt ; puis l'ordre des villes.
   const L = [...nice, ...tous.filter((x) => rangVille(x.l.ville))].slice(0, max).sort((a, b) => rangNuitLieu(a.l, a.H) - rangNuitLieu(b.l, b.H) || rangVille(a.l.ville) - rangVille(b.l.ville));
   if (!L.length) return '';
-  return `<div id="soir-lieux-source" hidden>${L.map(({ l, H, v }) => `<a class="fiche-lieu lieu-mini" href="${base}${pre(lang)}clubs-bars/${esc(l.slug)}/" data-ville="${esc(slug(l.ville || ''))}"${rangNuitLieu(l, H) ? '' : ` data-nuit="${l.type === 'club' ? 'club' : '1'}"`} data-horaires='${escJsonAttr(H.plages)}'${H.saison ? ` data-saison='${H.saison === true ? '1' : escJsonAttr(H.saison)}'` : ''}${soirsProches(l.soirs || [], now).length ? ` data-soirs='${escJsonAttr(soirsProches(l.soirs, now))}'` : ''}><img${v.photo ? ' class="lieu-photo"' : ''} src="${base}${esc(v.src)}" alt="" width="56" height="56" loading="lazy" decoding="async"><span><small>${esc(typeVille(tr(TYPES_NOMS[l.type] || ''), l.ville ? villeLangue(l.ville, null, lang) : '', lang))}</small><b>${esc(l.nom)}</b><span class="lieu-statut" hidden></span></span></a>`).join('')}</div>`;
+  return `<div id="soir-lieux-source" hidden>${L.map(({ l, H, v }) => `<a class="fiche-lieu lieu-mini" href="${base}${pre(lang)}clubs-bars/${esc(l.slug)}/" data-ville="${esc(slug(l.ville || ''))}"${rangNuitLieu(l, H) ? '' : ` data-nuit="${l.type === 'club' ? 'club' : '1'}"`} data-horaires="${esc(horairesCompacts(H.plages))}"${H.saison ? ` data-saison='${H.saison === true ? '1' : escJsonAttr(H.saison)}'` : ''}${soirsProches(l.soirs || [], now).length ? ` data-soirs='${escJsonAttr(soirsProches(l.soirs, now).map((x) => x.slice(0, 2)))}'` : ''}><img${v.photo ? ' class="lieu-photo"' : ''} src="${base}${esc(v.src)}" alt="" width="56" height="56" loading="lazy" decoding="async"><span><small>${esc(typeVille(tr(TYPES_NOMS[l.type] || ''), l.ville ? villeLangue(l.ville, null, lang) : '', lang))}</small><b>${esc(l.nom)}</b><span class="lieu-statut" hidden></span></span></a>`).join('')}</div>`;
 }
 // 20/12/2026 (contrôle qualité en échec : accueil 377 722 o pour un plafond de 360 000, partie fixe au-delà de son budget, après la
 // collecte du 20/12 qui a fait passer l'accueil de 61 à 107 soirées) : comme Shotgun ou Dice, l'accueil montre une sélection, les

@@ -300,7 +300,7 @@ const PROCHAINES_SOIREES = { fr: 'Pas de soirée ce soir : les prochaines', en: 
 // même (au calendrier) est donc « plus tard aujourd'hui », pas « la prochaine après ce soir ».
 const PLUS_TARD_AUJ = { fr: "Plus tard aujourd'hui : les prochaines soirées", en: 'Later today: the next parties', it: 'Più tardi oggi: le prossime serate', es: 'Más tarde hoy: las próximas fiestas', zh: '今天稍晚：接下来的派对', ar: 'لاحقًا اليوم: الحفلات القادمة' };
 function titreSuite(L, maintenant, premierJour) {
-  const jour = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(d);
+  const jour = jourParisMs;
   // entre minuit et 6 h (heure de Paris)
   const nuit = jour(new Date(maintenant - 6 * 3600e3)) !== jour(new Date(maintenant));
   const T = nuit && premierJour === jour(new Date(maintenant)) ? PLUS_TARD_AUJ : PROCHAINES_SOIREES;
@@ -343,8 +343,8 @@ const enJournee = (heure) => heure >= 6 && heure < 18;
 // Panel tour 27 (jeunes : l'accueil disait « Pas de soirée annoncée ce soir » mercredi, la recherche « ce soir » donnait La Spicy, datée
 // jeudi 10 « minuit », qui commence en fait vendredi 11 à 0 h : la nuit de jeudi) : une seule règle partout, sur l'heure de début réelle
 // (debut, en ms) : « ce soir » = ce qui commence entre 17 h et 6 h (heure de Paris) pendant la nuit en cours (auj : AAAA-MM-JJ).
-const jourParisMs = (ms) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(ms));
-const soireeDeCeSoir = (debut, auj) => { if (!Number.isFinite(debut)) return false; const h = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date(debut));
+const jourParisMs = (ms) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(ms)), heureParisMs = (ms) => +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(ms);
+const soireeDeCeSoir = (debut, auj) => { if (!Number.isFinite(debut)) return false; const h = heureParisMs(debut);
   return (h >= 17 || h < 6) && jourParisMs(debut - 6 * 3600e3) === auj; };
 function lieuxOuvertsSource(doc, n = 6, villes = null, heure = 21) {
   const RANG = { soiree: 0, ouvert: 0, bientot: 1 };
@@ -355,7 +355,7 @@ function lieuxOuvertsSource(doc, n = 6, villes = null, heure = 21) {
     .filter((x) => x.dataset.statut in RANG && (!villes || !villes.size || villes.has(x.dataset.ville)))
     .sort(ordre).slice(0, n).map((x) => x.outerHTML);
 }
-const heureParisMaintenant = () => +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date());
+const heureParisMaintenant = () => heureParisMs(Date.now());
 const MIN_OUVERTS = 2;
 const assezDeLieux = (l) => (l.length >= MIN_OUVERTS ? l : []);
 // Panel tour 15 (jeunes : « Prochaine soirée : Gare Croisette » répétait la 1re carte juste en dessous) : la ligne n'est gardée que
@@ -409,6 +409,9 @@ function pageDecor(doc) {
 // la pastille « Ouvert » ne s'affiche qu'entre 22 h et 6 h (min = minutes depuis minuit, 1440 et plus entre minuit et 6 h).
 const VT = (x) => !x.classList.contains('hors-ville') && !x.classList.contains('hors-type');
 const lireSaison = (v) => { if (!v) return null; if (v === '1') return true; try { return JSON.parse(v); } catch { return true; } };
+// 30/12/2026 : data-horaires en JSON, ou compact sur l'accueil (« 56,2400,0500 » : jours, début, fin ; espace entre plages). Rien : null.
+const lirePlages = (v) => { v = String(v || ''); if (v[0] === '[') { try { v = JSON.parse(v); return v && v.length ? v : null; } catch { return null; } }
+  const h = (x) => x.replace(/^(..)/, '$1:'); return v.match(/\b[1-7]+,\d{4},\d{4}\b/g)?.map((x) => { const [j, de, a] = x.split(','); return { j: [...j].map(Number), de: h(de), a: h(a) }; }) || null; };
 const OUV = (x) => ['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut);
 function pastilleNuit(estTard, cls, min) { return !estTard || cls !== 'ouvert' || min >= 1320; }
 // Panel tour 22 (curieux, 9 h 26 : « Opens tonight at 11 am », « Ouvre ce soir à 11h ») : une ouverture avant 17 h n'est pas
@@ -1166,7 +1169,6 @@ function etapesRecherche(c) {
 // Le moment d'une soirée (même règle que les cartes de l'agenda) : it = { j: jour, m: 'jour' pour une journée, d: début (ms) }.
 // Contrôle terrain du 09/12/2026 : la nuit court jusqu'à 6 h ; une soirée
 // du lendemain qui commence avant 6 h (heure de Paris) fait partie de « ce soir ».
-const heureParisMs = (ms) => +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(ms);
 // Panel tour 27 : sur l'heure de début réelle (La Spicy, jeudi 10 « minuit » = vendredi 11 à 0 h, n'est pas « ce soir » mercredi).
 const finDeNuit = (it, ctx) => !!ctx.jPlus && it.j === ctx.jPlus(1) && Number.isFinite(it.d) && heureParisMs(it.d) < 6 && jourParisMs(it.d) === ctx.jPlus(1);
 // Panel tour 27 : dans la couche, une soirée qui
@@ -1608,7 +1610,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     const p = f[0], d = f[f.length - 1], a = document.activeElement, x = e.shiftKey && a === p ? d : !e.shiftKey && a === d ? p : dedans && !z.contains(a) ? p : null; if (x) { e.preventDefault(); x.focus(); } };
   // Défilement doux seulement pour les liens dans la page : en arrivant sur une ancre (…/#tarifs), on y est tout de suite.
   if (!reduit) addEventListener('load', () => setTimeout(() => document.documentElement.classList.add('doux'), 50), { once: true });
-  const jourParis = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(d);
+  const jourParis = jourParisMs;
   const maintenant = Date.now();
   // la nuit continue jusqu'à 6h du matin
   const auj = jourParis(new Date(maintenant - 6 * 3600e3));
@@ -1624,7 +1626,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   const enCours = (c) => debut(c) <= maintenant && maintenant < finC(c);
   // 23/11/2026 (directeur : « ça met que c'est ce soir alors que c'est durant la journée, ça prête à confusion ») :
   // « Ce soir » = ce qui commence entre 17 h et 6 h (heure de Paris). Les événements de journée restent dans l'agenda.
-  const heureParis = (c) => +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(debut(c));
+  const heureParis = (c) => heureParisMs(debut(c));
   const duSoir = (c) => { const h = heureParis(c); return h >= 17 || h < 6; };
   // panel tour 27 : même règle que la recherche (finDeNuit)
   const deCeSoir = (c) => soireeDeCeSoir(debut(c), auj);
@@ -1873,7 +1875,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       const st = el.querySelector('.lieu-statut'); if (!st) continue;
       const soir = (() => { try { return JSON.parse(el.dataset.soirs || '[]').find((x) => x[0] === auj); } catch { return null; } })();
       // [] = saison seule, sans horaires
-      const plages = (() => { try { const v = JSON.parse(el.dataset.horaires || 'null'); return v && v.length ? v : null; } catch { return null; } })();
+      const plages = lirePlages(el.dataset.horaires);
       // Saison (23/11/2026) : hors de la période publiée, « Fermé hors saison » ; saisonnier sans dates publiées : rien n'est
       // annoncé hors de l'été (mai à septembre), jamais « ouvre ce soir » deviné.
       const saison = lireSaison(el.dataset.saison);
@@ -2176,7 +2178,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     const RUBS = [...jc.querySelectorAll('.jc-rubriques [data-rubrique]')].map((b) => b.dataset.rubrique).filter(Boolean);
     const reouvertureClubs = (v) => {
       const lire = (x, a) => { try { return JSON.parse(x.dataset[a] || '[]') || []; } catch { return []; } };
-      const clubs = lieuxCS().filter((l) => l.dataset.type === 'club' && (!v || l.dataset.ville === v)).map((l) => ({ plages: lire(l, 'horaires'), soirs: lire(l, 'soirs'), saison: lireSaison(l.dataset.saison) }));
+      const clubs = lieuxCS().filter((l) => l.dataset.type === 'club' && (!v || l.dataset.ville === v)).map((l) => ({ plages: lirePlages(l.dataset.horaires) || [], soirs: lire(l, 'soirs'), saison: lireSaison(l.dataset.saison) }));
       const jsem = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 }[new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(new Date(maintenant - 216e5))];
       const k = prochainJourOuverture(clubs, jsem, auj, instantParis(maintenant).mmjj); if (!k) return '';
       const L = langueCourte(), nom = new Intl.DateTimeFormat(T.locale || 'fr-FR', { timeZone: 'Europe/Paris', weekday: 'long' }).format(new Date(maintenant - 216e5 + k * 864e5));
@@ -2444,7 +2446,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       if (manque) { e.preventDefault(); dire({ nom: f.dataset.manqueNom, message: f.dataset.manqueMessage, correction: f.dataset.manqueCorrection, orga: f.dataset.manqueOrga }[manque[0]] || f.dataset.manque, false); f.elements[manque[1] === 'nom' ? c1 : c2]?.focus(); return; }
       // Contrôle terrain 09/12 (« Lien de billetterie : pas une url », « Date de la soirée : 1 janvier 2020 » acceptés : le clic sur le
       // lien contourne la validation du navigateur) : lien invalide ou date passée refusés, avec le message du navigateur.
-      const invalide = champInvalide(f, new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date()), langueCourte());
+      const invalide = champInvalide(f, jourParisMs(Date.now()), langueCourte());
       if (invalide) { e.preventDefault(); invalide.reportValidity?.(); invalide.focus?.(); dire(invalide.validationMessage || f.dataset.manque, false); return; }
       const texte = avantage
         ? [`Bonjour Teufy ! ${f.dataset.objet}`, '', ...[...f.querySelectorAll('label')].map((l) => { const c = l.querySelector('input, select, textarea'); return c?.value.trim() ? `${l.querySelector('span').textContent} : ${c.value.trim()}` : ''; }).filter(Boolean)].join('\n')
