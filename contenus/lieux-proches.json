@@ -14782,5 +14782,44 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.2727,6.63906": {
+  "le": "2026-12-30T19:10:23.662Z",
+  "parkings": [
+   {
+    "nom": "Dépose minute",
+    "type": "street_side",
+    "payant": false,
+    "m": 256
+   },
+   {
+    "nom": "Parking du XVème Corps",
+    "type": "surface",
+    "payant": true,
+    "m": 358
+   },
+   {
+    "nom": "Parking du Nouveau Port",
+    "type": "surface",
+    "payant": true,
+    "m": 509
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Citadelle",
+    "type": "bus",
+    "m": 243,
+    "lignes": ""
+   },
+   {
+    "nom": "Place des Lices",
+    "type": "bus",
+    "m": 352,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }

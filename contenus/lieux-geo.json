@@ -1452,7 +1452,7 @@
  "frigo 16, 89 route de turin, nice|nice": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-16T15:38:19.205Z"
+  "le": "2026-12-30T19:10:14.348Z"
  },
  "diezewarehouse, nice|nice": {
   "introuvable": true,
@@ -2842,7 +2842,7 @@
  "club discotheque|juan-les-pins": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-16T15:38:23.217Z"
+  "le": "2026-12-30T19:10:19.592Z"
  },
  "palais des festivals (salon des ambassadeurs)|cannes": {
   "lat": 43.5515,
@@ -3701,5 +3701,20 @@
   "lat": 43.72306,
   "lng": 7.28957,
   "le": "2026-12-30T13:28:56.796Z"
+ },
+ "109, nice|nice": {
+  "lat": 43.70094,
+  "lng": 7.26839,
+  "le": "2026-12-30T19:10:15.705Z"
+ },
+ "sky bar|saint-tropez": {
+  "lat": 43.66672,
+  "lng": 7.21192,
+  "le": "2026-12-30T19:10:22.736Z"
+ },
+ "nao|saint-tropez": {
+  "lat": 43.2727,
+  "lng": 6.63906,
+  "le": "2026-12-30T19:10:23.161Z"
  }
 }
