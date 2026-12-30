@@ -7,29 +7,39 @@
   "evenements": [
     {
       "source": "web",
-      "source_site": "Instagram",
-      "name": "New Year DJ Set",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "DJ Set de djmccry_",
       "start": "2026-12-31T22:00:00.000Z",
-      "venue": "25 Rue Benoit Bunico - Vieux Nice",
+      "venue": "25 Rue Benoit Bunico, Vieux Nice",
       "city": "Nice",
       "address": "",
       "url": "https://www.instagram.com/p/DhiranAlIQ4/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958332594_18060681845815469_4917325852109128449_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=px8JtkGR_PgQ7kNvwGt0Erp&_nc_oc=AdqK1UOIU3G_3_yQ1cwfQ1M5TVqEnz-mM55K7XnFPXxhE3G1mA9xc59CF6-EhbcQZFY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uflYHwVQF4wnRl_uL-E2QQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZWMa8pwGPcM8fKqgwwnjUIfQQpUicS6CRmXXtcPd0s4w&oe=6B3AB825",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/958332594_18060681845815469_4917325852109128449_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=px8JtkGR_PgQ7kNvwG9C73T&_nc_oc=AdrZdr4il0h8x5kbcZzy-BHFZ4zknQ8x-zA_UReKHFvRlbwM3KpCgMt7wekDdoSr4O0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=olEgY_c88behL1vv80ZKGQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQb7rV6rv5HF9Kh91EXw0lf3_ZneNnIzwdjKXA5moYIu6Q&oe=6B3AF065",
       "price": null,
       "tags": [
+        "electro",
         "house",
         "techno"
       ],
       "description": "Le compte à rebours est lancé ! Le 31 décembre, le bar du 25 Rue Benoit Bunico te propose un happy‑hour de 22h à minuit, puis un DJ set de 23h à 5h pour danser jusqu’au petit matin. L’ambiance club‑décontractée du Vieux Nice, l’entrée libre et la vibe festive du réveillon en font une soirée à ne pas manquer pour les 17‑30 ans. Pense à venir tôt pour profiter du happy‑hour et prépare ton meilleur look de soirée !",
-      "public_cible": 0.9,
-      "confiance": 0.7,
-      "buzz": 0.5,
-      "buzz_raison": "Soirée du réveillon, DJ set jusqu’à 5h, lieu central, post Instagram avec 36 likes",
-      "accroche": "Fête du Nouvel An avec DJ set jusqu’à 5h du matin dans le Vieux Nice !",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "DJ set de djmccry_ le 31 déc. jusqu’à 5h du matin",
       "instagram": [
         "downtown.nice"
       ],
-      "styles_web": true
+      "buzz": 0.5,
+      "buzz_raison": "Soirée du réveillon, DJ set jusqu’à 5h, lieu central, post Instagram avec 36 likes",
+      "styles_web": true,
+      "offres": [],
+      "sources_sites": [
+        "instagram.com",
+        "Instagram"
+      ],
+      "images_autres": [
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958332594_18060681845815469_4917325852109128449_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=px8JtkGR_PgQ7kNvwGt0Erp&_nc_oc=AdqK1UOIU3G_3_yQ1cwfQ1M5TVqEnz-mM55K7XnFPXxhE3G1mA9xc59CF6-EhbcQZFY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uflYHwVQF4wnRl_uL-E2QQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZWMa8pwGPcM8fKqgwwnjUIfQQpUicS6CRmXXtcPd0s4w&oe=6B3AB825"
+      ]
     },
     {
       "source": "web",
