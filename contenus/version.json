@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.13.01",
+   "date": "2026-12-30",
+   "titre": "Teufy France par région",
+   "public": [
+    "Nouvelle rubrique France : les soirées de chaque région, lues sur les sites des clubs, des salles et des offices de tourisme.",
+    "Les soirées club, DJ et électro passent en premier ; une région s’affiche dans les moteurs de recherche seulement quand elle a assez de soirées."
+   ],
+   "notes": "30/12/2026 (directeur : « un Teufy par région, sur le même site ») : src/france.mjs (sans IA). Sources : sites des clubs et salles (liste OpenStreetMap ODbL, garde-fous de nouvelles-sources : robots.txt, mentions légales), Ticketmaster (clé gratuite TICKETMASTER_KEY à créer), DATAtourisme par le diffuseur officiel (flux gratuit DATATOURISME_FLUX à créer ; static.data.gouv.fr interdit /resources aux robots). Score « soirée jeune » sans IA ; pages /france/<region>/ (et /<ville>/ dès 8 soirées jeunes) faites à la mise en ligne (teufy-pages.yml) depuis le relevé du robot teufy-france.yml gardé dans le cache des actions : rien de généré n'est committé ; noindex et hors plan du site sous 10 soirées jeunes ; français seulement. Tests : tests/france.test.mjs."
+  },
+  {
    "numero": "2.12.15",
    "date": "2026-12-29",
    "titre": "Typographie soignée",

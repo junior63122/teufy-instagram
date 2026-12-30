@@ -16,7 +16,7 @@ on:
         default: ""
   # Les robots poussent avec le jeton GitHub, ce qui ne relance pas les workflows « push » : on publie à la fin de leur passage.
   workflow_run:
-    workflows: ["Teufy - Instagram automatique", "Teufy - Lieux (images, carte, transports)", "Teufy - Veille et publication réactive", "Teufy - Paiements", "Teufy - Prospection", "Teufy - Studio (décors illustrés)"]
+    workflows: ["Teufy - Instagram automatique", "Teufy - Lieux (images, carte, transports)", "Teufy - Veille et publication réactive", "Teufy - Paiements", "Teufy - Prospection", "Teufy - Studio (décors illustrés)", "Teufy - France (soirées par région)"]
     types: [completed]
 
 permissions:
@@ -73,6 +73,23 @@ jobs:
           mv ../_site ./_site
           touch _site/.nojekyll
           du -sh _site; test -f _site/index.html && test -f _site/CNAME
+      # Teufy France (30/12/2026) : pages /france/<region>/ faites ici, à partir du relevé du robot « Teufy - France » gardé dans le
+      # cache des actions (rien de généré n'est committé). Français seulement, sans IA. Jamais bloquant : sans relevé, le site part tel quel.
+      - name: Relevé France (cache)
+        id: france
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: out/france/releve.json
+          key: france-releve-${{ github.run_id }}
+          restore-keys: france-releve-
+      - name: Pages France par région
+        continue-on-error: true
+        run: |
+          if [ -f src/france.mjs ] && [ -f out/france/releve.json ]; then
+            node src/france.mjs pages out/france/releve.json _site
+            du -sh _site/france; du -sh _site
+          else echo "Pas de relevé France : pages régionales non générées."; fi
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

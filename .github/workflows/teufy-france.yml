@@ -1,0 +1,50 @@
+name: Teufy - France (soirées par région)
+
+# Teufy France (30/12/2026, directeur : « un Teufy par région, sur le même site »). Sans IA, sans clé payante, rien n'est committé
+# (le dépôt fait déjà 8,4 Go) : le relevé est gardé dans le cache des actions, et les pages /france/<region>/ sont faites au moment
+# de la mise en ligne (teufy-pages.yml). Sources : sites des clubs et salles (liste OpenStreetMap, ODbL), DATAtourisme (Licence
+# Ouverte 2.0), Ticketmaster si la clé gratuite TICKETMASTER_KEY existe. robots.txt et mentions légales respectés (src/france.mjs).
+on:
+  schedule:
+    - cron: "43 3 * * *" # chaque nuit, avant la première mise en ligne de la journée
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: teufy-france
+  cancel-in-progress: false
+
+jobs:
+  collecter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Relevé précédent (cache)
+        uses: actions/cache/restore@v4
+        with:
+          path: out/france/releve.json
+          key: france-releve-${{ github.run_id }}
+          restore-keys: france-releve-
+      - name: Collecte France (sans IA)
+        env:
+          TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY || '' }} # clé gratuite à créer par le directeur ; sans clé, source sautée
+          DATATOURISME_FLUX: ${{ secrets.DATATOURISME_FLUX || '' }} # flux gratuit du diffuseur DATAtourisme, à créer par le directeur
+          FRANCE_MINUTES: "12"
+        run: |
+          node src/france.mjs collecter out/france/releve.json
+          ls -la out/france/ || true
+          cat out/france/bilan.json 2>/dev/null | head -c 3000 || true
+      - name: Garder le relevé (cache)
+        if: always() && hashFiles('out/france/releve.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: out/france/releve.json
+          key: france-releve-${{ github.run_id }}
