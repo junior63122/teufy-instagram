@@ -4,14 +4,13 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:reveillon-live-et-dj-2026-12-31@teufy
-DTSTAMP:20261230T122257Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTAMP:20261230T133014Z
+DTSTART:20261231T220000Z
+DTEND:20270101T040000Z
 SUMMARY:Réveillon Live & DJ
 LOCATION:16 rue Benoit Bunico\, 16 rue Benoit Bunico\, Vieux Nice
-DESCRIPTION:Fête du Nouvel An avec DJ set jusqu’à 5h du matin dans le V
- ieux Nice.\nInfos : https://beehiveevents.app/fr/evenements/nice\nVia Teuf
- y @teufy_official
+DESCRIPTION:DJ set de djmccry_ le 31 déc. jusqu’à 5h du matin\nInfos : 
+ https://beehiveevents.app/fr/evenements/nice\nVia Teufy @teufy_official
 URL:https://beehiveevents.app/fr/evenements/nice
 BEGIN:VALARM
 ACTION:DISPLAY

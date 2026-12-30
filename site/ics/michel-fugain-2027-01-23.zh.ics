@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:michel-fugain-2027-01-23@teufy
+DTSTAMP:20261230T133014Z
+DTSTART:20270123T193000Z
+DTEND:20270124T003000Z
+SUMMARY:Michel Fugain
+LOCATION:La Stella\, 1 Place Jean Moulin\, 06340 La Trinité
+DESCRIPTION:详情 : https://www.explorenicecotedazur.com/evenement/michel-
+ fugain/\nVia Teufy @teufy_official
+URL:https://www.explorenicecotedazur.com/evenement/michel-fugain/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Michel Fugain
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Michel Fugain
+END:VALARM
+END:VEVENT
+END:VCALENDAR
