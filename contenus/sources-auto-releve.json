@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T22:27:59.793Z",
+ "maj": "2026-12-30T11:21:31.153Z",
  "evenements": [
   {
    "source": "source-auto",
@@ -230,14 +230,14 @@
   },
   {
    "source": "source-auto",
-   "name": "Nouvel An : Je Dis Techno + After",
+   "name": "31 · THE OTHER SIDE · NEW YEAR’S EVE · SKY CLUB",
    "start": "2026-12-31T22:00:00.000Z",
    "end": null,
-   "venue": "Je Dis Techno",
-   "city": "Nice",
+   "venue": "Casino de Beaulieu",
+   "city": "Beaulieu-sur-Mer",
    "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/nouvel-an-je-dis-techno-after",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+   "url": "https://lupop.fr/sortir/beaulieu-sur-mer/evenement/31-the-other-side-new-years-eve-sky-club",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/4E3484E1-9F4E-46A5-9DC4-17CFF7B7A8B8_hwu4tq.png",
    "price": null,
    "tags": [],
    "description": "",
@@ -248,14 +248,14 @@
   },
   {
    "source": "source-auto",
-   "name": "31 · THE OTHER SIDE · NEW YEAR’S EVE · SKY CLUB",
+   "name": "Nouvel An : Je Dis Techno + After",
    "start": "2026-12-31T22:00:00.000Z",
    "end": null,
-   "venue": "Casino de Beaulieu",
-   "city": "Beaulieu-sur-Mer",
+   "venue": "Je Dis Techno",
+   "city": "Nice",
    "address": "",
-   "url": "https://lupop.fr/sortir/beaulieu-sur-mer/evenement/31-the-other-side-new-years-eve-sky-club",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/4E3484E1-9F4E-46A5-9DC4-17CFF7B7A8B8_hwu4tq.png",
+   "url": "https://lupop.fr/sortir/nice/evenement/nouvel-an-je-dis-techno-after",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
    "price": null,
    "tags": [],
    "description": "",
@@ -340,31 +340,6 @@
    "confiance": 0.85,
    "_lien_retire": [
     "https://lupop.fr/sortir/nice/evenement/new-years-eve-gatsby-edition-oma-club-3112"
-   ]
-  },
-  {
-   "source": "source-auto",
-   "name": "Club Francis Key",
-   "start": "2026-12-30T22:59:00.000Z",
-   "venue": "10 avenue Princesse Grace",
-   "city": "Monaco",
-   "address": "10 avenue Princesse Grace, 98000 Monaco",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCauNQtZj2P1Kp6ktWYodTbVQZqezyLg4Ujnr3M",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "10 avenue Princesse Grace, 98000 Monaco",
-   "autres_dates": [
-    "2027-01-01T22:59:00.000Z",
-    "2027-01-02T22:59:00.000Z"
    ]
   },
   {
@@ -563,6 +538,30 @@
   },
   {
    "source": "source-auto",
+   "name": "Club Francis Key",
+   "start": "2027-01-01T22:59:00.000Z",
+   "venue": "10 avenue Princesse Grace",
+   "city": "Monaco",
+   "address": "10 avenue Princesse Grace, 98000 Monaco",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCar0G3ysNyUiGuK6LIWqCcERw5rolD8AvZ93X2",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "10 avenue Princesse Grace, 98000 Monaco",
+   "autres_dates": [
+    "2027-01-02T22:59:00.000Z"
+   ]
+  },
+  {
+   "source": "source-auto",
    "name": "Concert : Los Liiiicos",
    "start": "2027-01-02T22:59:00.000Z",
    "venue": "Port Hercule – quai Albert Ier",
@@ -650,27 +649,6 @@
   },
   {
    "source": "source-auto",
-   "name": "DJ K-NET (résident) - Techno Hypnotique - AFTER",
-   "start": "2027-01-09T22:59:00.000Z",
-   "venue": "22 bis rue Benoît Bunico",
-   "city": "Vieux-Nice",
-   "address": "22 bis rue Benoît Bunico, 06300 Vieux-Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaTQcZCjhwNZJozbhx5i3Gy2rQTCwg7aBEPHuq",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
-  },
-  {
-   "source": "source-auto",
    "name": "HONEY CLUB - New Year Party",
    "start": "2026-12-31T22:00:00.000Z",
    "end": null,
@@ -686,24 +664,6 @@
    "disponibilite": "en_vente",
    "source_site": "lupop.fr",
    "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "Afro Love Kizomba - 3 ans du Monkeys",
-   "start": "2026-12-29T22:59:00.000Z",
-   "venue": "Monkeys",
-   "city": "Saint-Laurent-du-Var",
-   "address": "290 quai la Pérouse Saint-Laurent-du-Var",
-   "url": "https://www.facebook.com/events/1157920890251618/",
-   "image": "",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "salsa06.com",
-   "source_auto": "https://www.salsa06.com",
    "confiance": 0.85
   },
   {
@@ -834,6 +794,24 @@
   },
   {
    "source": "source-auto",
+   "name": "Afro Love Kizomba",
+   "start": "2027-01-05T22:59:00.000Z",
+   "venue": "Monkeys",
+   "city": "Saint-Laurent-du-Var",
+   "address": "290 quai la Pérouse Saint-Laurent-du-Var",
+   "url": "https://www.facebook.com/events/1092831062943178/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "salsa06.com",
+   "source_auto": "https://www.salsa06.com",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
    "name": "Soirée 100% Salsa - guest Jacopo & Linda",
    "start": "2027-01-23T22:59:00.000Z",
    "venue": "Salsa Nice",
@@ -874,7 +852,7 @@
    "soirees": 3
   },
   "https://beehiveevents.app/fr/evenements/nice/decembre-2026": {
-   "soirees": 15
+   "soirees": 14
   },
   "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing": {
    "soirees": 1
