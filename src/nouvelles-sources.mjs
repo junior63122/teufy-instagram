@@ -30,7 +30,11 @@ const sansAccent = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '
 export const hote = (u) => { try { return new URL(u).hostname.replace(/^www\./, '').toLowerCase(); } catch { return ''; } };
 const normUrl = (u) => String(u || '').trim().replace(/^http:/, 'https:').replace(/^https:\/\/www\./i, 'https://').replace(/[?#].*$/, '').replace(/\/+$/, '').toLowerCase();
 // Pas des sources de soirées : réseaux sociaux (compte exigé), pages de liens, raccourcisseurs, musique, cartes.
-const PAS_SOURCE = /(?:^|\.)(?:instagram\.com|facebook\.com|fb\.me|tiktok\.com|x\.com|twitter\.com|threads\.net|youtube\.com|youtu\.be|linktr\.ee|lnk\.bio|beacons\.ai|campsite\.bio|linkin\.bio|taplink\.cc|bio\.link|sptfy\.in|spotify\.com|soundcloud\.com|deezer\.com|apple\.com|bit\.ly|tinyurl\.com|wa\.me|whatsapp\.com|google\.[a-z.]+|goo\.gl|maps\.app\.goo\.gl|tripadvisor\.[a-z.]+|thefork\.[a-z.]+|lafourchette\.com|booking\.com|ubereats\.com|deliveroo\.fr|wikipedia\.org|openstreetmap\.org|songkick\.com|bandsintown\.com|jds\.fr|frequence-sud\.fr|infoconcert\.com)$/i;
+// 30/12/2026 (sources données par le directeur) : sortir06.fr (mentions légales : scraping interdit, y compris par IA),
+// cotedazurfrance.fr et provence-alpes-cotedazur.com (reproduction réservée à l'usage personnel et privé), native-spaces.com
+// (Cloudflare, et location d'espaces), home-booker.com (agence immobilière, aucune soirée datée), cotedazurinsider.fr (guide
+// éditorial sans agenda) : jamais candidates, et une fiche déjà trouvée sur ces sites n'est ni relue ni retestée.
+const PAS_SOURCE = /(?:^|\.)(?:instagram\.com|facebook\.com|fb\.me|tiktok\.com|x\.com|twitter\.com|threads\.net|youtube\.com|youtu\.be|linktr\.ee|lnk\.bio|beacons\.ai|campsite\.bio|linkin\.bio|taplink\.cc|bio\.link|sptfy\.in|spotify\.com|soundcloud\.com|deezer\.com|apple\.com|bit\.ly|tinyurl\.com|wa\.me|whatsapp\.com|google\.[a-z.]+|goo\.gl|maps\.app\.goo\.gl|tripadvisor\.[a-z.]+|thefork\.[a-z.]+|lafourchette\.com|booking\.com|ubereats\.com|deliveroo\.fr|wikipedia\.org|openstreetmap\.org|songkick\.com|bandsintown\.com|jds\.fr|frequence-sud\.fr|infoconcert\.com|sortir06\.fr|cotedazurfrance\.fr|provence-alpes-cotedazur\.com|native-spaces\.com|home-booker\.com|cotedazurinsider\.fr)$/i;
 export const pasUneSource = (u) => !/^https?:\/\//.test(u || '') || PAS_SOURCE.test(hote(u));
 // Sorties qui ne sont pas des soirées, vues sur les premiers sites testés le 11/12/2026 (course de 10 km, comédie musicale).
 const HORS_SOURCE_AUTO = /\bmusical\b|com[ée]die musicale|marathon|\b\d+\s?km\b|course [àa] pied|\btrail\b|\brunning\b|\bjogging\b|randonn[ée]e/i;
@@ -167,7 +171,7 @@ export async function decouvrir({ root = ROOT, now = new Date(), lireHtml = (u) 
   const publiees = lire(path.join(root, 'site', 'recherche-soirees.json'), []);
   const du = (s) => { const n = RETEST_JOURS[s.statut]; return n != null && t0 - Date.parse(s.teste_le || 0) >= n * 864e5; };
   // Ordre : sources actives (contrôle quotidien), puis à retester, puis rejetées à revoir, puis nouveaux candidats.
-  const liste = [...doc.sources.filter((s) => s.statut === 'active'), ...doc.sources.filter((s) => s.statut === 'a_retester' && du(s)), ...doc.sources.filter((s) => s.statut === 'rejetee' && du(s))];
+  const liste = [...doc.sources.filter((s) => s.statut === 'active'), ...doc.sources.filter((s) => s.statut === 'a_retester' && du(s)), ...doc.sources.filter((s) => s.statut === 'rejetee' && du(s))].filter((s) => !pasUneSource(s.url));
   const nouveaux = (candidatsListe || await candidats({ root, config, recherche: recherche === undefined ? rechercheGratuite() : recherche, now })).filter((c) => !parUrl.has(normUrl(c.url)));
   // Les nouveaux d'abord par type (un peu de chaque), pour ne pas passer toute la place à un seul gisement.
   const parType = {}; for (const c of nouveaux) (parType[c.type] ||= []).push(c);
@@ -221,9 +225,9 @@ export async function lireSourcesAuto({ root = ROOT, now = new Date(), lireHtml 
   // Veille du 14/12/2026 : un relevé gardé d'avant la correction (« Agenda Cote d&#039;Azur (06) ») est nettoyé à la lecture.
   const propre = (e) => { if (typeof e?.organisateur !== 'string') return e; const { organisateur, ...x } = e; const o = nomOrganisateurSource(decoderEntites(organisateur)); return o ? { ...x, organisateur: o } : x; };
   // Comité, 21/12/2026 (« spectacles-sans-genre ») : le relevé gardé d'avant la règle est filtré à la lecture.
-  const avenir = (l) => (l || []).filter((e) => Date.parse(e.start) > now.getTime() - 6 * 3600e3 && ditSoireeOuConcert(e)).map(propre);
+  const avenir = (l) => (l || []).filter((e) => Date.parse(e.start) > now.getTime() - 6 * 3600e3 && ditSoireeOuConcert(e) && !(e.url && pasUneSource(e.url))).map(propre); // 30/12 : sites écartés (mentions légales)
   if (cache.maj && now.getTime() - Date.parse(cache.maj) < heures * 3600e3) return avenir(cache.evenements);
-  const actives = (lire(path.join(root, 'contenus', 'sources-auto.json'), {}).sources || []).filter((s) => s.statut === 'active').slice(0, max);
+  const actives = (lire(path.join(root, 'contenus', 'sources-auto.json'), {}).sources || []).filter((s) => s.statut === 'active' && !pasUneSource(s.url)).slice(0, max);
   if (!actives.length) return [];
   const villes = lire(path.join(root, 'config.json'), {}).villes || [], fin = Date.now() + minutes * 60e3, evenements = [], lus = {};
   for (const s of actives) {

@@ -1,6 +1,26 @@
 {
  "sources": [
   {
+   "url": "https://www.plageprivee.com/agenda-soiree",
+   "nom": "PlagePrivee.com (agenda des soirées sur les plages)",
+   "type": "agenda",
+   "vu_dans": "demande du directeur du 30/12/2026",
+   "trouvee_le": "2026-12-30",
+   "trouvee_par": null,
+   "vides": 0,
+   "teste_le": "2026-12-30T12:00:00.000Z",
+   "soirees": 0,
+   "raison": "agenda vide hors saison (relu le 30/12/2026 : aucune soirée, y compris pour Nice et Cannes) ; robots.txt permet tout ; retestée tous les 30 jours",
+   "pages": [
+    "https://www.plageprivee.com/agenda-soiree",
+    "https://www.plageprivee.com/agenda-soiree/nice",
+    "https://www.plageprivee.com/agenda-soiree/cannes"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
    "url": "https://www.nayaclubcannes.com",
    "nom": "NAYA CLUB CANNES",
    "type": "site-organisateur",
@@ -2845,13 +2865,13 @@
    "vides": 0,
    "teste_le": "2026-12-30T07:16:46.970Z",
    "soirees": 1,
-   "raison": "1 soirée(s) future(s) dans la zone",
+   "raison": "mentions légales de sortir06.fr : scraping interdit, y compris par IA (relu le 30/12/2026) ; désactivée, jamais relue",
    "pages": [
     "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
     "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/",
     "https://www.sortir06.fr/agenda/par-mois/samedi-20-mars-2027-oria-2/"
    ],
-   "statut": "active",
+   "statut": "rejetee",
    "exemples": [
     {
      "nom": "Oria",
@@ -2899,13 +2919,13 @@
    "vides": 0,
    "teste_le": "2026-12-30T07:16:46.970Z",
    "soirees": 1,
-   "raison": "1 soirée(s) future(s) dans la zone",
+   "raison": "mentions légales de sortir06.fr : scraping interdit, y compris par IA (relu le 30/12/2026) ; désactivée, jamais relue",
    "pages": [
     "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
     "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/",
     "https://www.sortir06.fr/agenda/par-mois/samedi-20-mars-2027-oria-2/"
    ],
-   "statut": "active",
+   "statut": "rejetee",
    "exemples": [
     {
      "nom": "Oria",

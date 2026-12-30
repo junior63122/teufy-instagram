@@ -726,8 +726,155 @@ export async function soireesTelegraphe(html, url, { lire = fetchHtml, pause = 1
   }
   return evs;
 }
+// --- Sources ajoutées le 30/12/2026 (directeur : « ajoute ces sources pour les événements ») -----------------------------------
+// Panda Events (panda-events.com, diffuseur du 109, du Frigo 16 et du Théâtre Lino Ventura à Nice ; robots.txt n'interdit que les
+// vues du calendrier /calendar/action~…/, pas /agenda/ ni /evenement/ ; pas de mentions légales restrictives). La page « agenda »
+// liste les fiches ; chaque fiche donne le nom, la salle, le prix (« à partir de 10 € + FL* », « GRATUIT »), la date
+// (« 22 janvier, 2027 »), l'heure dans les infos pratiques (« 🕕 20h00 – 04h00 », « À partir de 20h00 », « De 20h à 04h »), le
+// lien de billetterie et l'affiche officielle (og:image). Heure absente : fiche écartée (jamais devinée).
+export const liensPanda = (html) => [...new Set([...String(html || '').matchAll(/(?:data-url|href)="(https:\/\/www\.panda-events\.com\/evenement\/[a-z0-9-]+\/)"/g)].map((m) => m[1]))];
+const HORLOGE = /[\u{1F550}-\u{1F567}⏰⌚]/u;
+/** Heure de début (et de fin) écrite : « 🕕 20h00 – 04h00 », « 🕗 À partir de 20h00 », « De 20h à 04h » ; null si rien d'écrit. */
+export function heuresEcrites(texte) {
+  const lignes = String(texte || '').split('\n');
+  const l = lignes.find((x) => HORLOGE.test(x) && /\d\s*h/i.test(x)) || lignes.find((x) => /\bde\s+\d{1,2}\s*h\s*\d{0,2}\s*(?:[àa]|jusqu)/i.test(x)) || '';
+  const m = l.match(/(\d{1,2})\s*h\s*(\d{2})?(?:\s*(?:[–>-]|[àa]|jusqu.[àa])\s*(\d{1,2})\s*h\s*(\d{2})?)?/i);
+  if (!m || +m[1] > 23 || (m[3] && +m[3] > 23)) return null;
+  return { h: +m[1], mi: +(m[2] || 0), ...(m[3] ? { fh: +m[3], fmi: +(m[4] || 0) } : {}) };
+}
+const finApres = (start, hr) => { if (hr?.fh == null) return null; const d = new Date(start); const p = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(d).split('-').map(Number);
+  const fin = isoParis(p[0], p[1], p[2], hr.fh, hr.fmi); return Date.parse(fin) > Date.parse(start) ? fin : new Date(Date.parse(fin) + 864e5).toISOString(); };
+const BILLETTERIE_LIEN = /^https:\/\/(?:[a-z0-9-]+\.)*(?:shotgun\.live|weezevent\.com|dice\.fm|fnacspectacles\.com|ticketmaster\.fr|seetickets\.com|billetweb\.fr|helloasso\.com|digitick\.com|eventbrite\.[a-z.]+|pass\.culture\.fr)\//i;
+export function soireePanda(html, url) {
+  const h = String(html || '');
+  const champs = [...h.matchAll(/jet-listing-dynamic-field__content"\s*>([^<]*)</g)].map((m) => texteBrut(m[1])).filter(Boolean);
+  const name = texteBrut(h.match(/<h1 class="elementor-heading-title[^"]*">([\s\S]*?)<\/h1>/)?.[1] || '');
+  const date = champs.find((c) => /\b\d{1,2}(?:er)?\s+[a-zéû]+,?\s+\d{4}\b/i.test(c)) || '';
+  const corps = texteBrut(h.split(/<body/i)[1] || h);
+  const pratiques = corps.split(/Infos Pratiques/i)[1]?.split(/BILLETTERIE EN LIGNE|PANDA EVENTS\n/)[0] || '';
+  const hr = heuresEcrites(pratiques) || heuresEcrites(corps.split(/INFORMATIONS\s*:/i)[1]?.split(/Infos Pratiques/i)[0] || '');
+  if (!name || !date || !hr) return null;
+  const start = dateHeureFr(date.replace(',', ''), `${hr.h}h${String(hr.mi).padStart(2, '0')}`);
+  if (!start) return null;
+  const venue = champs.find((c) => c !== date && !/€|gratuit|^\s*$/i.test(c)) || '';
+  const prixTexte = champs.find((c) => /€|gratuit/i.test(c)) || '';
+  const lieu = pratiques.split('\n').find((x) => /\b(?:06|83)\d{3}\b|98000/.test(x)) || '';
+  const cp = lieu.match(/\b((?:06|83)\d{3}|98000)\s+([A-Za-zÀ-ÿ’' -]+?)\s*\.?$/);
+  const ogTitre = decode(h.match(/<meta property="og:title" content="([^"]+)"/)?.[1] || '');
+  const city = cp ? cp[2].trim() : (ogTitre.match(/\s[àa]\s([A-ZÀ-Ý][\wÀ-ÿ’' -]+?)\s*\|\s*Panda Events/)?.[1] || '').trim();
+  const og = h.match(/<meta property="og:image" content="([^"]+)"/)?.[1] || '';
+  const largeur = +(h.match(/<meta property="og:image:width" content="(\d+)"/)?.[1] || 0);
+  // Lien de billetterie sans ses paramètres de suivi (« ?uhandle=…&utm_… » : pseudo de la personne qui a partagé le lien).
+  const billet = ([...h.matchAll(/<a [^>]*href="(https:\/\/[^"]+)"/g)].map((m) => decode(m[1])).find((u) => BILLETTERIE_LIEN.test(u)) || '').replace(/[?#].*$/, '');
+  const infos = corps.split(/INFORMATIONS\s*:/i)[1]?.split(/Infos Pratiques|\*frais de location/i)[0] || '';
+  const fin = finApres(start, hr);
+  const prix = prixMinEcrit(prixTexte);
+  const e = {
+    source: 'panda-events', name, start, ...(fin ? { end: fin } : {}), venue, city, address: cp ? lieu.replace(/^[^\w\d]+/u, '').replace(/\.$/, '').trim() : '',
+    url, image: /^https:\/\//.test(og) && largeur >= 600 ? og : '', price: prix, tags: [], description: coupePropreLocal(infos, 200), affiche_du_lieu: true,
+    organisateur: 'Panda Events',
+    ...(billet ? { offres: [{ plateforme: new URL(billet).hostname.replace(/^www\./, ''), url: billet, ...(prix != null ? { prix } : {}) }] } : {}),
+  };
+  return soireeSalle(e) ? e : null;
+}
+const filePanda = fileSource();
+export async function soireesPanda(html, url, { lire = fetchHtml, pause = 1000, max = 20, now = Date.now() } = {}) {
+  const evs = [];
+  for (const u of liensPanda(html)) {
+    const e = await lireEnFile(filePanda, u, { lire, pause, max, analyser: soireePanda });
+    if (e && Date.parse(e.start) > now - 6 * 3600e3) evs.push(e);
+  }
+  return evs;
+}
+
+// Office de Tourisme Métropolitain Nice Côte d'Azur (explorenicecotedazur.com, « Agenda de la semaine ») : robots.txt permet tout
+// sauf l'administration, avec « Crawl-delay: 5 » (une page toutes les 5 secondes, respecté) ; mentions légales : reproduction sur
+// support électronique autorisée en citant clairement la source, d'où « source_site » (affiché « Source : … » avec le lien de la
+// fiche). La liste (4 pages) donne pour chaque sortie le nom, la commune, la catégorie et le thème ; seules les sorties du soir
+// (concert, festival, bal, DJ, soirée dansante ou à thème, Nouvel An, réveillon) sont ouvertes ; expositions, musées, ateliers,
+// sport, théâtre et classique écartés. La fiche donne l'événement en schema.org (nom, lieu, commune, image) et l'heure écrite
+// (« Toutes les dates et horaires : Jeudi 31 décembre 2026, à partir de 22h. ») ; sans heure écrite, la sortie est écartée.
+export const SOURCE_OT_NICE = 'Office de Tourisme Métropolitain Nice Côte d’Azur';
+const CATEGORIES_SOIR = /^(?:concert|festival|bal|dj|soir[ée]e dansante|soir[ée]e [àa] th[èe]me|musique [ée]lectronique|musique de vari[ée]t[ée]|musique du monde|jazz|rock|pop|rap|hip.hop|reggae|blues|soul|funk)$/i;
+const CATEGORIES_JOUR = /^(?:exposition|th[ée][âa]tre|comique|spectacle|danse|musique classique|musique sacr[ée]e|chorale|conf[ée]rence.*|lecture|atelier.*|march[ée]|comp[ée]tition sportive|ski.*|sports?.*|visite.*|d[ée]gustation|d[ée]monstration|noël|traditions|fête traditionnelle|fête foraine.*|feux d.artifice|descente aux flambeaux|cabaret|jeune public|enfants?)$/i;
+const TITRE_SOIR = /\bsoir[ée]e\b|nouvel an|r[ée]veillon|saint.sylvestre|\bparty\b|\bdj\b|\bclub|\bconcert|\bfestival|\bbal\b|f[êe]te de la musique|\blive\b|techno|house|[ée]lectro/i;
+const TITRE_JOUR = /\bexpo(?:sition)?\b|mus[ée]e|atelier|stage|visite|conf[ée]rence|enfants?|baby|pilates|yoga|lecture|march[ée]|ski\b|luge|grimpe|escalade|natation|calèche|cr[èe]che|patinoire|jeune public|famille|ch[œo]e?ur\b|conservatoire|lyrique|op[ée]ra/i;
+/** Cartes de la liste : { url, name, ville, etiquettes }. */
+export function cartesOtNice(html) {
+  const out = [];
+  for (const part of String(html || '').split(/<li class="wpet-block-list__offer"/).slice(1)) {
+    const url = part.match(/href="(https:\/\/www\.explorenicecotedazur\.com\/evenement\/[a-z0-9-]+\/)"/)?.[1];
+    const name = decoderEntitesLocal(part.match(/data-layer-wpet-offer-title="([^"]*)"/)?.[1] || '').trim();
+    const ville = decoderEntitesLocal(part.match(/data-layer-wpet-offer-location="([^"]*)"/)?.[1] || '').trim();
+    const etiquettes = [...part.split('iris-card__media')[0].matchAll(/<span class="content"\s*>([\s\S]*?)<\/span>/g)].map((m) => texteBrut(m[1])).filter(Boolean);
+    // Période écrite sur la carte (« Le 31 déc. 2026 », « 19 juin 2026 09 mai 2027 », « 20 févr. 31 déc. 2026 » : année reprise
+    // de la date suivante) : premier et dernier jour, AAAA-MM-JJ ; sert seulement à choisir les pages et les fiches à lire.
+    const jours = [...part.matchAll(/iris-card__period__day"\s*>\s*(\d{1,2})[\s\S]*?iris-card__period__shortMonthName"\s*>\s*([^<\s]+)\s*<\/span>(?:\s*<span class="iris-card__period__year"\s*>\s*(\d{4}))?/g)]
+      .map((m) => ({ j: +m[1], mo: MOIS_FR[sansAccentS(m[2]).toLowerCase().replace('.', '')], a: m[3] ? +m[3] : null })).filter((d) => d.mo);
+    for (let i = jours.length - 2; i >= 0; i--) if (!jours[i].a) jours[i].a = jours[i + 1].a;
+    const iso = (d) => (d?.a ? `${d.a}-${String(d.mo).padStart(2, '0')}-${String(d.j).padStart(2, '0')}` : '');
+    if (url && name) out.push({ url, name, ville, etiquettes, du: iso(jours[0]), au: iso(jours[jours.length - 1]) });
+  }
+  return out;
+}
+const decoderEntitesLocal = (s) => String(s || '').replace(/&#0?39;|&rsquo;|&#8217;/g, '’').replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n));
+/** La carte annonce-t-elle une sortie du soir (et pas une sortie de journée) ? */
+export function carteOtNiceSoir(c) {
+  if (TITRE_JOUR.test(c.name) || c.etiquettes.some((x) => CATEGORIES_JOUR.test(x) && !CATEGORIES_SOIR.test(x)) && !c.etiquettes.some((x) => CATEGORIES_SOIR.test(x))) return false;
+  if (c.etiquettes.some((x) => /^musique classique$|^musique sacr[ée]e$|^chorale$|^th[ée][âa]tre$|^comique$|^art lyrique$|^magie$|^concours.*|^produits du terroir$|^fleurs.*|^sports?.*/i.test(x))) return false;
+  return c.etiquettes.some((x) => CATEGORIES_SOIR.test(x)) || TITRE_SOIR.test(c.name);
+}
+export function soireeOtNice(html, carte, now = Date.now()) {
+  const h = String(html || '');
+  let ld = null;
+  for (const m of h.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)) { try { const j = JSON.parse(m[1]); if (/Event$/.test([].concat(j['@type'] || []).join(' '))) { ld = j; break; } } catch { /* bloc illisible */ } }
+  if (!ld) return null;
+  const corps = texteBrut(h.split(/<body/i)[1] || h);
+  const horaires = corps.split(/Toutes les dates et horaires\n/).slice(-1)[0]?.split(/\nTarifs\n|\nÀ télécharger|\nPlan d.accès/)[0] || '';
+  const start = horaires.split('\n').map((l) => dateHeureFr(l)).find((s) => s && Date.parse(s) > now - 6 * 3600e3);
+  if (!start) return null;
+  const tarifs = corps.split(/\nTarifs\n/).slice(-1)[0]?.split(/\nÀ télécharger|\nPlan d.accès|\nFAQ/)[0] || '';
+  const lignesT = tarifs.split('\n').map((x) => x.trim()).filter(Boolean);
+  const price = lignesT.some((l) => /^(?:gratuit|entr[ée]e (?:libre|gratuite))\.?$/i.test(l)) ? 0 : prixMinEcrit(tarifs.split(/compl[ée]mentaire/i)[0]);
+  const loc = ld.location || {}, adr = loc.address || {};
+  const image = [].concat(ld.image || []).find((u) => /^https:\/\//.test(u)) || '';
+  const fin = finApres(start, heuresEcrites(horaires)); // fin seulement si elle est écrite (« de 21h à 2h »)
+  const e = {
+    source: 'explorenice', name: decoderEntitesLocal(ld.name || carte.name).trim(), start, ...(fin ? { end: fin } : {}),
+    venue: decoderEntitesLocal(loc.name || '').trim(), city: decoderEntitesLocal(adr.addressLocality || carte.ville || '').trim(),
+    address: [adr.streetAddress, [adr.postalCode, adr.addressLocality].filter(Boolean).join(' ')].filter(Boolean).join(', '),
+    url: carte.url, image, price, tags: carte.etiquettes.slice(0, 4), description: coupePropreLocal(decoderEntitesLocal(ld.description || ''), 200),
+    source_site: SOURCE_OT_NICE,
+  };
+  // Concert dans une église ou une chapelle (récital, chant sacré) : pas une sortie de nuit.
+  if (/[ée]glise|chapelle|cath[ée]drale|basilique/i.test(e.venue)) return null;
+  return soireeSalle({ ...e, description: `${e.description} ${carte.etiquettes.join(' ')}` }) || TITRE_SOIR.test(e.name) ? e : null;
+}
+const fileOtNice = fileSource();
+const jourParis = (t) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(t));
+/** Agenda de l'office de tourisme : pages lues dans l'ordre (la liste est triée par date de début) jusqu'à dépasser l'horizon,
+ *  puis fiches des sorties du soir dont la période touche les `horizon` prochains jours. Une lecture toutes les 5 s (Crawl-delay). */
+export async function soireesOtNice(html, url, { lire = fetchHtml, pause = 5000, maxPages = 10, max = 15, horizon = 35, now = Date.now() } = {}) {
+  const auj = jourParis(now), fin = jourParis(now + horizon * 864e5);
+  const cartes = cartesOtNice(html);
+  const derniere = Math.max(1, ...[...String(html || '').matchAll(/\/page\/(\d+)\/"/g)].map((m) => +m[1]));
+  const base = String(url).replace(/page\/\d+\/?$/, '').replace(/\/?$/, '/');
+  for (let n = 2; n <= Math.min(derniere, maxPages); n++) {
+    if (cartes.length && cartes[cartes.length - 1].du > fin) break; // la suite commence après l'horizon
+    const x = await lireEnFile(fileOtNice, `${base}page/${n}/`, { lire, pause, max: maxPages + max, analyser: (t) => t });
+    if (!x) break;
+    cartes.push(...cartesOtNice(x));
+  }
+  const vues = new Set(), evs = [];
+  for (const c of cartes.filter((c) => carteOtNiceSoir(c) && (!c.au || c.au >= auj) && (!c.du || c.du <= fin))) {
+    if (vues.has(c.url) || vues.size >= max) continue; vues.add(c.url);
+    const e = await lireEnFile(fileOtNice, c.url, { lire, pause, max: maxPages + max, analyser: (x) => soireeOtNice(x, c, now) });
+    if (e) evs.push(e);
+  }
+  return evs;
+}
 /** Lecteur d'une source gratuite par son nom (config.json `sources`), ou null : collecte, essai réel et veille l'utilisent. */
-export const LECTEURS_GRATUITS = { 'zenith-toulon': { soirees: soireesZenith, liens: (h) => cartesZenith(h).length }, tandem: { soirees: soireesTandem, liens: (h) => liensTandem(h).length }, telegraphe: { soirees: soireesTelegraphe, liens: (h) => liensTelegraphe(h).length } };
+export const LECTEURS_GRATUITS = { 'zenith-toulon': { soirees: soireesZenith, liens: (h) => cartesZenith(h).length }, tandem: { soirees: soireesTandem, liens: (h) => liensTandem(h).length }, telegraphe: { soirees: soireesTelegraphe, liens: (h) => liensTelegraphe(h).length }, 'panda-events': { soirees: soireesPanda, liens: (h) => liensPanda(h).length }, explorenice: { soirees: soireesOtNice, liens: (h) => cartesOtNice(h).length /* sorties listées (la 1re page n'a que les expositions en cours) */ } };
 
 // Pages de billetterie d'une autre région (Occitanie : rubrique du site seulement, jamais sur Instagram).
 // Même lecture que pour la Côte d'Azur (JSON-LD, heure réelle lue sur la page Eventbrite), sans les soirées manuelles.
