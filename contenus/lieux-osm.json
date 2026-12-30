@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T11:57:23.808Z",
+ "maj": "2026-12-30T12:20:26.582Z",
  "source": "OpenStreetMap (ODbL), extrait Geofabrik",
  "lieux": [
   {
@@ -6571,7 +6571,7 @@
    "osm": "bar",
    "ville": "Saint-Raphaël",
    "adresse": "",
-   "site": "",
+   "site": "https://www.havanera.fr",
    "instagram": "",
    "horaires": "",
    "lat": 43.4250786,
@@ -6697,6 +6697,18 @@
    "lat": 43.6967308,
    "lng": 7.2746974,
    "source": "https://www.openstreetmap.org/node/14365591895"
+  },
+  {
+   "nom": "Le 921",
+   "osm": "bar",
+   "ville": "Saint-Raphaël",
+   "adresse": "",
+   "site": "",
+   "instagram": "",
+   "horaires": "",
+   "lat": 43.4231188,
+   "lng": 6.7694356,
+   "source": "https://www.openstreetmap.org/node/14521878661"
   },
   {
    "nom": "Le Crystal",
