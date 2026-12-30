@@ -40,7 +40,8 @@ jobs:
       # Ingénieurs sources (directeur, 11/12/2026 : « des développeurs et des ingénieurs qui ont pour but de toujours trouver de
       # nouvelles façons d'obtenir de nouvelles sources de soirées en plus, sans que j'aie besoin d'intervenir ») : candidats
       # (sites des organisateurs et des lieux, billetteries citées dans les fiches, recherche web gratuite Tavily si sa clé est là),
-      # testés sans IA (robots.txt respecté), 4 minutes au plus ; résultat dans contenus/sources-auto.json.
+      # testés sans IA (robots.txt et mentions légales respectés), 5 minutes au plus ; depuis le 30/12/2026, grille de recherche
+      # mots-clés × villes, liens « billetterie » des clubs connus, pages voisines et sitemaps ; résultat dans contenus/sources-auto.json.
       - name: Nouvelles sources de soirées (ingénieurs)
         continue-on-error: true
         timeout-minutes: 10
