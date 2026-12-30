@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-29T13:41:05.736Z",
+ "maj": "2026-12-30T07:17:59.827Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 14
+   "evenements": 12
   },
   {
    "source": "openagenda",
@@ -11,8 +11,8 @@
   }
  ],
  "par_rubrique": {
-  "occitanie": 8,
-  "france": 6
+  "occitanie": 7,
+  "france": 5
  },
  "evenements": [
   {
@@ -77,26 +77,6 @@
     "CulturalEvent"
    ],
    "description": "Venez fêter le réveillon au Bikini avec un mix pop/rock/électro/new-wave des années 70 aux années 2010 !",
-   "popularite": null
-  },
-  {
-   "source": "datatourisme",
-   "name": "LES FAUX BRITISH",
-   "start": "2026-12-29T20:00:00.000Z",
-   "end": "",
-   "venue": "CAFE THEATRE LES 3T",
-   "city": "Toulouse",
-   "address": "40 Rue Gabriel Péri, 31000, Toulouse",
-   "lat": 43.60628,
-   "lng": 1.45565,
-   "url": "https://new.3tcafetheatre.com/spectacle/les-faux-british/",
-   "image": "",
-   "price": 32,
-   "tags": [
-    "CulturalEvent",
-    "ShowEvent"
-   ],
-   "description": "Imaginez 7 amateurs de romans noirs anglais qui décident de créer un spectacle alors qu’ils ne sont jamais montés sur scène ! L’action se situe fin XIXème, dans un superbe manoir, en Angleterre, lors d’une soirée de fiançailles. Les festivités vont enfin commencer quand un meurtre est commis.",
    "popularite": null
   },
   {
@@ -256,23 +236,6 @@
    "price": 15,
    "tags": [],
    "description": "Et si vous terminiez l'année autour d'une belle table avant de la commencer sur la piste de danse ?",
-   "popularite": null
-  },
-  {
-   "source": "datatourisme",
-   "name": "Soirée repas - Plat de résistance au 3C",
-   "start": "2026-12-29T19:00:00.000Z",
-   "end": "2026-12-29T22:00:00.000Z",
-   "venue": "Le 3C - Café Culturel Citoyen",
-   "city": "Aix-en-Provence",
-   "address": "23 Boulevard Carnot, 13100, Aix-en-Provence",
-   "lat": 43.52586,
-   "lng": 5.454787,
-   "url": "http://cafeculturelcitoyen.org/",
-   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/43/11/19073835.png",
-   "price": null,
-   "tags": [],
-   "description": "Pour créer une ambiance de partage, de rencontre et de discussion, les bénévoles du 3C mettent la main à la pâte et préparent le plat principal. Pour construire la résistance solidaire, on commence par se retrouver.",
    "popularite": null
   },
   {
