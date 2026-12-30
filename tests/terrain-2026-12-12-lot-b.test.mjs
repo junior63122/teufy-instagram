@@ -22,7 +22,7 @@ test('terrain 12/12 (1) : la fin du .ics est la fin affichée sur la fiche quand
 });
 
 test('terrain 12/12 (2) : « minuit » à la même heure partout (carte, fiche, compte à rebours = JSON-LD = .ics)', () => {
-  assert.match(site, /<article class="fiche carte-donnees" data-id="\$\{s\.id\}" data-debut="\$\{esc\(debutLd\(s\.debut\)\)\}"/);
+  assert.match(site, /<article class="fiche carte-donnees" data-id="\$\{s\.id\}" data-jour="\$\{s\.jour\}" data-debut="\$\{esc\(debutLd\(s\.debut\)\)\}"/);
   assert.match(site, /data-jour="\$\{s\.jour\}"[^\n]*data-debut="\$\{esc\(debutLd\(s\.debut\)\)/);
   assert.doesNotMatch(site, /data-debut="\$\{esc\(s\.debut\)\}"/);
   // Compte à rebours arrondi à la minute supérieure : 23 h 00 − 15 h 00 = « 09 h 00 min » pendant toute la minute 15 h 00.

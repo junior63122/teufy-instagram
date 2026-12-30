@@ -31,7 +31,7 @@ test('panel20 1 : /ce-soir/ sans soirée ce soir : le navigateur garde l\'affich
   const l = [C('gare', '2026-12-10', '2026-12-10T17:00:00Z', false), C('lantre', '2026-12-10', '2026-12-10T20:00:00Z', false), C('high', '2026-12-10', '2026-12-10T22:00:00Z', true), C('pony', '2026-12-10', '2026-12-10T19:00:00Z', true), C('brod', '2026-12-11', '2026-12-11T19:00:00Z', true)];
   assert.deepEqual(A.ordreSuite(l).map((c) => c.id), ['pony', 'high', 'gare', 'lantre', 'brod']);
   // Le bloc « pas ce soir » de app.js passe par ordreSuite (plus de .sort par heure qui défaisait l'ordre du serveur).
-  assert.match(app, /const suite = ordreSuite\(\[\.\.\.document\.querySelectorAll\('#sugg-source \.carte'\)\]\.filter\(/);
+  assert.match(app, /const suite = ordreSuite\(\[\.\.\.qsa\('#sugg-source \.carte'\)\]\.filter\(/);
   assert.doesNotMatch(app, /#sugg-source \.carte'\)\]\.filter\(\(c\) => c\.dataset\.jour > auj && maintenant < debut\(c\) \+ DUREE\)\.sort\(/);
   // Et la page servie : #sugg-source porte les cartes rangées pareil, avec leur marque.
   const h = P.pageCeSoir({ lang: 'fr', t, tr, base: '../', compte: '@teufy_official', T: { directeur: 'X' }, chemin: 'ce-soir/', maj: '', soirees: [gare, pony], lieux: [], now: new Date('2026-12-09T20:30:00Z') });

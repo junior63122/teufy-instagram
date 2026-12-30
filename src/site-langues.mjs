@@ -605,6 +605,8 @@ for (const l of LANGUES) Object.assign(TXT[l], PLUS_P6[l]);
 // Contrôle terrain du 09/12/2026 (/en/avantages/ : « Montre Teufy, c'est tout » traduit par « Teufy is all about it. », contresens ;
 // titre « Teufy perks » mais en-tête « Teufy Benefits ») : traductions écrites à la main, prioritaires sur le cache du robot.
 export const TRAD_FIXES = {
+  // Suites du contrôle terrain du 30/12/2026 : formulaires partenaires et contact en EN, IT et ES qui commençaient par « Bonjour Teufy ! ».
+  'Bonjour Teufy !': { en: 'Hello Teufy!', it: 'Ciao Teufy!', es: '¡Hola, Teufy!', zh: '你好，Teufy！', ar: 'مرحبًا Teufy!' },
   // 23/12/2026 : chiffres annuels de Teufy sur /a-propos/#chiffres (blocHistorique, src/site.mjs), traduits à la main.
   'Nos chiffres': { en: 'Our figures', it: 'I nostri numeri', es: 'Nuestras cifras', zh: '我们的数据', ar: 'أرقامنا' },
   'Teufy, <em>année après année</em>': { en: 'Teufy, <em>year after year</em>', it: 'Teufy, <em>anno dopo anno</em>', es: 'Teufy, <em>año tras año</em>', zh: 'Teufy，<em>逐年成长</em>', ar: 'Teufy، <em>سنة بعد سنة</em>' },

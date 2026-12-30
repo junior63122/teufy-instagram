@@ -24,7 +24,7 @@ test('Noël (et toutes les sélections) : choisies sur la soirée d\'origine, pa
 });
 
 test('Liste partagée (?liste=) : jamais écrasée par les filtres mémorisés ; « Tout ajouter » met à jour le compteur', () => {
-  assert.match(app, /if \(!q0 && !listePartagee\.size && cartes\.length && document\.querySelector\('\.filtres'\)\) reprendreFiltres\(\)/);
+  assert.match(app, /if \(!q0 && !listePartagee\.size && cartes\.length && qs\('\.filtres'\)\) reprendreFiltres\(\)/);
   assert.match(app, /f\.quand === 'liste' && !listePartagee\.size\) f\.quand = 'tout'/, 'un filtre « liste » mémorisé sans lien ne vide pas l\'agenda');
   const ajout = app.match(/ajouter\.addEventListener\('click', \(\) => \{[^\n]*/)[0];
   assert.match(ajout, /majNbFav\(\)/);

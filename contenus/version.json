@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.13.04",
+   "date": "2026-12-30",
+   "titre": "Page plus stable la nuit",
+   "public": [
+    "La nuit, les pages des villes ne sautent plus quand les soirées du soir sont terminées.",
+    "Les formulaires de contact te saluent dans ta langue, et les horaires des clubs sont plus justes le soir du Nouvel An."
+   ],
+   "notes": "Suites du contrôle terrain du 30/12/2026. CLS de 0,33 à 0,70 à 2 h sur /soirees-nice/ et /soirees-cannes/ (bloc « Ce soir » caché par app.js après le premier affichage) : script en ligne SCRIPT_CS après le bloc (src/site.mjs, empreinte dans la CSP), CLS mesuré 0,000 à 0,009. app.min.js : 213 octets gagnés sans relever de plafond (raccourcis qs, qsa, byId, DE et IDF dans le script principal, jourParis sans new Date). Corrigés : menu Quand vide après « nice techno samedi » (nomJourSem), « percussions live » rangé dans Concerts live (styleEcrit), Naya « Fermé ce soir » la nuit du 31/12 (statut inconnu au Nouvel An), Jimmy'z compté dans les Afters hors saison (lieuxAfterCeSoir), story « à minuit » précisée (precisionMinuit), jour du favori pris sur une fiche (data-jour), « Bonjour Teufy ! » traduit (data-bonjour, TRAD_FIXES). Sky Bar (byblos.com) et NAŌ (office de tourisme) : saisons relues sur leur source. Tests : tests/terrain-3012-suites.test.mjs, scénario T30-07."
+  },
+  {
    "numero": "2.13.03",
    "date": "2026-12-30",
    "titre": "Agenda plus fiable",

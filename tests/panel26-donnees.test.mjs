@@ -63,7 +63,7 @@ test('panel26 4 : hors saison mais avec une soirée dans les 30 jours, jamais «
   assert.equal(horsSaisonAvecSoiree(saison, { soirs: [] }, now), false, 'sans soirée : reste fermé');
   assert.equal(horsSaisonAvecSoiree(saison, { soirs: [['2027-02-20', '23:30']] }, now), false, 'soirée trop lointaine');
   assert.equal(horsSaisonAvecSoiree(saison, { soirs: [['2026-07-10', '23:30']] }, new Date('2026-07-01T12:00:00+02:00')), false, 'en saison : rien à changer');
-  assert.match(site, /if \(horsSaisonAvecSoiree\(H\.saison, l\)\) return null;/);
+  assert.match(site, /if \(horsSaisonAvecSoiree\(H\.saison, l, new Date\(now\)\)\) return null;/);
 });
 
 test('panel26 5 : organisateurs lisibles, nom complet du lieu, jamais présentés comme DJ', () => {

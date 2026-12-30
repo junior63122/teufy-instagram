@@ -59,7 +59,7 @@ test('panel8 : « Tu organises cette soirée ? » préremplit le formulaire Part
   assert.doesNotMatch(lienOrganisateur({ t: TXT.fr, s: S({ url: 'https://www.instagram.com/p/x/' }) }), /billetterie=/);
   assert.match(app, /mettre\('soiree', \(q\.get\('soiree'\) \|\| ''\)\.slice\(0, 120\)\)/);
   assert.match(app, /\/\^\\d\{4\}-\\d\{2\}-\\d\{2\}\$\/\.test\(q\.get\('date'\)/);
-  assert.match(app, /document\.getElementById\('contact'\)\?\.scrollIntoView\(\{ block: 'start' \}\)/);
+  assert.match(app, /byId\('contact'\)\?\.scrollIntoView\(\{ block: 'start' \}\)/);
 });
 
 test('panel8 : accessibilité : bandeau dans un repère, animations limitées, liens de 24 px sur /presse/ et /contact/', () => {
@@ -87,8 +87,8 @@ test('panel8 : accueil : accroche jamais coupée, place réservée au bloc « Pa
     const now0 = D.now; D.now = () => n; try { new Function(SCRIPT_PCS)(); } finally { D.now = now0; delete globalThis.document; } return el.className; };
   assert.equal(essai(`2026-12-09@${Date.parse("2026-12-09T21:00:00Z") / 6e4}`, Date.parse('2026-12-09T10:00:00Z')), 'pcs-place');
   assert.equal(essai('', Date.parse('2026-12-09T10:00:00Z')), 'pcs-place pcs-reserve');
-  assert.match(app, /const place = document\.getElementById\('pcs-place'\); if \(place\) place\.replaceWith\(p\)/);
-  assert.match(app, /if \(!avecBloc\) document\.getElementById\('pcs-place'\)\?\.remove\(\)/);
+  assert.match(app, /const place = byId\('pcs-place'\); if \(place\) place\.replaceWith\(p\)/);
+  assert.match(app, /if \(!avecBloc\) byId\('pcs-place'\)\?\.remove\(\)/);
   assert.match(css, /\.pcs-place\.pcs-reserve\{display:block;min-height:700px\}/);
 });
 

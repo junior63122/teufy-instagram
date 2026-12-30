@@ -1693,6 +1693,30 @@
    "_raison": "aucune source officielle (seule une fiche Tripadvisor « Bar de Monaco », place d’Armes, sans avis récent) ; fiche du site sans adresse ni information : rien à montrer (contrôle terrain du 26/12/2026)",
    "_verifie": "2026-12-26",
    "_source": "https://tripadvisor.com/Restaurant_Review-g190407-d10783013-Reviews-Bar_de_Monaco-La_Condamine.html"
+  },
+  {
+   "nom": "Sky Bar",
+   "ville": "Saint-Tropez",
+   "_verifie": "2026-12-30",
+   "_fiabilite": "haute",
+   "_source": "https://www.byblos.com/skybar/",
+   "saison": true,
+   "_saison_preuve": "Site officiel du Byblos (robots.txt autorise), relu le 30/12/2026 : « Fermé pour la saison. Rendez-vous au printemps 2027. » Aucune date exacte publiée : saison sans dates (« ouverture non garantie »), aucune date inventée.",
+   "_saison_source": "https://www.byblos.com/skybar/"
+  },
+  {
+   "nom": "NAŌ",
+   "ville": "Saint-Tropez",
+   "_verifie": "2026-12-30",
+   "_fiabilite": "moyenne",
+   "_source": "https://www.sainttropeztourisme.com/en/fiche/na-6592337",
+   "adresse": "22 quai Jean Jaurès, 83990 Saint-Tropez",
+   "saison": {
+    "de": "04-03",
+    "a": "10-31"
+   },
+   "_saison_preuve": "Office de tourisme de Saint-Tropez (robots.txt autorise), relu le 30/12/2026 : « Opening period From April 3 to October 31, 2027 », « 22, Quai Jean Jaurès 83990 Saint-Tropez ». Le site nao-restaurants.com ne donne pas de dates.",
+   "_saison_source": "https://www.sainttropeztourisme.com/en/fiche/na-6592337"
   }
  ]
 }

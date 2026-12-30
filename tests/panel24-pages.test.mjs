@@ -82,7 +82,9 @@ test('panel24 4 : « Corrige la fiche » présélectionne « Corriger une fiche 
   // Le formulaire choisit le motif par sa clé (plus par sa position) ; le message commence par le motif.
   assert.match(app, /\[\.\.\.m\.options\]\.find\(\(x\) => x\.dataset\.cle === cle\)/);
   assert.doesNotMatch(app, /options\[4\]/);
-  assert.match(app, /\[`Bonjour Teufy ! \$\{objetForm\(f\)\}`/);
+  // 30/12/2026 : la salutation suit la langue de la page (data-bonjour), « Bonjour Teufy ! » en français et par défaut.
+  assert.match(app, /const bj = f\.dataset\.bonjour \|\| 'Bonjour Teufy !';/);
+  assert.match(app, /\[`\$\{bj\} \$\{objetForm\(f\)\}`/);
   const opt = { textContent: 'Corriger une fiche' };
   assert.equal(F.objetForm({ elements: { motif: { value: 'Corriger une fiche', selectedOptions: [opt] } }, dataset: { objet: 'Demande de partenariat' } }), 'Corriger une fiche');
   assert.equal(F.objetForm({ elements: { motif: { value: '' } }, dataset: { objet: 'Demande de partenariat' } }), 'Demande de partenariat');

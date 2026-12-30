@@ -136,3 +136,15 @@ Rapport : `audits/terrain-2026-12-30.md`. Commits `d58537bcc0a` (corrections) et
 - Restants : CLS 0,35 à 0,38 à 2 h (/soirees-nice/, /soirees-cannes/) ; budget JS épuisé (32 octets sous le plafond de app.min.js) ;
   statuts des lieux (Naya, Jimmy'z, P'tit Creux d'Azur) ; F-07, Sky Bar, NAO, Le Village, K-Net, Corsic'Havana : PENDING_VERIFICATION.
 - Toujours UNKNOWN : jeton Instagram, permissions Meta, double authentification, Search Console ; Lighthouse BLOCKED.
+
+### Suites du contrôle terrain du 30/12/2026
+Rapport : `audits/terrain-2026-12-30.md` §7. Version 2.13.04.
+- CLS à 2 h sur /soirees-nice/ et /soirees-cannes/ : 0,33 à 0,70 rejoué, 0,000 à 0,009 après `SCRIPT_CS` : SUCCESS_VERIFIED (local, T30-07).
+- app.min.js : 316 655 / 316 900 octets (245 de marge, aucun plafond relevé) : SUCCESS_VERIFIED.
+- Menu Quand vide, Arkitek « percussions live », story « à minuit », favori de fiche, Naya au Nouvel An, Jimmy'z dans Afters :
+  SUCCESS_VERIFIED (tests `tests/terrain-3012-suites.test.mjs`). « Bonjour Teufy ! » traduit : SUCCESS_VERIFIED en test,
+  PENDING_VERIFICATION en ligne (prochaine reconstruction). Port Hercule : écarté (DJ sets selon la source). « Ce soir » à 2 h sans
+  issue : UNKNOWN (non reproduit).
+- Sky Bar (byblos.com) et NAŌ (office de tourisme) : saisons relues, SUCCESS_VERIFIED. Up Town, Down Town, Le Village, DJ K-Net,
+  Corsic'Havana : PENDING_VERIFICATION (sources illisibles ou absentes, rien contourné).
+- `npm test` 1 681 réussis, 0 échec ; `tester-site.cjs` : tous les scénarios passent.

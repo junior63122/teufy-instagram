@@ -88,7 +88,7 @@ test('panel15 4 : « Pas de soirée ce soir » avant la 1re journée, « Prochai
   assert.equal(A.prochaineUtile({ url: '/soiree/a/', nom: 'A' }, '/soiree/a/'), null);
   assert.deepEqual(A.prochaineUtile({ url: '/soiree/a/', nom: 'A' }, '/soiree/b/'), { url: '/soiree/a/', nom: 'A' });
   assert.match(app, /prochaine: prochaineUtile\(prochaineSoiree\(cartes\), premiere\)/, 'accueil');
-  assert.match(app, /prochaine: prochaineUtile\(prochaineSoiree\(\[\.\.\.document\.querySelectorAll\('#sugg-source \.carte'\)\]\), suite\[0\]/, 'Ce soir');
+  assert.match(app, /prochaine: prochaineUtile\(prochaineSoiree\(\[\.\.\.qsa\('#sugg-source \.carte'\)\]\), suite\[0\]/, 'Ce soir');
   assert.match(css, /\.pas-ce-soir\.pcs-accueil \.pcs-lieux\{display:flex;overflow-x:auto/, 'compact sur téléphone');
 });
 

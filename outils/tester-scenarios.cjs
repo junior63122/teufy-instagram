@@ -367,6 +367,16 @@ const B = process.env.BASE || 'http://localhost:8765/';
     await x.clock.setSystemTime(new Date(+t0 + 16 * 3600e3)); await x.evaluate(() => { Object.defineProperty(document, 'hidden', { value: false, configurable: true }); document.dispatchEvent(new Event('visibilitychange')); });
     await x.waitForTimeout(1500); ok('T30-05 : onglet repris le lendemain = page rechargée', !(await x.evaluate(() => window.__pasRecharge).catch(() => undefined)));
     await c.close(); }
+  // Suites du contrôle terrain du 30/12/2026 (CLS de 0,35 à 0,70 à 2 h) : une fois toutes les soirées du bloc « Ce soir » finies, le
+  // bloc est caché avant le premier affichage, l'agenda ne remonte plus après coup (CLS < 0,1, ordinateur et téléphone).
+  for (const u of ['soirees-nice/', 'soirees-cannes/']) for (const [w, hh] of [[1440, 900], [390, 844]]) {
+    const html = await (await fetch(B + u)).text(); const i = html.indexOf('<section id="ce-soir" class="ce-soir">');
+    const fins = i < 0 ? [] : [...html.slice(i, html.indexOf('</section>', i)).matchAll(/data-debut="([^"]+)"(?: data-fin="([^"]+)")?/g)].map((m) => (m[2] ? Date.parse(m[2]) : Date.parse(m[1]) + 216e5));
+    if (!fins.length) { ok(`T30-07 : ${u} ${w} px, bloc « Ce soir » fini = pas de décalage`, true, 'aucun bloc « Ce soir » sur la page'); continue; }
+    const c = await b.newContext({ viewport: { width: w, height: hh } }); const x = await c.newPage(); await x.clock.install({ time: new Date(Math.max(...fins) + 60e3) });
+    await x.addInitScript(() => { window.__cls = 0; new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); });
+    await x.goto(B + u, { waitUntil: 'load' }); await x.clock.runFor(3000); await x.waitForTimeout(800);
+    const v = await x.evaluate(() => window.__cls); ok(`T30-07 : ${u} ${w} px, bloc « Ce soir » fini = pas de décalage`, v < 0.1, `CLS ${v.toFixed(3)}`); await c.close(); }
   console.log(out.join('\n')); await b.close();
   const ko = out.filter((x) => x.startsWith('KO')).length;
   console.log(ko ? `✗ ${ko} scénario(s) en échec.` : `✓ ${out.length} scénarios rejoués, tous bons.`);

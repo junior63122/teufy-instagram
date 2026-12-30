@@ -102,7 +102,7 @@ test('panel25 3 : boîtes de Cannes : nommées même fermées ce soir, statut ho
   assert.equal(A.lienClubsVille(A.clubsDeLaVille('bars cannes'), 'bars cannes'), 'clubs-bars/#v-cannes', 'bars : tous les lieux de la ville');
   assert.equal(A.lienClubsVille(A.clubsDeLaVille('clubs et bars cannes'.replace(' et ', ' ')), 'clubs bars cannes'), 'clubs-bars/#v-cannes');
   // La page /clubs-bars/?type=club#v-cannes revient sur la ville une fois les bars cachés (même code sur /en/ : PRE).
-  assert.match(app, /const cible = ty && \/\^#v-\[a-z0-9-\]\+\$\/\.test\(location\.hash\) \? document\.getElementById\(location\.hash\.slice\(1\)\) : null;/);
+  assert.match(app, /const cible = ty && \/\^#v-\[a-z0-9-\]\+\$\/\.test\(location\.hash\) \? byId\(location\.hash\.slice\(1\)\) : null;/);
   for (const page of ['clubs-bars/index.html', 'en/clubs-bars/index.html']) {
     const h = readFileSync(new URL(`../${page}`, import.meta.url), 'utf8');
     assert.match(h, /data-type-lieu="club"/, page); assert.match(h, /id="v-cannes"/, page);

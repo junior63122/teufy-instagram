@@ -3340,6 +3340,12 @@ const HASH_PCS = createHash('sha256').update(SCRIPT_PCS).digest('base64');
 // cachées par app.js après le premier affichage et tout l'agenda remontait) : elles sont cachées avant le premier affichage.
 export const SCRIPT_HP = "(function(){try{var n=Date.now(),l=document.querySelectorAll('.hp-soiree[data-debut]'),i,a,f;for(i=0;i<l.length;i++){a=l[i];f=Date.parse(a.getAttribute('data-fin')||'');if(!(f>0))f=Date.parse(a.getAttribute('data-debut'))+216e5;if(n>f)a.hidden=true}}catch(e){}})()";
 const HASH_HP = createHash('sha256').update(SCRIPT_HP).digest('base64');
+// Contrôle terrain du 30/12/2026 (CLS de 0,35 à 0,70 à 2 h sur /soirees-nice/ et /soirees-cannes/ : la page, construite l'après-midi,
+// montrait encore les soirées du soir déjà finies ; app.js cachait le bloc « Ce soir » après le premier affichage et l'agenda remontait) :
+// les soirées finies ou d'une autre nuit sont cachées avant le premier affichage, celles déjà commencées passent dans « En ce moment »,
+// et le bloc se cache s'il ne reste rien. Même règle que app.js (fin publiée, sinon début + 6 h ; nuit de Paris 6 h avant).
+export const SCRIPT_CS = "(function(){try{var s=document.getElementById('ce-soir');if(!s||s.hidden)return;var n=Date.now(),F=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris'}),a=F.format(new Date(n-216e5)),L=s.querySelector('[data-groupe=live] .rangee'),c=s.querySelectorAll('.carte'),g,i,d,f,v=0;for(i=0;i<c.length;i++){d=Date.parse(c[i].getAttribute('data-debut'));f=Date.parse(c[i].getAttribute('data-fin')||'');if(!(f>0))f=d+216e5;if(n>f||F.format(new Date(d-216e5))!==a)c[i].hidden=true;else if(d<=n&&L&&!L.contains(c[i]))L.appendChild(c[i])}g=s.querySelectorAll('.groupe-soir');for(i=0;i<g.length;i++){d=g[i].querySelector('.carte:not([hidden])');g[i].hidden=!d;if(d)v++}if(!v)s.hidden=true}catch(e){}})()";
+const HASH_CS = createHash('sha256').update(SCRIPT_CS).digest('base64');
 // 09/12/2026 (panel tour 11 : sur téléphone, le bloc « Ouverts ce soir » repoussait les soirées d'un écran) : il est placé
 // après les n premières cartes (avant la journée suivante si la n-ième finit une journée), sinon à la fin de la liste.
 // Panel tour 12 (le bloc coupait la liste du vendredi après sa 1re carte) : il va toujours ENTRE deux journées : avant la
@@ -3488,7 +3494,7 @@ ${(() => { // Image principale de la page (fetchpriority="high") annoncée dès 
   const m = corps.match(/<img\b[^>]*fetchpriority="high"[^>]*>/); if (!m) return '';
   const src = m[0].match(/\ssrc="([^"]+)"/)?.[1], srcset = m[0].match(/\ssrcset="([^"]+)"/)?.[1], sizes = m[0].match(/\ssizes="([^"]+)"/)?.[1];
   return src ? `<link rel="preload" as="image" href="${src}"${srcset ? ` imagesrcset="${srcset}"` : ''}${sizes ? ` imagesizes="${sizes}"` : ''} fetchpriority="high">` : ''; })()}
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-${HASH_SPECULATION}' 'sha256-${HASH_LANGUE}' 'sha256-${HASH_PCS}' 'sha256-${HASH_HP}' 'sha256-${HASH_COUCHE}' 'sha256-${HASH_FEUILLE}'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org https://teufy.goatcounter.com; font-src 'self'; media-src 'self'; connect-src 'self' https://tiles.openfreemap.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-${HASH_SPECULATION}' 'sha256-${HASH_LANGUE}' 'sha256-${HASH_PCS}' 'sha256-${HASH_HP}' 'sha256-${HASH_CS}' 'sha256-${HASH_COUCHE}' 'sha256-${HASH_FEUILLE}'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org https://teufy.goatcounter.com; font-src 'self'; media-src 'self'; connect-src 'self' https://tiles.openfreemap.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="${indexer ? 'index, follow, max-image-preview:large, max-snippet:-1' : 'noindex'}">
 <script>document.documentElement.classList.add('js')</script>
@@ -3658,7 +3664,7 @@ const ceSoir = (t, soirees = [], base = '', lang = 'fr') => {
   <div class="tete"><p class="etiquette${live.length || !soir.length ? '' : ' sans-direct'}" data-direct="${esc(t.ceSoirEtiquette)}"><i class="point"></i>${esc(live.length || !soir.length ? t.ceSoirEtiquette : t.js.ceSoir)}</p><h2>${t.ceSoirH2}</h2><p>${esc(t.ceSoirP)}</p></div>
   ${groupe('live', live)}
   ${groupe('tard', tard)}
-</section>`;
+</section>${soir.length ? `<script>${SCRIPT_CS}</script>` : ''}`;
 };
 
 const champRecherche = (t, id = 'recherche', lang = 'fr') => `<div class="recherche" role="search" aria-label="${esc(NOM_RECHERCHE.agenda[lang] || NOM_RECHERCHE.agenda.fr)}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input id="${id}" type="search" name="q" placeholder="${esc(t.placeholder)}"${t.placeholderCourt ? ` data-ph-court="${esc(t.placeholderCourt)}"` : ''} aria-label="${esc(t.rechercher)}" autocomplete="off" enterkeyhint="search"><button type="button" class="effacer" aria-label="${esc(t.effacer)}" hidden>×</button></div>`;
@@ -4476,7 +4482,7 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
   const img = s.affiche && !prog ? image(base, s.affiche, { alt: t.affiche + s.nom, sizes: '(min-width:860px) 460px, 92vw', attrs: `fetchpriority="high"${s.dims ? ` width="${s.dims[0]}" height="${s.dims[1]}"` : ''}${s.dims && s.dims[0] < 560 ? ` class="petite" style="max-width:min(100%,${s.dims[0]}px)"` : ''}` })
     : prog ? `${sansAff}${programmeMini(s, { base, lang })}${lienEnvoieAffiche(s, { base, lang, L: lieuDe(s, lieux) })}`
       : `${sansAff}${lienEnvoieAffiche(s, { base, lang, L: lieuDe(s, lieux) })}`;
-  const corps = `<article class="fiche carte-donnees" data-id="${s.id}" data-debut="${esc(debutLd(s.debut))}" data-fin="${esc(finFiche(s))}">
+  const corps = `<article class="fiche carte-donnees" data-id="${s.id}" data-jour="${s.jour}" data-debut="${esc(debutLd(s.debut))}" data-fin="${esc(finFiche(s))}">
   ${filFiche(lang, [`<a href="${base}${P}">Teufy</a>`, s.zone === 'occitanie' ? `<a href="${base}${P}occitanie/">${esc((LIB_NAV[lang] || LIB_NAV.fr).occitanie)}</a>` : s.zone === 'france' ? `<a href="${base}${P}france/">${esc(t.franceNav)}</a>` : `<a href="${base}${P}#agenda">${esc(t.agenda)}</a>`], esc(titreFiche(s, lang).titre))}
   ${enTeteFiche(s, { t, lieu, tr, lang, L: lieuDe(s, lieux) }) /* panel tour 20 : la ligne « Accès fauteuil » n'est plus dans l'en-tête (elle repoussait l'affiche sous le pli) */}
   <div class="fiche-grille">
@@ -4502,7 +4508,7 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
         <a class="bouton contour sombre" href="${base}site/ics/${fichierIcs(s.id, lang)}" download>${esc(t.calendrier)}</a>
         <a class="bouton contour sombre" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(lieu)}" target="_blank" rel="noopener">${esc(t.itineraire)}</a>
         ${boutonPartage(t.partager)}
-        <button type="button" class="bouton contour sombre story" data-story="${esc(JSON.stringify((() => { const n = parseInt(h(s.nom), 16), te = [[255, 90, 60], [255, 46, 110], [130, 80, 255], [40, 170, 255], [61, 255, 138], [255, 200, 60]]; return { nom: s.nom, quand: `${dateLongue(s.debut, t)}${avecHeure(s, t)}`, lieu, genres: genresLangue((s.genres || '').split(' · ').slice(0, 3).join(' · '), lang), affiche: s.affiche ? `${base}${s.affiche}` : '', a: te[n % 6], b: te[(Math.floor(n / 7) % 5 + 1 + n % 6) % 6], site: URL_SITE.replace(/^https?:\/\//, '').replace(/\/$/, ''), compte, fichier: `teufy-${s.id}.png` }; })()))}">${ICO_IG}<span>${esc(tr('Story Instagram'))}</span></button>
+        <button type="button" class="bouton contour sombre story" data-story="${esc(JSON.stringify((() => { const n = parseInt(h(s.nom), 16), te = [[255, 90, 60], [255, 46, 110], [130, 80, 255], [40, 170, 255], [61, 255, 138], [255, 200, 60]]; return { nom: s.nom, quand: `${dateLongue(s.debut, t)}${avecHeure(s, t)}${precisionMinuit(s, t) /* suites terrain 30/12 : la story aussi */}`, lieu, genres: genresLangue((s.genres || '').split(' · ').slice(0, 3).join(' · '), lang), affiche: s.affiche ? `${base}${s.affiche}` : '', a: te[n % 6], b: te[(Math.floor(n / 7) % 5 + 1 + n % 6) % 6], site: URL_SITE.replace(/^https?:\/\//, '').replace(/\/$/, ''), compte, fichier: `teufy-${s.id}.png` }; })()))}">${ICO_IG}<span>${esc(tr('Story Instagram'))}</span></button>
         <a class="bouton contour sombre whatsapp" href="https://wa.me/?text=${encodeURIComponent(`${tr('On y va ?')} ${s.nom}${VIRG(lang)}${dateLongue(s.debut, t)}${avecHeure(s, t)}${precisionMinuit(s, t) /* terrain 30/12 : « à minuit (nuit du 31 au 1er) », comme la fiche */}${VIRG(lang)}${lieu}\n${URL_SITE}${pre(lang)}soiree/${s.id}/`)}" target="_blank" rel="noopener">${esc(tr('Proposer à mes potes'))}</a>
         <button type="button" class="coeur grand"${nomAcc(t.ajouterFav, s)} aria-pressed="false"></button>
       </p>
@@ -4964,7 +4970,12 @@ export function horsSaisonAvecSoiree(saison, l, now = new Date()) {
   const auj = jourParisSaison(new Date(now.getTime() - 5 * 3600e3)), fin = jourParisSaison(new Date(now.getTime() + 30 * 864e5));
   return (l?.soirs || []).some((x) => String(x?.[0] || '') >= auj && String(x?.[0] || '') <= fin);
 }
-export function horairesSoir(l) {
+// Suites du contrôle terrain du 30/12/2026 (/ce-soir/ : Jimmy’z Monte-Carlo compté dans « Afters », hors de sa saison publiée, sans
+// soirée after datée) : un lieu n'est un after de ce soir que si ses horaires valent en ce moment (saison comprise, horairesSoir) et
+// vont jusqu'à 6 h ou plus tard.
+export const lieuxAfterCeSoir = (L = [], now = new Date()) => L.filter((l) => { const H = horairesSoir(l, now);
+  return !!H && !(H.saison && typeof H.saison === 'object' && !dansSaisonMmjj(H.saison, mmjjParis(new Date(now)))) && H.plages.some((p) => p.a >= '06:00' && p.a < '12:00'); });
+export function horairesSoir(l, now = new Date()) {
   // Saison vérifiée par l'équipe (lieux-manuels.json « saison », 23/11/2026) : prime sur ce que disent les horaires.
   const H0 = lireHoraires(l?.details?.horaires);
   // Contrôle terrain 09/12 (Plage Beau Rivage : « réouverture le 18 décembre » sur /restaurants/, « Fermé hors saison » jusqu'en mai
@@ -4977,12 +4988,12 @@ export function horairesSoir(l) {
   const H = H0 ? { ...H0, ...(saisonL ? { saison: saisonL } : {}) } : saisonL ? { plages: [], saison: saisonL } : null; if (!H) return null;
   // Contrôle terrain 09/12 (No Stresss, Bâoli, Le Cigalon) : hors saison, si les horaires publiés annoncent une ouverture hors
   // saison, le statut est inconnu (jamais « Fermé hors saison » contre la source, jamais les horaires d'été devinés).
-  if (H.saison && typeof H.saison === 'object' && !dansSaisonMmjj(H.saison, mmjjParis(new Date())) && actifHorsSaison(l?.details?.horaires)) return null;
+  if (H.saison && typeof H.saison === 'object' && !dansSaisonMmjj(H.saison, mmjjParis(new Date(now))) && actifHorsSaison(l?.details?.horaires)) return null;
   const osm = !!l.details?.osm;
   // Panel tour 26 (Jimmy’z Monte-Carlo « Fermé hors saison » avec deux soirées en décembre) : un lieu hors de sa saison publiée qui a
   // une soirée annoncée dans les 30 jours n'est jamais « Fermé hors saison » (fiche, cartes, index de recherche) : ni saison ni
   // horaires de saison (qui ne valent pas en ce moment) ; ses soirées (data-soirs, « so ») disent quand il ouvre.
-  if (horsSaisonAvecSoiree(H.saison, l)) return null;
+  if (horsSaisonAvecSoiree(H.saison, l, new Date(now))) return null;
   return { ...H, plages: H.plages.map((p) => (p.de < '06:00' && p.a > p.de && p.a <= '12:00' ? { j: osm ? p.j.map((x) => (x === 1 ? 7 : x - 1)) : p.j, de: '24:00', a: p.a } : p)) };
 }
 // Panel tour 23 (autres : /ce-soir/ 594 Ko de HTML et 5 544 éléments) : sur /ce-soir/ (option `leger`), la carte d'un lieu ne
@@ -5382,7 +5393,7 @@ function pageMangerTard({ lang, t, tr, base, compte, T, chemin, maj }) {
 <p class="avert">${esc(tr("Horaires publiés (OpenStreetMap et fiches publiques), relevés chaque jour. Les horaires de nuit changent souvent (jours fériés, saison) : vérifie avant d'y aller."))}</p>
 ${L.length ? `<div class="fiches lieux-tard" data-grouper="1" data-par-ville="3" data-villes="4">${L.map((x, i) => carteTardive(x, tr, i, lang, `tard-${x.slug || slug(`${x.nom}-${x.ville || ''}`)}`, base)).join('')}</div><p class="vide" data-aucun-tard hidden>${esc(tr('Aucune adresse ne correspond ce soir : élargis l\'heure ou la ville.'))}</p>` : `<p class="vide">${esc(tr('La liste se remplit : Teufy relève chaque jour les horaires de nuit publiés sur OpenStreetMap.'))}</p>`}
 <div class="signaler-adresse" id="signaler"><div><h3>${esc(tr('Un spot de nuit manque ?'))}</h3><p>${esc(tr('Kebab, snack, pizzeria, boulangerie qui ouvre en pleine nuit… Dis-nous où : on l\'ajoute quand ses horaires sont publiés par une source publique.'))}</p></div>
-<form class="form-contact form-avantage" data-objet="${esc(tr('Adresse ouverte la nuit à ajouter'))}" data-ok-ig="${esc(tr('✓ Message copié. Colle-le dans la conversation Instagram qui vient de s\'ouvrir.'))}" data-ok-mail="${esc(tr('✓ Ton application e-mail s\'ouvre avec le message prêt à envoyer.'))}" data-manque="${esc(tr('Indique au moins le nom du lieu et ses horaires.'))}" novalidate>
+<form class="form-contact form-avantage" data-objet="${esc(tr('Adresse ouverte la nuit à ajouter'))}" data-bonjour="${esc(tr('Bonjour Teufy !'))}" data-ok-ig="${esc(tr('✓ Message copié. Colle-le dans la conversation Instagram qui vient de s\'ouvrir.'))}" data-ok-mail="${esc(tr('✓ Ton application e-mail s\'ouvre avec le message prêt à envoyer.'))}" data-manque="${esc(tr('Indique au moins le nom du lieu et ses horaires.'))}" novalidate>
   <label><span>${esc(tr('Nom du lieu'))}</span><input name="etab" required placeholder="${esc(tr('Ex. : Le Snack du Port'))}"></label>
   <label><span>${esc(tr('Ville'))}</span><input name="ville" autocomplete="address-level2"></label>
   <label class="large"><span>${esc(tr('Ouvert jusqu\'à quelle heure, quels jours ?'))}</span><input name="detail" required placeholder="${esc(tr('Ex. : jusqu\'à 4 h du jeudi au samedi'))}"></label>
@@ -5494,7 +5505,7 @@ function pageAvantages({ lang, t, tr, base, compte, T, chemin, maj, now, lieux, 
 // Formulaire « Propose ton avantage » (page Partenaires) : prépare un message structuré (Instagram ou e-mail).
 const blocAvantage = ({ tr, handle, email }) => { const ig = `https://ig.me/m/${esc(handle)}`; const champ = (n, l, extra = '') => `<label${/detail|conditions/.test(n) ? ' class="large"' : ''}><span>${esc(tr(l))}</span>${extra || `<input name="${n}"${n === 'etab' ? ' required' : ''}>`}</label>`;
   return `<section class="bloc-large contact-pro" id="avantage"><h2>${tr('Propose ton <em>avantage</em>')}</h2><p class="intro">${esc(tr("L'entrée gratuite avant minuit, un code promo, une partie offerte… (jamais d'alcool offert). C'est gratuit : on le met en avant sur la page Avantages et dans nos stories. 1 minute, promis."))}</p>
-  <form class="form-contact form-avantage" data-objet="${esc(tr('Avantage Teufy'))}" data-ok-ig="${esc(tr('✓ Message copié. Colle-le dans la conversation Instagram qui vient de s\'ouvrir.'))}" data-ok-mail="${esc(tr('✓ Ton application e-mail s\'ouvre avec le message prêt à envoyer.'))}" data-manque="${esc(tr("Indique au moins le nom de l'établissement et l'avantage."))}" novalidate>
+  <form class="form-contact form-avantage" data-objet="${esc(tr('Avantage Teufy'))}" data-bonjour="${esc(tr('Bonjour Teufy !'))}" data-ok-ig="${esc(tr('✓ Message copié. Colle-le dans la conversation Instagram qui vient de s\'ouvrir.'))}" data-ok-mail="${esc(tr('✓ Ton application e-mail s\'ouvre avec le message prêt à envoyer.'))}" data-manque="${esc(tr("Indique au moins le nom de l'établissement et l'avantage."))}" novalidate>
     ${champ('etab', "Nom de l'établissement")}${champ('insta', 'Compte Instagram', '<input name="insta" dir="ltr" placeholder="@" autocomplete="off" autocapitalize="off">')}${champ('ville', 'Ville')}
     ${champ('type', "Type d'avantage", `<select name="type">${['Entrée offerte', 'Code promo', 'Réduction', 'Partie / activité offerte', 'Boisson sans alcool offerte', 'Autre'] /* contrôle terrain 09/12 : plus de « Verre offert » (aucun alcool mis en avant) */.map((x) => `<option>${esc(tr(x))}</option>`).join('')}</select>`)}
     ${champ('detail', "L'avantage en une phrase", `<textarea name="detail" rows="2" required placeholder="${esc(tr('Ex. : entrée offerte avant minuit sur présentation de Teufy'))}"></textarea>`)}
@@ -5605,7 +5616,7 @@ function pageCeSoir({ lang, t, tr, base, compte, T, chemin, maj, soirees, lieux,
   // toutes les adresses pour manger tard, comme /manger-tard/ ; le navigateur en montre 8 (ouvertes d'abord), puis « Voir les N autres ».
   const T_ = (type) => parVille(TARDIFS.filter((x) => x.type === type), type === 'manger-tard' ? 0 : MAX_TARD[type]);
   const nbClubs = Lc.filter(EST_CLUB).length;
-  const afterLieux = L.filter((l) => (lireHoraires(l.details?.horaires)?.plages || []).some((p) => p.a >= '06:00' && p.a < '12:00'));
+  const afterLieux = lieuxAfterCeSoir(L, now);
   const PRIO = ['Nice', 'Cannes', 'Monaco', 'Antibes', 'Juan-les-Pins', 'Toulon', 'Saint-Tropez', 'Menton'];
   const TARD = ['resto-soir', 'manger-tard', 'after'].flatMap(T_);
   const toutesVilles = [...new Set([...Lc.map((l) => l.ville), ...TARD.map((x) => x.ville)].filter(Boolean))].sort((a, b) => ((PRIO.indexOf(a) + 1 || 99) - (PRIO.indexOf(b) + 1 || 99)) || [...Lc, ...TARD].filter((x) => x.ville === b).length - [...Lc, ...TARD].filter((x) => x.ville === a).length);
@@ -5790,7 +5801,7 @@ export const champMotif = (lang = 'fr') => { const [lab, vide, l] = MOTIFS_CONTA
   return `<label class="large extra motif"><span>${esc(lab)}</span><select name="motif"><option value="">${esc(vide)}</option>${l.map((x, i) => `<option data-cle="${CLES_MOTIFS[i]}">${esc(x)}</option>`).join('')}</select></label>`; };
 const blocContact = ({ tr, handle, email, type, lang = 'fr' }) => { const [h, p, ph, objet] = CONTACTS[type]; const ig = `https://ig.me/m/${esc(handle)}`; return `<section class="bloc-large contact-pro" id="contact">
   <h2>${esc(tr(h))}</h2><p class="intro">${esc(tr(p))}</p>
-  <form class="form-contact" data-objet="${esc(tr(objet))}" data-ok-ig="${esc(tr('✓ Message copié. Colle-le dans la conversation Instagram qui vient de s\'ouvrir.'))}" data-ok-mail="${esc(tr('✓ Ton application e-mail s\'ouvre avec le message prêt à envoyer.'))}" data-manque="${esc(type === 'partenaire' ? (MOTIFS_CONTACT[lang] || MOTIFS_CONTACT.fr)[3] : tr('Indique au moins ton nom et ton message.'))}"${type === 'partenaire' ? (() => { const M = MANQUE_CONTACT[lang] || MANQUE_CONTACT.fr; return ` data-manque-nom="${esc(M[0])}" data-manque-message="${esc(M[1])}" data-manque-correction="${esc(M[2])}" data-exemple="${esc(M[3])}" data-manque-orga="${esc((MANQUE_ORGA[lang] || MANQUE_ORGA.fr)[0])}" data-exemple-orga="${esc((MANQUE_ORGA[lang] || MANQUE_ORGA.fr)[1])}" data-a-preciser="${MOTIFS_A_PRECISER.join(' ')}"`; })() : (() => { const M = MANQUE_FORM[lang] || MANQUE_FORM.fr; return ` data-manque-nom="${esc(type === 'bde' ? M[1] : M[0])}" data-manque-message="${esc(M[2])}"`; })()} novalidate>
+  <form class="form-contact" data-objet="${esc(tr(objet))}" data-bonjour="${esc(tr('Bonjour Teufy !'))}" data-ok-ig="${esc(tr('✓ Message copié. Colle-le dans la conversation Instagram qui vient de s\'ouvrir.'))}" data-ok-mail="${esc(tr('✓ Ton application e-mail s\'ouvre avec le message prêt à envoyer.'))}" data-manque="${esc(type === 'partenaire' ? (MOTIFS_CONTACT[lang] || MOTIFS_CONTACT.fr)[3] : tr('Indique au moins ton nom et ton message.'))}"${type === 'partenaire' ? (() => { const M = MANQUE_CONTACT[lang] || MANQUE_CONTACT.fr; return ` data-manque-nom="${esc(M[0])}" data-manque-message="${esc(M[1])}" data-manque-correction="${esc(M[2])}" data-exemple="${esc(M[3])}" data-manque-orga="${esc((MANQUE_ORGA[lang] || MANQUE_ORGA.fr)[0])}" data-exemple-orga="${esc((MANQUE_ORGA[lang] || MANQUE_ORGA.fr)[1])}" data-a-preciser="${MOTIFS_A_PRECISER.join(' ')}"`; })() : (() => { const M = MANQUE_FORM[lang] || MANQUE_FORM.fr; return ` data-manque-nom="${esc(type === 'bde' ? M[1] : M[0])}" data-manque-message="${esc(M[2])}"`; })()} novalidate>
     <label class="large"><span>${esc(tr(type === 'ambassadeur' ? 'Ton prénom et ton nom' : type === 'bde' ? 'Ton école ou association' : 'Ton nom ou celui de ton lieu'))}</span><input name="nom" autocomplete="name" required></label>
     <label><span>${esc(tr('Ton compte Instagram'))}</span><input name="insta" dir="ltr" placeholder="@" autocomplete="off" autocapitalize="off"></label>
     <label><span>${esc(tr('Ville'))}</span><input name="ville" autocomplete="address-level2"></label>

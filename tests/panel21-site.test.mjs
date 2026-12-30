@@ -88,7 +88,7 @@ test('panel21 5 : /after/ : « Ouverts après 5 h » sans lieu fermé ce soir ; 
   A.masquerFermes({ querySelectorAll: () => [{ querySelectorAll: () => l2, closest: () => sec2 }] });
   assert.equal(sec2.hidden, true, 'plus aucun lieu ouvert : la rubrique se cache');
   assert.match(site, /<div class="fiches" data-grouper="1" data-ouverts-seuls="1">\$\{clubs\.map/);
-  assert.match(app, /masquerFermes\(document\);\n {2}setTimeout\(\(\) => document\.querySelectorAll\('\[data-grouper\]'\)\.forEach\(regrouper\), 0\);/);
+  assert.match(app, /masquerFermes\(document\);\n {2}setTimeout\(\(\) => qsa\('\[data-grouper\]'\)\.forEach\(regrouper\), 0\);/);
   // Kosma, 1er janvier, 6 h - 11 h : un after (fin de nuit), pas un événement de journée.
   const kosma = S({ nom: 'Je Dis Techno Nouvel An After Party', debut: '2027-01-01T05:00:00.000Z', jour: '2027-01-01' });
   assert.equal(duSoir(kosma), true);

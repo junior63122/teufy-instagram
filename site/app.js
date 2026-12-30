@@ -3,7 +3,7 @@
 // site qui cacherait Teufy sous de faux boutons). GitHub Pages ne permet pas l'en-tête frame-ancestors, d'où ce garde-fou.
 try { if (window.top !== window.self) window.top.location.replace(window.location.href); } catch { document.documentElement.innerHTML = ''; }
 // Raccourcis (panel tour 32 : poids du script) : document.querySelector et document.querySelectorAll.
-const qs = (s) => document.querySelector(s), qsa = (s) => document.querySelectorAll(s), byId = (i) => document.getElementById(i), DE = document.documentElement, PAS = { passive: true }, PSC = { preventScroll: true };
+const qs = (s) => document.querySelector(s), qsa = (s) => document.querySelectorAll(s), byId = (i) => document.getElementById(i), DE = document.documentElement, PAS = { passive: true }, PSC = { preventScroll: true }, IDF = (l, o) => new Intl.DateTimeFormat(l, o);
 // Avertissement dans la console (escroquerie « colle ce code ici ») : la console ne modifie que l'écran de celui qui
 // l'ouvre, jamais le site ; on prévient quand même.
 try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); console.log('%cCette console est réservée aux développeurs. Si quelqu\'un t\'a demandé d\'y coller du code, c\'est une arnaque. Rien de ce qui est fait ici ne modifie teufyparty.com.', 'font-size:15px'); } catch {}
@@ -471,7 +471,8 @@ function statutLieu({ plages = null, saison = null, soir = null } = {}, { jour, 
     // T-D-01 : plages qui se suivent fusionnées
     else if (min < a) { let p = pl, f = a, q; while (f <= 1440 && (q = plages.find((x) => x.j.includes(jour) && enMinutes(x.de) === f))) [p, f] = [q, bornes(q)[1]]; r = { cls: 'ouvert', cle: 'ouvertJusqua', h: p.a, fin: f }; }
     else r = { cls: 'ferme', cle: 'fermeMaint', h: '', fin: null };
-  } else if (plages && dansSaison !== false) r = { cls: 'ferme', cle: 'fermeCeSoir', h: '', fin: null };
+  // terrain 30/12 (Naya) : pas de « Fermé » tiré des horaires au Nouvel An
+  } else if (plages && dansSaison !== false && mmjj != (min < 1440 ? '12-31' : '01-01')) r = { cls: 'ferme', cle: 'fermeCeSoir', h: '', fin: null };
   // Entre minuit et 6 h, la journée d'aujourd'hui a peut-être déjà commencé (boulangerie ouverte dès 4 h le samedi :
   // vue comme « fermée » avec les horaires de la veille, 18/11/2026). On regarde aussi les horaires du vrai jour.
   if (plages && dansSaison !== false && r.cls !== 'ouvert' && min >= 1440) {
@@ -1030,7 +1031,8 @@ const VIDES_RECHERCHE = new Set(('i want looking look find party parties event e
 // Une soirée appartient à tous ses styles, classés (s) ou écrits sur elle (panel tour 24) ; « electro » seul ne range pas en techno.
 // rangStyle : 0 genre affiché, 1 style principal, 2 sinon (plus bas). Tests : panel24-recherche.
 const FAMILLES_STYLE = (() => { const f = {}; for (const [k, v] of Object.entries(SYN_RECHERCHE.style)) { const m = String(k).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); if (m !== 'electro' && m.split(' ').every((w) => w.length > 1)) (f[v] ||= new Set()).add(m); } return f; })();
-const styleEcrit = (fam, texte) => { const t = ` ${netRech(texte)} `; return [...(FAMILLES_STYLE[fam] || [])].some((m) => t.includes(` ${m} `)); };
+// terrain 30/12 (Arkitek) : « percussions live » n'est pas un concert
+const styleEcrit = (fam, texte) => { const t = ` ${netRech(texte)} `.replace(fam == 'live' ? / (percussions?|sax|saxophone|violon|batterie) live /g : /^$/, ' '); return [...(FAMILLES_STYLE[fam] || [])].some((m) => t.includes(` ${m} `)); };
 function styleOkRech(style, styles, texte) { return !style || !style.size || (styles || []).some((x) => style.has(x)) || [...style].some((f) => styleEcrit(f, texte)); }
 function rangStyle(style, styles, genres) { if (!style || !style.size) return 0; return [...style].some((f) => styleEcrit(f, genres)) ? 0 : style.has((styles || [])[0]) ? 1 : 2; }
 const distanceRech = (a, b) => { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j;
@@ -1613,12 +1615,14 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   const jourParis = jourParisMs;
   const maintenant = Date.now();
   // la nuit continue jusqu'à 6h du matin
-  const auj = jourParis(new Date(maintenant - 6 * 3600e3));
-  document.onvisibilitychange=()=>document.hidden||jourParis(new Date(Date.now()-216e5))==auj||location.reload();
-  const jPlus = (n) => jourParis(new Date(Date.parse(auj + 'T12:00:00Z') + n * 864e5));
+  const auj = jourParis(maintenant - 6 * 3600e3);
+  document.onvisibilitychange=()=>document.hidden||jourParis(Date.now()-216e5)==auj||location.reload();
+  const jPlus = (n) => jourParis(Date.parse(auj + 'T12:00:00Z') + n * 864e5);
   // 0 = dimanche
   const dow = new Date(auj + 'T12:00:00Z').getUTCDay();
   const vendredi = jPlus((5 - dow + 7) % 7), dimanche = jPlus((7 - dow) % 7);
+  // terrain 30/12 : menu Quand vide (« samedi »)
+  const nomJourSem = (j) => IDF(T.locale || 'fr-FR', { weekday: 'long', timeZone: 'UTC' }).format(new Date(jPlus((j - dow + 7) % 7) + 'T12:00:00Z'));
   // durée supposée d'une soirée (l'heure de fin est rarement publiée)
   const DUREE = 6 * 3600e3;
   const debut = (c) => Date.parse(c.dataset.debut);
@@ -1733,7 +1737,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     if (seule) { seule.classList.add('solo-large'); seule.style.gridColumn = `span ${cols - 1}`; } else h.style.gridColumn = `span ${cols - n}`;
     // tuile façon calendrier : jour, grand chiffre, mois
     if (!h.querySelector('.jc-num') && j.dataset.jour) {
-      const d = new Date(`${j.dataset.jour}T12:00:00Z`), f = (o) => new Intl.DateTimeFormat(T.locale || 'fr-FR', { timeZone: 'UTC', ...o }).format(d);
+      const d = new Date(`${j.dataset.jour}T12:00:00Z`), f = (o) => IDF(T.locale || 'fr-FR', { timeZone: 'UTC', ...o }).format(d);
       h.dataset.titre = h.textContent.trim(); h.setAttribute('aria-label', h.dataset.titre);
       h.replaceChildren(...[['jc-jour', f({ weekday: 'long' })], ['jc-num', f({ day: 'numeric' })], ['jc-mois', f({ month: 'long' })]].map(([c, x]) => Object.assign(mk('span'), { className: c, textContent: x })));
     }
@@ -1992,10 +1996,10 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       const p = mk('div'); p.className = 'pas-ce-soir'; p.setAttribute('role', 'status');
       // Panel tour 9 (09/12/2026) : un soir sans soirée, la page commençait par « No party listed tonight ». Les prochaines
       // soirées annoncées (demain, ce week-end) viennent tout de suite en tête de la rubrique, le message honnête ensuite.
-      const suite = ordreSuite([...document.querySelectorAll('#sugg-source .carte')].filter((c) => c.dataset.jour > auj && maintenant < finC(c)), debut).slice(0, 4);
+      const suite = ordreSuite([...qsa('#sugg-source .carte')].filter((c) => c.dataset.jour > auj && maintenant < finC(c)), debut).slice(0, 4);
       // Panel tour 15 : « Prochaine soirée » n'est plus répétée sous la liste des prochaines soirées qui l'affiche déjà.
       const h = suite.length ? Object.assign(mk('h3'), { className: 'pcs-suite', textContent: titreSuite(langueCourte(), maintenant, suite[0].dataset.jour) }) : null;
-      p.__args = { ouverts, lienLieux: '#lieux-ouverts', prochaine: prochaineUtile(prochaineSoiree([...document.querySelectorAll('#sugg-source .carte')]), suite[0]?.querySelector('h3 a')?.getAttribute('href') || ''), dejaDit: h?.textContent === (PROCHAINES_SOIREES[langueCourte()] || PROCHAINES_SOIREES.fr) };
+      p.__args = { ouverts, lienLieux: '#lieux-ouverts', prochaine: prochaineUtile(prochaineSoiree([...qsa('#sugg-source .carte')]), suite[0]?.querySelector('h3 a')?.getAttribute('href') || ''), dejaDit: h?.textContent === (PROCHAINES_SOIREES[langueCourte()] || PROCHAINES_SOIREES.fr) };
       p.innerHTML = htmlPasCeSoir(langueCourte(), p.__args, echap);
       if (h) {
         const g = Object.assign(mk('div'), { className: 'grille pcs-suite-liste compacte' });
@@ -2146,19 +2150,19 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       });
       const n = qs('[data-compte-soir]'); if (n) n.textContent = '';
       majCS();
-      toast(document.documentElement.lang === 'fr' ? 'Trié du plus proche au plus loin' : 'Sorted by distance');
+      toast(DE.lang === 'fr' ? 'Trié du plus proche au plus loin' : 'Sorted by distance');
     });
   }
 
   // Panel tour 21 (concurrents : /after/, « Ouverts après 5 h » montrait High Club « Fermé ce soir » sous « Nice · 1 ouvert ») : cette
   // rubrique ne garde que les lieux qui ne sont pas fermés ce soir (statut calculé plus haut) ; plus aucun : la rubrique se cache.
   masquerFermes(document);
-  setTimeout(() => document.querySelectorAll('[data-grouper]').forEach(regrouper), 0);
+  setTimeout(() => qsa('[data-grouper]').forEach(regrouper), 0);
 
   // « Je cherche » (page Ce soir) : une rubrique (soirées, boîtes, bars, restos, manger après, afters) et une ville,
   // appliquées à toute la page. Le choix est retenu pour la prochaine visite.
-  function lieuxCS() { const g = document.getElementById('lieux-ce-soir'); return g ? [...g.querySelectorAll('.fiche-lieu'), ...(g.__fermes || [])] : []; }
-  function majCS() { const g = document.getElementById('lieux-ce-soir'); if (g) window.__majCompte?.(g); }
+  function lieuxCS() { const g = byId('lieux-ce-soir'); return g ? [...g.querySelectorAll('.fiche-lieu'), ...(g.__fermes || [])] : []; }
+  function majCS() { const g = byId('lieux-ce-soir'); if (g) window.__majCompte?.(g); }
   const jc = qs('.je-cherche');
   if (jc) {
     const choixVille = () => jc.querySelector('.jc-villes .actif') || jc.querySelector('.jc-villes [data-jc-ville]');
@@ -2180,9 +2184,9 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     const reouvertureClubs = (v) => {
       const lire = (x, a) => { try { return JSON.parse(x.dataset[a] || '[]') || []; } catch { return []; } };
       const clubs = lieuxCS().filter((l) => l.dataset.type === 'club' && (!v || l.dataset.ville === v)).map((l) => ({ plages: lirePlages(l.dataset.horaires) || [], soirs: lire(l, 'soirs'), saison: lireSaison(l.dataset.saison) }));
-      const jsem = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 }[new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(new Date(maintenant - 216e5))];
+      const jsem = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 }[IDF('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(new Date(maintenant - 216e5))];
       const k = prochainJourOuverture(clubs, jsem, auj, instantParis(maintenant).mmjj); if (!k) return '';
-      const L = langueCourte(), nom = new Intl.DateTimeFormat(T.locale || 'fr-FR', { timeZone: 'Europe/Paris', weekday: 'long' }).format(new Date(maintenant - 216e5 + k * 864e5));
+      const L = langueCourte(), nom = IDF(T.locale || 'fr-FR', { timeZone: 'Europe/Paris', weekday: 'long' }).format(new Date(maintenant - 216e5 + k * 864e5));
       return tx(ROUVRENT, L)(k === 1 ? (({ fr: 'demain', en: 'tomorrow', it: 'domani', es: 'mañana', zh: '明天', ar: 'غدًا' })[L] || nom) : nom); };
     const compte = (r, v) => (r ? elementsDe(r) : RUBS.flatMap(elementsDe)).filter((x) => !v || x === v).length;
     function majComptesJc(r, v) {
@@ -2282,7 +2286,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // le filtre « Boîtes de nuit » s'applique tout seul (les ouvertes d'abord, comme toujours). Panel tour 32 (jeunes) : par la barre « Je cherche ».
   { const ty = new URLSearchParams(location.search).get('type'); if (/^(club|bar|lgbt)$/.test(ty || '')) (qs(`.jc-rubriques [data-rubrique="${ty}s"]`) || qs(`.filtre-types [data-type-lieu="${ty}"]`))?.click();
     // Panel tour 25 : /clubs-bars/?type=club#v-cannes : les bars cachés raccourcissent la page, on revient sur la ville (images chargées au fil de l'eau).
-    const cible = ty && /^#v-[a-z0-9-]+$/.test(location.hash) ? document.getElementById(location.hash.slice(1)) : null;
+    const cible = ty && /^#v-[a-z0-9-]+$/.test(location.hash) ? byId(location.hash.slice(1)) : null;
     if (cible) { const aller = () => cible.scrollIntoView({ behavior: 'auto', block: 'start' }); aller(); [250, 700, 1400].forEach((t) => setTimeout(aller, t)); } }
   qsa('.filtre-villes').forEach((f) => f.addEventListener('click', (e) => {
     const b = e.target.closest('[data-ville]'); if (!b) return;
@@ -2296,7 +2300,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // Manger tard / afters (12/11/2026) : « ce soir jusqu'à 4 h » sur chaque adresse (horaires publiés) et filtre par heure.
   const tard = qsa('.fiche-tard[data-ferme]');
   if (tard.length) {
-    const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short', hour: '2-digit', hourCycle: 'h23' }).formatToParts(new Date());
+    const p = IDF('en-GB', { timeZone: 'Europe/Paris', weekday: 'short', hour: '2-digit', hourCycle: 'h23' }).formatToParts(new Date());
     const JS = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 };
     let jour = JS[p.find((x) => x.type === 'weekday').value]; const h = +p.find((x) => x.type === 'hour').value;
     // à 3 h du matin, c'est encore la nuit d'hier
@@ -2412,7 +2416,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       if (champAffiche) { const lab = champAffiche.closest('label'); if (lab) { lab.classList.add('affiche-dabord'); f.prepend(lab); } }
       if (/^\d{4}-\d{2}-\d{2}$/.test(q.get('date') || '')) mettre('date', q.get('date'));
       if (/^https:\/\/[^\s<>"]+$/.test(q.get('billetterie') || '')) mettre('billetterie', q.get('billetterie'));
-      const viser = () => { if (location.hash === '#contact') document.getElementById('contact')?.scrollIntoView({ block: 'start' }); if (champAffiche && document.activeElement !== champAffiche) try { champAffiche.focus({ preventScroll: true }); } catch {} };
+      const viser = () => { if (location.hash === '#contact') byId('contact')?.scrollIntoView({ block: 'start' }); if (champAffiche && document.activeElement !== champAffiche) try { champAffiche.focus({ preventScroll: true }); } catch {} };
       requestAnimationFrame(viser); addEventListener('load', () => setTimeout(viser, 60), { once: true });
     } }
   // Panel tour 24 (organisateurs) : le motif vient du lien (« Corrige la fiche » → motif=fiche, « Envoie-la » → affiche), choisi
@@ -2449,9 +2453,10 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       // lien contourne la validation du navigateur) : lien invalide ou date passée refusés, avec le message du navigateur.
       const invalide = champInvalide(f, jourParisMs(Date.now()), langueCourte());
       if (invalide) { e.preventDefault(); invalide.reportValidity?.(); invalide.focus?.(); dire(invalide.validationMessage || f.dataset.manque, false); return; }
+      const bj = f.dataset.bonjour || 'Bonjour Teufy !';
       const texte = avantage
-        ? [`Bonjour Teufy ! ${f.dataset.objet}`, '', ...[...f.querySelectorAll('label')].map((l) => { const c = l.querySelector('input, select, textarea'); return c?.value.trim() ? `${l.querySelector('span').textContent} : ${c.value.trim()}` : ''; }).filter(Boolean)].join('\n')
-        : [`Bonjour Teufy ! ${objetForm(f)}`, `${v('nom')}${v('insta') ? ` (${v('insta')})` : ''}${v('ville') ? ` · ${v('ville')}` : ''}`, ...lignesExtra(f, v('motif')), '', v('message')].join('\n');
+        ? [`${bj} ${f.dataset.objet}`, '', ...[...f.querySelectorAll('label')].map((l) => { const c = l.querySelector('input, select, textarea'); return c?.value.trim() ? `${l.querySelector('span').textContent} : ${c.value.trim()}` : ''; }).filter(Boolean)].join('\n')
+        : [`${bj} ${objetForm(f)}`, `${v('nom')}${v('insta') ? ` (${v('insta')})` : ''}${v('ville') ? ` · ${v('ville')}` : ''}`, ...lignesExtra(f, v('motif')), '', v('message')].join('\n');
       if (b.dataset.envoi === 'mail') {
         b.href = `${b.href.split('?')[0]}?subject=${encodeURIComponent(`Teufy · ${objetForm(f)}${avantage ? ` · ${v('etab')}` : ''}`)}&body=${encodeURIComponent(texte)}`;
         dire(f.dataset.okMail, true);
@@ -2469,7 +2474,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // (accueil, villes, styles, Ce soir), environ 5 s, puis la neige se pose en bas de l'image et tout s'arrête. Il est
   // dessiné derrière les textes et les affiches, et effacé tout autour de chaque bloc de texte : jamais devant ni entre
   // les lignes. Jamais sur les fiches soirée ni les pages d'info. Sans animation si « réduire les animations ».
-  const mmjjSaison = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', month: '2-digit', day: '2-digit' }).format(maintenant).replace('/', '-');
+  const mmjjSaison = IDF('en-CA', { timeZone: 'Europe/Paris', month: '2-digit', day: '2-digit' }).format(maintenant).replace('/', '-');
   const saison = saisonDu(mmjjSaison, new URLSearchParams(location.search).get('saison'));
   if (saison) DE.dataset.saison = saison;
   const heroDecor = qs('main .hero');
@@ -2482,7 +2487,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // avec une vraie réponse : les clubs et bars ouverts ce soir (page Ce soir) et la prochaine soirée.
   { const l = qs('#agenda .liste');
     const avecBloc = l && estAccueil(document) && cartes.length && !cartes.some((c) => !finies.has(c) && deCeSoir(c));
-    if (!avecBloc) document.getElementById('pcs-place')?.remove();
+    if (!avecBloc) byId('pcs-place')?.remove();
     if (avecBloc) {
       const p = mk('div'); p.className = 'pas-ce-soir pcs-accueil'; p.setAttribute('role', 'status');
       // Panel tour 14 (jeunes, ordinateur : bloc « Ouverts ce soir » avec un seul pub sur 1 200 px) : les cartes de lieux seulement
@@ -2494,7 +2499,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       // Ville choisie dans les filtres : on montre les lieux ouverts de cette ville (rien d'ouvert : le bloc se cache).
       if (ouv.length) p.villes = (villes) => { const o = assezDeLieux(lieuxOuvertsSource(document, 6, villes, heureParisMaintenant())); const g = p.querySelector('.pcs-lieux'); if (g && o.length) g.innerHTML = o.join(''); return o.length > 0; };
       // place réservée avant l'affichage (CLS)
-      { const place = document.getElementById('pcs-place'); if (place) place.replaceWith(p); else l.before(p); }
+      { const place = byId('pcs-place'); if (place) place.replaceWith(p); else l.before(p); }
       // Le titre ne promet plus « ce soir » (panel tour 3).
       const h1 = qs('main .hero h1');
       if (h1) h1.innerHTML = h1SansSoir(langueCourte(), cartes.some((c) => !finies.has(c) && c.dataset.jour >= auj && c.dataset.jour <= jPlus(7)));
@@ -2667,7 +2672,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     // Panel tour 4 : « monaco samedi » élargi à « Monaco » (rien samedi) remontait « Ouverts ce soir » et « Pas de soirée ce
     // soir » AVANT la réponse pour samedi. Pendant une recherche tapée, ce bloc du soir reste caché.
     qsa('.pcs-accueil').forEach((p) => { p.hidden = !!(etat.q || filtresActifs()); });
-    if (etat.qBrut) document.querySelectorAll('.pcs-accueil').forEach((p) => { p.hidden = true; });
+    if (etat.qBrut) qsa('.pcs-accueil').forEach((p) => { p.hidden = true; });
     const seuleVille = etat.ville.size && !etat.q && !etat.qBrut && etat.quand === 'tout' && etat.prix === 'tout' && etat.moment === 'tout' && !etat.style.size && !etat.acces.size;
     qsa('.pcs-accueil').forEach((p) => { if (!p.villes) return; if (seuleVille) p.hidden = !p.villes(etat.ville); else if (!etat.ville.size) p.villes(null); });
     limite = PAQ;
@@ -2843,7 +2848,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     const choix = g.closest('details')?.querySelector('.choix');
     if (choix) {
       const pt = g.dataset.filtre === 'prix' && prixMaxTape && etat.prix === 'tout', actifs = pt ? [pucePrix(langueCourte(), prixMaxTape)] : [...g.querySelectorAll('button.actif')].map((b) => b.textContent.trim());
-      choix.textContent = g.dataset.filtre === 'quand' && etat.quand === 'date' ? new Intl.DateTimeFormat(T.locale, { day: 'numeric', month: 'short' }).format(new Date(etat.date + 'T12:00:00Z')) : actifs.length > 2 ? `${actifs[0]} +${actifs.length - 1}` : actifs.join({ zh: '、', ar: '، ' }[langueCourte()] || ', ');
+      choix.textContent = g.dataset.filtre === 'quand' && etat.quand === 'jourSem' ? nomJourSem(etat.jourSem) : g.dataset.filtre === 'quand' && etat.quand === 'date' ? IDF(T.locale, { day: 'numeric', month: 'short' }).format(new Date(etat.date + 'T12:00:00Z')) : actifs.length > 2 ? `${actifs[0]} +${actifs.length - 1}` : actifs.join({ zh: '、', ar: '، ' }[langueCourte()] || ', ');
       g.closest('details').classList.toggle('filtre-actif', g.dataset.filtre === 'tri' ? etat.tri !== 'date' : g.dataset.filtre === 'quand' ? etat.quand !== 'tout' : pt || !g.querySelector('button[data-v="tout"].actif'));
     }
   });
@@ -3033,7 +3038,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     bloc.hidden = !trouves.length;
     bloc.classList.toggle('en-tete', enTete);
     // En tête : avant la rubrique, le « Compris » et la liste (jamais dans la liste, où se trouve « Aucune soirée » sur l'accueil).
-    if (enTete) { const liste = document.querySelector('.liste'); const ref = liste && [...liste.parentElement.children].find((e) => e.id === 'rac-res' || e.classList.contains('compris') || e === liste); if (ref && ref !== bloc) ref.before(bloc); }
+    if (enTete) { const liste = qs('.liste'); const ref = liste && [...liste.parentElement.children].find((e) => e.id === 'rac-res' || e.classList.contains('compris') || e === liste); if (ref && ref !== bloc) ref.before(bloc); }
     else { const aucune = byId('aucune'), liste = qs('.liste');
       // Panel tour 26 : des festivals hors saison seulement (« jazz » en décembre) : après les soirées à venir, jamais avant.
       if (visibles && liste && trouves.length && trouves.every((x) => festivalHorsSaison(x, auj))) { if (liste.nextElementSibling !== bloc) liste.after(bloc); }
@@ -3149,7 +3154,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     // Contrôle terrain du 09/12/2026 (/en/ « cheap parties under 10 euros » : « Under €10 Under €10 ») : jamais deux fois la même étiquette.
     // Panel tour 31 : les marques cachées (after, étudiant, Nouvel An, Noël) s'affichent par le nom de leur rubrique, jamais « teufynoel ».
     const qM = o.q.replace(/\s*teufy(etudiant|nouvelan|after|noel)\s*/g, ' ').trim();
-    const etiquettes = [...new Set([o.quand === 'date' ? new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'long', day: 'numeric', month: 'short' }).format(new Date(o.date + 'T12:00:00Z')) : o.quand === 'jourSem' ? new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'long', timeZone: 'UTC' }).format(new Date(jPlus((o.jourSem - dow + 7) % 7) + 'T12:00:00Z')) : o.quand && o.quand !== 'tout' ? btn('quand', o.quand) || lu.find((k) => SYN.quand[k] === o.quand) || o.quand : '',
+    const etiquettes = [...new Set([o.quand === 'date' ? IDF(T.locale || 'fr-FR', { weekday: 'long', day: 'numeric', month: 'short' }).format(new Date(o.date + 'T12:00:00Z')) : o.quand === 'jourSem' ? nomJourSem(o.jourSem) : o.quand && o.quand !== 'tout' ? btn('quand', o.quand) || lu.find((k) => SYN.quand[k] === o.quand) || o.quand : '',
       ...[...o.ville].map((v) => qs(`.filtres .groupe[data-filtre="ville"] button[data-v="${v}"]`)?.textContent.trim() || v),
       ...[...o.style].map((v) => qs(`.filtres .groupe[data-filtre="style"] button[data-v="${v}"]`)?.textContent.trim() || v),
       o.prix ? btn('prix', o.prix) || '' : '', prixMaxTape ? pucePrix(langueCourte(), prixMaxTape) : '', ...Object.entries({ after: 'after/', etudiant: 'soirees-etudiantes/', nouvelan: 'nouvel-an/', noel: 'noel/' }).map(([k, u]) => (o.q.includes(`teufy${k}`) ? RACCOURCIS.find((r) => r[2] === u)?.[1] : '')), etiquetteMots(qM, [...cartes.map((k) => k.dataset.q), ...(INDEX || []).map((x) => x.q)]) ? `« ${qM} »` : ''].filter(Boolean))];
@@ -3162,7 +3167,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     const poses = etat.quand !== 'tout' || etat.prix !== 'tout' || etat.moment !== 'tout' || etat.ville.size || etat.style.size || etat.acces.size;
     if (!etat.q || !poses || compte() > 0) return;
     const nom = (f, v) => qs(`.filtres .groupe[data-filtre="${f}"] button[data-v="${v}"]`)?.textContent.trim() || v;
-    const retires = [etat.quand === 'date' && etat.date ? new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'long', day: 'numeric', month: 'short' }).format(new Date(etat.date + 'T12:00:00Z')) : etat.quand !== 'tout' ? nom('quand', etat.quand) : '',
+    const retires = [etat.quand === 'date' && etat.date ? IDF(T.locale || 'fr-FR', { weekday: 'long', day: 'numeric', month: 'short' }).format(new Date(etat.date + 'T12:00:00Z')) : etat.quand !== 'tout' ? nom('quand', etat.quand) : '',
       ...[...etat.ville].map((v) => nom('ville', v)), ...[...etat.style].map((v) => nom('style', v)), etat.prix !== 'tout' ? nom('prix', etat.prix) : '', etat.moment !== 'tout' ? nom('moment', etat.moment) : '', ...[...etat.acces].map((v) => nom('acces', v))].filter(Boolean);
     sauverAvant();
     Object.assign(etat, { quand: 'tout', date: '', prix: 'tout', moment: 'tout', ville: new Set(), style: new Set(), acces: new Set() });
@@ -3336,7 +3341,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     const resC = couche.querySelector('.couche-res'), formC = couche.querySelector('form');
     let minuteurC = 0;
     const L = langueCourte(), RTL = DE.dir === 'rtl' || L === 'ar';
-    const fmtJour = (j) => { try { return new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(`${j}T12:00:00Z`)); } catch { return j; } };
+    const fmtJour = (j) => { try { return IDF(T.locale || 'fr-FR', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(`${j}T12:00:00Z`)); } catch { return j; } };
     // Panel tour 23 (concurrents, autres) : prix écrits comme sur les cartes (« 15,99 € », jamais « 15.99 € ») ; en arabe, chaque morceau
     // isolé (<bdi>) pour que « 5 € · Nice » ne s'affiche pas « € Nice · 5 », et la flèche dans le sens de lecture.
     const fmtPrix = (p) => { try { return `${new Intl.NumberFormat(localePrix(T.locale || 'fr-FR'), { maximumFractionDigits: 2, minimumFractionDigits: Number.isInteger(p) ? 0 : 2 }).format(p)} €`; } catch { return `${p} €`; } };
@@ -3680,7 +3685,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // panel tour 24 : la réponse en haut
   if (q0 && champs.length) { champs.forEach((c) => { c.value = q0; const x = c.parentElement.querySelector('.effacer'); if (x) x.hidden = false; }); etat.qBrut = q0; etat.q = qSansIntention(aliasRech(norm(q0))); if (agenda) setTimeout(() => { if (cartes.length) { allerReponse(); garderReponse(); } else agenda.scrollIntoView(); }, 60); }
   // 09/12/2026 : un lien ?liste= l'emporte sur les filtres mémorisés de l'onglet
-  if (!q0 && !listePartagee.size && cartes.length && document.querySelector('.filtres')) reprendreFiltres();
+  if (!q0 && !listePartagee.size && cartes.length && qs('.filtres')) reprendreFiltres();
   if (q0 && cartes.length) { interpreter(); allerVersLieux = Date.now(); }
   if (cartes.length || qs('.filtres')) appliquer(); else animerCartes();
   // Fiche soirée (ordinateur) : les blocs secondaires (le lieu, ta nuit complète) passent sous l'affiche tant que la
@@ -3719,7 +3724,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   const allerRecherche = (doux) => { const ici = byId('recherche'), c = ici || byId('recherche-hero'), cible = ici ? agenda : c?.closest('form, .hero-recherche') || c; if (!c || !cible) return false; cible.scrollIntoView({ behavior: doux && !reduit ? 'smooth' : 'auto', block: ici ? 'start' : 'center' }); setTimeout(() => c.focus(PSC), doux ? 350 : 80); return true; };
   // Panel tour 22 : la loupe ouvre la couche de recherche (script de l'en-tête, SCRIPT_COUCHE de src/site.mjs) ; ces chemins ne servent
   // plus que si la couche manque (ancienne page en cache). Arrivée sur …/#recherche : la couche s'ouvre aussi.
-  const ouvrirCouche = () => !!(document.getElementById('couche-rech') && window.teufyOuvrirRecherche?.());
+  const ouvrirCouche = () => !!(byId('couche-rech') && window.teufyOuvrirRecherche?.());
   if (location.hash === '#recherche' && !ouvrirCouche()) allerRecherche(false);
   qs('a.loupe[href="#recherche"]')?.addEventListener('click', (e) => { if (allerRecherche(true)) e.preventDefault(); });
   addEventListener('hashchange', () => { if (location.hash === '#recherche' && !ouvrirCouche()) allerRecherche(true); });
@@ -3759,7 +3764,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     return allerRecherche(doux);
   };
   qsa('[data-chercher]').forEach((a) => a.addEventListener('click', (e) => { if (ouvrirRecherche(true)) e.preventDefault(); }));
-  if (location.hash === '#recherche' && mobile.matches && !document.getElementById('couche-rech')) ouvrirRecherche(false);
+  if (location.hash === '#recherche' && mobile.matches && !byId('couche-rech')) ouvrirRecherche(false);
   // « Favoris » : affiche les soirées enregistrées (filtre « ♥ Favoris » de l'agenda), avec leur nombre sur l'onglet.
   const montrerFavoris = () => {
     const b = qs('.filtres .groupe[data-filtre="quand"] button[data-v="favoris"]');
@@ -4008,7 +4013,7 @@ qsa('.abonnement').forEach((a) => {
     if (n.dataset.vu && t && !calme()) n.animate?.([{ opacity: 0, filter: 'blur(2px)' }, { opacity: 1, filter: 'none' }], { duration: 150 });
     n.dataset.vu = t;
   }));
-  document.querySelectorAll('.nb-res').forEach((n) => { n.dataset.vu = n.textContent; mo?.observe(n, { childList: true, characterData: true, subtree: true }); });
+  qsa('.nb-res').forEach((n) => { n.dataset.vu = n.textContent; mo?.observe(n, { childList: true, characterData: true, subtree: true }); });
   document.addEventListener('click', (e) => {
     const f = e.target.closest?.('.form-contact [data-envoi]')?.closest('.form-contact'), r = f?.querySelector('.retour-form');
     if (r) requestAnimationFrame(() => { if (r.hidden || r.classList.contains('ok') || calme()) return;
