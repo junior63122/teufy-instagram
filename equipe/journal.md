@@ -887,3 +887,7 @@ Aucun point.
 - 2026-12-30 11:51 UTC · incontournables-commercial--choix11 « Les soirées du Nouvel An » : **refuse** (pour 0, à corriger 18, contre 0) · faits non vérifiés : Soirée 3 (Platurne – New Year Techno Blast) : la légende annonce le style « Techno » entre parenthèses, mais styles_sur_la_fiche est vide. Ce style n'est pas confirmé par la fiche et doit être retiré. ; Soirée 6 (HONEY CLUB - NEW YEAR PARTY) : le champ dans_la_legende indique le · equipe/comites/2026-12-30-incontournables-commercial--choix11.json
 - 2026-12-30 11:51 UTC · incontournables-commercial--choix11 « Les soirées du Nouvel An » : **valide** (pour 0, à corriger 18, contre 0) · La légende actuelle ne cite plus de style non confirmé (Techno de Platurne et club de Honey Club retirés), ne mentionne plus le prix de L'Antre ni la formule « et ailleurs », et les faits écrits (jours, heures, lieux, noms, comptes vérifiés tagués) correspondent aux fiches. Les relectures source_ill · equipe/comites/2026-12-30-incontournables-commercial--choix11.json
 - 2026-12-30 11:51 UTC · choix entre 2 posts : **incontournables-commercial--choix11** « Les soirées du Nouvel An » retenu (incontournables-commercial--choix10 refuse 0.417 ; incontournables-commercial--choix11 valide 0.5)
+
+## Questions tranchées par le comité, 2026-12-30 16:12 (avis simulés)
+
+- menu-telephone-rubriques : pas tranchée ce passage (question menu-telephone-rubriques : comité impossible à réunir (0 avis)), reprise au suivant.
