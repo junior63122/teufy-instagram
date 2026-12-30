@@ -2793,7 +2793,7 @@
    "jour": "2027-01-03",
    "url": "https://beehiveevents.app/fr/evenements/nice",
    "lieu": "16 rue Benoit Bunico, Vieux Nice",
-   "relu_le": "2026-12-27T11:55:56.748Z",
+   "relu_le": "2026-12-30T12:58:38.297Z",
    "relecteur": "Théo Vasseur (Relecteur)",
    "relecteur_id": "theo-vasseur",
    "manquants": [
@@ -2978,7 +2978,6 @@
    "relecteur": "Mélissa Ferrand (Relectrice)",
    "relecteur_id": "melissa-ferrand",
    "manquants": [
-    "heure",
     "prix"
    ],
    "statut": "confirmee",
@@ -3389,9 +3388,9 @@
    "jour": "2026-12-31",
    "url": "https://www.explorenicecotedazur.com/en/event/le-nouvel-an-de-ginger-misstik-x-pamelas-restaurant/",
    "lieu": "Pamela's, Nice",
-   "relu_le": "2026-12-27T11:55:56.748Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
+   "relu_le": "2026-12-30T12:58:38.297Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
    "manquants": [
     "affiche"
    ],
@@ -3935,6 +3934,53 @@
    },
    "details": {},
    "fiche_trouvee": false
+  },
+  "https://le-mas-hiver.seetickets.com/event/nouvel-an-2027/le-mas-d-hiver/1691230#2026-12-31": {
+   "nom": "NOUVEL AN - Bal Masqué",
+   "jour": "2026-12-31",
+   "url": "https://le-mas-hiver.seetickets.com/event/nouvel-an-2027/le-mas-d-hiver/1691230",
+   "lieu": "514 chemin de Saint-Tropez, Puget-sur-Argens",
+   "relu_le": "2026-12-30T12:58:38.297Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://facebook.com/events/1092831062943178#2027-01-05": {
+   "nom": "Afro Love Kizomba",
+   "jour": "2027-01-05",
+   "url": "https://www.facebook.com/events/1092831062943178/",
+   "lieu": "Monkeys, Saint-Laurent-du-Var",
+   "relu_le": "2026-12-30T12:58:38.297Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "heure",
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
   }
  },
  "actus": {
@@ -5276,9 +5322,9 @@
   "actu|2026-12|rock symphony 2028 au palais nikaïa nice": {
    "titre": "Rock Symphony 2028 au Palais Nikaïa : le grand mélange rock‑orchestral",
    "source": "https://www.instagram.com/p/DhZ4HC0HVMs/",
-   "relu_le": "2026-12-27T11:55:56.748Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
+   "relu_le": "2026-12-30T12:58:38.297Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
    "soiree_dans_agenda": "absent_de_l_agenda",
    "statut": "source_illisible",
    "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
@@ -5291,9 +5337,9 @@
   "actu|2026-12|journée de l an 2027 à l up town nice soirée double espace": {
    "titre": "Up Town Nice lance sa soirée du Nouvel An 2027 : cocktails, DJ set et entrée à 10 €",
    "source": "https://www.instagram.com/reel/Dha65TJssmr/",
-   "relu_le": "2026-12-27T11:55:56.748Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
+   "relu_le": "2026-12-30T12:58:38.297Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
    "soiree_dans_agenda": "absent_de_l_agenda",
    "statut": "source_illisible",
    "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
@@ -5500,14 +5546,14 @@
    }
   }
  },
- "tour": 1159,
+ "tour": 1165,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-30T07:17:12.310Z",
+ "maj": "2026-12-30T12:58:38.297Z",
  "resume": {
   "soirees_a_venir": 139,
-  "relues_ce_passage": 18,
+  "relues_ce_passage": 4,
   "soirees": {
-   "source_illisible": 143,
+   "source_illisible": 145,
    "confirmee": 31,
    "non_confirmee": 2,
    "contredite": 3,
@@ -5520,9 +5566,9 @@
   },
   "manquants": {
    "prix": 66,
-   "affiche": 42,
-   "billetterie": 50,
-   "heure": 32
+   "affiche": 45,
+   "billetterie": 51,
+   "heure": 31
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -5540,15 +5586,6 @@
     "prix",
     "affiche",
     "billetterie"
-   ]
-  },
-  {
-   "nom": "Club Francis Key",
-   "jour": "2026-12-30",
-   "lieu": "10 avenue Princesse Grace, Monaco",
-   "manque": [
-    "heure",
-    "prix"
    ]
   },
   {
@@ -5787,20 +5824,20 @@
    ]
   },
   {
-   "nom": "DAMN PEACH x NOUVEL AN BARILLON",
-   "jour": "2026-12-31",
-   "lieu": "87 rue Muiron, Toulon",
-   "manque": [
-    "prix",
-    "billetterie"
-   ]
-  },
-  {
    "nom": "Nouvel An Cannes 2027",
    "jour": "2026-12-31",
    "lieu": "Gare Maritime de Cannes, Cannes",
    "manque": [
     "affiche",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "DAMN PEACH x NOUVEL AN BARILLON",
+   "jour": "2026-12-31",
+   "lieu": "87 rue Muiron, Toulon",
+   "manque": [
+    "prix",
     "billetterie"
    ]
   },
@@ -5873,6 +5910,14 @@
    ]
   },
   {
+   "nom": "NOUVEL AN - Bal Masqué",
+   "jour": "2026-12-31",
+   "lieu": "514 chemin de Saint-Tropez, Puget-sur-Argens",
+   "manque": [
+    "affiche"
+   ]
+  },
+  {
    "nom": "Happy New Year",
    "jour": "2026-12-31",
    "lieu": "Naho, La Garde",
@@ -5889,6 +5934,14 @@
     "prix",
     "affiche",
     "billetterie"
+   ]
+  },
+  {
+   "nom": "Réveillon Live & DJ",
+   "jour": "2026-12-31",
+   "lieu": "16 rue Benoit Bunico, Vieux Nice",
+   "manque": [
+    "prix"
    ]
   },
   {
@@ -5956,15 +6009,6 @@
    "nom": "New Year's Eve Party Francis Key",
    "jour": "2026-12-31",
    "lieu": "10 avenue Princesse Grace, Monaco",
-   "manque": [
-    "heure",
-    "prix"
-   ]
-  },
-  {
-   "nom": "Réveillon Live & DJ",
-   "jour": "2026-12-31",
-   "lieu": "16 rue Benoit Bunico, Vieux Nice",
    "manque": [
     "heure",
     "prix"

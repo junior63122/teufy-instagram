@@ -1275,7 +1275,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-30T12:45:18.897Z",
+   "teste_le": "2026-12-30T12:57:25.574Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4539,7 +4539,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-30T12:45:18.897Z",
+   "teste_le": "2026-12-30T12:57:25.574Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -5532,7 +5532,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-30T12:45:18.897Z",
+   "teste_le": "2026-12-30T12:57:25.574Z",
    "soirees": 5,
    "raison": "5 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -5949,7 +5949,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-30T12:45:18.897Z",
+   "teste_le": "2026-12-30T12:57:25.574Z",
    "soirees": 3,
    "raison": "3 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6009,7 +6009,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-30T12:45:18.897Z",
+   "teste_le": "2026-12-30T12:57:25.574Z",
    "soirees": 14,
    "raison": "14 soirée(s) future(s) dans la zone",
    "pages": [
@@ -6060,7 +6060,7 @@
     "poste": "Chef de pôle ingénieurs sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-30T12:45:18.897Z",
+   "teste_le": "2026-12-30T12:57:25.574Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6086,7 +6086,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-30T12:45:18.897Z",
+   "teste_le": "2026-12-30T12:57:25.574Z",
    "soirees": 8,
    "raison": "8 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6813,7 +6813,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-30T12:45:18.897Z",
+   "teste_le": "2026-12-30T12:57:25.574Z",
    "soirees": 10,
    "raison": "10 soirée(s) future(s) dans la zone",
    "pages": [
@@ -6886,7 +6886,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-30T12:45:18.897Z",
+   "teste_le": "2026-12-30T12:57:25.574Z",
    "soirees": 9,
    "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
@@ -6957,7 +6957,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-30T12:45:18.897Z",
+   "teste_le": "2026-12-30T12:57:25.574Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7029,7 +7029,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-30T12:45:18.897Z",
+   "teste_le": "2026-12-30T12:57:25.574Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7099,7 +7099,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-30T12:45:18.897Z",
+   "teste_le": "2026-12-30T12:57:25.574Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7136,6 +7136,401 @@
    ],
    "soirees_publiees": 1,
    "activee_le": "2026-12-30"
+  },
+  {
+   "url": "https://sudconcerts-billetterie.tickandlive.com/reserver/isabelle-aubret-concert/158927",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "trouvee_le": "2026-12-30",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-30T12:57:25.574Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.le-mensuel.com/agenda/le-cannet/",
+   "nom": "Le Cannet",
+   "type": "page-voisine",
+   "trouvee_le": "2026-12-30",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-30T12:57:25.574Z",
+   "soirees": 12,
+   "raison": "12 soirée(s) future(s) dans la zone",
+   "pages": [
+    "https://www.le-mensuel.com/agenda/",
+    "https://www.le-mensuel.com/agenda/nice/",
+    "https://www.le-mensuel.com/agenda/bandol/"
+   ],
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "★ La Palestre : \"Goldmen – Concert 100% Goldman\"",
+     "debut": "2027-01-10T16:00:00.000Z",
+     "lieu": "Le Cannet, Le Cannet"
+    },
+    {
+     "nom": "★ La Palestre : Garou \"Solo\"",
+     "debut": "2027-02-11T19:30:00.000Z",
+     "lieu": "Le Cannet, Le Cannet"
+    },
+    {
+     "nom": "★ La Palestre : Julien Clerc \"Une vie\"",
+     "debut": "2027-02-17T19:00:00.000Z",
+     "lieu": "Le Cannet, Le Cannet"
+    },
+    {
+     "nom": "★ La Palestre : Chimène Badi \"Entre nous\"",
+     "debut": "2027-02-27T19:30:00.000Z",
+     "lieu": "Le Cannet, Le Cannet"
+    },
+    {
+     "nom": "★ La Palestre : Jean Baptiste Guegan \"Johnny, le show d’une vie\"",
+     "debut": "2027-03-27T19:00:00.000Z",
+     "lieu": "Le Cannet, Le Cannet"
+    }
+   ],
+   "soirees_publiees": 1,
+   "activee_le": "2026-12-30"
+  },
+  {
+   "url": "https://www.app-le-mensuel.com/agenda-1/",
+   "nom": "Voir dans l'appli",
+   "type": "lien-billetterie",
+   "trouvee_le": "2026-12-30",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-30T12:57:25.574Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.app-le-mensuel.com/agenda-1/",
+    "https://www.app-le-mensuel.com/agenda"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.le-mensuel.com/agenda/nice/",
+   "nom": "Nice",
+   "type": "page-voisine",
+   "trouvee_le": "2026-12-30",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-30T12:57:25.574Z",
+   "soirees": 7,
+   "raison": "7 soirée(s) future(s) dans la zone",
+   "pages": [
+    "https://www.le-mensuel.com/agenda/",
+    "https://www.le-mensuel.com/agenda/bandol/"
+   ],
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "★ Palais Nikaia : So Floyd \"Pink Floyd Show\"",
+     "debut": "2027-01-31T17:00:00.000Z",
+     "lieu": "Nice, Nice"
+    },
+    {
+     "nom": "★ Palais Nikaia : Keen'V \"À nos 20 ans\"",
+     "debut": "2027-02-14T16:00:00.000Z",
+     "lieu": "Nice, Nice"
+    },
+    {
+     "nom": "★ Palais Nikaia : The Australian Pink Floyd Show",
+     "debut": "2027-03-07T18:00:00.000Z",
+     "lieu": "Nice, Nice"
+    },
+    {
+     "nom": "★ Palais Nikaia : \"K-Pop Forever ! \"",
+     "debut": "2027-03-16T18:30:00.000Z",
+     "lieu": "Nice, Nice"
+    },
+    {
+     "nom": "★ Palais Nikaia : Ninho \"Quattro Tour\"",
+     "debut": "2027-03-18T19:00:00.000Z",
+     "lieu": "Nice, Nice"
+    }
+   ],
+   "soirees_publiees": 1,
+   "activee_le": "2026-12-30"
+  },
+  {
+   "url": "https://maa.departement06.fr/agenda/mortimer-et-le-japon-de-papier",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "trouvee_le": "2026-12-30",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-30T12:57:25.574Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://maa.departement06.fr/agenda/mortimer-et-le-japon-de-papier",
+    "https://maa.departement06.fr/agenda",
+    "https://maa.departement06.fr/agenda/le-voleur-destampes"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.le-mensuel.com/agenda/sainte-maxime/",
+   "nom": "Sainte-Maxime",
+   "type": "page-voisine",
+   "trouvee_le": "2026-12-30",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-30T12:57:25.574Z",
+   "soirees": 8,
+   "raison": "8 soirée(s) future(s) dans la zone",
+   "pages": [
+    "https://www.le-mensuel.com/agenda/",
+    "https://www.le-mensuel.com/agenda/nice/",
+    "https://www.le-mensuel.com/agenda/bandol/"
+   ],
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "★ Le Carré : André Manoukian \"La Sultane\"",
+     "debut": "2027-01-16T19:30:00.000Z",
+     "lieu": "Sainte-Maxime, Sainte-Maxime"
+    },
+    {
+     "nom": "★ Palais Nikaia : So Floyd \"Pink Floyd Show\"",
+     "debut": "2027-01-31T17:00:00.000Z",
+     "lieu": "Nice, Nice"
+    },
+    {
+     "nom": "★ Palais Nikaia : Keen'V \"À nos 20 ans\"",
+     "debut": "2027-02-14T16:00:00.000Z",
+     "lieu": "Nice, Nice"
+    },
+    {
+     "nom": "★ Palais Nikaia : The Australian Pink Floyd Show",
+     "debut": "2027-03-07T18:00:00.000Z",
+     "lieu": "Nice, Nice"
+    },
+    {
+     "nom": "★ Palais Nikaia : \"K-Pop Forever ! \"",
+     "debut": "2027-03-16T18:30:00.000Z",
+     "lieu": "Nice, Nice"
+    }
+   ],
+   "soirees_publiees": 1,
+   "activee_le": "2026-12-30"
+  },
+  {
+   "url": "https://www.musee-archeologie-nice.org/",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "trouvee_le": "2026-12-30",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-30T12:57:25.574Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.musee-archeologie-nice.org/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.le-mensuel.com/agenda/toulon/",
+   "nom": "Toulon",
+   "type": "page-voisine",
+   "trouvee_le": "2026-12-30",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-30T12:57:25.574Z",
+   "soirees": 9,
+   "raison": "9 soirée(s) future(s) dans la zone",
+   "pages": [
+    "https://www.le-mensuel.com/agenda/",
+    "https://www.le-mensuel.com/agenda/nice/"
+   ],
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "Keen'V \"À nos 20 ans\"",
+     "debut": "2027-02-13T19:30:00.000Z",
+     "lieu": "Toulon, Toulon"
+    },
+    {
+     "nom": "Les Musiques de John Williams et Hans Zimmer en concert symphonique",
+     "debut": "2027-02-20T19:00:00.000Z",
+     "lieu": "Toulon, Toulon"
+    },
+    {
+     "nom": "The U2 Experience",
+     "debut": "2027-03-16T19:00:00.000Z",
+     "lieu": "Toulon, Toulon"
+    },
+    {
+     "nom": "Abba Gold \"The concert show\"",
+     "debut": "2027-03-23T19:00:00.000Z",
+     "lieu": "Toulon, Toulon"
+    },
+    {
+     "nom": "★ Palais Nikaia : So Floyd \"Pink Floyd Show\"",
+     "debut": "2027-01-31T17:00:00.000Z",
+     "lieu": "Nice, Nice"
+    }
+   ],
+   "soirees_publiees": 1,
+   "activee_le": "2026-12-30"
+  },
+  {
+   "url": "https://www.nice.fr/",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "trouvee_le": "2026-12-30",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-30T12:57:25.574Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.nice.fr/",
+    "https://www.nice.fr/agenda/",
+    "https://www.nice.fr/agenda/type/atelier/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://lupop.fr/sortir/cannes/techno",
+   "nom": "Les meilleures soirées techno à Cannes en décembre 2026",
+   "type": "page-voisine",
+   "trouvee_le": "2026-12-30",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-30T12:57:25.574Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://lupop.fr/sortir/cannes/techno"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.opera-nice.org/agenda/",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "trouvee_le": "2026-12-30",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-30T12:57:25.574Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://www.opera-nice.org/agenda/",
+    "https://www.opera-nice.org/agenda/page/2/",
+    "https://www.opera-nice.org/agenda/page/4/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://lupop.fr/sortir/nice",
+   "nom": "Nice",
+   "type": "page-voisine",
+   "trouvee_le": "2026-12-30",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-30T12:57:25.574Z",
+   "soirees": 1,
+   "raison": "1 soirée(s) future(s) dans la zone",
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "MOUSSAYON BALTAZART - Indie Dance / Pumping Tek / Tekno",
+     "debut": "2027-01-02T20:00:00.000Z",
+     "lieu": "L'Antre, Nice"
+    }
+   ],
+   "soirees_publiees": 0,
+   "activee_le": "2026-12-30"
+  },
+  {
+   "url": "https://levenementclef.fr/",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "trouvee_le": "2026-12-30",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-30T12:57:25.574Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://levenementclef.fr/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -7511,17 +7906,30 @@
    "pistes_trouvees": 44,
    "requetes": 0,
    "exclues_mentions": 0
+  },
+  {
+   "le": "2026-12-30T12:57:25.574Z",
+   "testes": 25,
+   "nouvelles": 13,
+   "activees": 5,
+   "rejetees": 8,
+   "a_retester": 0,
+   "soirees_en_plus": 112,
+   "sites_explores": 6,
+   "pistes_trouvees": 19,
+   "requetes": 0,
+   "exclues_mentions": 0
   }
  ],
- "tour": 312,
+ "tour": 325,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-30T12:45:18.897Z",
+ "maj": "2026-12-30T12:57:25.574Z",
  "resume": {
-  "actives": 12,
-  "rejetees": 292,
+  "actives": 17,
+  "rejetees": 300,
   "a_retester": 9,
-  "candidats_restants": 14,
-  "pistes_en_attente": 34,
+  "candidats_restants": 21,
+  "pistes_en_attente": 40,
   "recherches_restantes": 270,
   "exclues_mentions": 0,
   "ingenieurs": [
@@ -7534,55 +7942,6 @@
   ]
  },
  "pistes": [
-  {
-   "url": "https://sudconcerts-billetterie.tickandlive.com/reserver/isabelle-aubret-concert/158927",
-   "nom": "Infos &amp; billets",
-   "type": "lien-billetterie",
-   "depuis": "https://www.le-mensuel.com/agenda/hyeres",
-   "trouvee_le": "2026-12-30"
-  },
-  {
-   "url": "https://www.le-mensuel.com/agenda/le-cannet/",
-   "nom": "Le Cannet",
-   "type": "page-voisine",
-   "depuis": "https://www.le-mensuel.com/agenda/hyeres",
-   "trouvee_le": "2026-12-30"
-  },
-  {
-   "url": "https://www.le-mensuel.com/agenda/nice/",
-   "nom": "Nice",
-   "type": "page-voisine",
-   "depuis": "https://www.le-mensuel.com/agenda/hyeres",
-   "trouvee_le": "2026-12-30"
-  },
-  {
-   "url": "https://www.le-mensuel.com/agenda/sainte-maxime/",
-   "nom": "Sainte-Maxime",
-   "type": "page-voisine",
-   "depuis": "https://www.le-mensuel.com/agenda/hyeres",
-   "trouvee_le": "2026-12-30"
-  },
-  {
-   "url": "https://www.le-mensuel.com/agenda/toulon/",
-   "nom": "Toulon",
-   "type": "page-voisine",
-   "depuis": "https://www.le-mensuel.com/agenda/hyeres",
-   "trouvee_le": "2026-12-30"
-  },
-  {
-   "url": "https://lupop.fr/sortir/cannes/techno",
-   "nom": "Les meilleures soirées techno à Cannes en décembre 2026",
-   "type": "page-voisine",
-   "depuis": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "trouvee_le": "2026-12-30"
-  },
-  {
-   "url": "https://lupop.fr/sortir/nice",
-   "nom": "Nice",
-   "type": "page-voisine",
-   "depuis": "https://lupop.fr/sortir/nice/techno",
-   "trouvee_le": "2026-12-30"
-  },
   {
    "url": "https://lupop.fr/sortir/nice/spectacles",
    "nom": "Les spectacles à voir à Nice en décembre 2026",
@@ -7630,48 +7989,6 @@
    "nom": "Où sortir en club à Nice en décembre 2026 ?",
    "type": "page-voisine",
    "depuis": "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing",
-   "trouvee_le": "2026-12-30"
-  },
-  {
-   "url": "https://www.app-le-mensuel.com/agenda-1/",
-   "nom": "Voir dans l'appli",
-   "type": "lien-billetterie",
-   "depuis": "https://www.le-mensuel.com/agenda/hyeres",
-   "trouvee_le": "2026-12-30"
-  },
-  {
-   "url": "https://maa.departement06.fr/agenda/mortimer-et-le-japon-de-papier",
-   "nom": "Infos &amp; billets",
-   "type": "lien-billetterie",
-   "depuis": "https://www.le-mensuel.com/agenda/hyeres",
-   "trouvee_le": "2026-12-30"
-  },
-  {
-   "url": "https://www.musee-archeologie-nice.org/",
-   "nom": "Infos &amp; billets",
-   "type": "lien-billetterie",
-   "depuis": "https://www.le-mensuel.com/agenda/hyeres",
-   "trouvee_le": "2026-12-30"
-  },
-  {
-   "url": "https://www.nice.fr/",
-   "nom": "Infos &amp; billets",
-   "type": "lien-billetterie",
-   "depuis": "https://www.le-mensuel.com/agenda/hyeres",
-   "trouvee_le": "2026-12-30"
-  },
-  {
-   "url": "https://www.opera-nice.org/agenda/",
-   "nom": "Infos &amp; billets",
-   "type": "lien-billetterie",
-   "depuis": "https://www.le-mensuel.com/agenda/hyeres",
-   "trouvee_le": "2026-12-30"
-  },
-  {
-   "url": "https://levenementclef.fr/",
-   "nom": "Infos &amp; billets",
-   "type": "lien-billetterie",
-   "depuis": "https://www.le-mensuel.com/agenda/hyeres",
    "trouvee_le": "2026-12-30"
   },
   {
@@ -7771,8 +8088,141 @@
    "type": "lien-billetterie",
    "depuis": "https://www.le-mensuel.com/agenda/grasse/",
    "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://lapalestre.eu/event/goldmen/",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "depuis": "https://www.le-mensuel.com/agenda/le-cannet/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://directoproductions.trium.fr/fr/t/-/event/67214",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "depuis": "https://www.le-mensuel.com/agenda/le-cannet/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://www.sainte-maxime.com/",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "depuis": "https://www.le-mensuel.com/agenda/sainte-maxime/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://billetterie-carresaintemaxime.mapado.com/event/733464-andre-manoukian-la-sultane",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "depuis": "https://www.le-mensuel.com/agenda/sainte-maxime/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://www.carre-sainte-maxime.fr/danse/post-panamax-scolaires",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "depuis": "https://www.le-mensuel.com/agenda/sainte-maxime/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://www.toulon.fr/",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "depuis": "https://www.le-mensuel.com/agenda/toulon/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://operadetoulon.notre-billetterie.fr/billets",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "depuis": "https://www.le-mensuel.com/agenda/toulon/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://tickets.fimalac-entertainment.com/fr/product/10437/zenith_de_toulon/redouane_bougheraba",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "depuis": "https://www.le-mensuel.com/agenda/toulon/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://www.talticket.com/reserver/les-musiques-de-john-williams-et-hans-zimmer-toulon-2027/148872",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "depuis": "https://www.le-mensuel.com/agenda/toulon/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://billetterie-museesnice.tickeasy.com/fr-FR/produit",
+   "nom": "Réserver (nouvel onglet)",
+   "type": "lien-billetterie",
+   "depuis": "https://www.nice.fr/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://vah.nice.fr/",
+   "nom": "Réserver (nouvel onglet)",
+   "type": "lien-billetterie",
+   "depuis": "https://www.nice.fr/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://cinematheque-nice.tickeasy.com/fr-FR/produits",
+   "nom": "Réserver (nouvel onglet)",
+   "type": "lien-billetterie",
+   "depuis": "https://www.nice.fr/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://opera-nice.notre-billetterie.org/billets",
+   "nom": "Réserver (nouvel onglet)",
+   "type": "lien-billetterie",
+   "depuis": "https://www.nice.fr/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://bmvr.nice.fr/Default/doc/CALENDAR/11205/mes-premiers-pas-avec-l-ordinateur",
+   "nom": "Réserver (nouvel onglet)",
+   "type": "lien-billetterie",
+   "depuis": "https://www.nice.fr/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://animanice.notre-billetterie.fr/billets",
+   "nom": "Réserver (nouvel onglet)",
+   "type": "lien-billetterie",
+   "depuis": "https://www.nice.fr/",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://lupop.fr/sortir/nice/chanson-francaise",
+   "nom": "Les concerts de chanson française à Nice en décembre 2026",
+   "type": "page-voisine",
+   "depuis": "https://lupop.fr/sortir/nice",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://lupop.fr/sortir/nice/rap",
+   "nom": "Les concerts de rap à Nice en décembre 2026",
+   "type": "page-voisine",
+   "depuis": "https://lupop.fr/sortir/nice",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://lupop.fr/sortir/nice/soul",
+   "nom": "Les concerts soul et R&amp;B à Nice en décembre 2026",
+   "type": "page-voisine",
+   "depuis": "https://lupop.fr/sortir/nice",
+   "trouvee_le": "2026-12-30"
+  },
+  {
+   "url": "https://lupop.fr/sortir/nice/gratuit",
+   "nom": "Les sorties gratuites à Nice en décembre 2026",
+   "type": "page-voisine",
+   "depuis": "https://lupop.fr/sortir/nice",
+   "trouvee_le": "2026-12-30"
   }
  ],
  "recherches": {},
- "curseur_liens": 6
+ "curseur_liens": 12
 }
