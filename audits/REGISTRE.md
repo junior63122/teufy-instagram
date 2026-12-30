@@ -124,3 +124,15 @@ Rapport : `audits/2026-12-28-veille.md`. Version **2.12.12** (« Affiches du Nou
 - Outil `outils/revue-visuelle.cjs` : navigateur en fr-FR (fausses alertes du bandeau de langue anglais) ; test `tests/veille-2812.test.mjs`.
 - Page `nouvel-an/` : rangée d'affiches en tête, feuille critique du modèle « ce-soir » (`src/css-critique.mjs`).
 - Toujours UNKNOWN : jeton Instagram, permissions Meta, double authentification, Search Console ; Lighthouse BLOCKED.
+
+## Contrôle terrain du 30/12/2026
+
+Rapport : `audits/terrain-2026-12-30.md`. Commits `d58537bcc0a` (corrections) et `087718d5795` (fusion sur `main`).
+- 2 053 scénarios **simulés** (6 testeurs, Chromium seulement), 43 défauts retenus ; 23 corrections (Keen V au Zénith de Toulon
+  et Bal Pop' à Toulon inventés, feu d'artifice de Saint-Tropez annulé, Studio 87 suspendu, doublons Aztek et So Floyd, clic sur
+  l'affiche, saut au Retour, `aria-expanded` du menu…) ; nouveaux contrôles : fiche sans source, code postal hors zone, page annulée.
+- `npm test` 1 672 réussis, 0 échec ; liens 747 010, 0 cassé ; sécurité, robustesse, SEO : SUCCESS_VERIFIED en local.
+- Menu du téléphone : SUCCESS_VERIFIED. /soirees-etudiantes/ : 1 soirée.
+- Restants : CLS 0,35 à 0,38 à 2 h (/soirees-nice/, /soirees-cannes/) ; budget JS épuisé (32 octets sous le plafond de app.min.js) ;
+  statuts des lieux (Naya, Jimmy'z, P'tit Creux d'Azur) ; F-07, Sky Bar, NAO, Le Village, K-Net, Corsic'Havana : PENDING_VERIFICATION.
+- Toujours UNKNOWN : jeton Instagram, permissions Meta, double authentification, Search Console ; Lighthouse BLOCKED.
