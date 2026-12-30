@@ -107,6 +107,30 @@
       "raison": "Date fausse : la source est une liste générale (eventim, rap à Nantes). Le Quattro Tour s’ouvre le 20/01/2027 à Amnéville ; Nantes est au Zénith de Nantes Métropole les 24 et 25/02/2027 (Songkick, liste Fnac Spectacles). Pas de nouvelle fiche créée sans page officielle lue.",
       "signale_par": "contrôle terrain du 26/12/2026 (parcours clients simulés + testeur vérité)",
       "le": "2026-12-26"
+    },
+    {
+      "nom": "New Year's Eve Party Francis Key",
+      "date": "2026-12-31",
+      "lieu": "10 avenue Princesse Grace, Monaco (Twiga Monte-Carlo)",
+      "raison": "Doublon : Beehive (agenda) donne l'adresse du Grimaldi Forum comme lieu ; sa page du 30/12 place la soirée au « Twiga Monte-Carlo », 00:30. C'est le réveillon du Twiga avec Francis Key, déjà au site par sa billetterie Xceed (« NEW YEAR'S EVE 2026 – Twiga Monte Carlo », page relue le 30/12). Une seule carte.",
+      "signale_par": "veille quotidienne du 30/12/2026 (Claude)",
+      "le": "2026-12-30"
+    },
+    {
+      "nom": "New Year’s Eve 2026/2027 – Kosma Club",
+      "date": "2027-01-01",
+      "lieu": "Kosma Club, Nice",
+      "raison": "Doublon : l'after du 1er janvier (6 h à 11 h, selon son propre texte) fait partie de « Nouvel An : Je Dis Techno + After » (Shotgun, 31/12, 23 h, « 12 heures de techno non-stop jusqu'à 11 h »). La fiche venue d'Instagram la plaçait le 1er janvier à 18 h, heure absente de son texte.",
+      "signale_par": "veille quotidienne du 30/12/2026 (Claude)",
+      "le": "2026-12-30"
+    },
+    {
+      "nom": "Nouvel An Cannes 2027",
+      "date": "2026-12-31",
+      "lieu": "Gare Maritime de Cannes",
+      "raison": "Doublon : même réveillon que « Platurne – New Year Techno Blast » (Shotgun, Gare Croisette, port de Cannes, 31/12) ; le reel Instagram tague @garecroisette et Platurne. La billetterie (28,25 €, frais compris) passe devant le texte du reel (30 €), règle du comité du 19/12. Une seule carte.",
+      "signale_par": "veille quotidienne du 30/12/2026 (Claude)",
+      "le": "2026-12-30"
     }
   ]
 }

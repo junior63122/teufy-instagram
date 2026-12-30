@@ -303,11 +303,14 @@ export function alerteSansPublication({ config = {}, racine = ROOT, dossier = DO
     return m;
   });
   if (sauver && !effectif) ecrireEffectif(e);
-  convoquerFn({ motif: `Jours sans publication : ${motif}`, convoque_par: 'Vigie des publications (automatique)', le: now.toISOString(), now,
+  // 30/12/2026 : convoquer() ne convoque pas deux fois en 3 jours (ou si une convocation attend) ; le journal disait quand même
+  // « réunion convoquée » le 29/12 alors qu'aucune ne l'était. La ligne dit maintenant ce qui s'est vraiment passé.
+  const conv = convoquerFn({ motif: `Jours sans publication : ${motif}`, convoque_par: 'Vigie des publications (automatique)', le: now.toISOString(), now,
     ordre_du_jour: ['Pourquoi aucun post n\'est sorti (planning, comité, IA, robot) et qui devait le voir', 'Ce qui garantit un post chaque jour à partir de demain', 'Sanctions et responsabilités des managers'] });
   const lignes = [titre, '', `- **Alerte** : ${motif}. Jours vides sur 7 jours : ${v.jours_vides_7j.join(', ') || 'aucun'}.`,
     `- Avertissement (-5) aux managers responsables : ${sanctionnes.map((m) => `${m.nom} (${m.poste})`).join(', ') || 'aucun disponible'}.`,
-    '- Réunion extraordinaire convoquée pour le prochain passage du robot. (Avis et personnages simulés.)', ''];
+    conv ? '- Réunion extraordinaire convoquée pour le prochain passage du robot. (Avis et personnages simulés.)'
+      : '- Pas de nouvelle réunion extraordinaire : une convocation attend déjà, ou la vigie en a tenu une il y a moins de 3 jours. (Avis et personnages simulés.)', ''];
   if (sauver) appendFileSync(fj, `\n${lignes.join('\n')}\n`);
   return lignes;
 }

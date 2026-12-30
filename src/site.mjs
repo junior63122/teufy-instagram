@@ -905,11 +905,15 @@ export const lienMenuVisible = (d, comptes = COMPTES_NAV_PRETS ? COMPTES_NAV : n
 // 24/12/2026 (scénario « pastille Ce soir à 2 h », 3 pour 2) : la nuit se lit sur l'heure de début réelle (début - 6 h, à Paris), jamais
 // sur x.jour moins un jour : x.jour est déjà le jour de l'affiche pour un début avant 4 h (nuitDeLAffiche), d'où un jour de trop.
 export const nuitDe = (x) => (!x.heureInconnue && heureParis(x.debut) < 6 && x.jour ? new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(Date.parse(x.debut) - 6 * 3600e3)) : x.jour);
-let NAV_FINS = {}; // fins (minutes depuis 1970, séparées par des virgules) des soirées de chaque compteur qui finissent dans les 48 h
-// Fins (ms → minutes) des soirées d'une liste qui se terminent avant t + 48 h : fin publiée ou de spectacle (finAffichage), sinon début + 6 h
+let NAV_FINS = {}; // fins (minutes depuis 1970, séparées par des virgules) des soirées de chaque compteur qui finissent dans les 30 h (FINS_FENETRE_H)
+// Fins (ms → minutes) des soirées d'une liste qui se terminent avant t + 30 h : fin publiée ou de spectacle (finAffichage), sinon début + 6 h
 // (même durée que le navigateur). Chaîne vide si aucune.
+// 30/12/2026 (veille : partie fixe de l'accueil à 115 370 o pour 113 864, 25 listes pendant la semaine du Nouvel An) : écart nul écrit
+// vide (« 29977890,90,,239 » ; +'' vaut 0 dans site/app.js, rien ne change côté page) et fenêtre de 30 h au lieu de 48 : le site est
+// reconstruit chaque heure de 9 h à 23 h UTC, la plus longue nuit sans reconstruction fait 11 h.
+export const FINS_FENETRE_H = 30;
 export function finsProches(liste = [], t = Date.now()) {
-  return (liste || []).map((x) => finAffichage(x) ?? Date.parse(x.debut) + 6 * 3600e3).filter((f) => Number.isFinite(f) && f < t + 48 * 3600e3).map((f) => Math.round(f / 6e4)).sort((a, b) => a - b).map((f, i, l) => (i ? f - l[i - 1] : f)).join(',');
+  return (liste || []).map((x) => finAffichage(x) ?? Date.parse(x.debut) + 6 * 3600e3).filter((f) => Number.isFinite(f) && f < t + FINS_FENETRE_H * 3600e3).map((f) => Math.round(f / 6e4)).sort((a, b) => a - b).map((f, i, l) => (i ? f - l[i - 1] || '' : f)).join(',');
 }
 // 26/12/2026 (budget de la partie fixe de l'accueil dépassé de 1 191 o par ces listes, répétées dans le menu) : écarts successifs
 // en minutes (la 1re valeur est absolue), additionnés par site/app.js ; les fins restent triées.
@@ -3322,7 +3326,7 @@ const HASH_COUCHE = createHash('sha256').update(SCRIPT_COUCHE).digest('base64');
 const FERMER_RECH = { fr: 'Fermer la recherche', en: 'Close search', it: 'Chiudi la ricerca', es: 'Cerrar la búsqueda', zh: '关闭搜索', ar: 'إغلاق البحث' };
 // HTML de la couche (cachée) : formulaire qui mène à l'accueil avec ?q= (sans JavaScript ou avant app.js, Entrée marche aussi).
 export const coucheRecherche = ({ t, lang = 'fr', accueil = '' }) => `<div class="couche-rech" id="couche-rech" role="dialog" aria-modal="true" aria-label="${esc(t.rechercher)}" hidden><form class="couche-tete" action="${esc(accueil || './')}" method="get" role="search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input id="couche-q" type="search" name="q" placeholder="${esc(t.placeholder)}" aria-label="${esc(t.rechercher)}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" class="couche-x" aria-label="${esc(FERMER_RECH[lang] || FERMER_RECH.fr)}">×</button></form><div class="couche-res"></div><p class="couche-statut vh" role="status"></p></div>`;
-export const SCRIPT_PCS = "(function(){try{var p=document.getElementById('pcs-place');if(!p)return;var n=Date.now(),a=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris'}).format(new Date(n-216e5)),l=(p.getAttribute('data-soirs')||'').split(' '),i,x;for(i=0;i<l.length;i++){x=l[i].split('@');if(x[0]===a&&n<=+x[1]+216e5)return}p.className+=' pcs-reserve'}catch(e){}})()";
+export const SCRIPT_PCS = "(function(){try{var p=document.getElementById('pcs-place');if(!p)return;var n=Date.now(),a=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris'}).format(new Date(n-216e5)),l=(p.getAttribute('data-soirs')||'').split(' '),i,x;for(i=0;i<l.length;i++){x=l[i].split('@');if(x[0]===a&&n<=x[1]*6e4+216e5)return}p.className+=' pcs-reserve'}catch(e){}})()";
 const HASH_PCS = createHash('sha256').update(SCRIPT_PCS).digest('base64');
 // Contrôle terrain du 19/12/2026 (E-01 : CLS de 0,262 sur tablette à 2 h, les soirées finies du bandeau « Prochaines soirées » étaient
 // cachées par app.js après le premier affichage et tout l'agenda remontait) : elles sont cachées avant le premier affichage.
@@ -3345,8 +3349,10 @@ export function apresCartes(html, bloc, n = 6) {
 // « ce soir ») : il est placé avant la première journée de la liste (compact sur téléphone : une rangée de lieux qui défile).
 export function avantJours(html, bloc) { const k = html.indexOf('<section class="jour"'); if (k > 0) return `${html.slice(0, k)}${bloc}\n${html.slice(k)}`;
   const v = html.indexOf('<p class="vide" id="aucune"'); return v > 0 ? `${html.slice(0, v)}${bloc}\n  ${html.slice(v)}` : `${html}${bloc}`; }
-export const placePasCeSoir = (soirees = [], now = new Date()) => { const fin = now.getTime() + 9 * 864e5;
-  const l = soirees.filter((s) => duSoir(s) && /^\d{4}-\d{2}-\d{2}$/.test(s.jour || '') && Number.isFinite(Date.parse(s.debut)) && Date.parse(s.debut) < fin).map((s) => `${s.jour}@${Date.parse(s.debut)}`);
+// 30/12/2026 (veille : partie fixe de l'accueil au-dessus du budget pendant la semaine du Nouvel An) : le script ne lit que la soirée
+// du jour ; data-soirs garde, comme soirsProches, les jours de la veille au surlendemain (au lieu de 9 jours), débuts en minutes.
+export const placePasCeSoir = (soirees = [], now = new Date()) => { const t = now.getTime(), de = jourParis(new Date(t - 864e5)), a = jourParis(new Date(t + 2 * 864e5));
+  const l = soirees.filter((s) => duSoir(s) && /^\d{4}-\d{2}-\d{2}$/.test(s.jour || '') && s.jour >= de && s.jour <= a && Number.isFinite(Date.parse(s.debut))).map((s) => `${s.jour}@${Math.round(Date.parse(s.debut) / 6e4)}`);
   return `<div id="pcs-place" class="pcs-place" data-soirs="${[...new Set(l)].join(' ')}"></div><script>${SCRIPT_PCS}</script>`; };
 const HASH_SPECULATION = createHash('sha256').update(SPECULATION).digest('base64');
 // 08/12/2026 (panel tour 5, CLS 0,1 pour les navigateurs en anglais) : la place du bandeau « Cette page existe en anglais » est

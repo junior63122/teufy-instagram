@@ -220,12 +220,16 @@ async function controlerStabilite(b) {
 // hors cartes de soirée et données structurées) et sur le POIDS MOYEN D'UNE CARTE, relevés en ligne le 10/12/2026 (partie fixe
 // 111 632 o, carte moyenne 2 404 o sur 71) + 2 %, avec un plafond total de 360 Ko. Les deux autres fichiers gardent leur budget.
 const BUDGET_POIDS = { 'site/app.min.js': 319736, 'site/style.css': 287194 };
-const BUDGET_ACCUEIL = { fixe: 113864, carte: 2452, total: 360000 };
+const BUDGET_ACCUEIL = { fixe: 113864, carte: 2452, total: 360000, listes: 4000 };
 const poidsAccueil = (html) => { const b = (x) => Buffer.byteLength(x);
   const cartes = [...html.matchAll(/<article class="carte[\s\S]*?<\/article>/g)].map((m) => b(m[0]));
   const ld = [...html.matchAll(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g)].reduce((a, m) => a + b(m[0]), 0);
+  // 30/12/2026 (veille : 115 370 o la semaine du Nouvel An, sans changement de gabarit) : les listes par soirée des compteurs
+  // (data-fins : fins des soirées) et des blocs « ouvert ce soir » (data-soirs) sont des données, comme les cartes : elles sortent de la
+  // partie fixe et ont leur propre plafond (BUDGET_ACCUEIL.listes), déjà allégées (écarts nuls vides, 30 h, minutes, 3 jours).
+  const listes = [...html.matchAll(/ data-(?:fins|soirs)=(?:"[^"]*"|'[^']*')/g)].reduce((a, m) => a + b(m[0]), 0);
   const tc = cartes.reduce((a, x) => a + x, 0), total = b(html);
-  return { total, fixe: total - tc - ld, cartes: cartes.length, carte: cartes.length ? Math.round(tc / cartes.length) : 0 }; };
+  return { total, fixe: total - tc - ld - listes, listes, cartes: cartes.length, carte: cartes.length ? Math.round(tc / cartes.length) : 0 }; };
 function controlerPoids() {
   for (const [f, max] of Object.entries(BUDGET_POIDS)) {
     let n = 0; try { n = fs.statSync(path.join(ROOT, f)).size; } catch { echecs.push(`poids : ${f} introuvable`); continue; }
@@ -234,6 +238,7 @@ function controlerPoids() {
   let h = ''; try { h = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8'); } catch { echecs.push('poids : index.html introuvable'); return; }
   const a = poidsAccueil(h);
   ok(a.fixe <= BUDGET_ACCUEIL.fixe, `poids : partie fixe de l'accueil ${a.fixe} octets, au-delà du budget de ${BUDGET_ACCUEIL.fixe} (valeur du 10/12/2026 + 2 %)`);
+  ok(a.listes <= BUDGET_ACCUEIL.listes, `poids : listes par soirée de l'accueil (data-fins, data-soirs) ${a.listes} octets, au-delà de ${BUDGET_ACCUEIL.listes}`);
   ok(a.carte <= BUDGET_ACCUEIL.carte, `poids : carte de soirée moyenne de l'accueil ${a.carte} octets (${a.cartes} cartes), au-delà du budget de ${BUDGET_ACCUEIL.carte}`);
   ok(a.total <= BUDGET_ACCUEIL.total, `poids : accueil ${a.total} octets, au-delà du plafond de ${BUDGET_ACCUEIL.total}`);
 }
@@ -459,7 +464,7 @@ if (require.main === module && process.argv[2] !== '--poids') (async () => {
       await f.locator('[data-envoi="mail"]').click(); ok(!(await f.locator('.retour-form').evaluate((x) => x.classList.contains('ok'))), `${nom} : formulaire « avantage » vide accepté`);
       await f.locator('[name=etab]').fill('Bar Test'); await f.locator('[name=detail]').fill('1 verre acheté = 1 offert'); await f.locator('[data-envoi="mail"]').click();
       const h = decodeURIComponent(await f.locator('[data-envoi="mail"]').getAttribute('href'));
-      ok(/Bar Test/.test(h) && /1 verre acheté = 1 offert/.test(h) && /Type d'avantage/.test(h), `${nom} : message « avantage » incomplet`); }
+      ok(/Bar Test/.test(h) && /1 verre acheté = 1 offert/.test(h) && /Type d['’]avantage/.test(h), `${nom} : message « avantage » incomplet`); }
     } catch (e) { echecs.push(`${nom} : étape interrompue (${e.message.split('\n')[0]} @l.${(String(e.stack).match(/tester-site\.cjs:(\d+)/) || [])[1] || '?'})`); }
     // --- Favoris : une soirée passée ne compte plus (pas de « 1 » fantôme), un favori d'une autre page reste accessible ---
     try {

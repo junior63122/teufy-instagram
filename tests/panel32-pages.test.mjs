@@ -105,7 +105,7 @@ test('panel32 6 : budget de poids dans outils/tester-site.cjs (accueil, app.min.
   // 10/12/2026 : accueil = partie fixe + carte moyenne (le nombre de soirées du jour ne fait plus échouer le test), valeurs en ligne + 2 %.
   const A = src.match(/const BUDGET_ACCUEIL = (\{[^}]+\});/);
   assert.ok(A, 'budget de l\'accueil présent');
-  assert.deepEqual(JSON.parse(A[1].replace(/(\w+):/g, '"$1":')), { fixe: Math.floor(111632 * 1.02), carte: Math.floor(2404 * 1.02), total: 360000 });
+  assert.deepEqual(JSON.parse(A[1].replace(/(\w+):/g, '"$1":')), { fixe: Math.floor(111632 * 1.02), carte: Math.floor(2404 * 1.02), total: 360000, listes: 4000 }); // 30/12/2026 : listes par soirée à part
   const { poidsAccueil } = require('../outils/tester-site.cjs');
   const carte = '<article class="carte">' + 'x'.repeat(967) + '</article>';
   const p = poidsAccueil(`<html>${'f'.repeat(500)}${carte}${carte}<script type="application/ld+json">{}</script></html>`);

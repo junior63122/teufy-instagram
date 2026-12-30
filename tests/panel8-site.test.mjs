@@ -85,7 +85,7 @@ test('panel8 : accueil : accroche jamais coupée, place réservée au bloc « Pa
   // Le script réserve la place seulement sans soirée du soir non finie.
   const essai = (soirs, n) => { const el = { className: 'pcs-place', getAttribute: () => soirs }; const D = Date; globalThis.document = { getElementById: () => el };
     const now0 = D.now; D.now = () => n; try { new Function(SCRIPT_PCS)(); } finally { D.now = now0; delete globalThis.document; } return el.className; };
-  assert.equal(essai(`2026-12-09@${Date.parse('2026-12-09T21:00:00Z')}`, Date.parse('2026-12-09T10:00:00Z')), 'pcs-place');
+  assert.equal(essai(`2026-12-09@${Date.parse("2026-12-09T21:00:00Z") / 6e4}`, Date.parse('2026-12-09T10:00:00Z')), 'pcs-place');
   assert.equal(essai('', Date.parse('2026-12-09T10:00:00Z')), 'pcs-place pcs-reserve');
   assert.match(app, /const place = document\.getElementById\('pcs-place'\); if \(place\) place\.replaceWith\(p\)/);
   assert.match(app, /if \(!avecBloc\) document\.getElementById\('pcs-place'\)\?\.remove\(\)/);

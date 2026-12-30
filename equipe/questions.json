@@ -2077,7 +2077,9 @@
     ],
     "par": "Rayan Gomez (Direction marketing)",
     "le": "2026-12-29"
-   }
+   },
+   "applique_le": "2026-12-30",
+   "application": "Rien à changer dans le planning : le 31/12 reste « libre » (contenus/planning-instagram.json) et choixLibre (src/coherence.mjs, règle du 24/12) en fait la liste datée des soirées (carrousel « weekend ») puisque le bon plan « petits prix » est prévu le 01/01. Heure 17 h 07 Paris inchangée. Vérifié par la veille quotidienne du 30/12."
   }
  ]
 }
