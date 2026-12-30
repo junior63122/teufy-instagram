@@ -7,6 +7,42 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "Nouvel An Cannes 2027",
+      "start": "2026-12-31T20:00:00.000Z",
+      "venue": "Gare Maritime de Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhP7ETUtNwM/",
+      "image": "",
+      "price": 30,
+      "tags": [
+        "techno",
+        "trance",
+        "hard bounce",
+        "uk"
+      ],
+      "description": "Le 31 décembre, la Gare Maritime de Cannes se transforme en vaisseau spatial pour fêter le passage à 2027. Le line‑up Platurne réunit SPÆCE, LUI, LOVI_TESS et NO2THEG, des têtes d’affiche reconnues de la scène techno française. La soirée débute à 21 h et file jusqu’à 4 h du matin, idéale pour danser jusqu’au premier lever. Les derniers billets Late sont à 35 €, disponibles en réservation via le lien en bio. Interdite aux mineurs, la soirée promet une ambiance futuriste et électrisante pour clôturer l’année en beauté.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "buzz": 0.8,
+      "buzz_raison": "Headliner Platurne, soirée NYE très attendue, places limitées.",
+      "accroche": "Platurne fait vibrer le port de Cannes du 31 déc. au son techno, trance et hard bounce, réserve vite ta place !",
+      "instagram": [
+        "garecroisette"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/reel/DhP7ETUtNwM/",
+      "lien_verifie": "https://www.instagram.com/reel/DhP7ETUtNwM/",
+      "age_min": 18,
+      "offres": [],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com/garecroisette"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "Shotgun",
       "name": "Nouvel An : Je Dis Techno + After",
       "start": "2026-12-31T22:00:00.000Z",
@@ -457,7 +493,8 @@
       "styles_web": true,
       "images_autres": [
         "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958155440_18082133906766120_7262988288468243123_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_fNLMvatFK8Q7kNvwFCkRzK&_nc_oc=AdoaR-ymwVmFzad4sPiqzeTIrBjcbdCLqrlu1l9Xa1gjUwxHo7SalsBoP01YYCbo_To&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PCwBFdzK8NL93a62onRAlg&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQav-1sVjxCIs0VaDD4vkOdj_Y1XproH1Bjrmzi_Bu4blg&oe=6B3959C7"
-      ]
+      ],
+      "url_verifiee": "https://www.instagram.com/p/DhgHgddgGYe/"
     },
     {
       "source": "web",
@@ -1147,42 +1184,6 @@
         "instagram.com"
       ],
       "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "Nouvel An Cannes 2027",
-      "start": "2026-12-31T20:00:00.000Z",
-      "venue": "Gare Maritime de Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DhP7ETUtNwM/",
-      "image": "",
-      "price": 30,
-      "tags": [
-        "techno",
-        "trance",
-        "hard bounce",
-        "uk"
-      ],
-      "description": "Le 31 décembre, la Gare Maritime de Cannes se transforme en temple du son avec Platurne aux platines. Au programme : techno, trance, UK bass et hard bounce pour danser jusqu’au petit matin. Les places Early sont déjà sold‑out, les Regular à 30 € sont très limitées. L’accès est interdit aux mineurs, alors viens entre potes et démarre 2027 en mode rave. Réserve ta place via le lien en bio avant qu’il n’y ait plus de places.",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "buzz": 0.8,
-      "buzz_raison": "Headliner Platurne, soirée NYE très attendue, places limitées.",
-      "accroche": "Platurne fait vibrer le port de Cannes du 31 déc. au son techno, trance et hard bounce, réserve vite ta place !",
-      "instagram": [
-        "garecroisette"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/reel/DhP7ETUtNwM/",
-      "lien_verifie": "https://www.instagram.com/reel/DhP7ETUtNwM/",
-      "age_min": 18,
-      "offres": [],
-      "sources_sites": [
-        "Instagram",
-        "instagram.com/garecroisette"
-      ]
     },
     {
       "source": "web",
@@ -8664,7 +8665,9 @@
       "instagram": [
         "ledixhuit_nice"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/Dhf4ajgqYr0/",
+      "lien_verifie": "https://www.instagram.com/p/Dhf4ajgqYr0/"
     },
     {
       "source": "web",
@@ -8689,7 +8692,9 @@
       "instagram": [
         "club_sonore"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/Dhh65CSgDu0/",
+      "lien_verifie": "https://www.instagram.com/p/Dhh65CSgDu0/"
     },
     {
       "source": "web",
@@ -8715,7 +8720,9 @@
       "instagram": [
         "cdr_cannes"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhiEimAKE9e/",
+      "lien_verifie": "https://www.instagram.com/p/DhiEimAKE9e/"
     },
     {
       "source": "web",
@@ -8739,8 +8746,11 @@
       "instagram": [
         "unica_culture"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhidN-NN7Uc/",
+      "lien_verifie": "https://www.instagram.com/p/DhidN-NN7Uc/"
     }
   ],
-  "maj_instagram": "2026-12-30T07:19:20.665Z"
+  "maj_instagram": "2026-12-30T08:21:05.948Z",
+  "echec_web": "2026-12-30T08:21:05.948Z"
 }
