@@ -5709,17 +5709,17 @@
       ],
       "note": 100,
       "metrics": {
-        "reach": 660,
+        "reach": 703,
         "likes": 9,
         "comments": 1,
-        "saved": 8,
+        "saved": 9,
         "shares": 14,
-        "total_interactions": 32,
+        "total_interactions": 33,
         "follows": 0,
-        "profile_visits": 4
+        "profile_visits": 6
       },
-      "mesure_le": "2026-12-29T02:55:55.830Z",
-      "score": 2.282
+      "mesure_le": "2026-12-30T09:12:53.370Z",
+      "score": 2.252
     },
     {
       "media": "18174556243463846",
@@ -5788,7 +5788,7 @@
       ],
       "note": 100,
       "metrics": {
-        "reach": 342,
+        "reach": 344,
         "likes": 7,
         "comments": 0,
         "saved": 0,
@@ -5797,8 +5797,8 @@
         "follows": 5,
         "profile_visits": 6
       },
-      "mesure_le": "2026-12-29T02:55:55.830Z",
-      "score": 2.692
+      "mesure_le": "2026-12-30T09:12:53.370Z",
+      "score": 2.678
     },
     {
       "media": "18143809966730395",
@@ -5840,7 +5840,7 @@
       ],
       "note": 100,
       "metrics": {
-        "reach": 509,
+        "reach": 515,
         "likes": 10,
         "comments": 1,
         "saved": 1,
@@ -5849,8 +5849,8 @@
         "follows": 2,
         "profile_visits": 6
       },
-      "mesure_le": "2026-12-29T02:55:55.830Z",
-      "score": 2.301
+      "mesure_le": "2026-12-30T09:12:53.370Z",
+      "score": 2.278
     },
     {
       "media": "18106645691402261",
@@ -5913,19 +5913,19 @@
         "theme:fetes",
         "auteur:bot"
       ],
-      "note": 29,
+      "note": 34,
       "metrics": {
-        "reach": 616,
-        "likes": 3,
+        "reach": 675,
+        "likes": 4,
         "comments": 0,
         "saved": 3,
-        "shares": 0,
-        "total_interactions": 6,
+        "shares": 1,
+        "total_interactions": 8,
         "follows": 0,
-        "profile_visits": 8
+        "profile_visits": 9
       },
-      "mesure_le": "2026-12-29T02:55:55.830Z",
-      "score": 0.574
+      "mesure_le": "2026-12-30T09:12:53.370Z",
+      "score": 0.679
     },
     {
       "media": "18401074000162236",
@@ -5954,15 +5954,15 @@
       ],
       "note": 41,
       "metrics": {
-        "reach": 912,
+        "reach": 926,
         "likes": 16,
         "comments": 0,
         "saved": 3,
         "shares": 2,
         "total_interactions": 22
       },
-      "mesure_le": "2026-12-29T02:55:55.830Z",
-      "score": 0.816
+      "mesure_le": "2026-12-30T09:12:53.370Z",
+      "score": 0.813
     },
     {
       "media": "18032761403699060",
@@ -6058,9 +6058,9 @@
         "theme:fetes",
         "auteur:bot"
       ],
-      "note": 30,
+      "note": 29,
       "metrics": {
-        "reach": 486,
+        "reach": 493,
         "likes": 8,
         "comments": 1,
         "saved": 0,
@@ -6069,8 +6069,8 @@
         "follows": 0,
         "profile_visits": 1
       },
-      "mesure_le": "2026-12-29T02:55:55.830Z",
-      "score": 0.591
+      "mesure_le": "2026-12-30T09:12:53.370Z",
+      "score": 0.587
     },
     {
       "media": "18486125281139589",
@@ -6141,7 +6141,7 @@
       ],
       "note": 27,
       "metrics": {
-        "reach": 250,
+        "reach": 262,
         "likes": 4,
         "comments": 0,
         "saved": 0,
@@ -6150,8 +6150,8 @@
         "follows": 0,
         "profile_visits": 0
       },
-      "mesure_le": "2026-12-29T02:55:55.830Z",
-      "score": 0.549
+      "mesure_le": "2026-12-30T09:12:53.370Z",
+      "score": 0.531
     },
     {
       "media": "17920269213658952",
@@ -6221,19 +6221,19 @@
         "theme:debat",
         "auteur:bot"
       ],
-      "note": 53,
+      "note": 51,
       "metrics": {
-        "reach": 263,
+        "reach": 286,
         "likes": 1,
         "comments": 0,
         "saved": 1,
         "shares": 3,
         "total_interactions": 5,
         "follows": 0,
-        "profile_visits": 3
+        "profile_visits": 4
       },
-      "mesure_le": "2026-12-29T02:55:55.830Z",
-      "score": 1.062
+      "mesure_le": "2026-12-30T09:12:53.370Z",
+      "score": 1.016
     },
     {
       "media": "18208368583375725",
@@ -6299,9 +6299,9 @@
         "theme:gratuit",
         "auteur:bot"
       ],
-      "note": 36,
+      "note": 35,
       "metrics": {
-        "reach": 249,
+        "reach": 261,
         "likes": 4,
         "comments": 1,
         "saved": 0,
@@ -6310,8 +6310,8 @@
         "follows": 0,
         "profile_visits": 2
       },
-      "mesure_le": "2026-12-29T02:55:55.830Z",
-      "score": 0.728
+      "mesure_le": "2026-12-30T09:12:53.370Z",
+      "score": 0.702
     },
     {
       "media": "18159405871526498",
@@ -6383,9 +6383,9 @@
         "theme:techno",
         "auteur:bot"
       ],
-      "note": 17,
+      "note": 16,
       "metrics": {
-        "reach": 227,
+        "reach": 236,
         "likes": 3,
         "comments": 0,
         "saved": 0,
@@ -6394,8 +6394,8 @@
         "follows": 0,
         "profile_visits": 2
       },
-      "mesure_le": "2026-12-29T02:55:55.830Z",
-      "score": 0.33
+      "mesure_le": "2026-12-30T09:12:53.370Z",
+      "score": 0.323
     },
     {
       "media": "18036029474873630",
@@ -6462,9 +6462,9 @@
         "theme:gratuit",
         "auteur:bot"
       ],
-      "note": 9,
+      "note": 8,
       "metrics": {
-        "reach": 206,
+        "reach": 220,
         "likes": 1,
         "comments": 0,
         "saved": 0,
@@ -6473,8 +6473,8 @@
         "follows": 0,
         "profile_visits": 1
       },
-      "mesure_le": "2026-12-29T02:55:55.830Z",
-      "score": 0.171
+      "mesure_le": "2026-12-30T09:12:53.370Z",
+      "score": 0.169
     },
     {
       "media": "18166501768513591",
@@ -6504,15 +6504,111 @@
       ],
       "note": 13,
       "metrics": {
-        "reach": 612,
+        "reach": 636,
         "likes": 3,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 3
       },
-      "mesure_le": "2026-12-29T02:55:55.830Z",
-      "score": 0.262
+      "mesure_le": "2026-12-30T09:12:53.370Z",
+      "score": 0.267
+    },
+    {
+      "media": "18124695500609547",
+      "id": "libre",
+      "type": "incontournables",
+      "variante": "commercial",
+      "date": "2026-12-29",
+      "heure_utc": 18,
+      "choix": {
+        "creneau": "16",
+        "seuil-qualite": 0.65,
+        "mise-couverture": "bas",
+        "intro-commercial": "1fcgfed",
+        "question-commercial": "qsvvv1",
+        "suivre": "tgkzd2",
+        "site": "992dqy",
+        "hashtags-local": [
+          "#nightlifecotedazur",
+          "#oldtownnice"
+        ],
+        "hashtags-commercial": [
+          "#teuf",
+          "#nightclub"
+        ]
+      },
+      "features": [
+        "genre:commercial",
+        "source:web",
+        "lieu:playa-chica",
+        "ville:mandelieu-la-napoule",
+        "prix:cher",
+        "horaire:jour",
+        "genre:commercial",
+        "source:web",
+        "lieu:salons-vip-est-stade-allianz-riviera",
+        "ville:nice",
+        "prix:inconnu",
+        "horaire:jour",
+        "genre:commercial",
+        "source:web",
+        "lieu:jimmy-z",
+        "ville:monaco",
+        "prix:cher",
+        "horaire:nuit",
+        "genre:commercial",
+        "source:web",
+        "lieu:glass-club-cannes",
+        "ville:cannes",
+        "prix:moyen",
+        "horaire:nuit",
+        "genre:commercial",
+        "source:xceed",
+        "lieu:high-club",
+        "ville:nice",
+        "prix:cher",
+        "horaire:nuit",
+        "genre:commercial",
+        "source:web",
+        "lieu:oma",
+        "ville:nice",
+        "prix:moyen",
+        "horaire:nuit",
+        "genre:commercial",
+        "source:xceed",
+        "lieu:twiga",
+        "ville:monaco",
+        "prix:cher",
+        "horaire:nuit",
+        "genre:commercial",
+        "source:xceed",
+        "lieu:high-club",
+        "ville:nice",
+        "prix:moyen",
+        "horaire:nuit"
+      ],
+      "nb_images": 10,
+      "legende": "Enregistre ce post. Ton groupe te dira merci.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule et Cannes du 31 décembre au 2 janvier\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le nouvel an des Frenchy · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\n@frenchy_prod @aperodesfrenchy\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · 20/25 €\n@highclubnice\n\nTu sors où du 31 décembre au 2 janvier ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nightlifecotedazur #oldtownnice #teuf #nightclub",
+      "titre": "8 sorties qu'on valide",
+      "publie_le": "2026-12-29T18:11:33.568Z",
+      "source": "bot",
+      "caption": "Enregistre ce post. Ton groupe te dira merci.\n- Soirées à Nice, Monaco, Mandelieu-la-Napoule et Cannes du 31 décembre au 2 janvier\n\n- Notre coup de cœur : Cerrone X Jimmy'Z MC - New Year's Eve.\n\n→ Jeu 31 · NYE Party – AZTEK & CLUB SONORE · Playa Chica, Mandelieu-la-Napoule · 19h00 · 50 €\n@playachica_official @clubsonore_frenchriviera\n→ Jeu 31 · Le nouvel an des Frenchy · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\n@frenchy_prod @aperodesfrenchy\n→ Jeu 31 · Cerrone X Jimmy'Z MC - New Year's Eve · Jimmy’z, Monaco · 22h00 · 55 €\n@jimmyzmc @cerroneofficial\n→ Jeu 31 · NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V · Glass Club Cannes · 22h00 · 15,99 €\n@glass_club_cannes\n→ Jeu 31 · NEW YEAR HIGH CLUB · High Club, Nice · 23h00 · 40 €\n@highclubnice\n→ Jeu 31 · NYE 2027 – Spécial Guest « Davy » · OMA, Nice · 23h30\n@oma_club_\n→ Jeu 31 · NEW YEAR'S EVE 2026 · Twiga, Monaco · 01h00 · 150 €\n@twigamontecarlo\n→ Sam 2 · LE CRIME TICKETS HIGH CLUB · High Club, Nice · 20/25 €\n@highclubnice\n\nTu sors où du 31 décembre au 2 janvier ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nightlifecotedazur #oldtownnice #teuf #nightclub",
+      "features_generales": [
+        "heure:19h",
+        "jour:mar",
+        "format:carrousel",
+        "type:incontournables-commercial",
+        "legende:longue",
+        "hashtag:#teufyparty",
+        "hashtag:#nightlifecotedazur",
+        "hashtag:#oldtownnice",
+        "hashtag:#teuf",
+        "hashtag:#nightclub",
+        "theme:fetes",
+        "auteur:bot"
+      ],
+      "note": null
     }
   ],
   "abonnes": [
@@ -6723,6 +6819,10 @@
     {
       "date": "2026-12-29",
       "n": 14348
+    },
+    {
+      "date": "2026-12-30",
+      "n": 14339
     }
   ]
 }
