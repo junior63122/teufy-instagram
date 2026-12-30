@@ -4,13 +4,17 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:reveillon-de-la-saint-sylvestre-2026-12-31@teufy
-DTSTAMP:20261230T151532Z
+DTSTAMP:20261230T161442Z
 DTSTART:20261231T153000Z
 DTEND:20270101T010000Z
 SUMMARY:Réveillon de la Saint Sylvestre
 LOCATION:Front de neige du Garibeuil\, Valberg
 DESCRIPTION:Supera il capolinea delle mezzanotte con i piedi nella neve con
-  DJ set e atmosfera festiva in stazione.\nVia Teufy @teufy_official
+  DJ set e atmosfera festiva in stazione.\nInfo : https://cotedazurfrance.f
+ r/offres/reveillon-de-la-saint-sylvestre-valberg-peone-fr-6156154/\nVia Te
+ ufy @teufy_official
+URL:https://cotedazurfrance.fr/offres/reveillon-de-la-saint-sylvestre-valbe
+ rg-peone-fr-6156154/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
