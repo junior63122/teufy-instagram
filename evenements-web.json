@@ -8,6 +8,32 @@
     {
       "source": "web",
       "source_site": "Instagram",
+      "name": "One Night of Queen",
+      "start": "2027-01-09T19:00:00.000Z",
+      "venue": "Palais Nikaia",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhiusaZnq1e/",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/961575844_18457618402131431_3267994887108325445_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JrNj2cH7OCYQ7kNvwGYhDbe&_nc_oc=Adp6g6vkJTOxjVIr6EcQDYDYA0PqoHU_ajZGkHegQGs8PkplqMX22ysE-Eb4qVjhnOk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com",
+      "price": null,
+      "tags": [
+        "rock"
+      ],
+      "description": "Le 9 janvier 2027, le Palais Nikaia à Nice accueille One Night of Queen, une soirée rock qui promet une ambiance électrisante. Le line‑up n’est pas détaillé, mais le concept « One Night of Queen » suggère un hommage à la légende du rock, idéal pour les fans du genre. L’événement se déroule en soirée, avec une programmation qui devrait faire vibrer les amateurs de guitares et de riffs puissants. L’entrée est gratuite ou en prévente via Www Nikaia.fr, à vérifier. Dress code rock‑friendly recommandé, âge minimum 18 ans.",
+      "public_cible": 1,
+      "confiance": 0.6,
+      "buzz": 0.6,
+      "buzz_raison": "Première édition annoncée, date proche du Nouvel An, potentiel fort d’engouement parmi les 17‑30 ans.",
+      "accroche": "One Night of Queen, le 9 janvier à Nice, une soirée rock à ne pas manquer !",
+      "instagram": [
+        "palaisnikaia",
+        "www.nikaia"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
       "name": "Nouvel An Cannes 2027",
       "start": "2026-12-31T20:00:00.000Z",
       "venue": "Gare Maritime de Cannes",
@@ -8751,6 +8777,6 @@
       "lien_verifie": "https://www.instagram.com/p/DhidN-NN7Uc/"
     }
   ],
-  "maj_instagram": "2026-12-30T09:20:51.457Z",
+  "maj_instagram": "2026-12-30T10:18:59.133Z",
   "echec_web": "2026-12-30T08:21:05.948Z"
 }
