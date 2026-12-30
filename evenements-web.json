@@ -49,7 +49,8 @@
       "confiance": 0.8,
       "accroche": "DJ set de djmccry_ le 31 déc. jusqu’à 5h du matin",
       "instagram": [
-        "downtown.nice"
+        "downtown.nice",
+        "barracuda.cannes"
       ],
       "buzz": 0.5,
       "buzz_raison": "Soirée du réveillon, DJ set jusqu’à 5h, lieu central, post Instagram avec 36 likes",
@@ -60,7 +61,8 @@
         "Instagram"
       ],
       "images_autres": [
-        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958332594_18060681845815469_4917325852109128449_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=px8JtkGR_PgQ7kNvwGt0Erp&_nc_oc=AdqK1UOIU3G_3_yQ1cwfQ1M5TVqEnz-mM55K7XnFPXxhE3G1mA9xc59CF6-EhbcQZFY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uflYHwVQF4wnRl_uL-E2QQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZWMa8pwGPcM8fKqgwwnjUIfQQpUicS6CRmXXtcPd0s4w&oe=6B3AB825"
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958332594_18060681845815469_4917325852109128449_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=px8JtkGR_PgQ7kNvwGt0Erp&_nc_oc=AdqK1UOIU3G_3_yQ1cwfQ1M5TVqEnz-mM55K7XnFPXxhE3G1mA9xc59CF6-EhbcQZFY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uflYHwVQF4wnRl_uL-E2QQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZWMa8pwGPcM8fKqgwwnjUIfQQpUicS6CRmXXtcPd0s4w&oe=6B3AB825",
+        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958332594_18060681845815469_4917325852109128449_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=px8JtkGR_PgQ7kNvwGcQXz6&_nc_oc=AdoVoan18kEO_6u7uK1-eUD5RxwlgwsqPW6WZtwykNMlqlcHuFMLH6a8M3Zao02qBtA&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CwaE1adaCNdJ-giDFKXizg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQa_2sJh0TychpVWyObtIZYZWBk2RaE2fOp33DKZ_CFVVQ&oe=6B3B28A5"
       ]
     },
     {
@@ -8887,6 +8889,32 @@
       "accroche": "Festival électro 3 jours à Nice, 2 pass gratuits à gagner",
       "instagram": [
         "pandaevents06"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Barracuda Cannes - New Year Party",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "9 Rue du Batéguier - Carré d’Or",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhiranAlIQ4/",
+      "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958332594_18060681845815469_4917325852109128449_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=px8JtkGR_PgQ7kNvwGcQXz6&_nc_oc=AdoVoan18kEO_6u7uK1-eUD5RxwlgwsqPW6WZtwykNMlqlcHuFMLH6a8M3Zao02qBtA&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CwaE1adaCNdJ-giDFKXizg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQa_2sJh0TychpVWyObtIZYZWBk2RaE2fOp33DKZ_CFVVQ&oe=6B3B28A5",
+      "price": null,
+      "tags": [
+        "electro",
+        "pop"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Happy hour 1 + 1, cocktails à 8 €, porte jusqu’à 2h30.",
+      "instagram": [
+        "downtown.nice",
+        "barracuda.cannes"
       ],
       "styles_web": true
     }
