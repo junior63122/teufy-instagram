@@ -2091,7 +2091,82 @@
     "Ajouter un groupe « Styles » (Techno, House, Afro, Shatta, Latino, Rap) au menu du téléphone",
     "Ajouter seulement Techno dans « Sortir »",
     "Garder le menu court (le pied de page suffit)"
-   ]
+   ],
+   "reponse": {
+    "choix": "Ajouter un groupe « Styles » (Techno, House, Afro, Shatta, Latino, Rap) au menu du téléphone",
+    "motif": "En tant que Direction marketing, je valide l'option 1 car elle aligne la navigation mobile avec notre stratégie de contenu (techno/tekno en tête) et les données d'engagement. Le pied de page est un angle mort pour l'expérience utilisateur ; rendre les styles phares accessibles immédiatement répond au test des 15 000 personnes en offrant une navigation pro et pertinente, tout en respectant la lisibilité via un groupe dédié.",
+    "conditions": [
+     "Vérifier que les 6 styles listés existent réellement dans la base de données des soirées avant de les afficher (règle : aucune information inventée).",
+     "S'assurer que le regroupement « Styles » reste lisible sur mobile et ne casse pas la DA (couleurs crème/corail, pas de grille triste).",
+     "Valider que ce changement ne crée pas de fausse rareté ou de confusion avec les rubriques existantes.",
+     "Confirmer que l'ajout ne viole pas la règle des 10 jours pour les soirées spécifiques si des liens directs sont ajoutés."
+    ],
+    "votes": {
+     "Ajouter un groupe « Styles » (Techno, House, Afro, Shatta, Latino, Rap) au menu du téléphone": 8,
+     "Ajouter seulement Techno dans « Sortir »": 0,
+     "Garder le menu court (le pied de page suffit)": 0
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Ajouter un groupe « Styles » (Techno, House, Afro, Shatta, Latino, Rap) au menu du téléphone",
+      "argument": "Les posts techno obtiennent les meilleures portées (ex. 493 et 926), donc rendre ces styles immédiatement accessibles renforce l’engagement sans alourdir le menu grâce à un regroupement dédié."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Ajouter un groupe « Styles » (Techno, House, Afro, Shatta, Latino, Rap) au menu du téléphone",
+      "argument": "Les données montrent que les soirées techno génèrent le plus d’engagement (portée moyenne 493), et l’absence de ces rubriques dans le menu mobile limite la découverte. En ajoutant un groupe « Styles », on optimise la visibilité des formats les plus performants tout en respectant la lisibilité du menu."
+     },
+     {
+      "id": "mehdi-saidi",
+      "nom": "Mehdi Saidi",
+      "poste": "Expert stories",
+      "choix": "Ajouter un groupe « Styles » (Techno, House, Afro, Shatta, Latino, Rap) au menu du téléphone",
+      "argument": "Les soirées techno et Tekno dominent les performances, et l’ajout d’un groupe Styles rendra le menu plus pertinent pour les 15 000 jeunes ciblés, tout en respectant la lisibilité du design mobile."
+     },
+     {
+      "id": "antoine-meziane",
+      "nom": "Antoine Meziane",
+      "poste": "Growth hacker",
+      "choix": "Ajouter un groupe « Styles » (Techno, House, Afro, Shatta, Latino, Rap) au menu du téléphone",
+      "argument": "Les soirées techno génèrent le plus d’engagement (portée moyenne 926), et l’absence de filtres de style sur mobile freine la découverte de ces événements clés, donc un menu dédié améliore la conversion."
+     },
+     {
+      "id": "sabrina-colombo",
+      "nom": "Sabrina Colombo",
+      "poste": "Brand manager",
+      "choix": "Ajouter un groupe « Styles » (Techno, House, Afro, Shatta, Latino, Rap) au menu du téléphone",
+      "argument": "Les soirées techno dominent les performances, et l’ajout d’un groupe Styles rend le menu plus pertinent pour les 15 000 jeunes ciblés, tout en respectant la lisibilité grâce à un regroupement clair."
+     },
+     {
+      "id": "enzo-conti",
+      "nom": "Enzo Conti",
+      "poste": "Expert festivals",
+      "choix": "Ajouter un groupe « Styles » (Techno, House, Afro, Shatta, Latino, Rap) au menu du téléphone",
+      "argument": "La techno étant le segment le plus performant et le public visé étant mobile, il est inacceptable que cette catégorie phare soit reléguée au pied de page. L'option 1 est indispensable pour offrir une navigation fluide et professionnelle qui répond aux attentes des 25-30 ans, sans alourdir excessivement l'interface."
+     },
+     {
+      "id": "laura-pereira",
+      "nom": "Laura Pereira",
+      "poste": "Expert storytelling",
+      "choix": "Ajouter un groupe « Styles » (Techno, House, Afro, Shatta, Latino, Rap) au menu du téléphone",
+      "argument": "Les chiffres montrent que la techno est notre locomotive (493 de portée, 1 partage) et que les utilisateurs mobiles ne trouvent pas cette info vitale dans le menu principal, ce qui crée une friction inutile. On ajoute le groupe Styles pour que la navigation reflète la réalité de la demande, sans noyer le reste."
+     },
+     {
+      "id": "jade-fontaine",
+      "nom": "Jade Fontaine",
+      "poste": "Expert débats",
+      "choix": "Ajouter un groupe « Styles » (Techno, House, Afro, Shatta, Latino, Rap) au menu du téléphone",
+      "argument": "Les données montrent que le format 'incontournables' techno (493 portées) surperforme les 'petits prix' (261-286), prouvant que la demande pour la techno est forte mais mal canalisée dans le menu actuel. En tant qu'expert des coulisses, je sais que le public cherche l'expérience spécifique : ajouter un groupe 'Styles' dédié transforme ce flux organique en navigation intentionnelle, ce que le simple pied de page ne permet pas de faire."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-30"
+   }
   }
  ]
 }

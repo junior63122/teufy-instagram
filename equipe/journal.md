@@ -911,3 +911,7 @@ Aucun point.
 ## Questions tranchées par le comité, 2026-12-30 20:08 (avis simulés)
 
 - menu-telephone-rubriques : pas tranchée ce passage (Aucune IA disponible (groq : Groq : limite du jour atteinte sur tous les modèles JSON (re ; gemini : budget gardé)), reprise au suivant.
+
+## Questions tranchées par le comité, 2026-12-30 21:08 (avis simulés)
+
+- menu-telephone-rubriques : **Ajouter un groupe « Styles » (Techno, House, Afro, Shatta, Latino, Rap) au menu du téléphone** (Rayan Gomez (Direction marketing)). En tant que Direction marketing, je valide l'option 1 car elle aligne la navigation mobile avec notre stratégie de contenu (techno/tekno en tête) et les données d'engagement. Le pied de page est un angle mort pour l'expérience utilisateur ; rendre les styles phares accessibles immédiatement répond au test des 15 000 personnes en offrant une navigation pro et pertinente, tout en respectant la lisibilité via un groupe dédié. Conditions : Vérifier que les 6 styles listés existent réellement dans la base de données des soirées avant de les afficher (règle : aucune information inventée). ; S'assurer que le regroupement « Styles » reste lisible sur mobile et ne casse pas la DA (couleurs crème/corail, pas de grille triste). ; Valider que ce changement ne crée pas de fausse rareté ou de confusion avec les rubriques existantes. ; Confirmer que l'ajout ne viole pas la règle des 10 jours pour les soirées spécifiques si des liens directs sont ajoutés..
