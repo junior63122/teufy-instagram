@@ -7,6 +7,28 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "Barrel Pub New Year Party",
+      "start": "2026-12-31T22:00:00.000Z",
+      "venue": "Barrel Pub",
+      "city": "Cannes",
+      "address": "",
+      "url": "",
+      "image": "",
+      "price": null,
+      "tags": [],
+      "description": "Le 31 décembre, le Barrel Pub de Cannes te donne rendez‑vous pour fêter le Nouvel An en mode club. Pas de dress code imposé, l'entrée est libre mais le lieu se remplira vite, alors arrive tôt. Le son tourne entre house et techno, parfait pour danser jusqu'au petit matin. L'ambiance est détendue, entre habitués et nouveaux venus, idéale pour les 17‑30 ans qui veulent commencer 2027 en beauté. Pas de billetterie en ligne, le tout se passe sur place.",
+      "public_cible": 0.9,
+      "confiance": 0.6,
+      "buzz": 0.6,
+      "buzz_raison": "Nouvel an, weekend, petite notoriété locale, post Instagram avec quelques likes",
+      "accroche": "Fin d'année au Barrel Pub : ambiance club, bonne vibe et le compte à rebours à Cannes !",
+      "instagram": [
+        "barrelcannespub"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
       "name": "DJ Set de djmccry_",
@@ -8813,6 +8835,6 @@
       "lien_verifie": "https://www.instagram.com/p/DhidN-NN7Uc/"
     }
   ],
-  "maj_instagram": "2026-12-30T13:21:13.807Z",
+  "maj_instagram": "2026-12-30T14:07:16.201Z",
   "echec_web": "2026-12-30T08:21:05.948Z"
 }
