@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:vincent-niclo-2027-02-13@teufy
+DTSTAMP:20261230T200111Z
+DTSTART:20270213T193000Z
+DTEND:20270213T213000Z
+SUMMARY:Vincent Niclo
+LOCATION:Hyères
+DESCRIPTION:معلومات : https://www.le-mensuel.com/evenement/vincent-n
+ iclo-2/\nVia Teufy @teufy_official
+URL:https://www.le-mensuel.com/evenement/vincent-niclo-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Vincent Niclo
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Vincent Niclo
+END:VALARM
+END:VEVENT
+END:VCALENDAR
