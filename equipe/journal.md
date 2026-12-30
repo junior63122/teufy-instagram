@@ -907,3 +907,7 @@ Aucun point.
 ## Questions tranchées par le comité, 2026-12-30 19:13 (avis simulés)
 
 - menu-telephone-rubriques : pas tranchée ce passage (question menu-telephone-rubriques : comité impossible à réunir (0 avis)), reprise au suivant.
+
+## Questions tranchées par le comité, 2026-12-30 20:08 (avis simulés)
+
+- menu-telephone-rubriques : pas tranchée ce passage (Aucune IA disponible (groq : Groq : limite du jour atteinte sur tous les modèles JSON (re ; gemini : budget gardé)), reprise au suivant.
