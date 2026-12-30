@@ -1,0 +1,920 @@
+[
+ {
+  "post": {
+   "id": "incontournables-commercial--choix8",
+   "titre": "Les soirées du Nouvel An",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Le 31, tout le monde pose la même question : on le passe où ?\n\n- Soirées à Nice, Cannes, Biot, Monaco et ailleurs sur la Côte le 31 décembre\n\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · NEW YEAR'S EVE - La compil' Hits 90s 2000s · Hyatt Regency Palais de la Méditerranée, Nice · 20h00\n@frenchy_prod\n→ Jeu 31 · Platurne – New Year Techno Blast (Techno) · Gare Croisette, Cannes · 21h00 · 28,25 €\n@laplaturne @garecroisette\n→ Jeu 31 · New Year's Eve: Skeno / K-Net Trakkass · L'Antre, Nice · 21h00\n@lantretechno @nightcore_musicoff\n→ Jeu 31 · CELESTE — New Year’s Eve · Monaco · Le Méridien Beach Plaza, Monaco · 22h00\n@celeste_crew\n→ Jeu 31 · HONEY CLUB - NEW YEAR PARTY · Honey Club, Juan-les-Pins · 23h00\n@honeyclubjuanlespins\n→ Jeu 31 · Skyfall – Casino Royal New Year’s Eve 2027 · Skyfall, Cannes · 23h00\n@skyfallinkingdom\n\nTu passes le Nouvel An où ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #soireecotedazur #cotedazurnightlife #nouvelan2027 #teuf"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 (Le Réveillon du Bar Éphémère) : la légende affiche « 25 € » comme prix unique, alors que la fiche donne 25 à 35 € pour la soirée seule et 120 € en prévente pour dîner et soirée. La correction demandée au tour précédent n'a pas été appliquée (il faut « à partir de 25 € » ou la fourchette exacte). ; Soirée 3 (Platurne – New Year Techno Blast) : la légende présente « 28,25 € » comme prix de la soirée, alors que la fiche indique seulement que les préventes early démarrent à 28,25 €. Il faut écrire « dès 28,25 € » en préciser qu'il s'agit d'une prévente. ; Soirée 3 (Platurne) : le style « (Techno) » apparaît dans la légende alors que le champ styles_sur_la_fiche est vide et que styles_confirmes_par_la_source vaut false. La correction demandée (retirer le style sauf confirmation) n'a pas été appliquée. ; Délai de 10 jours : la liste des soirées du post du 20/12/2026 (« Ça tape fort du 31 décembre au 16 janvier », variante techno) n'est pas dans le dossier. Impossible de confirmer que Platurne ou les autres soirées ne repassent pas avant le délai de 10 jours.",
+  "le": "2026-12-30T11:45:27.716Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 13,
+   "refuser": 5
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 (Le Réveillon du Bar Éphémère) : la légende affiche « 25 € » comme prix unique, alors que la fiche donne 25 à 35 € pour la soirée seule et 120 € en prévente pour dîner et soirée. La correction demandée au tour précédent n'a pas été appliquée (il faut « à partir de 25 € » ou la fourchette exacte).",
+    "Soirée 3 (Platurne – New Year Techno Blast) : la légende présente « 28,25 € » comme prix de la soirée, alors que la fiche indique seulement que les préventes early démarrent à 28,25 €. Il faut écrire « dès 28,25 € » en préciser qu'il s'agit d'une prévente.",
+    "Soirée 3 (Platurne) : le style « (Techno) » apparaît dans la légende alors que le champ styles_sur_la_fiche est vide et que styles_confirmes_par_la_source vaut false. La correction demandée (retirer le style sauf confirmation) n'a pas été appliquée.",
+    "Délai de 10 jours : la liste des soirées du post du 20/12/2026 (« Ça tape fort du 31 décembre au 16 janvier », variante techno) n'est pas dans le dossier. Impossible de confirmer que Platurne ou les autres soirées ne repassent pas avant le délai de 10 jours."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit des faits absents de la fiche ou contredits par elle : le style « (Techno) » de Platurne et le style « club » d'Honey Club n'apparaissent sur aucune fiche (styles_sur_la_fiche vides, styles non confirmés par la source) ; « 11 € » pour L'Antre contredit « Entrée gratuite » dans la description de la fiche ; « 28,25 € » pour Platurne est présenté comme prix de la soirée alors que la fiche ne donne que le prix de départ des préventes ; « 25 € » pour le Réveillon du Bar Éphémère est présenté comme prix unique alors que la fiche donne 25 à 35 € pour la soirée seule. Ces écarts violent la règle de non-invention du directeur. Les relectures « source_illisible » et l'absence de visuels ne sont pas en soi des motifs de refus, mais les faits écrits ci-dessus le sont.",
+   "corrections": [
+    "Retirer « (Techno) » de la ligne Platurne, sauf confirmation du style par la source.",
+    "Retirer « club » de la ligne Honey Club, car aucun style n'est sur la fiche.",
+    "Remplacer « 11 € » de L'Antre par rien, ou par « entrée gratuite » si la fiche le confirme, la fiche se contredisant elle-même.",
+    "Écrire « dès 28,25 € (préventes) » pour Platurne au lieu d'un prix fixe.",
+    "Écrire « à partir de 25 € » pour le Réveillon du Bar Éphémère, ou la fourchette exacte de la fiche (25 à 35 € la soirée seule, 120 € en prévente avec dîner).",
+    "Pour CELESTE, indiquer les conditions de la fiche (30 € avant 23h, 40 € ou 50 € ensuite) ou retirer le prix.",
+    "Ne pas afficher de prix pour les lignes dont la fiche ne donne pas de prix (Hyatt Regency, Honey Club, Skyfall).",
+    "Vérifier le délai de 10 jours avec les posts des 20 au 26 décembre avant republication, et joindre les affiches officielles aux visuels."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La légende contient des faits absents de la fiche ou contredits par elle : le style « (Techno) » de Platurne et le style « club » de Honey Club n'apparaissent sur aucune fiche (styles_sur_la_fiche vides, styles non confirmés par la source) ; « 11 € » pour L'Antre contredit « Entrée gratuite » dans la description de la fiche ; « 28,25 € » pour Platurne est présenté comme prix de la soirée alors que la fiche ne donne que le prix de départ des préventes ; « 25 € » pour le Réveillon du Bar Éphémère est présenté comme prix unique alors que la fiche donne 25 à 35 € pour la soirée seule. Ces écarts enfreignent la règle de non-invention du directeur, et la rédaction en chef a refusé le post. Les relectures source_illisible et l'absence de visuels ne suffisent pas seules à refuser, mais les faits ci-dessus sont bloquants.",
+   "corrections": [
+    "Retirer « (Techno) » de la ligne Platurne, sauf confirmation du style par la source.",
+    "Retirer « club » de la ligne Honey Club, aucun style n'étant indiqué sur la fiche.",
+    "Retirer le prix « 11 € » de L'Antre, la fiche se contredisant (entrée gratuite dans la description).",
+    "Écrire « dès 28,25 € (préventes) » pour Platurne au lieu d'un prix fixe.",
+    "Écrire « à partir de 25 € » pour le Réveillon du Bar Éphémère, ou la fourchette exacte de la fiche (25 à 35 € la soirée seule, 120 € en prévente avec dîner).",
+    "Pour CELESTE, indiquer les conditions de la fiche (30 € avant 23h, 40 € ou 50 € ensuite) ou retirer le prix.",
+    "Ne pas afficher de prix pour les lignes dont la fiche ne donne pas de prix (Hyatt Regency, Honey Club, Skyfall).",
+    "Vérifier le délai de 10 jours avec les posts des 20 au 26 décembre avant republication, et joindre les affiches officielles aux visuels."
+   ]
+  },
+  "avis": [
+   {
+    "id": "emma-pereira",
+    "nom": "Emma Pereira",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les corrections demandées au tour précédent n'ont pas été appliquées : « (Techno) » reste sous Platurne alors que le style n'est ni sur la fiche ni confirmé par la source, « 25 € » reste sans « à partir de » alors que la fiche indique 25 à 35 € la soirée seule, et « 30 € » reste pour CELESTE alors que la fiche donne 30 €, 40 € ou 50 € selon l'heure d'arrivée.",
+     "La légende contient des informations inventées ou contredites par la fiche : « club » pour Honey Club n'est sur aucune fiche, « 11 € » pour L'Antre contredit « Entrée gratuite » dans la fiche, et « 28,25 € » pour Platurne est présenté comme un prix plein alors que c'est une prévente. Cela viole la règle de non-invention du directeur.",
+     "Le délai de 10 jours n'est pas vérifié alors que le post du 20 décembre (« Ça tape fort du 31 décembre au 16 janvier ») traite probablement les mêmes soirées. Les visuels officiels ne sont pas joints au dossier, donc l'affiche réelle ne peut pas être contrôlée, et plusieurs relectures sont restées « source_illisible »."
+    ],
+    "risque": "Publier ce post tel quel affiche des prix et des styles faux sur sept soirées, avec des comptes vérifiés tagués. Les lecteurs risquent de se présenter avec un mauvais tarif, les organisateurs peuvent se plaindre, et Teufy perd la confiance de la billetterie et des partenaires. Le risque est aussi de doublonner un post récent, ce qui use l'audience au lieu de la faire grandir.",
+    "amelioration": "Reconstruire la légende uniquement à partir des fiches : Platurne « dès 28,25 € en prévente » sans « (Techno) » sauf confirmation ; Bar Éphémère « de 25 à 35 € la soirée seule » ; CELESTE « 30 € avant 23h, 40 € ou 50 € ensuite » ou prix retiré ; L'Antre « entrée gratuite » ; Honey Club sans prix ni style. Ajouter les affiches officielles, vérifier l'absence de chevauchement avec le post du 20 décembre, puis reprogrammer en gardant les tags vérifiés."
+   },
+   {
+    "id": "elias-camara",
+    "nom": "Elias Camara",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections demandées au tour précédent ne sont pas appliquées : « (Techno) » reste sur la ligne Platurne alors que styles_confirmes_par_la_source est false et que la relecture est illisible, et le prix de 28,25 € est présenté comme un tarif fixe au lieu de « dès 28,25 € » (prévente). Le « 25 € » du Réveillon du Bar Éphémère n'est pas non plus remplacé par « à partir de 25 € » ou la fourchette 25 à 35 €.",
+     "La ligne Honey Club porte « club » dans la légende alors que la fiche n'indique aucun style (styles_sur_la_fiche vide, styles non confirmés par la source). C'est une information inventée, interdite par la règle du directeur, et elle doit disparaître.",
+     "Le format incontournables en variante commercial a mal performé sur les derniers jours (236, 220 de portée et zéro partage ni enregistrement), et le titre « Les soirées du Nouvel An » ne promet ni prix ni genre. Le post ne tient donc pas la promesse de son titre, et la vitalité espérée n'est pas au rendez-vous."
+    ],
+    "risque": "Publier en l'état expose Teufy à une information fausse (style « club » et « Techno » non confirmés, prix présentés comme fermes) sur un post qui circule largement pendant le Nouvel An, avec un risque de plaintes des organisateurs et de perte de confiance. Le délai de 10 jours n'est pas vérifié : si l'une de ces soirées figure dans les posts des 24 ou 25 décembre ou dans le post techno du 20, la règle est violée.",
+    "amelioration": "Retirer « (Techno) » et « club » des lignes, passer Platurne à « dès 28,25 € » et le Réveillon à « à partir de 25 € » (ou 25 à 35 € la soirée seule), puis vérifier dans les posts des 20 au 26 décembre qu'aucune soirée n'est déjà passée. Ajouter le genre et le prix dans le titre (par exemple « Le 31 à Nice, Cannes, Biot et Monaco : 7 soirées dès 11 € ») pour tenir la promesse, et joindre les affiches officielles tagées avant publication."
+   },
+   {
+    "id": "florian-pereira",
+    "nom": "Florian Pereira",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La légende affiche encore « (Techno) » pour Platurne alors que la fiche n'a aucun style confirmé (styles_sur_la_fiche vide, relecture illisible) : c'est une règle non négociable du directeur, et le tour précédent demandait déjà de le retirer.",
+     "Les corrections demandées au tour précédent n'ont pas été appliquées : le Réveillon du Bar Éphémère reste à « 25 € » alors que la fiche indique 25 à 35 € la soirée seule, et Platurne à « 28,25 € » sans dire que c'est une prévente (« dès 28,25 € »). Un post qui annonce des prix faux ne tient pas sa promesse et ne passe pas le test des 15 000 personnes.",
+     "Les résultats récents montrent que le format commercial plafonne autour de 220 à 290 de portée sans enregistrements, alors que le reel brut a fait 926 et 636. Publier un carrousel de cette qualité, avec des infos encore bancales, c'est gâcher une fenêtre de fin d'année où l'on pourrait battre la concurrence."
+    ],
+    "risque": "Publier un style inventé (Techno) et un prix non confirmé, alors que la relecture n'a pas pu valider les fiches, expose Teufy à une erreur factuelle visible par 15 000 jeunes de la Côte, à une plainte d'organisateur et à une sanction du directeur. Le risque de chevauchement avec les posts des 20 à 26 décembre n'est pas vérifié non plus.",
+    "amelioration": "Retirer « (Techno) » de Platurne, passer Platurne en « dès 28,25 € (prévente) » et le Réveillon en « 25 à 35 € la soirée seule » ; ne garder que les soirées dont la relecture est confirmée ou corrigée, vérifier les visuels officiels et l'absence de doublon avec les posts des 20 à 26 décembre ; puis republier en variante reel brut filmé au téléphone (avant / après des soirées, format débat « on passe le 31 où ? ») avec les comptes vérifiés taggés. Idée 2 : un sondage en story sur le lieu préféré. Idée 3 : un reel de compte à rebours jusqu'à minuit. Idée 4 : un débat « Nice ou Cannes pour le 31 ? » en carrousel."
+   },
+   {
+    "id": "amira-ricci",
+    "nom": "Amira Ricci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le prix de CELESTE (30 €) est dans la légende alors que la relecture indique « absent_de_la_source » : c'est une information inventée, interdite par la règle du directeur, et les conditions (30 € avant 23h, 40 € ou 50 € ensuite) ne sont pas indiquées.",
+     "Le « (Techno) » de Platurne reste dans la légende alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false : un style absent de la fiche ne doit pas apparaître. La correction demandée au tour précédent n'a pas été appliquée, comme celle sur le prix du Réveillon du Bar Éphémère (25 € présenté comme fixe alors que la fiche indique 25 à 35 € la soirée seule) et celle sur « dès 28,25 € » pour Platurne.",
+     "Le post n'est pas prêt côté contrôle : aucun visuel officiel joint, sept soirées sur neuf relevées « source_illisible », la règle des 10 jours n'est pas vérifiée contre les posts du 20 au 26 décembre (le post « Ça tape fort » du 20 peut contenir les mêmes soirées), et la fiche de L'Antre affiche un prix de 11 € alors que la description dit entrée gratuite."
+    ],
+    "risque": "Publier tel quel expose Teufy à une info fausse sur le prix de CELESTE et à un style inventé sur Platurne, devant 15 000 jeunes de la Côte : perte de crédibilité et non-conformité directe à la règle du directeur, en plein pic de trafic du 31. Un repost d'une soirée déjà passée dans le post du 20 décembre serait aussi repéré.",
+    "amelioration": "Retirer « (Techno) » de Platurne et écrire « dès 28,25 € » ; remplacer le prix du Réveillon par « de 25 à 35 € la soirée seule » ; retirer le 30 € de CELESTE tant que la relecture ne le confirme pas ; passer la fiche de L'Antre à « entrée gratuite » ; vérifier contre les posts du 20 au 26 décembre ; joindre les affiches officielles de chaque soirée avant republication. Une fois ces points réglés, le format commercial en 9 images reste bon pour le trafic de fin d'année."
+   },
+   {
+    "id": "thomas-laurent",
+    "nom": "Thomas Laurent",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections demandées au tour précédent ne sont pas appliquées : la légende garde « (Techno) » sur Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false, et garde « 25 € » pour le Réveillon du Bar Éphémère alors que la fiche indique une fourchette de 25 à 35 € la soirée seule.",
+     "Le style « club » apparaît sur la ligne Honey Club alors qu'il n'est pas sur la fiche, ce qui viole la règle qu'aucun style absent de la fiche ne doit apparaître. CELESTE affiche « 30 € » sans les conditions (30 € avant 23h, 40 € ou 50 € ensuite) et sa relecture indique prix absent de la source et styles contredits. Platurne « 28,25 € » n'est pas présenté comme prévente alors que la fiche dit « dès » ou « préventes early démarrent à 28,25 € ».",
+     "Sept soirées sur sept ont une relecture non confirmée (source illisible) ou corrigée, aucun visuel officiel n'est joint au dossier, et le prix de Skeno / K-Net est à 11 € dans le champ alors que la fiche dit entrée gratuite. Avant publication, il faut aussi vérifier le délai de 10 jours avec les posts du 20 au 26 décembre."
+    ],
+    "risque": "Publier en l'état, c'est afficher des styles et des prix que les sources ne confirment pas, avec de vraies affiches absentes, ce qui expose Teufy à une erreur factuelle visible par 15 000 jeunes et à une violation directe de la règle du directeur sur les informations inventées.",
+    "amelioration": "Retirer « (Techno) » et « club » de la légende, écrire « dès 28,25 € » pour Platurne, « 25 à 35 € la soirée seule » pour le Réveillon et les trois conditions de prix pour CELESTE (ou retirer le prix tant que non confirmé), corriger Skeno en entrée gratuite selon la fiche, joindre les affiches officielles pour chaque soirée, et vérifier l'absence de chevauchement avec les posts des 20 au 26 décembre avant de republier."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections demandées au tour précédent ne sont pas appliquées : « (Techno) » reste sur la ligne Platurne alors que styles_confirmes_par_la_source est false, « 25 € » du Réveillon du Bar Éphémère reste sans « à partir de » ni fourchette (25 à 35 € la soirée seule), et 28,25 € de Platurne n'est pas présenté comme prévente.",
+     "5 soirées sur 7 ont une relecture « source_illisible » : aucune date, heure, lieu, prix ni style n'est confirmé par la source, alors que le post affiche des prix et un genre. Le test des 15 000 personnes ne tient pas si le public retrouve un prix inexact le 31.",
+     "Aucun visuel n'est joint au dossier, la vérification des affiches officielles reste à faire, et le délai de 10 jours avec les posts des 20 au 26 décembre (dont la version techno du 20 et les posts week-end du 24-25) n'est pas vérifié. Le titre et la légende sont par ailleurs propres : pas d'emoji, pas d'alcool, pas de fausse rareté, comptes vérifiés tagués, CELESTE sans prix non confirmé."
+    ],
+    "risque": "Publier en l'état avec « (Techno) » et « 25 € » tels quels revient à afficher un style et un tarif non confirmés par la source, ce qui viole la règle non négociable du directeur sur les informations inventées, avec un risque de réclamations et de perte de confiance auprès du public de 17 à 30 ans, et une marque qui ressemble à du bricolage plutôt qu'à Shotgun ou Dice.",
+    "amelioration": "Avant publication : retirer « (Techno) » de la ligne Platurne ; écrire « dès 25 € » pour le Réveillon du Bar Éphémère ou « 25 à 35 € la soirée seule » ; écrire « dès 28,25 € » pour Platurne ; vérifier dans les posts du 20 au 26 décembre qu'aucune des 7 soirées n'apparaît (sinon retirer la soirée concernée) ; joindre les affiches officielles et une vraie photo pour chaque soirée, sans photo d'ambiance seule ; et ne republier que les soirées dont la relecture a confirmé date, lieu et prix, en gardant les autres en attente."
+   },
+   {
+    "id": "adam-ricci",
+    "nom": "Adam Ricci",
+    "pole": "evenementiel",
+    "poste": "Chef de pôle experts événementiel",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections demandées au tour précédent ne sont pas appliquées : le Réveillon du Bar Éphémère affiche « 25 € » alors que la fiche donne 25 à 35 € la soirée seule, et Platurne affiche « 28,25 € » sans « dès » et avec « (Techno) », style que la fiche ne confirme pas (styles_sur_la_fiche vide, source non relue).",
+     "Honey Club est étiqueté « club » dans la légende alors que sa fiche ne donne aucun style : c'est une information inventée, interdite par la règle du directeur. Par ailleurs L'Antre est à 11 € dans les données alors que la fiche dit entrée gratuite : à trancher avant toute mise en avant.",
+     "Six soirées sur sept ont une relecture source_illisible et aucun visuel n'est joint, donc impossible de vérifier l'affiche officielle ni la règle des 10 jours face aux posts des 20 au 26 décembre (le post « Ça tape fort du 31 décembre au 16 janvier » pourrait déjà porter sur ces soirées). Côté résultats, le format commercial récent plafonne à 220-236 de portée, et ce post ne se distingue pas."
+    ],
+    "risque": "Publier un prix et un style qui ne viennent pas de la fiche, ou repasser des soirées déjà postées dans la décennie, viole les règles du directeur et abîme la crédibilité de Teufy auprès des 15 000 jeunes de la Côte, sur le post le plus attendu de l'année.",
+    "amelioration": "Remplacer les prix par les valeurs exactes de la fiche ou par « dès 28,25 € » et « à partir de 25 € », retirer « (Techno) » et « club », aligner L'Antre sur « entrée gratuite » ou retirer son prix, vérifier les posts des 20 au 26 décembre, joindre les affiches officielles pour chaque soirée, et reformuler le titre pour annoncer la période et le genre (par exemple « Le 31 décembre, 7 soirées sur la Côte d'Azur »)."
+   },
+   {
+    "id": "justine-caron",
+    "nom": "Justine Caron",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La légende affiche « Platurne – New Year Techno Blast (Techno) » alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false : le style est inventé, ce que la règle du directeur interdit explicitement. La correction demandée au tour précédent n'a pas été appliquée, ni pour Platurne ni pour le Réveillon du Bar Éphémère, dont le « 25 € » tait la fourchette 25 à 35 € de la fiche.",
+     "Le dossier ne tient pas le test des 15 000 : 5 soirées sur 7 n'ont pas été relues (source illisible), le post ne contient aucun visuel vérifié, et la liste en flèches avec tags ressemble à un relevé de billetterie plutôt qu'à un contenu qui donne envie. Les posts commerciaux récents ont fait 220 à 236 de portée et 0 enregistrement, contre 926 pour un reel : sept soirées dans un carrousel n'ont pas de promesse forte.",
+     "Risque de répétition : le post du 20 décembre « Ça tape fort du 31 décembre au 16 janvier » couvre très probablement les soirées du 31, et le délai de 10 jours n'est pas vérifié. Il faut contrôler ce chevauchement avant toute publication."
+    ],
+    "risque": "Publier un style absent de la fiche et un prix incomplet, en ignorant des corrections déjà demandées, expose Teufy à une erreur factuelle visible par les 15 000 jeunes et au reproche de non-respect des règles du directeur, avec une soirée peut-être déjà repostée moins de 10 jours plus tôt.",
+    "amelioration": "Retirer « (Techno) » et ne parler que de ce qui est sur la fiche ; écrire « dès 28,25 € » pour Platurne et « 25 à 35 € la soirée seule » pour le Bar Éphémère ; retirer le prix de CELESTE tant que la relecture ne l'a pas confirmé ; contrôler le délai de 10 jours par rapport au post du 20 décembre et aux posts de Noël ; réduire à 3 ou 4 soirées confirmées avec affiches officielles, et passer sur un format story interactif, plus proche de ce qui marche chez nous."
+   },
+   {
+    "id": "rayan-dupuis",
+    "nom": "Rayan Dupuis",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les styles « techno » (Platurne) et « club » (Honey Club) apparaissent dans la légende alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. La règle du directeur interdit un style absent de la fiche, et cette correction était déjà demandée au tour précédent.",
+     "Le prix du Réveillon du Bar Éphémère reste « 25 € » sans « à partir de » alors que la fiche indique 25 à 35 € pour la soirée seule. Platurne affiche « 28,25 € » sans « dès », alors que la fiche parle de préventes early. Ces deux corrections demandées ne sont pas faites, donc le post promet un prix que la fiche ne tient pas.",
+     "Quatre soirées sur sept ont une relecture illisible (Bar Éphémère, Platurne, L'Antre, Honey Club, Skyfall). Les visuels ne sont pas joints au dossier et le chevauchement avec les posts du 20 au 26 décembre n'est pas vérifié, alors que la règle des 10 jours l'exige. Le post ne peut pas être validé en l'état."
+    ],
+    "risque": "Publier tel quel ferait apparaître deux styles non confirmés et un prix incomplet devant 15 000 jeunes de la Côte d'Azur, avec une promesse fausse dans un post commercial. Un visuel sans vraie affiche ou une soirée déjà passée dans un post récent exposerait Teufy à une critique sur la fiabilité de l'agenda.",
+    "amelioration": "Retirer « (Techno) » de Platurne et « club » de Honey Club, présenter le Réveillon du Bar Éphémère en « dès 25 € » et Platurne en « dès 28,25 € », puis vérifier l'affiche officielle de chacune des sept soirées et l'absence de chevauchement avec les posts des 20 au 26 décembre avant de republier."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le style « (Techno) » est réintroduit sur Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. La correction demandée deux fois n'a pas été appliquée, et la règle du directeur interdit un style absent de la fiche.",
+     "Les prix restent présentés comme fixes : « 25 € » pour le Réveillon du Bar Éphémère alors que la fiche indique 25 à 35 € la soirée seule (120 € avec dîner), et « 28,25 € » pour Platurne alors que la fiche parle de préventes démarrant à 28,25 €. Pour L'Antre, la donnée prix « 11 € » contredit la fiche qui annonce une entrée gratuite.",
+     "Le post ne peut pas être validé : les visuels officiels ne sont pas joints, la diapo de fin et les 9 images ne sont pas vérifiées, et le délai de 10 jours n'est pas établi alors que le post du 20 décembre « Ça tape fort du 31 décembre au 16 janvier » couvre probablement les mêmes soirées."
+    ],
+    "risque": "Publier en l'état affiche une promesse de prix et de style que la fiche ne confirme pas, ce qui peut conduire à une déception en billetterie et à une perte de confiance des étudiants. Le post risque aussi de repasser les mêmes soirées trop tôt après le post du 20 décembre, avec une portée déjà faible sur les posts commerciaux récents (220 à 236).",
+    "amelioration": "Retirer « (Techno) » de la ligne Platurne tant que la source ne le confirme pas ; écrire « à partir de 25 € » ou « 25 à 35 € la soirée seule » pour le Réveillon ; écrire « dès 28,25 € en prévente » pour Platurne ; retirer le 11 € de L'Antre ou le vérifier face à la mention entrée gratuite ; joindre les affiches officielles de chaque soirée avant republication ; contrôler les posts des 20 au 26 décembre pour les doublons."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post viole plusieurs règles non négociables : le style « (Techno) » de Platurne reste dans la légende alors que la fiche ne le confirme pas, et la relecture avait demandé de le retirer. Le prix de CELESTE est affiché à 30 € à plat alors que la fiche prévoit 30 € avant 23h, 40 € ou 50 € ensuite, et que le relecteur a marqué le prix comme absent de la source. Le post n'est pas corrigé après le tour précédent.",
+     "Les prix sont incohérents entre la légende et les fiches : le Réveillon du Bar Éphémère est à 25 € alors que la fiche indique 25 à 35 € pour la soirée seule, Platurne est à 28,25 € alors qu'il s'agit d'un tarif de prévente (« dès 28,25 € »), et L'Antre est affiché à 11 € alors que la description annonce une entrée gratuite. Trois soirées sur sept ont donc un prix faux ou non vérifié, ce qui est exactement le type d'information inventée que le directeur interdit.",
+     "Le test des 15 000 jeunes passe mal : la légende est une liste de sept lignes très dense, avec des prix bancals et des soirées dont la source est illisible pour quatre d'entre elles. Le format commercial a déjà tourné à 220 et 236 de portée avec zéro enregistrement, donc on ne peut pas dire que ça marche. Le post doit être plus simple et plus précis pour donner envie, pas plus chargé."
+    ],
+    "risque": "Publier tel quel expose Teufy à une plainte pour prix erroné ou style inventé (Platurne, CELESTE, L'Antre), avec des comptes tagués qui peuvent renvoyer des gens vers une billetterie avec un prix différent. Ça ruine la confiance dans l'agenda et ça peut générer des commentaires négatifs sur les comptes des organisateurs. Il y a aussi un doute non levé sur le délai de 10 jours, car les posts des 20 au 26 décembre ne sont pas vérifiés.",
+    "amelioration": "Retirer « (Techno) » de Platurne et écrire « dès 28,25 € » ; remplacer le prix de CELESTE par « 30 € avant 23h, 40 € ou 50 € ensuite » ou le retirer ; écrire « 25 à 35 € la soirée seule » pour le Réveillon ; retirer le prix de L'Antre tant que la relecture ne l'a pas confirmé (ou écrire « entrée gratuite » si la fiche le confirme) ; retirer les soirées dont la relecture est illisible si elles ne sont pas recoupées ; vérifier les visuels officiels, puis réduire la légende à 3 ou 4 soirées vérifiées avec un titre qui tient la promesse."
+   },
+   {
+    "id": "solene-ricci",
+    "nom": "Solène Ricci",
+    "pole": "site",
+    "poste": "Expert contenus du site",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Skeno / K-Net Trakkass affiche « 11 € » dans la légende alors que la fiche indique « Entrée gratuite ». C'est une information inventée, interdite par la règle du directeur, et elle contredit la source.",
+     "Les corrections demandées au tour précédent ne sont pas appliquées : « (Techno) » reste sur Platurne sans style confirmé, « 25 € » reste sur le Réveillon du Bar Éphémère (la fiche donne 25 à 35 € la soirée seule), « 28,25 € » n'est pas présenté comme prévente, et CELESTE garde « 30 € » sans ses conditions (30 € avant 23h, 40 € ou 50 € ensuite) alors que la relecture a corrigé ce prix.",
+     "Les visuels ne sont pas joints au dossier, donc on ne peut pas vérifier les affiches officielles. Le délai de 10 jours n'est pas vérifié non plus, alors que les posts du 20, 24 et 25 décembre traitent du même thème."
+    ],
+    "risque": "Publier un prix inventé et un style non confirmé sur une soirée qui a une fiche contraire, c'est tromper des jeunes de la Côte d'Azur et casser la crédibilité de Teufy auprès de ceux qui vérifient la billetterie. Pour un post qui a déjà fait peu de portée récemment, une erreur visible sur les prix ferait fuir les partages et les enregistrements.",
+    "amelioration": "Retirer « 11 € » de Skeno / K-Net Trakkass et écrire « entrée gratuite » si la fiche le confirme. Retirer « (Techno) » de Platurne. Écrire « dès 28,25 € » pour Platurne, « à partir de 25 € » pour le Réveillon, et « dès 30 € avant 23h » pour CELESTE. Ajouter les affiches officielles pour les 7 soirées, vérifier le délai de 10 jours par rapport aux posts du 20 au 26 décembre, puis relancer la relecture avant de republier."
+   },
+   {
+    "id": "thomas-nguyen",
+    "nom": "Thomas Nguyen",
+    "pole": "app",
+    "poste": "Expert onboarding",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Prix contradictoire pour L'Antre : la légende affiche 11 € alors que la fiche indique « Entrée gratuite ». C'est une information inventée, ce que la règle du directeur interdit.",
+     "Corrections déjà demandées et non appliquées : « (Techno) » reste sur Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source est faux ; « club » est ajouté à Honey Club sans source ; CELESTE garde 30 € alors que la relecture indique prix absent de la source et styles contredits ; le Réveillon du Bar Éphémère reste à 25 € sans « à partir de » alors que la fiche donne 25 à 35 € la soirée seule.",
+     "Contrôles non faits : le chevauchement avec le post techno du 20 décembre (« Ça tape fort du 31 décembre au 16 janvier ») n'est pas vérifié, les affiches officielles ne sont pas jointes, et Platurne doit être présenté « dès 28,25 € » (préventes) et non comme prix unique."
+    ],
+    "risque": "Publier en l'état, c'est diffuser à 15 000 jeunes de la Côte d'Azur des prix faux (L'Antre, CELESTE, Bar Éphémère), des styles inventés (techno, club) et une promesse de tarif qui ne tient pas, ce qui abîme la crédibilité de Teufy et contredit le test des 15 000 personnes. Le risque de doublon avec le post du 20 décembre et l'absence de visuels officiels ajoutent des motifs de blocage.",
+    "amelioration": "Repartir d'un post refait : retirer L'Antre ou écrire « entrée gratuite » selon la fiche ; retirer « (Techno) » et « club » sans confirmation ; retirer le prix de CELESTE tant que la relecture ne l'a pas validé ; écrire « 25 à 35 € la soirée seule » pour le Bar Éphémère et « dès 28,25 € » pour Platurne ; vérifier le délai de 10 jours avec le post du 20 décembre ; joindre les affiches officielles et une couverture dans la DA, puis soumettre à nouvelle relecture avant publication."
+   },
+   {
+    "id": "tom-benali",
+    "nom": "Tom Benali",
+    "pole": "presse",
+    "poste": "Chef de pôle relations presse",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le libellé « (Techno) » de Platurne reste dans la légende alors que la fiche ne liste aucun style (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false) et que la relecture n'a pas pu confirmer la source. C'est la correction demandée au tour précédent, et elle n'est pas faite. Règle non négociable : un style absent de la fiche ne doit pas apparaître.",
+     "Le Réveillon du Bar Éphémère est toujours affiché à 25 € sans fourchette, alors que la fiche donne 25 à 35 € pour la soirée seule et 120 € avec le dîner. Platurne est aussi présenté à 28,25 € sans « dès », alors que la fiche parle de préventes qui démarrent à ce prix. Le robot ne tient pas la promesse de prix du titre et de la légende. Côté 15 000 personnes, un prix faux se voit tout de suite et détruit la confiance.",
+     "Quatre soirées sur sept ont une relecture « source_illisible » : date, heure, lieu, prix et styles ne sont ni confirmés ni contredits. Ce n'est pas un motif de refus en soi, mais il faut au minimum vérifier la cohérence interne. La fiche de L'Antre dit « 11 € » dans les données mais « Entrée gratuite » dans sa description. Il faut trancher avant publication. Les visuels ne sont pas joints au dossier, donc je ne peux pas valider qu'on montre bien les vraies affiches et pas un nom seul."
+    ],
+    "risque": "Publier un post à 7 soirées avec un style non confirmé (Techno), un prix présenté comme exact alors qu'il ne l'est pas, et une possible répétition de soirées déjà passées dans les posts du 20 au 26 décembre (le délai de 10 jours n'est pas vérifié). Dans ce cas, on dit faux à 15 000 jeunes, on casse la règle du directeur et on risque un signalement ou une perte de crédibilité auprès des organisateurs taggés.",
+    "amelioration": "Retirer « (Techno) » de Platurne, remplacer « 25 € » par « dès 25 € » (ou 25 à 35 € la soirée seule) et « 28,25 € » par « dès 28,25 € », régler le conflit de prix de L'Antre avec la source avant de publier, vérifier dans les posts du 20 au 26 décembre qu'aucune de ces sept soirées n'est déjà passée, joindre les affiches officielles pour les 9 visuels, puis republier. Garder le format commercial, mais en comparant les vrais résultats : les posts incontournables de fin décembre font 220 à 236 de portée, contre 636 pour le reel du 26, donc un test en reel brut sur le même contenu vaut la peine."
+   },
+   {
+    "id": "elias-rolland",
+    "nom": "Elias Rolland",
+    "pole": "redaction",
+    "poste": "Rédacteur",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections du tour précédent n'ont pas été appliquées : « 25 € » du Réveillon du Bar Éphémère alors que la fiche donne 25 à 35 € pour la soirée seule, « 30 € » de CELESTE sans ses conditions (30 € avant 23h, 40 € ou 50 € ensuite), « 28,25 € » de Platurne présenté comme prix fixe et non comme prévente, et « (Techno) » toujours présent alors que styles_sur_la_fiche est vide et que styles_confirmes_par_la_source vaut false.",
+     "L'Antre annonce 11 € dans la légende et dans la fiche, alors que la description de la même fiche dit « Entrée gratuite ». Les deux informations ne peuvent pas être publiées ensemble : c'est exactement le genre d'information incohérente que la règle « aucune information inventée » interdit.",
+     "Le post est prévu sans visuels vérifiés (affiches officielles, pas de photos d'ambiance) et la vérification du délai de 10 jours par rapport aux posts des 20 au 26 décembre n'est pas faite. Sur le test des 15 000, la promesse est bonne et les comptes sont bien taguées, mais la fiabilité des prix et des styles ne tient pas encore."
+    ],
+    "risque": "Publier un post où le prix de L'Antre (11 € ou gratuit ?), celui du Réveillon et celui de CELESTE sont faux ou flous, avec un style « techno » non confirmé, c'est risquer des commentaires de déçus, des signalements de comptes taguées qui ne se reconnaissent pas, et une perte de confiance dans le compte @teufy_official. Le titre « Les soirées du Nouvel An » promet un agenda fiable, pas une approximation.",
+    "amelioration": "Avant publication : 1) mettre L'Antre à « entrée gratuite » ou à « 11 € » après relecture de la billetterie, en choisissant une seule version ; 2) écrire « à partir de 25 € » pour le Réveillon et « dès 28,25 € » pour Platurne ; 3) remplacer le prix de CELESTE par « 30 € avant 23h, 40 € ou 50 € ensuite » ou le retirer ; 4) retirer « (Techno) » de Platurne ; 5) joindre les affiches officielles de chaque soirée et vérifier qu'aucune des 7 soirées n'est passée dans les posts du 20 au 26 décembre ; 6) relancer la relecture avant de republier."
+   },
+   {
+    "id": "camille-lemoine",
+    "nom": "Camille Lemoine",
+    "pole": "data",
+    "poste": "Chef de pôle analyse des résultats",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le style « (Techno) » reste dans la ligne Platurne alors que styles_sur_la_fiche est vide, styles_confirmes_par_la_source est faux et la relecture est illisible. La règle du directeur interdit un style absent de la fiche, et la correction demandée au tour précedent n'a pas été appliquée.",
+     "Le prix du Réveillon du Bar Éphémère reste « 25 € » alors que la fiche donne une fourchette de 25 à 35 € pour la soirée seule. Platurne affiche « 28,25 € » sans « dès », alors que la fiche indique que c'est le prix de départ des préventes. Ces deux prix sont présentés comme des tarifs fixes, ce qui ne tient pas la promesse du post.",
+     "Le post a été monté sans vérifier la règle des 10 jours : le post du 20 décembre « Ça tape fort du 31 décembre au 16 janvier » (variante techno) pouvait déjà contenir Platurne et L'Antre. Les visuels ne sont pas joints au dossier, donc l'affiche officielle n'est pas vérifiée."
+    ],
+    "risque": "Publier tel quel expose Teufy à une promesse fausse (style et prix affichés sans source, prix « 25 € » présenté comme fixe alors que la fiche va jusqu'à 35 €), ce qui peut générer des réclamations de billetterie et nuire à la confiance de l'audience. Une répétition de soirée dans un post récent serait aussi visible par les abonnés qui ont déjà vu le 20 décembre.",
+    "amelioration": "Retirer « (Techno) » de la ligne Platurne, écrire « dès 28,25 € » pour Platurne et « de 25 à 35 € » pour le Réveillon du Bar Éphémère, puis vérifier dans les posts des 20 au 26 décembre qu'aucune de ces 7 soirées n'apparaît. Joindre les affiches officielles pour chaque soirée, et ne publier que si la vérification passe."
+   },
+   {
+    "id": "malik-meziane",
+    "nom": "Malik Meziane",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post viole la règle des sources : la soirée n°4 (L'Antre) affiche un prix de 11 € dans la légende alors que sa fiche n'en donne pas, et la n°5 (CELESTE) affiche 30 € alors que la relecture a marqué le prix comme absent de la source puis contredit; de plus, la légende cite « techno » pour Platurne et « club » pour Honey Club alors que styles_sur_la_fiche est vide et la source ne confirme pas le style.",
+     "Les corrections demandées au tour précédent ne sont pas appliquées : « (Techno) » reste sur Platurne, « 25 € » du Réveillon du Bar Éphémère n'est pas remplacé par la fourchette 25 à 35 €, le prix de Platurne n'est pas présenté comme « dès 28,25 € », et le prix de CELESTE n'est pas corrigé avec ses conditions.",
+     "Le titre « Les soirées du Nouvel An » est générique et la légende promet « Soirées à Nice, Cannes, Biot, Monaco et ailleurs » sans tenir compte de la fourchette de la fiche; à côté, la mention « Skyfall – Casino Royal » reprend un nom sans donner le genre réel (Hip-Hop et House), ce qui sort du cadre de la fiche. Aucune preuve visuelle (affiche officielle) n'est jointe au dossier, donc la lisibilité et la DA ne peuvent pas être validées."
+    ],
+    "risque": "Publier en l'état expose Teufy à une information fausse sur le prix et le style (règle du directeur : aucune information inventée), ce qui peut entraîner des plaintes des organisateurs et des lecteurs qui se déplacent pour un tarif qui n'existe pas. Le post risque aussi de ne pas passer le test des 15 000 personnes si les visuels sont des photos d'ambiance sans affiche officielle. Enfin, le libellé « 31 décembre au 1er janvier » est correct, mais la légende mentionne trop de lieux hors soirées listées.",
+    "amelioration": "Retirer le prix et le style des soirées 4 et 5 tant que la source ne les confirme pas, remplacer le prix du Réveillon par « dès 25 € » ou la fourchette 25 à 35 €, présenter Platurne comme « dès 28,25 € » sans « (Techno) », supprimer « club » et « Techno » de la légende, puis joindre une affiche officielle par soirée et vérifier que les dates ne se répètent pas dans les posts des 20 au 26 décembre, avant de republier."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le style « Techno » de Platurne et « club » d'Honey Club figurent dans la légende alors que la fiche ne les confirme pas (styles_sur_la_fiche vide, styles_confirmes_par_la_source à faux, relecture illisible). Ce sont des informations inventées, et la règle du directeur les interdit. Je les retire, et je ne les réintroduis que si la source les confirme.",
+     "Les prix ne tiennent pas la promesse : le Réveillon du Bar Éphémère est affiché à 25 € alors que la fiche indique 25 à 35 € la soirée seule, et Platurne à 28,25 € sans dire que c'est une prévente (« dès 28,25 € »). De plus, la fiche de L'Antre donne 11 € mais sa description dit « entrée gratuite », donc son prix est contradictoire et doit être retiré du post tant qu'il n'est pas tranché. Je demande aussi que les lignes des soirées sans prix sur la fiche n'affichent pas de prix.",
+     "Le test des 15 000 est mitigé : le titre « Les soirées du Nouvel An » est banal, sans accroche propre au 31 à Nice ou à Cannes, et la légende ne tient pas le genre annoncé (variante commerciale, mais des styles disparates). Par ailleurs, les posts « Ça tape fort du 31 décembre au 16 janvier » (20/12) et « Où sortir ce week-end » (25/12) ont peut-être déjà montré ces mêmes soirées : il faut vérifier le délai de 10 jours avant de republier. Les visuels ne sont pas joints au dossier, donc je ne peux pas valider la couverture : si elle reprend une affiche officielle, lumineuse, en corail ou crème, elle peut donner envie ; si elle est sombre ou terne, c'est un verdict corriger sans discussion."
+    ],
+    "risque": "Publier une légende avec des styles non confirmés et un prix contradictoire (L'Antre, Platurne, Bar Éphémère) expose Teufy à une information fausse sur une soirée réelle, à des plaintes des organisateurs et à une perte de crédibilité auprès des 15 000 jeunes ciblés ; si une soirée a déjà été montrée il y a moins de 10 jours, le post viole aussi la règle de répétition.",
+    "amelioration": "Retirer « (Techno) » et « club » ; présenter le Bar Éphémère en « 25 à 35 € la soirée seule » et Platurne en « dès 28,25 € en prévente » ; retirer le prix de L'Antre tant que la fiche n'est pas tranchée ; vérifier les posts du 20 au 26 décembre pour exclure toute soirée déjà passée ; joindre les affiches officielles (pas de photo d'ambiance seule), avec une couverture lumineuse aux couleurs crème et corail, puis republier."
+   }
+  ],
+  "debat": [
+   {
+    "id": "emma-pereira",
+    "repond_a": "elias-camara",
+    "argument": "Elias a raison sur « dès 28,25 € », mais ce n'est pas un simple ajustement de libellé. Le post contient encore « club » pour Honey Club, « (Techno) » pour Platurne et « 11 € » pour L'Antre alors que la fiche dit entrée gratuite. Tant que ces informations inventées ou contredites restent dans la légende, je maintiens refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "elias-camara",
+    "repond_a": "emma-pereira",
+    "argument": "Emma a raison sur le fond : la règle de non-invention ne se négocie pas, et les corrections du tour précédent n'ont pas été faites. Mais le format et l'angle sont récupérables en retirant les styles non confirmés et en précisant les prix. Je passe à corriger, à condition qu'aucune ligne ne parte avec « (Techno) » ou « club ».",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "florian-pereira",
+    "repond_a": "elias-camara",
+    "argument": "Elias pointe la faiblesse du format commercial, et je vais plus loin : 220 à 236 de portée avec zéro partage, contre 926 et 636 pour les reels. Le titre « Les soirées du Nouvel An » ne donne ni prix ni genre. Je maintiens refuser, car ce carrousel ne tient pas sa promesse et ne se justifie pas face au format vidéo qui tourne.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amira-ricci",
+    "repond_a": "solene-ricci",
+    "argument": "Solène a raison sur L'Antre : 11 € contre « Entrée gratuite » dans la fiche, c'est une information contredite par la source. Je pousse le même constat sur CELESTE : 30 € est marqué absent de la source par la relecture, sans les conditions de 23h. Le post doit retirer ces deux prix avant toute republication, donc je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "thomas-laurent",
+    "repond_a": "tom-benali",
+    "argument": "Tom a raison : le Réveillon du Bar Éphémère affiche 25 € alors que la fiche donne 25 à 35 € pour la soirée seule et 120 € avec dîner. Une seule correction suffit : « à partir de 25 € ». Je demande aussi de retirer « (Techno) » de Platurne. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "camille-lemoine",
+    "argument": "Camille a raison sur la règle des 10 jours : on ne peut pas la valider sans la liste complète des posts du 20 au 26 décembre. Le post « Ça tape fort » du 20 et les posts week-end des 24 et 25 peuvent contenir Platurne ou L'Antre. Je maintiens corriger, mais je ne publierai pas avant cette vérification.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "adam-ricci",
+    "repond_a": "justine-caron",
+    "argument": "Justine a raison sur le chevauchement possible avec le post du 20 décembre « Ça tape fort du 31 décembre au 16 janvier ». Ce point est bloquant tant qu'on ne l'a pas vérifié sosoir par soir. Je reste sur corriger : les prix et les styles se règlent en une passe, mais la répétition, elle, ne se corrige pas après publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "justine-caron",
+    "repond_a": "florian-pereira",
+    "argument": "Florian compare le carrousel à des reels qui ont fait 926 et 636, mais ces reels étaient des formats prêts, pas des listes d'incontournables. Comparer les deux n'est pas juste. Je maintiens refuser tant que « (Techno) » reste sous Platurne sans style confirmé par la source.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "rayan-dupuis",
+    "repond_a": "nina-amrani",
+    "argument": "Nina a raison sur l'incohérence des prix : Platurne à 28,25 € sans « dès », L'Antre à 11 € contre une entrée gratuite, Bar Éphémère à 25 € sans fourchette. Je demande aussi le retrait de « club » pour Honey Club. Je reste sur corriger, parce que les quatre corrections peuvent être faites avant republication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur les lignes sans prix confirmé : Honey Club, Skyfall et le Hyatt ont un prix null dans les données, donc aucun prix ne doit apparaître pour ces lignes. Je demande aussi le retrait du « (Techno) » réintroduit. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "thomas-laurent",
+    "argument": "Thomas a raison sur CELESTE : 30 € à plat alors que la fiche prévoit 30 € avant 23h, 40 € ou 50 € ensuite, et que la relecture indique prix absent de la source. Le post viole la règle du directeur sur les informations inventées. Je reste sur corriger, à condition de corriger ce prix et les autres avant republication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "solene-ricci",
+    "repond_a": "elias-rolland",
+    "argument": "Elias a raison de relever la contradiction de L'Antre : 11 € dans la fiche et « Entrée gratuite » dans la description. Publier les deux ensemble, c'est induire le public en erreur. Je maintiens refuser tant que cette ligne n'est pas tranchée et que les corrections déjà demandées restent non faites.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "thomas-nguyen",
+    "repond_a": "amira-ricci",
+    "argument": "Amira a raison sur CELESTE : le prix de 30 € est marqué absent de la source par la relecture, et les conditions ne sont pas indiquées. Ajouté au « club » sans source et au « (Techno) » non confirmé, cela fait trop d'informations inventées pour un post à 7 soirées. Je maintiens refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "tom-benali",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo insiste sur les relectures source_illisible, mais la relecture précise que ce n'est pas un motif de refus. Je ne suis pas d'accord pour dire que cela bloque le post. Je demande en revanche de vérifier la cohérence interne, notamment les 25 € et les 11 € contradictoires. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elias-rolland",
+    "repond_a": "malik-meziane",
+    "argument": "Malik a raison sur l'absence d'affiche officielle jointe : sans visuel vérifié, je ne peux pas valider qu'on montre le vrai sujet et non un nom seul. Je rejoins aussi son constat sur les lieux trop nombreux dans la légende. Je reste sur corriger, avec le visuel et les prix corrigés.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-lemoine",
+    "repond_a": "adam-ricci",
+    "argument": "Adam a raison sur les prix : 25 € et 28,25 € sont présentés comme fixes alors que la fiche donne une fourchette pour le Bar Éphémère et un tarif de prévente pour Platurne. Je reste sur corriger, car ce problème se règle en réécrivant deux lignes, mais il doit être réglé avant publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "malik-meziane",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison de retirer les styles non confirmés et de demander la fourchette réelle des prix. Sur la couverture, je ne peux pas valider sans voir l'affiche officielle : si elle est lumineuse en crème et corail, elle passe ; sinon, c'est un corriger sans discussion. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "emma-pereira",
+    "argument": "Emma a raison sur la liste des corrections non appliquées, mais un refus total n'est pas justifié : tout est corrigeable en une passe, sans réécrire le concept. Je demande le retrait de tout style non confirmé, la mise en « à partir de » du prix du Bar Éphémère, et le retrait du prix de L'Antre tant qu'il n'est pas tranché. Je reste sur corriger.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "emma-pereira",
+    "elias-camara",
+    "florian-pereira",
+    "amira-ricci",
+    "thomas-laurent",
+    "enzo-conti",
+    "adam-ricci",
+    "justine-caron",
+    "rayan-dupuis",
+    "zoe-fontaine",
+    "nina-amrani",
+    "solene-ricci",
+    "thomas-nguyen",
+    "tom-benali",
+    "elias-rolland",
+    "camille-lemoine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-commercial--choix8",
+   "titre": "Les soirées du Nouvel An",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Le 31, tout le monde pose la même question : on le passe où ?\n\n- Soirées à Nice, Cannes, Biot, Monaco et ailleurs sur la Côte le 31 décembre\n\n→ Jeu 31 · Le Réveillon du Bar Éphémère · Auberge TAO, Biot · 19h00 · à partir de 25 €\n@le.bar.ephemere @auberge_tao\n→ Jeu 31 · NEW YEAR'S EVE - La compil' Hits 90s 2000s · Hyatt Regency Palais de la Méditerranée, Nice · 20h00\n@frenchy_prod\n→ Jeu 31 · Platurne – New Year Techno Blast · Gare Croisette, Cannes · 21h00 · dès 28,25 € (préventes)\n@laplaturne @garecroisette\n→ Jeu 31 · New Year's Eve: Skeno / K-Net Trakkass · L'Antre, Nice · 21h00\n@lantretechno @nightcore_musicoff\n→ Jeu 31 · CELESTE — New Year’s Eve · Monaco · Le Méridien Beach Plaza, Monaco · 22h00\n@celeste_crew\n→ Jeu 31 · Skyfall – Casino Royal New Year’s Eve 2027 · Skyfall, Cannes · 23h00\n@skyfallinkingdom\n\nTu passes le Nouvel An où ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #soireecotedazur #cotedazurnightlife #nouvelan2027 #teuf"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 3 (Platurne – New Year Techno Blast) : le champ dans_la_legende.styles indique « techno », mais styles_sur_la_fiche est vide. Ce style n'est pas confirmé par la fiche et doit être retiré, comme demandé au tour précédent. ; Soirée 6 (HONEY CLUB - NEW YEAR PARTY) : le champ dans_la_legende.styles indique « club », alors que styles_sur_la_fiche est vide. Ce style n'est pas sur la fiche et doit être retiré. ; Soirée 6 (HONEY CLUB) : elle figure dans le dossier (nb_soirees = 7, composition_images = 7 soirées) mais n'apparaît pas dans la légende, qui ne liste que 6 soirées. Le compte de soirées et la légende ne concordent pas.",
+  "le": "2026-12-30T11:45:27.716Z",
+  "important": true,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 13,
+   "refuser": 5
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 3 (Platurne – New Year Techno Blast) : le champ dans_la_legende.styles indique « techno », mais styles_sur_la_fiche est vide. Ce style n'est pas confirmé par la fiche et doit être retiré, comme demandé au tour précédent.",
+    "Soirée 6 (HONEY CLUB - NEW YEAR PARTY) : le champ dans_la_legende.styles indique « club », alors que styles_sur_la_fiche est vide. Ce style n'est pas sur la fiche et doit être retiré.",
+    "Soirée 6 (HONEY CLUB) : elle figure dans le dossier (nb_soirees = 7, composition_images = 7 soirées) mais n'apparaît pas dans la légende, qui ne liste que 6 soirées. Le compte de soirées et la légende ne concordent pas."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne contient aucun fait écrit qui ne figure pas sur la fiche. Les dates (jeudi 31), heures (19h, 20h, 21h, 21h, 22h, 23h, 23h), lieux et prix écrits (25 € à partir de, dès 28,25 € en prévente) correspondent aux fiches. Les lignes sans prix (Hyatt, CELESTE, Skyfall) n'affichent pas de prix, et « Techno » n'apparaît que dans le nom officiel de Platurne. « Club » a disparu de la légende. Les relectures illisibles ne sont pas des motifs de refus. Il reste des points à traiter avant publication.",
+   "corrections": [
+    "Ajouter la ligne Honey Club (23h, Juan-les-Pins, sans prix ni style) pour aligner la légende sur les 7 soirées du dossier, ou corriger le compte de soirées.",
+    "Joindre les affiches officielles (vraies affiches ou photos réelles, sans nom seul) aux visuels, et vérifier que la couverture et la diapo de fin respectent la DA crème, corail, sans emoji.",
+    "Vérifier le délai de 10 jours avec les posts des 20, 24, 25 et 26 décembre, notamment « Ça tape fort du 31 décembre au 16 janvier », avant publication.",
+    "Confirmer le prix de L'Antre (11 € ou entrée gratuite) : la légende n'en affiche pas, donc ne rien ajouter tant que la fiche n'est pas tranchée.",
+    "Garder le libellé « à partir de 25 € » pour le Réveillon du Bar Éphémère et « dès 28,25 € (préventes) » pour Platurne, et ne pas ajouter de style non confirmé."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La légende actuelle n'affiche aucun fait absent de la fiche : jours, heures, lieux et prix correspondent aux fiches (25 € à partir de pour le Réveillon du Bar Éphémère, dès 28,25 € en prévente pour Platurne), les lignes sans prix (Hyatt, CELESTE, Skyfall) n'affichent pas de prix, et « club » a disparu. « Techno » n'apparaît que dans le nom officiel de la soirée Platurne. Les relectures illisibles ne sont pas un motif de refus. L'absence de la ligne Honey Club est une incohérence de compte à corriger, pas un fait faux.",
+   "corrections": [
+    "Ajouter la ligne Honey Club (23h, Juan-les-Pins, sans prix ni style) pour aligner la légende sur les 7 soirées du dossier, ou corriger le compte de soirées.",
+    "Joindre les affiches officielles réelles aux visuels (sans nom seul) et vérifier que la couverture et la diapo de fin respectent la DA crème et corail, sans emoji.",
+    "Vérifier le délai de 10 jours avec les posts des 20, 24, 25 et 26 décembre, notamment « Ça tape fort du 31 décembre au 16 janvier », avant publication.",
+    "Confirmer le prix de L'Antre (11 € ou entrée gratuite) avant toute ligne de prix pour cette soirée ; ne rien ajouter tant que la fiche n'est pas tranchée.",
+    "Garder « à partir de 25 € » pour le Réveillon du Bar Éphémère et « dès 28,25 € (préventes) » pour Platurne, et ne rajouter aucun style non confirmé par la fiche."
+   ]
+  },
+  "avis": [
+   {
+    "id": "emma-pereira",
+    "nom": "Emma Pereira",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les corrections demandées au tour précédent n'ont pas été appliquées : « (Techno) » reste sous Platurne alors que le style n'est ni sur la fiche ni confirmé par la source, « 25 € » reste sans « à partir de » alors que la fiche indique 25 à 35 € la soirée seule, et « 30 € » reste pour CELESTE alors que la fiche donne 30 €, 40 € ou 50 € selon l'heure d'arrivée.",
+     "La légende contient des informations inventées ou contredites par la fiche : « club » pour Honey Club n'est sur aucune fiche, « 11 € » pour L'Antre contredit « Entrée gratuite » dans la fiche, et « 28,25 € » pour Platurne est présenté comme un prix plein alors que c'est une prévente. Cela viole la règle de non-invention du directeur.",
+     "Le délai de 10 jours n'est pas vérifié alors que le post du 20 décembre (« Ça tape fort du 31 décembre au 16 janvier ») traite probablement les mêmes soirées. Les visuels officiels ne sont pas joints au dossier, donc l'affiche réelle ne peut pas être contrôlée, et plusieurs relectures sont restées « source_illisible »."
+    ],
+    "risque": "Publier ce post tel quel affiche des prix et des styles faux sur sept soirées, avec des comptes vérifiés tagués. Les lecteurs risquent de se présenter avec un mauvais tarif, les organisateurs peuvent se plaindre, et Teufy perd la confiance de la billetterie et des partenaires. Le risque est aussi de doublonner un post récent, ce qui use l'audience au lieu de la faire grandir.",
+    "amelioration": "Reconstruire la légende uniquement à partir des fiches : Platurne « dès 28,25 € en prévente » sans « (Techno) » sauf confirmation ; Bar Éphémère « de 25 à 35 € la soirée seule » ; CELESTE « 30 € avant 23h, 40 € ou 50 € ensuite » ou prix retiré ; L'Antre « entrée gratuite » ; Honey Club sans prix ni style. Ajouter les affiches officielles, vérifier l'absence de chevauchement avec le post du 20 décembre, puis reprogrammer en gardant les tags vérifiés."
+   },
+   {
+    "id": "elias-camara",
+    "nom": "Elias Camara",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections demandées au tour précédent ne sont pas appliquées : « (Techno) » reste sur la ligne Platurne alors que styles_confirmes_par_la_source est false et que la relecture est illisible, et le prix de 28,25 € est présenté comme un tarif fixe au lieu de « dès 28,25 € » (prévente). Le « 25 € » du Réveillon du Bar Éphémère n'est pas non plus remplacé par « à partir de 25 € » ou la fourchette 25 à 35 €.",
+     "La ligne Honey Club porte « club » dans la légende alors que la fiche n'indique aucun style (styles_sur_la_fiche vide, styles non confirmés par la source). C'est une information inventée, interdite par la règle du directeur, et elle doit disparaître.",
+     "Le format incontournables en variante commercial a mal performé sur les derniers jours (236, 220 de portée et zéro partage ni enregistrement), et le titre « Les soirées du Nouvel An » ne promet ni prix ni genre. Le post ne tient donc pas la promesse de son titre, et la vitalité espérée n'est pas au rendez-vous."
+    ],
+    "risque": "Publier en l'état expose Teufy à une information fausse (style « club » et « Techno » non confirmés, prix présentés comme fermes) sur un post qui circule largement pendant le Nouvel An, avec un risque de plaintes des organisateurs et de perte de confiance. Le délai de 10 jours n'est pas vérifié : si l'une de ces soirées figure dans les posts des 24 ou 25 décembre ou dans le post techno du 20, la règle est violée.",
+    "amelioration": "Retirer « (Techno) » et « club » des lignes, passer Platurne à « dès 28,25 € » et le Réveillon à « à partir de 25 € » (ou 25 à 35 € la soirée seule), puis vérifier dans les posts des 20 au 26 décembre qu'aucune soirée n'est déjà passée. Ajouter le genre et le prix dans le titre (par exemple « Le 31 à Nice, Cannes, Biot et Monaco : 7 soirées dès 11 € ») pour tenir la promesse, et joindre les affiches officielles tagées avant publication."
+   },
+   {
+    "id": "florian-pereira",
+    "nom": "Florian Pereira",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La légende affiche encore « (Techno) » pour Platurne alors que la fiche n'a aucun style confirmé (styles_sur_la_fiche vide, relecture illisible) : c'est une règle non négociable du directeur, et le tour précédent demandait déjà de le retirer.",
+     "Les corrections demandées au tour précédent n'ont pas été appliquées : le Réveillon du Bar Éphémère reste à « 25 € » alors que la fiche indique 25 à 35 € la soirée seule, et Platurne à « 28,25 € » sans dire que c'est une prévente (« dès 28,25 € »). Un post qui annonce des prix faux ne tient pas sa promesse et ne passe pas le test des 15 000 personnes.",
+     "Les résultats récents montrent que le format commercial plafonne autour de 220 à 290 de portée sans enregistrements, alors que le reel brut a fait 926 et 636. Publier un carrousel de cette qualité, avec des infos encore bancales, c'est gâcher une fenêtre de fin d'année où l'on pourrait battre la concurrence."
+    ],
+    "risque": "Publier un style inventé (Techno) et un prix non confirmé, alors que la relecture n'a pas pu valider les fiches, expose Teufy à une erreur factuelle visible par 15 000 jeunes de la Côte, à une plainte d'organisateur et à une sanction du directeur. Le risque de chevauchement avec les posts des 20 à 26 décembre n'est pas vérifié non plus.",
+    "amelioration": "Retirer « (Techno) » de Platurne, passer Platurne en « dès 28,25 € (prévente) » et le Réveillon en « 25 à 35 € la soirée seule » ; ne garder que les soirées dont la relecture est confirmée ou corrigée, vérifier les visuels officiels et l'absence de doublon avec les posts des 20 à 26 décembre ; puis republier en variante reel brut filmé au téléphone (avant / après des soirées, format débat « on passe le 31 où ? ») avec les comptes vérifiés taggés. Idée 2 : un sondage en story sur le lieu préféré. Idée 3 : un reel de compte à rebours jusqu'à minuit. Idée 4 : un débat « Nice ou Cannes pour le 31 ? » en carrousel."
+   },
+   {
+    "id": "amira-ricci",
+    "nom": "Amira Ricci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le prix de CELESTE (30 €) est dans la légende alors que la relecture indique « absent_de_la_source » : c'est une information inventée, interdite par la règle du directeur, et les conditions (30 € avant 23h, 40 € ou 50 € ensuite) ne sont pas indiquées.",
+     "Le « (Techno) » de Platurne reste dans la légende alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false : un style absent de la fiche ne doit pas apparaître. La correction demandée au tour précédent n'a pas été appliquée, comme celle sur le prix du Réveillon du Bar Éphémère (25 € présenté comme fixe alors que la fiche indique 25 à 35 € la soirée seule) et celle sur « dès 28,25 € » pour Platurne.",
+     "Le post n'est pas prêt côté contrôle : aucun visuel officiel joint, sept soirées sur neuf relevées « source_illisible », la règle des 10 jours n'est pas vérifiée contre les posts du 20 au 26 décembre (le post « Ça tape fort » du 20 peut contenir les mêmes soirées), et la fiche de L'Antre affiche un prix de 11 € alors que la description dit entrée gratuite."
+    ],
+    "risque": "Publier tel quel expose Teufy à une info fausse sur le prix de CELESTE et à un style inventé sur Platurne, devant 15 000 jeunes de la Côte : perte de crédibilité et non-conformité directe à la règle du directeur, en plein pic de trafic du 31. Un repost d'une soirée déjà passée dans le post du 20 décembre serait aussi repéré.",
+    "amelioration": "Retirer « (Techno) » de Platurne et écrire « dès 28,25 € » ; remplacer le prix du Réveillon par « de 25 à 35 € la soirée seule » ; retirer le 30 € de CELESTE tant que la relecture ne le confirme pas ; passer la fiche de L'Antre à « entrée gratuite » ; vérifier contre les posts du 20 au 26 décembre ; joindre les affiches officielles de chaque soirée avant republication. Une fois ces points réglés, le format commercial en 9 images reste bon pour le trafic de fin d'année."
+   },
+   {
+    "id": "thomas-laurent",
+    "nom": "Thomas Laurent",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections demandées au tour précédent ne sont pas appliquées : la légende garde « (Techno) » sur Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false, et garde « 25 € » pour le Réveillon du Bar Éphémère alors que la fiche indique une fourchette de 25 à 35 € la soirée seule.",
+     "Le style « club » apparaît sur la ligne Honey Club alors qu'il n'est pas sur la fiche, ce qui viole la règle qu'aucun style absent de la fiche ne doit apparaître. CELESTE affiche « 30 € » sans les conditions (30 € avant 23h, 40 € ou 50 € ensuite) et sa relecture indique prix absent de la source et styles contredits. Platurne « 28,25 € » n'est pas présenté comme prévente alors que la fiche dit « dès » ou « préventes early démarrent à 28,25 € ».",
+     "Sept soirées sur sept ont une relecture non confirmée (source illisible) ou corrigée, aucun visuel officiel n'est joint au dossier, et le prix de Skeno / K-Net est à 11 € dans le champ alors que la fiche dit entrée gratuite. Avant publication, il faut aussi vérifier le délai de 10 jours avec les posts du 20 au 26 décembre."
+    ],
+    "risque": "Publier en l'état, c'est afficher des styles et des prix que les sources ne confirment pas, avec de vraies affiches absentes, ce qui expose Teufy à une erreur factuelle visible par 15 000 jeunes et à une violation directe de la règle du directeur sur les informations inventées.",
+    "amelioration": "Retirer « (Techno) » et « club » de la légende, écrire « dès 28,25 € » pour Platurne, « 25 à 35 € la soirée seule » pour le Réveillon et les trois conditions de prix pour CELESTE (ou retirer le prix tant que non confirmé), corriger Skeno en entrée gratuite selon la fiche, joindre les affiches officielles pour chaque soirée, et vérifier l'absence de chevauchement avec les posts des 20 au 26 décembre avant de republier."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections demandées au tour précédent ne sont pas appliquées : « (Techno) » reste sur la ligne Platurne alors que styles_confirmes_par_la_source est false, « 25 € » du Réveillon du Bar Éphémère reste sans « à partir de » ni fourchette (25 à 35 € la soirée seule), et 28,25 € de Platurne n'est pas présenté comme prévente.",
+     "5 soirées sur 7 ont une relecture « source_illisible » : aucune date, heure, lieu, prix ni style n'est confirmé par la source, alors que le post affiche des prix et un genre. Le test des 15 000 personnes ne tient pas si le public retrouve un prix inexact le 31.",
+     "Aucun visuel n'est joint au dossier, la vérification des affiches officielles reste à faire, et le délai de 10 jours avec les posts des 20 au 26 décembre (dont la version techno du 20 et les posts week-end du 24-25) n'est pas vérifié. Le titre et la légende sont par ailleurs propres : pas d'emoji, pas d'alcool, pas de fausse rareté, comptes vérifiés tagués, CELESTE sans prix non confirmé."
+    ],
+    "risque": "Publier en l'état avec « (Techno) » et « 25 € » tels quels revient à afficher un style et un tarif non confirmés par la source, ce qui viole la règle non négociable du directeur sur les informations inventées, avec un risque de réclamations et de perte de confiance auprès du public de 17 à 30 ans, et une marque qui ressemble à du bricolage plutôt qu'à Shotgun ou Dice.",
+    "amelioration": "Avant publication : retirer « (Techno) » de la ligne Platurne ; écrire « dès 25 € » pour le Réveillon du Bar Éphémère ou « 25 à 35 € la soirée seule » ; écrire « dès 28,25 € » pour Platurne ; vérifier dans les posts du 20 au 26 décembre qu'aucune des 7 soirées n'apparaît (sinon retirer la soirée concernée) ; joindre les affiches officielles et une vraie photo pour chaque soirée, sans photo d'ambiance seule ; et ne republier que les soirées dont la relecture a confirmé date, lieu et prix, en gardant les autres en attente."
+   },
+   {
+    "id": "adam-ricci",
+    "nom": "Adam Ricci",
+    "pole": "evenementiel",
+    "poste": "Chef de pôle experts événementiel",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections demandées au tour précédent ne sont pas appliquées : le Réveillon du Bar Éphémère affiche « 25 € » alors que la fiche donne 25 à 35 € la soirée seule, et Platurne affiche « 28,25 € » sans « dès » et avec « (Techno) », style que la fiche ne confirme pas (styles_sur_la_fiche vide, source non relue).",
+     "Honey Club est étiqueté « club » dans la légende alors que sa fiche ne donne aucun style : c'est une information inventée, interdite par la règle du directeur. Par ailleurs L'Antre est à 11 € dans les données alors que la fiche dit entrée gratuite : à trancher avant toute mise en avant.",
+     "Six soirées sur sept ont une relecture source_illisible et aucun visuel n'est joint, donc impossible de vérifier l'affiche officielle ni la règle des 10 jours face aux posts des 20 au 26 décembre (le post « Ça tape fort du 31 décembre au 16 janvier » pourrait déjà porter sur ces soirées). Côté résultats, le format commercial récent plafonne à 220-236 de portée, et ce post ne se distingue pas."
+    ],
+    "risque": "Publier un prix et un style qui ne viennent pas de la fiche, ou repasser des soirées déjà postées dans la décennie, viole les règles du directeur et abîme la crédibilité de Teufy auprès des 15 000 jeunes de la Côte, sur le post le plus attendu de l'année.",
+    "amelioration": "Remplacer les prix par les valeurs exactes de la fiche ou par « dès 28,25 € » et « à partir de 25 € », retirer « (Techno) » et « club », aligner L'Antre sur « entrée gratuite » ou retirer son prix, vérifier les posts des 20 au 26 décembre, joindre les affiches officielles pour chaque soirée, et reformuler le titre pour annoncer la période et le genre (par exemple « Le 31 décembre, 7 soirées sur la Côte d'Azur »)."
+   },
+   {
+    "id": "justine-caron",
+    "nom": "Justine Caron",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La légende affiche « Platurne – New Year Techno Blast (Techno) » alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false : le style est inventé, ce que la règle du directeur interdit explicitement. La correction demandée au tour précédent n'a pas été appliquée, ni pour Platurne ni pour le Réveillon du Bar Éphémère, dont le « 25 € » tait la fourchette 25 à 35 € de la fiche.",
+     "Le dossier ne tient pas le test des 15 000 : 5 soirées sur 7 n'ont pas été relues (source illisible), le post ne contient aucun visuel vérifié, et la liste en flèches avec tags ressemble à un relevé de billetterie plutôt qu'à un contenu qui donne envie. Les posts commerciaux récents ont fait 220 à 236 de portée et 0 enregistrement, contre 926 pour un reel : sept soirées dans un carrousel n'ont pas de promesse forte.",
+     "Risque de répétition : le post du 20 décembre « Ça tape fort du 31 décembre au 16 janvier » couvre très probablement les soirées du 31, et le délai de 10 jours n'est pas vérifié. Il faut contrôler ce chevauchement avant toute publication."
+    ],
+    "risque": "Publier un style absent de la fiche et un prix incomplet, en ignorant des corrections déjà demandées, expose Teufy à une erreur factuelle visible par les 15 000 jeunes et au reproche de non-respect des règles du directeur, avec une soirée peut-être déjà repostée moins de 10 jours plus tôt.",
+    "amelioration": "Retirer « (Techno) » et ne parler que de ce qui est sur la fiche ; écrire « dès 28,25 € » pour Platurne et « 25 à 35 € la soirée seule » pour le Bar Éphémère ; retirer le prix de CELESTE tant que la relecture ne l'a pas confirmé ; contrôler le délai de 10 jours par rapport au post du 20 décembre et aux posts de Noël ; réduire à 3 ou 4 soirées confirmées avec affiches officielles, et passer sur un format story interactif, plus proche de ce qui marche chez nous."
+   },
+   {
+    "id": "rayan-dupuis",
+    "nom": "Rayan Dupuis",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les styles « techno » (Platurne) et « club » (Honey Club) apparaissent dans la légende alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. La règle du directeur interdit un style absent de la fiche, et cette correction était déjà demandée au tour précédent.",
+     "Le prix du Réveillon du Bar Éphémère reste « 25 € » sans « à partir de » alors que la fiche indique 25 à 35 € pour la soirée seule. Platurne affiche « 28,25 € » sans « dès », alors que la fiche parle de préventes early. Ces deux corrections demandées ne sont pas faites, donc le post promet un prix que la fiche ne tient pas.",
+     "Quatre soirées sur sept ont une relecture illisible (Bar Éphémère, Platurne, L'Antre, Honey Club, Skyfall). Les visuels ne sont pas joints au dossier et le chevauchement avec les posts du 20 au 26 décembre n'est pas vérifié, alors que la règle des 10 jours l'exige. Le post ne peut pas être validé en l'état."
+    ],
+    "risque": "Publier tel quel ferait apparaître deux styles non confirmés et un prix incomplet devant 15 000 jeunes de la Côte d'Azur, avec une promesse fausse dans un post commercial. Un visuel sans vraie affiche ou une soirée déjà passée dans un post récent exposerait Teufy à une critique sur la fiabilité de l'agenda.",
+    "amelioration": "Retirer « (Techno) » de Platurne et « club » de Honey Club, présenter le Réveillon du Bar Éphémère en « dès 25 € » et Platurne en « dès 28,25 € », puis vérifier l'affiche officielle de chacune des sept soirées et l'absence de chevauchement avec les posts des 20 au 26 décembre avant de republier."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le style « (Techno) » est réintroduit sur Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. La correction demandée deux fois n'a pas été appliquée, et la règle du directeur interdit un style absent de la fiche.",
+     "Les prix restent présentés comme fixes : « 25 € » pour le Réveillon du Bar Éphémère alors que la fiche indique 25 à 35 € la soirée seule (120 € avec dîner), et « 28,25 € » pour Platurne alors que la fiche parle de préventes démarrant à 28,25 €. Pour L'Antre, la donnée prix « 11 € » contredit la fiche qui annonce une entrée gratuite.",
+     "Le post ne peut pas être validé : les visuels officiels ne sont pas joints, la diapo de fin et les 9 images ne sont pas vérifiées, et le délai de 10 jours n'est pas établi alors que le post du 20 décembre « Ça tape fort du 31 décembre au 16 janvier » couvre probablement les mêmes soirées."
+    ],
+    "risque": "Publier en l'état affiche une promesse de prix et de style que la fiche ne confirme pas, ce qui peut conduire à une déception en billetterie et à une perte de confiance des étudiants. Le post risque aussi de repasser les mêmes soirées trop tôt après le post du 20 décembre, avec une portée déjà faible sur les posts commerciaux récents (220 à 236).",
+    "amelioration": "Retirer « (Techno) » de la ligne Platurne tant que la source ne le confirme pas ; écrire « à partir de 25 € » ou « 25 à 35 € la soirée seule » pour le Réveillon ; écrire « dès 28,25 € en prévente » pour Platurne ; retirer le 11 € de L'Antre ou le vérifier face à la mention entrée gratuite ; joindre les affiches officielles de chaque soirée avant republication ; contrôler les posts des 20 au 26 décembre pour les doublons."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post viole plusieurs règles non négociables : le style « (Techno) » de Platurne reste dans la légende alors que la fiche ne le confirme pas, et la relecture avait demandé de le retirer. Le prix de CELESTE est affiché à 30 € à plat alors que la fiche prévoit 30 € avant 23h, 40 € ou 50 € ensuite, et que le relecteur a marqué le prix comme absent de la source. Le post n'est pas corrigé après le tour précédent.",
+     "Les prix sont incohérents entre la légende et les fiches : le Réveillon du Bar Éphémère est à 25 € alors que la fiche indique 25 à 35 € pour la soirée seule, Platurne est à 28,25 € alors qu'il s'agit d'un tarif de prévente (« dès 28,25 € »), et L'Antre est affiché à 11 € alors que la description annonce une entrée gratuite. Trois soirées sur sept ont donc un prix faux ou non vérifié, ce qui est exactement le type d'information inventée que le directeur interdit.",
+     "Le test des 15 000 jeunes passe mal : la légende est une liste de sept lignes très dense, avec des prix bancals et des soirées dont la source est illisible pour quatre d'entre elles. Le format commercial a déjà tourné à 220 et 236 de portée avec zéro enregistrement, donc on ne peut pas dire que ça marche. Le post doit être plus simple et plus précis pour donner envie, pas plus chargé."
+    ],
+    "risque": "Publier tel quel expose Teufy à une plainte pour prix erroné ou style inventé (Platurne, CELESTE, L'Antre), avec des comptes tagués qui peuvent renvoyer des gens vers une billetterie avec un prix différent. Ça ruine la confiance dans l'agenda et ça peut générer des commentaires négatifs sur les comptes des organisateurs. Il y a aussi un doute non levé sur le délai de 10 jours, car les posts des 20 au 26 décembre ne sont pas vérifiés.",
+    "amelioration": "Retirer « (Techno) » de Platurne et écrire « dès 28,25 € » ; remplacer le prix de CELESTE par « 30 € avant 23h, 40 € ou 50 € ensuite » ou le retirer ; écrire « 25 à 35 € la soirée seule » pour le Réveillon ; retirer le prix de L'Antre tant que la relecture ne l'a pas confirmé (ou écrire « entrée gratuite » si la fiche le confirme) ; retirer les soirées dont la relecture est illisible si elles ne sont pas recoupées ; vérifier les visuels officiels, puis réduire la légende à 3 ou 4 soirées vérifiées avec un titre qui tient la promesse."
+   },
+   {
+    "id": "solene-ricci",
+    "nom": "Solène Ricci",
+    "pole": "site",
+    "poste": "Expert contenus du site",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Skeno / K-Net Trakkass affiche « 11 € » dans la légende alors que la fiche indique « Entrée gratuite ». C'est une information inventée, interdite par la règle du directeur, et elle contredit la source.",
+     "Les corrections demandées au tour précédent ne sont pas appliquées : « (Techno) » reste sur Platurne sans style confirmé, « 25 € » reste sur le Réveillon du Bar Éphémère (la fiche donne 25 à 35 € la soirée seule), « 28,25 € » n'est pas présenté comme prévente, et CELESTE garde « 30 € » sans ses conditions (30 € avant 23h, 40 € ou 50 € ensuite) alors que la relecture a corrigé ce prix.",
+     "Les visuels ne sont pas joints au dossier, donc on ne peut pas vérifier les affiches officielles. Le délai de 10 jours n'est pas vérifié non plus, alors que les posts du 20, 24 et 25 décembre traitent du même thème."
+    ],
+    "risque": "Publier un prix inventé et un style non confirmé sur une soirée qui a une fiche contraire, c'est tromper des jeunes de la Côte d'Azur et casser la crédibilité de Teufy auprès de ceux qui vérifient la billetterie. Pour un post qui a déjà fait peu de portée récemment, une erreur visible sur les prix ferait fuir les partages et les enregistrements.",
+    "amelioration": "Retirer « 11 € » de Skeno / K-Net Trakkass et écrire « entrée gratuite » si la fiche le confirme. Retirer « (Techno) » de Platurne. Écrire « dès 28,25 € » pour Platurne, « à partir de 25 € » pour le Réveillon, et « dès 30 € avant 23h » pour CELESTE. Ajouter les affiches officielles pour les 7 soirées, vérifier le délai de 10 jours par rapport aux posts du 20 au 26 décembre, puis relancer la relecture avant de republier."
+   },
+   {
+    "id": "thomas-nguyen",
+    "nom": "Thomas Nguyen",
+    "pole": "app",
+    "poste": "Expert onboarding",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Prix contradictoire pour L'Antre : la légende affiche 11 € alors que la fiche indique « Entrée gratuite ». C'est une information inventée, ce que la règle du directeur interdit.",
+     "Corrections déjà demandées et non appliquées : « (Techno) » reste sur Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source est faux ; « club » est ajouté à Honey Club sans source ; CELESTE garde 30 € alors que la relecture indique prix absent de la source et styles contredits ; le Réveillon du Bar Éphémère reste à 25 € sans « à partir de » alors que la fiche donne 25 à 35 € la soirée seule.",
+     "Contrôles non faits : le chevauchement avec le post techno du 20 décembre (« Ça tape fort du 31 décembre au 16 janvier ») n'est pas vérifié, les affiches officielles ne sont pas jointes, et Platurne doit être présenté « dès 28,25 € » (préventes) et non comme prix unique."
+    ],
+    "risque": "Publier en l'état, c'est diffuser à 15 000 jeunes de la Côte d'Azur des prix faux (L'Antre, CELESTE, Bar Éphémère), des styles inventés (techno, club) et une promesse de tarif qui ne tient pas, ce qui abîme la crédibilité de Teufy et contredit le test des 15 000 personnes. Le risque de doublon avec le post du 20 décembre et l'absence de visuels officiels ajoutent des motifs de blocage.",
+    "amelioration": "Repartir d'un post refait : retirer L'Antre ou écrire « entrée gratuite » selon la fiche ; retirer « (Techno) » et « club » sans confirmation ; retirer le prix de CELESTE tant que la relecture ne l'a pas validé ; écrire « 25 à 35 € la soirée seule » pour le Bar Éphémère et « dès 28,25 € » pour Platurne ; vérifier le délai de 10 jours avec le post du 20 décembre ; joindre les affiches officielles et une couverture dans la DA, puis soumettre à nouvelle relecture avant publication."
+   },
+   {
+    "id": "tom-benali",
+    "nom": "Tom Benali",
+    "pole": "presse",
+    "poste": "Chef de pôle relations presse",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le libellé « (Techno) » de Platurne reste dans la légende alors que la fiche ne liste aucun style (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false) et que la relecture n'a pas pu confirmer la source. C'est la correction demandée au tour précédent, et elle n'est pas faite. Règle non négociable : un style absent de la fiche ne doit pas apparaître.",
+     "Le Réveillon du Bar Éphémère est toujours affiché à 25 € sans fourchette, alors que la fiche donne 25 à 35 € pour la soirée seule et 120 € avec le dîner. Platurne est aussi présenté à 28,25 € sans « dès », alors que la fiche parle de préventes qui démarrent à ce prix. Le robot ne tient pas la promesse de prix du titre et de la légende. Côté 15 000 personnes, un prix faux se voit tout de suite et détruit la confiance.",
+     "Quatre soirées sur sept ont une relecture « source_illisible » : date, heure, lieu, prix et styles ne sont ni confirmés ni contredits. Ce n'est pas un motif de refus en soi, mais il faut au minimum vérifier la cohérence interne. La fiche de L'Antre dit « 11 € » dans les données mais « Entrée gratuite » dans sa description. Il faut trancher avant publication. Les visuels ne sont pas joints au dossier, donc je ne peux pas valider qu'on montre bien les vraies affiches et pas un nom seul."
+    ],
+    "risque": "Publier un post à 7 soirées avec un style non confirmé (Techno), un prix présenté comme exact alors qu'il ne l'est pas, et une possible répétition de soirées déjà passées dans les posts du 20 au 26 décembre (le délai de 10 jours n'est pas vérifié). Dans ce cas, on dit faux à 15 000 jeunes, on casse la règle du directeur et on risque un signalement ou une perte de crédibilité auprès des organisateurs taggés.",
+    "amelioration": "Retirer « (Techno) » de Platurne, remplacer « 25 € » par « dès 25 € » (ou 25 à 35 € la soirée seule) et « 28,25 € » par « dès 28,25 € », régler le conflit de prix de L'Antre avec la source avant de publier, vérifier dans les posts du 20 au 26 décembre qu'aucune de ces sept soirées n'est déjà passée, joindre les affiches officielles pour les 9 visuels, puis republier. Garder le format commercial, mais en comparant les vrais résultats : les posts incontournables de fin décembre font 220 à 236 de portée, contre 636 pour le reel du 26, donc un test en reel brut sur le même contenu vaut la peine."
+   },
+   {
+    "id": "elias-rolland",
+    "nom": "Elias Rolland",
+    "pole": "redaction",
+    "poste": "Rédacteur",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les corrections du tour précédent n'ont pas été appliquées : « 25 € » du Réveillon du Bar Éphémère alors que la fiche donne 25 à 35 € pour la soirée seule, « 30 € » de CELESTE sans ses conditions (30 € avant 23h, 40 € ou 50 € ensuite), « 28,25 € » de Platurne présenté comme prix fixe et non comme prévente, et « (Techno) » toujours présent alors que styles_sur_la_fiche est vide et que styles_confirmes_par_la_source vaut false.",
+     "L'Antre annonce 11 € dans la légende et dans la fiche, alors que la description de la même fiche dit « Entrée gratuite ». Les deux informations ne peuvent pas être publiées ensemble : c'est exactement le genre d'information incohérente que la règle « aucune information inventée » interdit.",
+     "Le post est prévu sans visuels vérifiés (affiches officielles, pas de photos d'ambiance) et la vérification du délai de 10 jours par rapport aux posts des 20 au 26 décembre n'est pas faite. Sur le test des 15 000, la promesse est bonne et les comptes sont bien taguées, mais la fiabilité des prix et des styles ne tient pas encore."
+    ],
+    "risque": "Publier un post où le prix de L'Antre (11 € ou gratuit ?), celui du Réveillon et celui de CELESTE sont faux ou flous, avec un style « techno » non confirmé, c'est risquer des commentaires de déçus, des signalements de comptes taguées qui ne se reconnaissent pas, et une perte de confiance dans le compte @teufy_official. Le titre « Les soirées du Nouvel An » promet un agenda fiable, pas une approximation.",
+    "amelioration": "Avant publication : 1) mettre L'Antre à « entrée gratuite » ou à « 11 € » après relecture de la billetterie, en choisissant une seule version ; 2) écrire « à partir de 25 € » pour le Réveillon et « dès 28,25 € » pour Platurne ; 3) remplacer le prix de CELESTE par « 30 € avant 23h, 40 € ou 50 € ensuite » ou le retirer ; 4) retirer « (Techno) » de Platurne ; 5) joindre les affiches officielles de chaque soirée et vérifier qu'aucune des 7 soirées n'est passée dans les posts du 20 au 26 décembre ; 6) relancer la relecture avant de republier."
+   },
+   {
+    "id": "camille-lemoine",
+    "nom": "Camille Lemoine",
+    "pole": "data",
+    "poste": "Chef de pôle analyse des résultats",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le style « (Techno) » reste dans la ligne Platurne alors que styles_sur_la_fiche est vide, styles_confirmes_par_la_source est faux et la relecture est illisible. La règle du directeur interdit un style absent de la fiche, et la correction demandée au tour précedent n'a pas été appliquée.",
+     "Le prix du Réveillon du Bar Éphémère reste « 25 € » alors que la fiche donne une fourchette de 25 à 35 € pour la soirée seule. Platurne affiche « 28,25 € » sans « dès », alors que la fiche indique que c'est le prix de départ des préventes. Ces deux prix sont présentés comme des tarifs fixes, ce qui ne tient pas la promesse du post.",
+     "Le post a été monté sans vérifier la règle des 10 jours : le post du 20 décembre « Ça tape fort du 31 décembre au 16 janvier » (variante techno) pouvait déjà contenir Platurne et L'Antre. Les visuels ne sont pas joints au dossier, donc l'affiche officielle n'est pas vérifiée."
+    ],
+    "risque": "Publier tel quel expose Teufy à une promesse fausse (style et prix affichés sans source, prix « 25 € » présenté comme fixe alors que la fiche va jusqu'à 35 €), ce qui peut générer des réclamations de billetterie et nuire à la confiance de l'audience. Une répétition de soirée dans un post récent serait aussi visible par les abonnés qui ont déjà vu le 20 décembre.",
+    "amelioration": "Retirer « (Techno) » de la ligne Platurne, écrire « dès 28,25 € » pour Platurne et « de 25 à 35 € » pour le Réveillon du Bar Éphémère, puis vérifier dans les posts des 20 au 26 décembre qu'aucune de ces 7 soirées n'apparaît. Joindre les affiches officielles pour chaque soirée, et ne publier que si la vérification passe."
+   },
+   {
+    "id": "malik-meziane",
+    "nom": "Malik Meziane",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post viole la règle des sources : la soirée n°4 (L'Antre) affiche un prix de 11 € dans la légende alors que sa fiche n'en donne pas, et la n°5 (CELESTE) affiche 30 € alors que la relecture a marqué le prix comme absent de la source puis contredit; de plus, la légende cite « techno » pour Platurne et « club » pour Honey Club alors que styles_sur_la_fiche est vide et la source ne confirme pas le style.",
+     "Les corrections demandées au tour précédent ne sont pas appliquées : « (Techno) » reste sur Platurne, « 25 € » du Réveillon du Bar Éphémère n'est pas remplacé par la fourchette 25 à 35 €, le prix de Platurne n'est pas présenté comme « dès 28,25 € », et le prix de CELESTE n'est pas corrigé avec ses conditions.",
+     "Le titre « Les soirées du Nouvel An » est générique et la légende promet « Soirées à Nice, Cannes, Biot, Monaco et ailleurs » sans tenir compte de la fourchette de la fiche; à côté, la mention « Skyfall – Casino Royal » reprend un nom sans donner le genre réel (Hip-Hop et House), ce qui sort du cadre de la fiche. Aucune preuve visuelle (affiche officielle) n'est jointe au dossier, donc la lisibilité et la DA ne peuvent pas être validées."
+    ],
+    "risque": "Publier en l'état expose Teufy à une information fausse sur le prix et le style (règle du directeur : aucune information inventée), ce qui peut entraîner des plaintes des organisateurs et des lecteurs qui se déplacent pour un tarif qui n'existe pas. Le post risque aussi de ne pas passer le test des 15 000 personnes si les visuels sont des photos d'ambiance sans affiche officielle. Enfin, le libellé « 31 décembre au 1er janvier » est correct, mais la légende mentionne trop de lieux hors soirées listées.",
+    "amelioration": "Retirer le prix et le style des soirées 4 et 5 tant que la source ne les confirme pas, remplacer le prix du Réveillon par « dès 25 € » ou la fourchette 25 à 35 €, présenter Platurne comme « dès 28,25 € » sans « (Techno) », supprimer « club » et « Techno » de la légende, puis joindre une affiche officielle par soirée et vérifier que les dates ne se répètent pas dans les posts des 20 au 26 décembre, avant de republier."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le style « Techno » de Platurne et « club » d'Honey Club figurent dans la légende alors que la fiche ne les confirme pas (styles_sur_la_fiche vide, styles_confirmes_par_la_source à faux, relecture illisible). Ce sont des informations inventées, et la règle du directeur les interdit. Je les retire, et je ne les réintroduis que si la source les confirme.",
+     "Les prix ne tiennent pas la promesse : le Réveillon du Bar Éphémère est affiché à 25 € alors que la fiche indique 25 à 35 € la soirée seule, et Platurne à 28,25 € sans dire que c'est une prévente (« dès 28,25 € »). De plus, la fiche de L'Antre donne 11 € mais sa description dit « entrée gratuite », donc son prix est contradictoire et doit être retiré du post tant qu'il n'est pas tranché. Je demande aussi que les lignes des soirées sans prix sur la fiche n'affichent pas de prix.",
+     "Le test des 15 000 est mitigé : le titre « Les soirées du Nouvel An » est banal, sans accroche propre au 31 à Nice ou à Cannes, et la légende ne tient pas le genre annoncé (variante commerciale, mais des styles disparates). Par ailleurs, les posts « Ça tape fort du 31 décembre au 16 janvier » (20/12) et « Où sortir ce week-end » (25/12) ont peut-être déjà montré ces mêmes soirées : il faut vérifier le délai de 10 jours avant de republier. Les visuels ne sont pas joints au dossier, donc je ne peux pas valider la couverture : si elle reprend une affiche officielle, lumineuse, en corail ou crème, elle peut donner envie ; si elle est sombre ou terne, c'est un verdict corriger sans discussion."
+    ],
+    "risque": "Publier une légende avec des styles non confirmés et un prix contradictoire (L'Antre, Platurne, Bar Éphémère) expose Teufy à une information fausse sur une soirée réelle, à des plaintes des organisateurs et à une perte de crédibilité auprès des 15 000 jeunes ciblés ; si une soirée a déjà été montrée il y a moins de 10 jours, le post viole aussi la règle de répétition.",
+    "amelioration": "Retirer « (Techno) » et « club » ; présenter le Bar Éphémère en « 25 à 35 € la soirée seule » et Platurne en « dès 28,25 € en prévente » ; retirer le prix de L'Antre tant que la fiche n'est pas tranchée ; vérifier les posts du 20 au 26 décembre pour exclure toute soirée déjà passée ; joindre les affiches officielles (pas de photo d'ambiance seule), avec une couverture lumineuse aux couleurs crème et corail, puis republier."
+   }
+  ],
+  "debat": [
+   {
+    "id": "emma-pereira",
+    "repond_a": "elias-camara",
+    "argument": "Elias a raison sur « dès 28,25 € », mais ce n'est pas un simple ajustement de libellé. Le post contient encore « club » pour Honey Club, « (Techno) » pour Platurne et « 11 € » pour L'Antre alors que la fiche dit entrée gratuite. Tant que ces informations inventées ou contredites restent dans la légende, je maintiens refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "elias-camara",
+    "repond_a": "emma-pereira",
+    "argument": "Emma a raison sur le fond : la règle de non-invention ne se négocie pas, et les corrections du tour précédent n'ont pas été faites. Mais le format et l'angle sont récupérables en retirant les styles non confirmés et en précisant les prix. Je passe à corriger, à condition qu'aucune ligne ne parte avec « (Techno) » ou « club ».",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "florian-pereira",
+    "repond_a": "elias-camara",
+    "argument": "Elias pointe la faiblesse du format commercial, et je vais plus loin : 220 à 236 de portée avec zéro partage, contre 926 et 636 pour les reels. Le titre « Les soirées du Nouvel An » ne donne ni prix ni genre. Je maintiens refuser, car ce carrousel ne tient pas sa promesse et ne se justifie pas face au format vidéo qui tourne.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amira-ricci",
+    "repond_a": "solene-ricci",
+    "argument": "Solène a raison sur L'Antre : 11 € contre « Entrée gratuite » dans la fiche, c'est une information contredite par la source. Je pousse le même constat sur CELESTE : 30 € est marqué absent de la source par la relecture, sans les conditions de 23h. Le post doit retirer ces deux prix avant toute republication, donc je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "thomas-laurent",
+    "repond_a": "tom-benali",
+    "argument": "Tom a raison : le Réveillon du Bar Éphémère affiche 25 € alors que la fiche donne 25 à 35 € pour la soirée seule et 120 € avec dîner. Une seule correction suffit : « à partir de 25 € ». Je demande aussi de retirer « (Techno) » de Platurne. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "camille-lemoine",
+    "argument": "Camille a raison sur la règle des 10 jours : on ne peut pas la valider sans la liste complète des posts du 20 au 26 décembre. Le post « Ça tape fort » du 20 et les posts week-end des 24 et 25 peuvent contenir Platurne ou L'Antre. Je maintiens corriger, mais je ne publierai pas avant cette vérification.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "adam-ricci",
+    "repond_a": "justine-caron",
+    "argument": "Justine a raison sur le chevauchement possible avec le post du 20 décembre « Ça tape fort du 31 décembre au 16 janvier ». Ce point est bloquant tant qu'on ne l'a pas vérifié sosoir par soir. Je reste sur corriger : les prix et les styles se règlent en une passe, mais la répétition, elle, ne se corrige pas après publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "justine-caron",
+    "repond_a": "florian-pereira",
+    "argument": "Florian compare le carrousel à des reels qui ont fait 926 et 636, mais ces reels étaient des formats prêts, pas des listes d'incontournables. Comparer les deux n'est pas juste. Je maintiens refuser tant que « (Techno) » reste sous Platurne sans style confirmé par la source.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "rayan-dupuis",
+    "repond_a": "nina-amrani",
+    "argument": "Nina a raison sur l'incohérence des prix : Platurne à 28,25 € sans « dès », L'Antre à 11 € contre une entrée gratuite, Bar Éphémère à 25 € sans fourchette. Je demande aussi le retrait de « club » pour Honey Club. Je reste sur corriger, parce que les quatre corrections peuvent être faites avant republication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur les lignes sans prix confirmé : Honey Club, Skyfall et le Hyatt ont un prix null dans les données, donc aucun prix ne doit apparaître pour ces lignes. Je demande aussi le retrait du « (Techno) » réintroduit. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "thomas-laurent",
+    "argument": "Thomas a raison sur CELESTE : 30 € à plat alors que la fiche prévoit 30 € avant 23h, 40 € ou 50 € ensuite, et que la relecture indique prix absent de la source. Le post viole la règle du directeur sur les informations inventées. Je reste sur corriger, à condition de corriger ce prix et les autres avant republication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "solene-ricci",
+    "repond_a": "elias-rolland",
+    "argument": "Elias a raison de relever la contradiction de L'Antre : 11 € dans la fiche et « Entrée gratuite » dans la description. Publier les deux ensemble, c'est induire le public en erreur. Je maintiens refuser tant que cette ligne n'est pas tranchée et que les corrections déjà demandées restent non faites.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "thomas-nguyen",
+    "repond_a": "amira-ricci",
+    "argument": "Amira a raison sur CELESTE : le prix de 30 € est marqué absent de la source par la relecture, et les conditions ne sont pas indiquées. Ajouté au « club » sans source et au « (Techno) » non confirmé, cela fait trop d'informations inventées pour un post à 7 soirées. Je maintiens refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "tom-benali",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo insiste sur les relectures source_illisible, mais la relecture précise que ce n'est pas un motif de refus. Je ne suis pas d'accord pour dire que cela bloque le post. Je demande en revanche de vérifier la cohérence interne, notamment les 25 € et les 11 € contradictoires. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elias-rolland",
+    "repond_a": "malik-meziane",
+    "argument": "Malik a raison sur l'absence d'affiche officielle jointe : sans visuel vérifié, je ne peux pas valider qu'on montre le vrai sujet et non un nom seul. Je rejoins aussi son constat sur les lieux trop nombreux dans la légende. Je reste sur corriger, avec le visuel et les prix corrigés.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-lemoine",
+    "repond_a": "adam-ricci",
+    "argument": "Adam a raison sur les prix : 25 € et 28,25 € sont présentés comme fixes alors que la fiche donne une fourchette pour le Bar Éphémère et un tarif de prévente pour Platurne. Je reste sur corriger, car ce problème se règle en réécrivant deux lignes, mais il doit être réglé avant publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "malik-meziane",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison de retirer les styles non confirmés et de demander la fourchette réelle des prix. Sur la couverture, je ne peux pas valider sans voir l'affiche officielle : si elle est lumineuse en crème et corail, elle passe ; sinon, c'est un corriger sans discussion. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "emma-pereira",
+    "argument": "Emma a raison sur la liste des corrections non appliquées, mais un refus total n'est pas justifié : tout est corrigeable en une passe, sans réécrire le concept. Je demande le retrait de tout style non confirmé, la mise en « à partir de » du prix du Bar Éphémère, et le retrait du prix de L'Antre tant qu'il n'est pas tranché. Je reste sur corriger.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "tom-arnaud",
+    "mia-leroy",
+    "victor-meziane",
+    "laura-kaci",
+    "lilou-ba",
+    "nour-caron",
+    "anais-vidal",
+    "arthur-guerin",
+    "clara-belkacem",
+    "clement-diallo",
+    "quentin-rolland",
+    "nathan-lefevre",
+    "quentin-lemoine",
+    "ines-barbier",
+    "lucas-arnaud",
+    "ali-cohen"
+   ]
+  }
+ }
+]
