@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:pierre-marcus-2027-01-28@teufy
+DTSTAMP:20261230T133014Z
+DTSTART:20270128T193000Z
+DTEND:20270129T003000Z
+SUMMARY:Pierre Marcus
+LOCATION:Le Dix‑Huit\, 18 Boulevard Carabacel\, 06000 Nice
+DESCRIPTION:Infos : https://www.explorenicecotedazur.com/evenement/pierre-m
+ arcus/\nVia Teufy @teufy_official
+URL:https://www.explorenicecotedazur.com/evenement/pierre-marcus/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Pierre Marcus
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Pierre Marcus
+END:VALARM
+END:VEVENT
+END:VCALENDAR

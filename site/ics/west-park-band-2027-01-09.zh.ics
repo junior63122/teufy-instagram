@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:west-park-band-2027-01-09@teufy
+DTSTAMP:20261230T133014Z
+DTSTART:20270109T180000Z
+DTEND:20270109T230000Z
+SUMMARY:West Park Band
+LOCATION:Théâtre de La Tour\, 63 bd Gorbella\, 06100 Nice
+DESCRIPTION:详情 : https://www.explorenicecotedazur.com/evenement/west-pa
+ rk-band/\nVia Teufy @teufy_official
+URL:https://www.explorenicecotedazur.com/evenement/west-park-band/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : West Park Band
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : West Park Band
+END:VALARM
+END:VEVENT
+END:VCALENDAR
