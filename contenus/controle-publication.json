@@ -673,7 +673,7 @@
   },
   {
    "jour": "2026-12-31",
-   "le": "2026-12-31T17:11:45.054Z",
+   "le": "2026-12-31T17:12:35.007Z",
    "passages": [
     "09:19",
     "10:30",
@@ -684,7 +684,8 @@
     "14:42",
     "15:12",
     "16:13",
-    "17:11"
+    "17:11",
+    "17:12"
    ],
    "ok": [
     "libre : en ligne et conforme (https://www.instagram.com/p/DhnoQwLl1BS/)",
@@ -697,8 +698,7 @@
    "facebook": [
     "Facebook incontournables-commercial|2026-12-30 : relais désactivé (désactivé (config facebook.actif))",
     "Facebook libre|2026-12-31 : relais désactivé (désactivé (config facebook.actif))"
-   ],
-   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+   ]
   }
  ]
 }
