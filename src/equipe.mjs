@@ -136,6 +136,9 @@ export function dossierPost(p = {}, { resultats = [], relecture = lireRelecture(
   return { format: p.type, variante: p.variante, titre: p.titre, nb_images: nbImages, ...composition, video: !!p.video, legende: p.legende || '', soirees, ...(actus.length ? { actus_sources: actus } : {}),
     ...(comptes.length ? { comptes_instagram_verifies: comptes.map((h) => `@${h}`), note_comptes: "Comptes déjà vérifiés par le robot (existence et correspondance avec le lieu, l'organisateur ou l'artiste, via l'API Instagram). Les mentionner et les identifier est voulu (règle du directeur : taguer les comptes vérifiés) ; ne jamais demander de les retirer." } : {}),
     ...(p.corrections_appliquees?.length ? { corrections_demandees_au_tour_precedent: p.corrections_appliquees } : {}),
+    // 31/12/2026 (after movie du Nouvel An fourni par le directeur) : un post prêt sans fiche de soirée peut porter son contexte
+    // (origine de la vidéo, accord écrit du directeur, ce que la légende n'affirme pas) ; le comité reste libre de sa décision.
+    ...(p.contexte_comite ? { contexte_du_post: String(p.contexte_comite).slice(0, 800) } : {}),
     resultats_recents: resultats.slice(-8) };
 }
 

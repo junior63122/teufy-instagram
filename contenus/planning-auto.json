@@ -32,10 +32,10 @@
     },
     {
       "date": "2027-01-01",
-      "type": "bonplan",
-      "variante": "petits-prix",
-      "raison": "Décision du comité marketing simulé du 29/12/2026 (question premier-janvier-post) : pas de liste commerciale le vendredi 01/01 (lendemain du réveillon, listes des fêtes à 206-227 comptes) ; post léger « petits prix » à la place, la liste commerciale revient le vendredi 08/01 (calendrier habituel). Les soirées du 01/01 ne sont pas reprises le 02/01 (règle des 10 jours).",
-      "cree_le": "2026-12-29T19:55:00.000Z",
+      "type": "pret",
+      "variante": "2027-01-01-reel-nouvel-an",
+      "raison": "Demande écrite du directeur le 31/12/2026 : « Tu peux poster ce réel demain genre (after movie de la soirée du nouvel an on va dire) ». After movie à la place du post du jour (remplace le bon plan « petits prix » décidé par le comité le 29/12) ; le comité marketing simulé l’examine avec les autres posts préparés.",
+      "cree_le": "2026-12-31T13:00:00.000Z",
       "remplace": "post"
     }
   ],

@@ -152,6 +152,16 @@ export function misesRecentes(historique, n = 12) {
 // 3 colonnes, donc des colonnes entières de la même mise (crème toujours au milieu, une rangée entière sombre). Désormais :
 // jamais la même mise que la case de gauche ni celle du dessus (et, s'il y a assez de mises, aucune des 3 dernières),
 // jamais deux tons pareils côte à côte (clair, corail, couleur, sombre), puis la moins servie des 6 dernières cases.
+// 31/12/2026 (after movie du Nouvel An, réel prêt publié le 01/01) : un réel prêt peut fournir une couverture par mise
+// (couverture-<mise>.jpg) au lieu d'une seule couverture.jpg ; la mise est choisie le jour même avec la rotation de la grille
+// (la case de la veille n'est pas connue quand le réel est préparé). Renvoie { mise, fichier } ou null s'il n'y a aucune variante.
+export function couverturePret(fichiers = [], recentes = []) {
+  const parMise = Object.fromEntries(fichiers.map((f) => [String(f).match(/^couverture-([a-z-]+)\.jpe?g$/i)?.[1], f]).filter(([m]) => m && MISES.includes(m) && !m.startsWith('affiche')));
+  const mises = MISES.filter((m) => parMise[m]);
+  if (!mises.length) return null;
+  const mise = choisirMise(recentes, mises);
+  return { mise, fichier: parMise[mise] };
+}
 export const TON_MISE = { affiche: 'couleur', 'affiche-haut': 'couleur', cadre: 'clair', bandeau: 'corail', bas: 'sombre', haut: 'sombre', centre: 'sombre' };
 export function choisirMise(recentes, mises = MISES, eviter = null) {
   const age = (m) => { const i = recentes.indexOf(m); return i < 0 ? Infinity : i; };

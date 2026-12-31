@@ -27,7 +27,7 @@ import { TENDANCES, analyserComptes } from './tendances.mjs';
 import { buildModel, chooser, selectBest, eventFeatures, collect, hash, loadData } from './learn.mjs';
 import { filtrerCoherentes, controlePost, choixLibre, famillesRecentes } from './coherence.mjs';
 import { nomDiapo, titreFrais, titreApresRetrait } from './titres.mjs';
-import { BANQUE, BANQUE_VRAIES, LUMINEUSES, MISES_VRAIES, choisirMise, choisirPhoto, misesRecentes, photosRecentes, versVraies } from './photos.mjs';
+import { BANQUE, BANQUE_VRAIES, LUMINEUSES, MISES_VRAIES, choisirMise, choisirPhoto, couverturePret, misesRecentes, photosRecentes, versVraies } from './photos.mjs';
 import { lirePlan, ecrirePlan, engouements, planifierSuite, extrasDu, nettoyer, jourSource, replanifier, sectionRapport, SERIES, serieEnEchec } from './reactif.mjs';
 import { theme } from './theme.mjs';
 import { adresseVersionnee, servieIdentique, LOCAUX } from './medias-en-ligne.mjs';
@@ -845,10 +845,15 @@ async function prepare(slot, now, id) {
     if (meta.valide !== true) throw new Error(`Post prêt ${slot.variante} : pas encore validé par le directeur (publication.json « valide »).`);
     // Réel prêt (27/11/2026 : montage des vraies vidéos de soirée du Drive) : video.mp4 + couverture.jpg dans le dossier.
     if (existsSync(path.join(src, 'video.mp4'))) {
-      if (!existsSync(path.join(src, 'couverture.jpg'))) throw new Error(`Réel prêt ${slot.variante} : couverture.jpg manquante`);
+      // 31/12/2026 : une couverture par mise (couverture-<mise>.jpg), choisie ici avec la rotation de la grille (couverturePret).
+      const variante = existsSync(path.join(src, 'couverture.jpg')) ? null : couverturePret(readdirSync(src), misesRecentes([...AMORCE_PHOTOS, ...hist]));
+      if (!variante && !existsSync(path.join(src, 'couverture.jpg'))) throw new Error(`Réel prêt ${slot.variante} : couverture.jpg manquante`);
       const video = path.join(dir, 'pret-video.mp4'), cover = path.join(dir, 'pret-couverture.jpg');
-      await copyFile(path.join(src, 'video.mp4'), video); await copyFile(path.join(src, 'couverture.jpg'), cover);
+      await copyFile(path.join(src, 'video.mp4'), video); await copyFile(path.join(src, variante ? variante.fichier : 'couverture.jpg'), cover);
+      if (variante) console.log(`[${id}] couverture « ${variante.mise} » (rotation de la grille)`);
       pub = { video, couverture: cover, legende: readFileSync(path.join(src, 'legende.txt'), 'utf8').trim(), titre: meta.titre || slot.variante, photo: meta.photo || null, ia: meta.ia ?? false, rubrique: meta.rubrique || 'Soirées',
+        ...(variante || meta.mise ? { mise: variante ? variante.mise : meta.mise } : {}),
+        ...(typeof meta.contexte_comite === 'string' && meta.contexte_comite ? { contexte_comite: meta.contexte_comite } : {}),
         // 19/12/2026 : le réel du samedi est passé devant le comité sans ses fiches ; ses trois soirées, vérifiées sur leur source
         // officielle, ont été retirées de la légende. Comme pour les carrousels prêts, publication.json « soirees » va au comité.
         ...(Array.isArray(meta.soirees) && meta.soirees.length ? { soirees: meta.soirees } : {}) };
