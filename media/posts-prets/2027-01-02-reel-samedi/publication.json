@@ -1,0 +1,93 @@
+{
+  "_note": "Réel du samedi 02/01/2027 préparé le 31/12/2026 par la tâche programmée. Drive : aucune nouvelle vidéo depuis le 23/11 (contenus/drive.json), plans restants déjà écartés le 17/12 : vidéos libres de droits Mixkit. 9 plans jamais utilisés (ni dans les réels des 28/11, 05/12, 19/12, 26/12, ni dans l'after movie du 01/01), vérifiés à l'oeil sur 6 à 8 images chacun : de nuit ou en intérieur sous néons, vivants, aucun verre, bouteille, gobelet ni canette visible. Exclus à l'oeil : 46874 (cocktail bleu en main), 337 (verres en main), 333 et 339 (trop sombres, bar), 51295 et 40356 (chorégraphies hors soirée), 14106 et 48504 (flous ou sombres). Distinct de l'after movie du 01/01 : pas de lasers, pas de platines, pas de voiture ; d'abord des petits groupes d'amis qui dansent, puis la foule. Musique libre de droits Mixkit « Take this Higher » (Michael Ramir C., pop / parties, 123 BPM, Mixkit Stock Music Free License, https://mixkit.co/license/#musicFree, https://mixkit.co/free-stock-music/discover/take-this-higher-1012/), départ à 29,1 s (sur la reprise) ; différente de Friday Routine, House Vibez, House Fest, I Do! et A Game. Montage studio/montage/fete.py, 10,65 s, 1080x1920, phrase « Résolution 2027 : / sortir chaque samedi » (y 340). Couvertures DA sur vraie photo CC0 decors/vraies/fetes-12.jpg (cierges magiques, absente des 14 dernières cases ; l'after movie du 01/01 est sur potes-3), cinq mises préparées (bas, haut, centre, cadre, bandeau), choisie le jour même par la rotation de la grille (couverturePret) ; bouton lecture et pastille RÉEL ; vérifiées dans les grilles 3:4 et 9:16. Soirée de la légende confirmée le 31/12 sur sa page officielle lisible : bandoltourisme.fr (Soirées DJ, « Du 12/12/2026 au 02/01/2027, le samedi de 18h à 23h », quai Charles de Gaulle, « 3 espaces, 3 ambiances »). Absente des posts des 10 derniers jours (historique.json ; dernière mention le 19/12). Écartées : Le Crime au High Club (déjà dans le post du 29/12), Back To 2000 à l'OMA et Moussayon Baltaz'Art (Shotgun, page refusée au robot), Boka Club (source Instagram seulement, 429 ; site du club sans programme), Los Liiiicos, Saturday Night Fever et Dernière soirée avant fermeture (relevées sur un agrégateur, aucune page officielle lisible), Do Brasil (Instagram seulement). Une seule soirée : début janvier est creux et la liste techno du même jour couvre les clubs. Aucun compte tagué (pas de compte vérifié dans src/comptes.mjs). Pas de prix ni de style : absents de la fiche officielle.",
+  "titre": "Résolution 2027 : sortir chaque samedi",
+  "rubrique": "Samedi soir",
+  "photo": "vraies/fetes-12",
+  "ia": false,
+  "plans": [
+    {
+      "id": 46885,
+      "lien": "https://mixkit.co/free-stock-video/a-boy-and-a-girl-dancing-together-at-a-party-46885/",
+      "licence": "Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree)",
+      "contenu": "bande de potes qui danse en contre-plongée, lustre, lumière rose"
+    },
+    {
+      "id": 46876,
+      "lien": "https://mixkit.co/free-stock-video/girl-dancing-at-a-party-in-an-old-place-46876/",
+      "licence": "Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree)",
+      "contenu": "fille qui danse, lumière violette"
+    },
+    {
+      "id": 42301,
+      "lien": "https://mixkit.co/free-stock-video/two-girls-having-fun-and-dancing-42301/",
+      "licence": "Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree)",
+      "contenu": "deux copines qui dansent, néons bleus"
+    },
+    {
+      "id": 40369,
+      "lien": "https://mixkit.co/free-stock-video/group-of-hip-hop-dancers-40369/",
+      "licence": "Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree)",
+      "contenu": "filles qui dansent face caméra, lumière verte"
+    },
+    {
+      "id": 14084,
+      "lien": "https://mixkit.co/free-stock-video/crowd-jumping-at-the-concert-14084/",
+      "licence": "Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree)",
+      "contenu": "foule qui saute à contre-jour"
+    },
+    {
+      "id": 14085,
+      "lien": "https://mixkit.co/free-stock-video/crowd-cheering-at-the-concert-14085/",
+      "licence": "Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree)",
+      "contenu": "mains levées, lumière bleue"
+    },
+    {
+      "id": 33906,
+      "lien": "https://mixkit.co/free-stock-video/girl-dancing-on-a-dark-floor-under-colored-lights-33906/",
+      "licence": "Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree)",
+      "contenu": "silhouette qui danse sous les néons"
+    },
+    {
+      "id": 48513,
+      "lien": "https://mixkit.co/free-stock-video/front-of-a-concert-with-the-crowd-dancing-in-slow-48513/",
+      "licence": "Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree)",
+      "contenu": "mains levées au ralenti"
+    },
+    {
+      "id": 48506,
+      "lien": "https://mixkit.co/free-stock-video/silhouette-of-concert-crowd-waving-arms-and-jumping-48506/",
+      "licence": "Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree)",
+      "contenu": "foule bras levés sous les projecteurs (fin, 4 temps)"
+    }
+  ],
+  "musique": {
+    "titre": "Take this Higher",
+    "artiste": "Michael Ramir C.",
+    "id": 1012,
+    "lien": "https://mixkit.co/free-stock-music/discover/take-this-higher-1012/",
+    "licence": "Mixkit Stock Music Free License (https://mixkit.co/license/#musicFree)",
+    "depart_s": 29.09
+  },
+  "soirees": [
+    {
+      "name": "Soirées DJ du Village de Noël de Bandol",
+      "start": "2027-01-02T18:00:00+01:00",
+      "end": "2027-01-02T23:00:00+01:00",
+      "venue": "Quai Charles de Gaulle",
+      "city": "Bandol",
+      "address": "Quai Charles de Gaulle, 83150 Bandol",
+      "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
+      "price": null,
+      "tags": [
+        "DJ set"
+      ],
+      "description": "Page officielle de l'Office de tourisme de Bandol, lue le 31/12/2026 : « Tous les samedis du 12 décembre au 2 janvier, venez découvrir les soirées DJ au cœur du village de Noël ! 3 espaces, 3 ambiances, tout au long du quai de Gaulle de 18 h à 23 h. » ; « Du 12/12/2026 au 02/01/2027, le samedi de 18h à 23h. » Le 02/01 est donc la dernière date.",
+      "sources_officielles": [
+        "https://www.bandoltourisme.fr/agenda/soirees-dj/"
+      ]
+    }
+  ],
+  "contexte_comite": "Réel du samedi en vidéos libres de droits (Mixkit) : la phrase « Résolution 2027 : sortir chaque samedi » est une situation où l'on se reconnaît, pas un fait. Un seul fait d'agenda dans la légende : la dernière soirée DJ du village de Noël de Bandol (samedi 02/01, 18 h-23 h, quai Charles de Gaulle, 3 espaces, 3 ambiances), copiée de la page officielle de l'Office de tourisme de Bandol (fiche jointe). Aucun prix, aucun style, aucun tag.",
+  "valide": true,
+  "_valide": "Validé par Claude le 31/12/2026 (tous les droits donnés par le directeur le 10/12), après relecture de la vidéo (une image toutes les 0,5 s), des cinq couvertures et de la légende ; le comité marketing simulé contrôle de toute façon avant publication (pas de « publication_ordonnee »)."
+}
