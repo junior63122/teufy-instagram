@@ -1,5 +1,5 @@
 {
- "le": "2026-12-31T13:20:03.452Z",
+ "le": "2026-12-31T14:20:51.304Z",
  "jours": [
   {
    "date": "2026-12-31",
@@ -85,6 +85,15 @@
      "variante": "techno",
      "heure": "17 h 07",
      "suite": false,
+     "fait": false,
+     "lien": null
+    },
+    {
+     "id": "pret-2027-01-02-reel-samedi-suite",
+     "type": "pret",
+     "variante": "2027-01-02-reel-samedi",
+     "heure": "19 h 07",
+     "suite": true,
      "fait": false,
      "lien": null
     }
