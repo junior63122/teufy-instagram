@@ -1,0 +1,100 @@
+[
+ {
+  "post": {
+   "id": "planning",
+   "titre": "Planning de la semaine"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-31T09:19:41.650Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (groq : budget gardé ; gemini : budget gardé)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (groq : budget gardé ; gemini : budget gardé)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (groq : budget gardé ; gemini : budget gardé)"
+  },
+  "avis": [
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "erreur": "Aucune IA disponible (groq : budget gardé ; gemini : budget gardé)"
+   },
+   {
+    "id": "mehdi-saidi",
+    "nom": "Mehdi Saidi",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "erreur": "Aucune IA disponible (groq : budget gardé ; gemini : budget gardé)"
+   },
+   {
+    "id": "sabrina-colombo",
+    "nom": "Sabrina Colombo",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "erreur": "Aucune IA disponible (groq : budget gardé ; gemini : budget gardé)"
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "erreur": "Aucune IA disponible (groq : budget gardé ; gemini : budget gardé)"
+   },
+   {
+    "id": "laura-pereira",
+    "nom": "Laura Pereira",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "erreur": "Aucune IA disponible (groq : budget gardé ; gemini : budget gardé)"
+   },
+   {
+    "id": "clement-diallo",
+    "nom": "Clément Diallo",
+    "pole": "polemique",
+    "poste": "Chef de pôle experts polémique",
+    "erreur": "Aucune IA disponible (groq : budget gardé ; gemini : budget gardé)"
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "erreur": "Aucune IA disponible (groq : budget gardé ; gemini : budget gardé)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (groq : budget gardé ; gemini : budget gardé)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "antoine-ouali",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "solene-aubert",
+    "mehdi-saidi",
+    "sabrina-colombo",
+    "enzo-conti",
+    "laura-pereira",
+    "clement-diallo"
+   ]
+  }
+ }
+]

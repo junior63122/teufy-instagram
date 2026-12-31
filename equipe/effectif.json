@@ -189,8 +189,8 @@
     "verification"
    ],
    "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
-   "dernier_comite": "2026-12-30T11:51:06.852Z",
-   "comites": 392
+   "dernier_comite": "2026-12-31T09:19:41.650Z",
+   "comites": 393
   },
   {
    "id": "margaux-mendy",
@@ -243,8 +243,8 @@
     "da"
    ],
    "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
-   "dernier_comite": "2026-12-30T11:51:06.852Z",
-   "comites": 392
+   "dernier_comite": "2026-12-31T09:19:41.650Z",
+   "comites": 393
   },
   {
    "id": "florian-benali",
@@ -487,8 +487,8 @@
      "points": 0
     }
    ],
-   "dernier_comite": "2026-12-30T11:26:56.340Z",
-   "comites": 21,
+   "dernier_comite": "2026-12-31T09:19:41.650Z",
+   "comites": 22,
    "propositions": 1,
    "retenues": 0,
    "semaines_80": 0
@@ -1995,8 +1995,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-30T11:26:56.340Z",
-   "comites": 21,
+   "dernier_comite": "2026-12-31T09:19:41.650Z",
+   "comites": 22,
    "semaines_80": 0
   },
   {
@@ -2108,8 +2108,8 @@
      "points": 3
     }
    ],
-   "dernier_comite": "2026-12-30T11:39:25.863Z",
-   "comites": 23,
+   "dernier_comite": "2026-12-31T09:19:41.650Z",
+   "comites": 24,
    "semaines_80": 0
   },
   {
@@ -3402,8 +3402,8 @@
      "points": 3
     }
    ],
-   "dernier_comite": "2026-12-30T11:45:27.716Z",
-   "comites": 33,
+   "dernier_comite": "2026-12-31T09:19:41.650Z",
+   "comites": 34,
    "propositions": 1,
    "retenues": 1,
    "derniere_revue_fonctionnement": "2026-12-17",
@@ -4641,8 +4641,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-30T11:45:27.716Z",
-   "comites": 42,
+   "dernier_comite": "2026-12-31T09:19:41.650Z",
+   "comites": 43,
    "semaines_80": 0
   },
   {
@@ -5597,8 +5597,8 @@
    ],
    "propositions": 1,
    "retenues": 1,
-   "dernier_comite": "2026-12-30T11:39:25.863Z",
-   "comites": 23,
+   "dernier_comite": "2026-12-31T09:19:41.650Z",
+   "comites": 24,
    "semaines_80": 0
   },
   {
@@ -6241,8 +6241,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-30T11:39:25.863Z",
-   "comites": 48,
+   "dernier_comite": "2026-12-31T09:19:41.650Z",
+   "comites": 49,
    "semaines_80": 0
   },
   {
@@ -6427,8 +6427,8 @@
      "points": 3
     }
    ],
-   "dernier_comite": "2026-12-30T11:45:27.716Z",
-   "comites": 72,
+   "dernier_comite": "2026-12-31T09:19:41.650Z",
+   "comites": 73,
    "semaines_80": 0,
    "derniere_revue_site": "2026-12-22"
   },
@@ -7056,7 +7056,7 @@
     "agendas ouverts (OpenAgenda, DATAtourisme)"
    ],
    "statut": "actif",
-   "score": 53,
+   "score": 59,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -7078,12 +7078,25 @@
      "type": "prime-source",
      "texte": "source https://lupop.fr/sortir/departement/alpes-maritimes/clubbing : 2 soirée(s) publiée(s) sur le site",
      "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://lupop.fr/sortir/departement/alpes-maritimes/clubbing : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://beehiveevents.app/fr/evenements/nice : 12 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
    "derniere_revue_fonctionnement": "2026-12-21",
    "primes_sources": {
-    "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing": "2026-12-24"
+    "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing": "2026-12-31",
+    "https://beehiveevents.app/fr/evenements/nice": "2026-12-31"
    }
   },
   {
@@ -7111,7 +7124,7 @@
     "billetteries"
    ],
    "statut": "actif",
-   "score": 62,
+   "score": 74,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -7145,13 +7158,40 @@
      "type": "prime-source",
      "texte": "source https://www.le-mensuel.com/agenda/hyeres : 1 soirée(s) publiée(s) sur le site",
      "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://www.salsa06.com : 2 soirée(s) publiée(s) sur le site",
+     "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://www.le-mensuel.com/agenda/carros/ : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://www.le-mensuel.com/agenda/le-cannet/ : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://www.le-mensuel.com/agenda/toulon/ : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
    "derniere_revue_fonctionnement": "2026-12-25",
    "primes_sources": {
     "https://www.le-mensuel.com/agenda/hyeres": "2026-12-28",
-    "https://www.salsa06.com": "2026-12-24"
+    "https://www.salsa06.com": "2026-12-31",
+    "https://www.le-mensuel.com/agenda/carros/": "2026-12-31",
+    "https://www.le-mensuel.com/agenda/le-cannet/": "2026-12-31",
+    "https://www.le-mensuel.com/agenda/toulon/": "2026-12-31"
    }
   },
   {
@@ -7177,7 +7217,7 @@
     "liens des bios Instagram"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -7189,10 +7229,19 @@
     {
      "le": "2026-12-19",
      "quoi": "revue du fonctionnement : point refuse"
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://beehiveevents.app/fr/evenements/nice/musique-concerts : 13 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
-   "derniere_revue_fonctionnement": "2026-12-19"
+   "derniere_revue_fonctionnement": "2026-12-19",
+   "primes_sources": {
+    "https://beehiveevents.app/fr/evenements/nice/musique-concerts": "2026-12-31"
+   }
   },
   {
    "id": "kylian-bremond",
@@ -7217,7 +7266,7 @@
     "pages agenda des clubs"
    ],
    "statut": "actif",
-   "score": 68,
+   "score": 80,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -7263,6 +7312,30 @@
      "type": "prime-source",
      "texte": "source https://lupop.fr/sortir/departement/alpes-maritimes/techno : 5 soirée(s) publiée(s) sur le site",
      "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://lupop.fr/sortir/nice/techno : 3 soirée(s) publiée(s) sur le site",
+     "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://www.le-mensuel.com/agenda/cagnes-sur-mer/ : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://www.le-mensuel.com/agenda/frejus/ : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://www.le-mensuel.com/agenda/nice/ : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
@@ -7270,7 +7343,10 @@
     "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse": "2026-12-14",
     "https://my.weezevent.com/the-riviera-skate-balade": "2026-12-14",
     "https://lupop.fr/sortir/departement/alpes-maritimes/techno": "2026-12-28",
-    "https://lupop.fr/sortir/nice/techno": "2026-12-24"
+    "https://lupop.fr/sortir/nice/techno": "2026-12-31",
+    "https://www.le-mensuel.com/agenda/cagnes-sur-mer/": "2026-12-31",
+    "https://www.le-mensuel.com/agenda/frejus/": "2026-12-31",
+    "https://www.le-mensuel.com/agenda/nice/": "2026-12-31"
    },
    "derniere_revue_fonctionnement": "2026-12-26"
   },
@@ -7337,7 +7413,7 @@
     "agendas en ligne des villes"
    ],
    "statut": "actif",
-   "score": 68,
+   "score": 83,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -7383,13 +7459,47 @@
      "type": "prime-source",
      "texte": "source https://nouvelle-vague.com/ : 1 soirée(s) publiée(s) sur le site",
      "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://beehiveevents.app/fr/evenements/nice/decembre-2026 : 12 soirée(s) publiée(s) sur le site",
+     "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://www.le-mensuel.com/agenda/cannes/ : 2 soirée(s) publiée(s) sur le site",
+     "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://www.le-mensuel.com/agenda/grasse/ : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://www.le-mensuel.com/agenda/sainte-maxime/ : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
+    },
+    {
+     "le": "2026-12-31",
+     "type": "prime-source",
+     "texte": "source https://lupop.fr/sortir/nice : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
    "primes_sources": {
     "https://nouvelle-vague.com/": "2026-12-26",
     "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse": "2026-12-14",
-    "https://beehiveevents.app/fr/evenements/nice/decembre-2026": "2026-12-24"
+    "https://beehiveevents.app/fr/evenements/nice/decembre-2026": "2026-12-31",
+    "https://www.le-mensuel.com/agenda/cannes/": "2026-12-31",
+    "https://www.le-mensuel.com/agenda/grasse/": "2026-12-31",
+    "https://www.le-mensuel.com/agenda/sainte-maxime/": "2026-12-31",
+    "https://lupop.fr/sortir/nice": "2026-12-31"
    },
    "derniere_revue_fonctionnement": "2026-12-22"
   },
@@ -7447,8 +7557,8 @@
     }
    ],
    "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)",
-   "dernier_comite": "2026-12-30T11:51:06.852Z",
-   "comites": 387
+   "dernier_comite": "2026-12-31T09:19:41.650Z",
+   "comites": 388
   }
  ]
 }
