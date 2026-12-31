@@ -1,5 +1,5 @@
 {
- "le": "2026-12-31T07:12:31.220Z",
+ "le": "2026-12-31T13:09:12.868Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -154,17 +154,17 @@
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 27,
+   "soirees": 26,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 15,
+   "soirees": 14,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
-   "http": 200,
-   "soirees": 17,
+   "http": 502,
+   "soirees": 0,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
@@ -174,12 +174,12 @@
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 13,
+   "soirees": 15,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
    "http": 200,
-   "soirees": 22,
+   "soirees": 23,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/saint-tropez/parties": {
@@ -245,9 +245,7 @@
    "mesure": "fiches de soirées de la Côte"
   },
   "https://www.panda-events.com/agenda/": {
-   "http": 200,
-   "soirees": 17,
-   "mesure": "fiches de soirées de la Côte"
+   "erreur": "fetch failed"
   },
   "https://www.explorenicecotedazur.com/evenements/agenda-de-tous-les-evenements/": {
    "http": 200,
@@ -256,27 +254,27 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-30T11:21:17.564Z",
-  "lus": 42,
+  "maj": "2026-12-31T07:28:04.295Z",
+  "lus": 41,
   "avec_soirees": 1,
   "total": 52
  },
  "donnees": {
-  "semaine": 116,
+  "semaine": 118,
   "sans_heure": 11,
   "sans_prix": 39,
-  "sans_affiche": 26,
+  "sans_affiche": 28,
   "sans_billetterie": 6,
   "par_ville": {
-   "Cannes": 11,
+   "Cannes": 12,
+   "Toulon": 13,
+   "Monaco": 9,
    "Nice": 49,
    "Hyères": 2,
-   "Toulon": 12,
    "Fréjus": 5,
    "Paris": 1,
    "Mandelieu-la-Napoule": 4,
    "Mougins": 1,
-   "Monaco": 9,
    "Roquebrune-sur-Argens": 1,
    "Valberg": 1,
    "Carqueiranne": 1,
@@ -298,9 +296,9 @@
   }
  },
  "images": {
-  "total": 128,
+  "total": 143,
   "sans_image": 30,
-  "dans_7_jours": 11
+  "dans_7_jours": 10
  },
  "sites_lieux": {
   "verifies": 276,
@@ -310,19 +308,19 @@
  "alertes": [
   {
    "sujet": "Sources",
-   "detail": "17 source(s) sans soirée lue : https://shotgun.live/fr/cities/nice (429) ; https://www.eventbrite.fr/d/france--nice/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/parties/ (405) ; https://www.eventbrite.fr/d/france--cannes/parties/ (405) ; https://www.eventbrite.fr/d/france--antibes/nightlife/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/nightlife/ (405) ; https://www.eventbrite.fr/d/france--toulon/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/music--events/ (405) ; https://www.eventbrite.fr/d/france--cannes/music--events/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/music--events/ (405) ; https://www.eventbrite.fr/d/france--saint-tropez/events/ (405) ; https://www.eventbrite.fr/d/france--frejus/events/ (405) ; https://www.eventbrite.fr/d/france--toulon/music--events/ (405) ; https://xceed.me/fr/cannes/events (200) ; https://xceed.me/fr/monaco/venue/lillys-club-monte-carlo (200) "
+   "detail": "19 source(s) sans soirée lue : https://shotgun.live/fr/cities/nice (429) ; https://www.eventbrite.fr/d/france--nice/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/parties/ (405) ; https://www.eventbrite.fr/d/france--cannes/parties/ (405) ; https://www.eventbrite.fr/d/france--antibes/nightlife/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/nightlife/ (405) ; https://www.eventbrite.fr/d/france--toulon/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/music--events/ (405) ; https://www.eventbrite.fr/d/france--cannes/music--events/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/music--events/ (405) ; https://www.eventbrite.fr/d/france--saint-tropez/events/ (405) ; https://www.eventbrite.fr/d/france--frejus/events/ (405) ; https://www.eventbrite.fr/d/france--toulon/music--events/ (405) ; https://allevents.in/antibes/parties (502) ; https://xceed.me/fr/cannes/events (200) ; https://xceed.me/f"
   },
   {
    "sujet": "Images",
-   "detail": "11 soirée(s) des 7 prochains jours sans affiche ni photo : Al Vince à Perlone (Perlone, 2026-12-30) ; Réveillon de la Saint Sylvestre (Front de neige du Garibeuil, 2026-12-31) ; Réveillon 2026 – FENUA FOOD (FENUA FOOD By Te Aki, 2026-12-31) ; Réveillon du Nouvel An (Magnolia Café, 2026-12-31) ; Réveillon du Nouvel An au Port Hercule (Port Hercule, 2026-12-31) ; Happy New Year (Les Incompris, 2026-12-31) ; La Mescla 2027 - Le 31 En Lieu Secret (Lieu secret, 2026-12-31) ; Réveillon du Nouvel An : dîner 5 services & DJ set (6 quai Antoine Ier, 2026-12-31) ; Soirée du 31 décembre au BDA Bar (13 Rue Cassini 06300 Nice, 2026-12-31) ; Flower Power · Nouvel An (Podium Bistrot Festif, 2026-12-31) ; DAY ONE - Maison Albar - Le Victoria (Maison Albar – Le Victoria, 2027-01-01)"
+   "detail": "10 soirée(s) des 7 prochains jours sans affiche ni photo : Réveillon de la Saint Sylvestre (Front de neige du Garibeuil, 2026-12-31) ; Réveillon 2026 – FENUA FOOD (FENUA FOOD By Te Aki, 2026-12-31) ; Réveillon du Nouvel An (Magnolia Café, 2026-12-31) ; Réveillon du Nouvel An au Port Hercule (Port Hercule, 2026-12-31) ; Happy New Year (Les Incompris, 2026-12-31) ; La Mescla 2027 - Le 31 En Lieu Secret (Lieu secret, 2026-12-31) ; Réveillon du Nouvel An : dîner 5 services & DJ set (6 quai Antoine Ier, 2026-12-31) ; Soirée du 31 décembre au BDA Bar (13 Rue Cassini 06300 Nice, 2026-12-31) ; Flower Power · Nouvel An (Podium Bistrot Festif, 2026-12-31) ; DAY ONE - Maison Albar - Le Victoria (Maison Albar – Le Victoria, 2027-01-01)"
   },
   {
    "sujet": "Relecture",
-   "detail": "4 soirée(s) contredite(s) par leur source (date ou lieu : retirées ; prix, heure ou style : champ retiré) : NEW YEAR'S EVE 2026 – Twiga Monte Carlo (2027-01-01) ; NEW YEAR FAST PASS HIGH CLUB (2026-12-31) ; CELESTE — New Year’s Eve · Monaco (2026-12-31) ; Club Francis Key (2026-12-30)"
+   "detail": "6 soirée(s) contredite(s) par leur source (date ou lieu : retirées ; prix, heure ou style : champ retiré) : Soirée du Réveillon avec Repas & DJ KLN'S au Studio 87 (2026-12-31) ; RÉVEILLON 2027 – Dîner Royal & Soirée Orientale (2026-12-31) ; NEW YEAR'S EVE 2026 – Twiga Monte Carlo (2027-01-01) ; NEW YEAR FAST PASS HIGH CLUB (2026-12-31) ; CELESTE — New Year’s Eve · Monaco (2026-12-31) ; Club Francis Key (2026-12-30)"
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-31T07:16:29.486Z",
+  "maj": "2026-12-31T13:15:08.997Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
@@ -361,7 +359,7 @@
     "nom": "Que faire à Nice en décembre 2026 ? | BeeHive",
     "type": "recherche-web",
     "soirees": 15,
-    "soirees_publiees": 12,
+    "soirees_publiees": 15,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -385,7 +383,7 @@
     "nom": "Cagnes-sur-Mer",
     "type": "page-voisine",
     "soirees": 10,
-    "soirees_publiees": 1,
+    "soirees_publiees": 3,
     "trouvee_par": "Kylian Brémond"
    },
    {
@@ -393,7 +391,7 @@
     "nom": "Cannes",
     "type": "page-voisine",
     "soirees": 9,
-    "soirees_publiees": 2,
+    "soirees_publiees": 4,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -409,7 +407,7 @@
     "nom": "Fréjus",
     "type": "page-voisine",
     "soirees": 6,
-    "soirees_publiees": 1,
+    "soirees_publiees": 2,
     "trouvee_par": "Kylian Brémond"
    },
    {
@@ -417,7 +415,7 @@
     "nom": "Grasse",
     "type": "page-voisine",
     "soirees": 6,
-    "soirees_publiees": 1,
+    "soirees_publiees": 2,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -425,7 +423,7 @@
     "nom": "Le Cannet",
     "type": "page-voisine",
     "soirees": 12,
-    "soirees_publiees": 1,
+    "soirees_publiees": 4,
     "trouvee_par": "Hugo Mercadier"
    },
    {
@@ -433,7 +431,7 @@
     "nom": "Nice",
     "type": "page-voisine",
     "soirees": 7,
-    "soirees_publiees": 1,
+    "soirees_publiees": 2,
     "trouvee_par": "Kylian Brémond"
    },
    {
@@ -441,7 +439,7 @@
     "nom": "Sainte-Maxime",
     "type": "page-voisine",
     "soirees": 8,
-    "soirees_publiees": 1,
+    "soirees_publiees": 3,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -449,7 +447,7 @@
     "nom": "Toulon",
     "type": "page-voisine",
     "soirees": 9,
-    "soirees_publiees": 1,
+    "soirees_publiees": 2,
     "trouvee_par": "Hugo Mercadier"
    },
    {
@@ -457,7 +455,7 @@
     "nom": "Nice",
     "type": "page-voisine",
     "soirees": 2,
-    "soirees_publiees": 1,
+    "soirees_publiees": 2,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -465,7 +463,7 @@
     "nom": "Nice",
     "type": "page-voisine",
     "soirees": 15,
-    "soirees_publiees": 12,
+    "soirees_publiees": 15,
     "trouvee_par": "Clara Delorme"
    },
    {
@@ -473,14 +471,30 @@
     "nom": "Musique &amp; concerts",
     "type": "page-voisine",
     "soirees": 16,
-    "soirees_publiees": 13,
+    "soirees_publiees": 16,
     "trouvee_par": "Sarah Benali"
+   },
+   {
+    "url": "https://beehiveevents.app/fr/evenements/cannes",
+    "nom": "Cannes",
+    "type": "page-voisine",
+    "soirees": 18,
+    "soirees_publiees": 15,
+    "trouvee_par": "Kylian Brémond"
+   },
+   {
+    "url": "https://beehiveevents.app/fr/evenements/saint-tropez",
+    "nom": "Saint-Tropez",
+    "type": "page-voisine",
+    "soirees": 16,
+    "soirees_publiees": 15,
+    "trouvee_par": "Bilal Haddouche"
    }
   ],
-  "rejetees": 306,
-  "a_retester": 9,
-  "candidats_restants": 33,
-  "pistes_en_attente": 34,
+  "rejetees": 309,
+  "a_retester": 10,
+  "candidats_restants": 29,
+  "pistes_en_attente": 33,
   "recherches_restantes": 270,
   "exclues_mentions": 0,
   "ingenieurs": [
@@ -492,28 +506,28 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-31T07:16:29.486Z",
+   "le": "2026-12-31T13:15:08.997Z",
    "testes": 25,
-   "nouvelles": 8,
+   "nouvelles": 6,
    "activees": 2,
-   "rejetees": 6,
-   "a_retester": 0,
-   "soirees_en_plus": 143,
+   "rejetees": 3,
+   "a_retester": 1,
+   "soirees_en_plus": 177,
    "sites_explores": 6,
-   "pistes_trouvees": 1,
+   "pistes_trouvees": 5,
    "requetes": 0,
    "exclues_mentions": 0
   }
  },
  "relecture": {
-  "maj": "2026-12-31T07:17:24.309Z",
-  "soirees_a_venir": 140,
-  "relues_ce_passage": 7,
+  "maj": "2026-12-31T13:16:19.009Z",
+  "soirees_a_venir": 145,
+  "relues_ce_passage": 29,
   "soirees": {
-   "source_illisible": 147,
-   "confirmee": 33,
+   "source_illisible": 153,
+   "confirmee": 36,
    "non_confirmee": 2,
-   "contredite": 3,
+   "contredite": 5,
    "corrigee": 1
   },
   "actus": {
@@ -522,10 +536,10 @@
    "confirmee": 1
   },
   "manquants": {
-   "prix": 66,
-   "affiche": 39,
-   "billetterie": 49,
-   "heure": 27
+   "prix": 70,
+   "billetterie": 52,
+   "affiche": 41,
+   "heure": 29
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -534,6 +548,24 @@
    "Yanis Boudjema"
   ],
   "contradictions": [
+   {
+    "nom": "Soirée du Réveillon avec Repas & DJ KLN'S au Studio 87",
+    "jour": "2026-12-31",
+    "statut": "contredite",
+    "details": {
+     "annulation": "suspendue"
+    },
+    "par": "Mélissa Ferrand (Relectrice)"
+   },
+   {
+    "nom": "RÉVEILLON 2027 – Dîner Royal & Soirée Orientale",
+    "jour": "2026-12-31",
+    "statut": "contredite",
+    "details": {
+     "annulation": "suspendue"
+    },
+    "par": "Mélissa Ferrand (Relectrice)"
+   },
    {
     "nom": "NEW YEAR'S EVE 2026 – Twiga Monte Carlo",
     "jour": "2027-01-01",
@@ -572,7 +604,7 @@
       "house"
      ]
     },
-    "par": "Théo Vasseur (Relecteur)"
+    "par": "Mélissa Ferrand (Relectrice)"
    },
    {
     "nom": "Club Francis Key",
@@ -591,10 +623,9 @@
    {
     "nom": "New Year’s Eve x Nayaclub Cannes",
     "jour": "2026-12-31",
-    "lieu": "Naya Club Cannes, Cannes",
+    "lieu": "15 Rue des Frères Pradignac, Cannes",
     "manque": [
      "prix",
-     "affiche",
      "billetterie"
     ]
    },
@@ -680,6 +711,25 @@
     "lieu": "Hyatt Regency Palais de la Méditerranée, Nice",
     "manque": [
      "prix"
+    ]
+   },
+   {
+    "nom": "Barracuda New Year Party 2027",
+    "jour": "2026-12-31",
+    "lieu": "Carré d’Or, Cannes",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Nouvel An au Cafetoulonnais",
+    "jour": "2026-12-31",
+    "lieu": "Cafetoulonnais, Toulon",
+    "manque": [
+     "affiche",
+     "billetterie"
     ]
    },
    {
@@ -785,15 +835,6 @@
     "lieu": "Club Sonore, Nice",
     "manque": [
      "prix"
-    ]
-   },
-   {
-    "nom": "Barracuda Cannes - New Year Party",
-    "jour": "2026-12-31",
-    "lieu": "Carré d’Or, Cannes",
-    "manque": [
-     "prix",
-     "billetterie"
     ]
    },
    {
@@ -925,14 +966,6 @@
     "lieu": "Le Kosma, Nice",
     "manque": [
      "heure"
-    ]
-   },
-   {
-    "nom": "HONEY CLUB - NEW YEAR PARTY",
-    "jour": "2026-12-31",
-    "lieu": "Honey Club, Juan-les-Pins",
-    "manque": [
-     "prix"
     ]
    }
   ]
