@@ -38,6 +38,7 @@
 // 14. Jeux, dîners et musique d'ambiance qui finissent tôt (sortieHorsSoiree) : hors de l'agenda.
 // 15. Domaines inexistants (liens-morts.json « domaines », highclubnice.com) : jamais un lien ; doublons sans heure fusionnés
 //     seulement avec le même lieu ou trois mots propres en commun.
+import { zoneDeLaSource } from './zone-source.mjs';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { spectacleSansStyle } from './genres.mjs';
@@ -1544,6 +1545,9 @@ export function filtrerActus(actus = [], { retirees = [], now = null } = {}) {
       if ((horsSoiree(e) && !SOIREE.test(tete)) || TOUJOURS_HORS.test(tete) || HORS_ACTU.test(tete)) { ecarte('pas une soirée'); continue; }
       if (HORS_NUIT_ACTU.test(titre) && !SOIREE.test(titre)) { ecarte('pas la nuit'); continue; }
       if (/^france$/i.test(String(a0.ville || '').trim()) || HORS_ZONE_ACTU.test(`${a0.ville || ''} ${titre}`)) { ecarte('hors zone'); continue; }
+      // 31/12/2026 (actus Bringue « à La Nuit Paris », « club parisien », « Parisiennes ») : texte qui cite une ville, des habitants ou
+      // un lieu hors zone sans aucune commune de la zone (src/zone-source.mjs).
+      if (zoneDeLaSource(tout).verdict === 'hors') { ecarte('hors zone'); continue; }
     } else if (!NUIT_PRATIQUE.test(tout)) { ecarte('pas la nuit'); continue; }
     if (ALCOOL_ACTU.test(tout) || OFFRE_ALCOOL.test(tout)) { ecarte('alcool mis en avant'); continue; }
     if (URGENCE.test(titre) || URGENCE.test(sansAccent(titre))) { ecarte('fausse rareté dans le titre'); continue; }

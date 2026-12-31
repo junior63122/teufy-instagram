@@ -802,7 +802,10 @@ async function prepare(slot, now, id) {
     if (!val('fixtures')) await enrich(list.slice(0, 60), { debugDir });
     // Soirées trouvées sur le web : gardées seulement si leur page les confirme (ou très fiables).
     // Posts : soirées fiables ET pertinentes pour les 17-30 ans (le site, lui, recense plus large).
-    return list.filter((e) => e.source !== 'web' || (!e.douteux && (e.verifie || (e.confiance ?? 0) >= 0.85) && (e.public_cible ?? 1) >= (config.recherche_web?.pertinence_min ?? 0.5))).filter(pred)
+    // 31/12/2026 (« Girls Night Bringue », Paris, publiée à Nice) : une fiche dont la source n'atteste pas la zone, ou prouve une ville
+    // hors zone (src/zone-source.mjs, marques posées par la collecte et par enrich), n'entre jamais dans un post.
+    return list.filter((e) => !e.hors_zone && !e.ville_non_attestee && !e._jour_contredit)
+      .filter((e) => e.source !== 'web' || (!e.douteux && (e.verifie || (e.confiance ?? 0) >= 0.85) && (e.public_cible ?? 1) >= (config.recherche_web?.pertinence_min ?? 0.5))).filter(pred)
       .filter((e) => !dejaMontree(e, hist, now)) // directeur, 10/12/2026 : jamais la même soirée dans deux posts à quelques jours d'écart
       .filter((e) => !lieuAConfirmer(e) && !estConcertAssis(e)); // 17/12/2026 (comité) : un concert en salle n'entre pas dans un post de soirées. 16/12/2026 : comité refusé 4 fois (« Nice (lieu à confirmer) ») : un lieu non confirmé n'entre pas dans un post
   };

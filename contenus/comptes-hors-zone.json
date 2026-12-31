@@ -1,0 +1,30 @@
+{
+ "_note": "Comptes Instagram de lieux hors de la zone couverte (Côte d'Azur, Monaco, Var), relus à la main. Une soirée dont la source tague un de ces comptes n'est jamais classée sur la Côte (src/zone-source.mjs). Ajouter un compte seulement avec sa preuve (bio, adresse, post relu).",
+ "comptes": {
+  "la.nuit.paris": {
+   "ville": "Paris",
+   "preuve": "bio du compte (contenus/comptes-verifies.json, lue le 27/12/2026) : « 8 boulevard de la Madeleine Paris 9e » ; post @bringue_party Dgx2v7qIG3a relu au contrôle du 31/12/2026",
+   "le": "2026-12-31"
+  },
+  "lerafiot_club": {
+   "ville": "Strasbourg",
+   "preuve": "post @bringue_party DhdABJ2FvNr relu au contrôle du 31/12/2026 (« Strasbourgeoises », lieu à Strasbourg)",
+   "le": "2026-12-31"
+  },
+  "concordeatlantique": {
+   "ville": "Paris",
+   "preuve": "post @bringue_party Dgf0ubeiCDd relu au contrôle du 31/12/2026 (« Parisiennes », lieu à Paris)",
+   "le": "2026-12-31"
+  },
+  "nemes.reims": {
+   "ville": "Reims",
+   "preuve": "bio du compte (contenus/comptes-verifies.json) : « Les Docks Rémois, rue Honoré Gantheaume, 51450 Bétheny » ; retiré de contenus/comptes-lieux.json le 31/12/2026 (clé « nemes »)",
+   "le": "2026-12-31"
+  },
+  "diezewarehouse": {
+   "ville": "Montpellier",
+   "preuve": "bio du compte (contenus/comptes-verifies.json) : « 📍 Montpellier », programme avec @je_dis_techno.mtp ; autre soirée du lieu notée à Montpellier (post DgIVeOPjeSW)",
+   "le": "2026-12-31"
+  }
+ }
+}

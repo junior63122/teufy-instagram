@@ -15,6 +15,7 @@ import { fileURLToPath } from 'node:url';
 import * as LLM from './llm.mjs';
 import { hash } from './learn.mjs';
 import { dateParis } from './dates.mjs';
+import { controlerFicheReseau, zoneDeLaSource } from './zone-source.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const VUS = path.join(ROOT, 'contenus', 'veille-vus.json');
@@ -163,6 +164,9 @@ export async function rattraperActus({ config, ia = LLM, now = new Date(), log =
         system: `Tu écris une courte actu pour le site d'un guide des soirées de la Côte d'Azur (17-30 ans), en français simple. N'utilise QUE les faits présents dans le texte de la page fournie : aucun chiffre, date, nom ou lieu qui n'y figure pas. Ne mets jamais l'alcool en avant (cocktails, bouteilles), n'écris pas de pseudo Instagram (@...) mais le nom lisible, et n'invente pas de public visé. Si la page ne confirme pas l'information, ou si l'événement est déjà passé (nous sommes le ${now.toISOString().slice(0, 10)}), confirme = false.`,
         prompt: `Information repérée : ${x.titre}\nRésumé : ${x.resume || x.angle || ''}\nSource : ${x.source}\n\nTexte de la page :\n${texte}\n\nÉcris : un titre (70 caractères au plus), un chapô d'une phrase, 2 à 4 paragraphes courts (ce qui se passe, quand, où, pour qui, comment y aller ou réserver si la page le dit), la ville.` });
       const ok = a && a.confirme === true && a.titre && a.chapo && Array.isArray(a.paragraphes) && a.paragraphes.filter((p) => String(p).trim().length > 40).length >= 2;
+      // 31/12/2026 : une annonce dont la source (texte de partage du post) cite une ville ou un lieu hors zone sans commune de la zone
+      // n'est jamais une actu de la Côte (sans IA).
+      if (ok && x.type !== 'actu' && /instagram\.com|facebook\.com/i.test(x.source) && zoneDeLaSource(texte.slice(0, 1500)).verdict === 'hors') { x.actu_refusee = 'hors zone (source)'; log(`Actus : « ${x.titre} » hors zone d'après sa source, pas publiée.`); continue; }
       if (!ok) { x.actu_refusee = 'non confirmée par la source'; log(`Actus : « ${x.titre} » non confirmée par sa source, pas publiée.`); continue; }
       actus.push({ cle: String(x.id), date: x.ajout || now.toISOString(), ajout: now.toISOString(), type: x.type, importance: x.importance, source: x.source, image: '', titre: a.titre, chapo: a.chapo, paragraphes: a.paragraphes.slice(0, 4), ville: a.ville });
       n++; log(`Actus : article ajouté (rattrapage) : « ${a.titre} ».`);
@@ -254,6 +258,10 @@ Pour chaque point : titre, date et heure de publication, URL de la source la plu
     try {
       const { lireCache, fusionner, FICHIER_CACHE } = await import('./recherche.mjs');
       const cacheEv = lireCache();
+      const codePost = (u) => String(u || '').match(/instagram\.com\/(?:[a-z0-9._]+\/)?(?:p|reel)\/([A-Za-z0-9_-]+)/i)?.[1] || '';
+      const postDe = (u) => { const c = codePost(u); return c ? posts.find((p) => codePost(p.lien) === c) || null : null; };
+      const sujetsDe = new Map(sujets.flatMap((x) => (x.soirees || []).map((e) => [e.nom?.trim(), x])));
+      const sujetDe = (f) => sujetsDe.get(f.name);
       const ajouts = sujets.filter((x) => x.source_officielle && /^https?:\/\//.test(x.source_url)).flatMap((x) => (x.soirees || []).map((e) => ({ e, x })))
         .filter(({ e }) => { const t = dateParis(e.debut, { dateSeule: 'minuit' }).getTime(); return e.nom && e.lieu && !isNaN(t) && t > now.getTime() && t < now.getTime() + 120 * 864e5; })
         .map(({ e, x }) => ({
@@ -265,7 +273,15 @@ Pour chaque point : titre, date et heure de publication, URL de la source la plu
           // Nice) : jamais assez sûr pour les posts (0,85) ; le site ne la montre que si l'affiche lue confirme la date.
           confiance: 0.8, accroche: e.accroche && e.accroche.length <= 120 && !/—/.test(e.accroche) ? e.accroche : '',
           instagram: (x.comptes_instagram || []).map((h) => String(h).replace(/^@/, '').toLowerCase()).filter((h) => /^[a-z0-9._]{2,30}$/.test(h)).slice(0, 3),
-        }));
+        }))
+        // 31/12/2026 (« Girls Night Bringue » placée « Bringue, Nice » le vendredi 1er : le post de @bringue_party annonçait SAMEDI 2
+        // JANVIER à @la.nuit.paris) : chaque soirée est relue, sans IA, contre la légende du post d'où elle vient (src/zone-source.mjs).
+        // Ville ou lieu hors zone, ou rien qui atteste la zone : écartée ; jour de la semaine contredit : date de la source reprise.
+        .flatMap((f) => { const p = postDe(f.url) || postDe(sujetDe(f)?.source_url); if (!p) return [f];
+          const r = controlerFicheReseau(f, p.texte, { comptes: [p.compte] });
+          if (!r.fiche) { log(`Veille : « ${f.name} » écartée de l'agenda (${r.raison}).`); return []; }
+          if (r.fiche._jour_corrige) log(`Veille : « ${f.name} » : date reprise de la source (${r.fiche._jour_corrige}).`);
+          return [r.fiche]; });
       if (ajouts.length && cacheEv.evenements) {
         const avant = cacheEv.evenements.length;
         cacheEv.evenements = fusionner([...cacheEv.evenements, ...ajouts]);
@@ -277,8 +293,14 @@ Pour chaque point : titre, date et heure de publication, URL de la source la plu
     // Rubrique « Actus » du site : sujets sourcés et assez importants, expliqués simplement.
     const ACTUS = path.join(ROOT, 'contenus', 'actus.json');
     const actus = lire(ACTUS, []);
+    const codeP = (u) => String(u || '').match(/instagram\.com\/(?:[a-z0-9._]+\/)?(?:p|reel)\/([A-Za-z0-9_-]+)/i)?.[1] || '';
     for (const s of sujets.filter((x) => x.importance >= (V.seuil_site ?? 60) && x.source_officielle && /^https?:\/\//.test(x.source_url) && x.article?.paragraphes?.length >= 2)) {
       if (actus.some((a) => a.cle === cle(s))) continue;
+      // 31/12/2026 (actus « Concorde Atlantique » et « Bringue Techno » placées à Nice : posts pour Paris et Strasbourg) : une annonce
+      // tirée d'un post n'est publiée que si la légende atteste la zone et ne cite pas une ville ou un lieu hors zone (sans IA).
+      { const p = codeP(s.source_url) ? posts.find((x) => codeP(x.lien) === codeP(s.source_url)) : null;
+        const z = p ? zoneDeLaSource(p.texte, { comptes: [p.compte, ...(s.comptes_instagram || [])] }) : null;
+        if (z && s.type === 'annonce' && (z.verdict === 'hors' || z.verdict === 'inconnu')) { log(`Actus : « ${s.article.titre} » pas publiée (${z.verdict === 'hors' ? `hors zone : ${z.hors.join(' ; ')}` : 'aucune commune de la zone dans la source'}).`); continue; } }
       actus.push({ cle: cle(s), date: s.date_publication || now.toISOString(), ajout: now.toISOString(), type: s.type, importance: s.importance, source: s.source_url, image: s.image || '', titre: s.article.titre, chapo: s.article.chapo, paragraphes: s.article.paragraphes, ville: s.article.ville }); // champs nommés un par un : une clé en trop de l IA n entre pas (30/11/2026)
     }
     await writeFile(ACTUS, JSON.stringify(actus.slice(-200), null, 1) + '\n');

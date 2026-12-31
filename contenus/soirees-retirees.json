@@ -211,6 +211,15 @@
       "raison": "Actu fausse (veille Instagram) : le post de @bringue_party s’adresse aux « Parisiennes » (lieu Paris, @concordeatlantique) ; l’actu du site l’annonçait à Nice. Actu retirée.",
       "signale_par": "contrôle quotidien du 31/12/2026 (Claude), post Instagram relu",
       "le": "2026-12-31"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dg-BeKHjR_v/",
+      "nom": "Dieze System – Techno Night",
+      "date": "2027-01-08",
+      "lieu": "Dieze Warehouse (Montpellier)",
+      "raison": "Ville fausse (recherche Instagram) : Teufy l’avait placée à « Dieze Warehouse, Nice ». La bio du compte @diezewarehouse, lue par l’API officielle d’Instagram (contenus/comptes-verifies.json), indique « 📍 Montpellier » et son programme cite @je_dis_techno.mtp ; l’autre soirée relevée dans ce lieu (« MODERN RAVE – NYE EXTENDED », post DgIVeOPjeSW) est notée à Montpellier. Repérée par le nouveau contrôle de zone (src/zone-source.mjs).",
+      "signale_par": "revue des soirées à 14 jours du 31/12/2026 (Claude), sans IA",
+      "le": "2026-12-31"
     }
   ]
 }

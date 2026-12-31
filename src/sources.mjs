@@ -6,6 +6,7 @@ import { fusionner, villeOccitanie, citeVille, VILLES_FRANCE, PAS_SOIREE, EST_SO
 import { dateParis } from './dates.mjs';
 import { genresListBrut as genresList } from './genres.mjs'; // tri des soirées (pas l'affichage)
 import { pasUneSoireeTeufy, BILLETTERIES } from './filtre-agenda.mjs';
+import { preuveHorsZone, zoneDeLaSource, jourContredit, ficheDeReseau } from './zone-source.mjs';
 
 // 08/12/2026 : robot annoncé honnêtement (avant : faux navigateur Chrome). Les billetteries qui acceptent les robots répondent
 // pareil ; celles qui les refusent (Shotgun, Eventbrite depuis les serveurs de GitHub) ne sont pas contournées.
@@ -225,6 +226,9 @@ export function isCoteAzur(e, villes) {
   // 23/11/2026 : un événement en ligne (webinaire HBR sans lieu) passait pour une soirée de la Côte. Sans lieu, on ne
   // garde que ce qui vient d'une page « ville » d'une billetterie qui donne d'habitude le lieu, jamais Eventbrite (sans lieu = en ligne).
   if (EN_LIGNE.test(`${e.name || ''} ${e.venue || ''}`)) return false;
+  // 31/12/2026 (« Girls Night Bringue » à « Bringue, Nice » : post de @bringue_party pour @la.nuit.paris, à Paris) : la ville de la
+  // fiche ne suffit plus quand la source (ou le texte de la fiche lue sur un réseau social) prouve une ville ou un lieu hors zone.
+  if (!e.manuel && preuveHorsZone(e, { villes })) return false;
   if (!lieu.replace(/-/g, '')) return e.source !== 'eventbrite';
   if (/\b0?6\d{3}\b|\b83\d{3}\b|98000/.test(lieu)) return true; // codes postaux 06, 83, Monaco
   // 11/12/2026 (nouvelles sources : salles d'Aix-en-Provence et de Saint-Rémy-de-Provence prises pour Vence) : une ville se
@@ -261,6 +265,22 @@ export async function enrich(events, { max = 25, debugDir } = {}) {
       const txt = norm(html);
       const mots = norm(e.name).split(/[^a-z0-9]+/).filter((w) => w.length >= 3);
       e.verifie = mots.length > 0 && mots.filter((w) => txt.includes(w)).length / mots.length >= 0.6;
+      // 31/12/2026 (« Girls Night Bringue » vérifiée parce que son nom était dans la légende, publiée à Nice un vendredi alors que le
+      // post annonçait SAMEDI 2 JANVIER à @la.nuit.paris) : le nom ne suffit plus. Une fiche lue sur un réseau social ou par la veille
+      // n'est vérifiée que si le texte de sa source (titre et description de partage, compte qui publie) atteste une commune de la
+      // zone, sans ville hors zone, et si le jour écrit concorde avec la date. Une ville hors zone prouvée rend la fiche douteuse.
+      const reseau = ficheDeReseau(e) || /instagram\.com|facebook\.com/i.test(e.url);
+      const meta = [...html.matchAll(/<meta[^>]+(?:property|name)=["'](?:og:title|og:description|description|og:url)["'][^>]*content=["']([^"']+)["']/gi)].map((x) => x[1]).join(' \n ')
+        .replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&amp;/g, '&').replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)));
+      const auteur = (meta.match(/instagram\.com\/([a-z0-9._]{2,30})\/(?:p|reel)\//i) || [])[1];
+      if (reseau && meta.trim()) {
+        const z = zoneDeLaSource(meta, { comptes: [...(e.instagram || []), ...(auteur ? [auteur] : [])] });
+        e._texte_source = meta.slice(0, 700);
+        if (z.verdict === 'hors') { e.hors_zone = `source lue : ${z.hors.join(' ; ')}`; e.douteux = true; e.verifie = false; }
+        else if (z.verdict !== 'cote') { e.ville_non_attestee = true; e.verifie = false; }
+        const j = jourContredit(meta, e.start);
+        if (j) { e.douteux = true; e.verifie = false; e._jour_contredit = j.preuve; }
+      } else if (reseau) e.verifie = false; // page sans texte de partage (connexion demandée) : rien n'est attesté
       // Même soirée sur la page mais à une autre date (écart de plus de 30 h) : info douteuse.
       const memeNom = m && m.name && norm(m.name).includes(norm(e.name).slice(0, 12));
       if (memeNom && Math.abs(Date.parse(m.start) - Date.parse(e.start)) > 30 * 3600e3) e.douteux = true;

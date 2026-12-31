@@ -221,6 +221,18 @@ export async function rechercherSoirees({ config, now = new Date(), ig = null, a
       accroche: typeof e.accroche === 'string' && e.accroche.length <= 120 && !/—/.test(e.accroche) ? e.accroche.trim() : '',
       instagram: [...new Set((e.instagram || []).map((h) => String(h).replace(/^@/, '').trim().toLowerCase()).filter((h) => /^[a-z0-9._]{2,30}$/.test(h)))].slice(0, 3),
     }));
+  // 31/12/2026 (« Bringue Techno Night » mise à Paris puis à Nice, « Shatta Night – Girls Only » : posts de @bringue_party pour
+  // Strasbourg et Paris) : chaque soirée tirée d'un post est relue, sans IA, contre la légende de ce post (src/zone-source.mjs) :
+  // ville ou lieu hors zone, ou rien qui atteste la zone, elle n'entre pas ; tournée (zone et ailleurs), jamais « vérifiée » ;
+  // jour de la semaine contredit, date de la source reprise. La légende est gardée (texte_source) pour les contrôles suivants.
+  { const { controlerFicheReseau } = await import('./zone-source.mjs');
+    const codeP = (u) => String(u || '').match(/instagram\.com\/(?:[a-z0-9._]+\/)?(?:p|reel)\/([A-Za-z0-9_-]+)/i)?.[1] || '';
+    const parCode = new Map(posts.filter((p) => codeP(p.lien)).map((p) => [codeP(p.lien), p]));
+    for (let i = evenements.length - 1; i >= 0; i--) {
+      const p = parCode.get(codeP(evenements[i].url)); if (!p) continue;
+      const r = controlerFicheReseau(evenements[i], p.legende, { comptes: [p.compte] });
+      if (!r.fiche) { log(`  Instagram : « ${evenements[i].name} » écartée (${r.raison}).`); evenements.splice(i, 1); } else evenements[i] = r.fiche;
+    } }
   // On cumule avec les soirées encore à venir des recherches précédentes : la liste s'enrichit au fil des jours.
   { const L = new Set(comptesDesLieux()); for (const e of evenements) { const h = String(e.source_site || '').match(/instagram\W+@?([a-z0-9._]{2,30})/i)?.[1]?.toLowerCase(); if (h && L.has(h) && e.instagram.includes(h)) e.par_le_lieu = true; } }
   const anciennes = (cache.evenements || []).filter((e) => Date.parse(e.start) > now.getTime() - 6 * 3600e3);
