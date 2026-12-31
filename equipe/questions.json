@@ -2169,6 +2169,17 @@
    },
    "applique_le": "2026-12-31",
    "application": "Veille du 31/12 (Claude) : groupe « Styles » ajouté au menu du téléphone, juste après « Sortir » (Techno, House, Afro, Shatta, Latino, Rap), seulement les styles qui ont au moins une soirée à venir (condition 1 : rien d'affiché pour un style vide) ; pastilles existantes du menu, aucune nouvelle couleur (condition 2) ; liens vers les pages de style, aucun compteur de places ni lien vers une soirée précise (conditions 3 et 4). Version 2.13.05."
+  },
+  {
+   "id": "archives-france-occitanie",
+   "posee_le": "2026-12-31",
+   "par": "Claude (contrôle du 31/12)",
+   "question": "Faut-il garder les pages d'archive (soirée terminée) des rubriques « Ailleurs en France » et « Occitanie » ?",
+   "contexte": "Le 31/12, après une soirée de Paris publiée comme niçoise, le site a retiré 325 pages d'archive de soirées hors de la Côte (commit 024ff897227). 278 viennent des rubriques « Ailleurs en France » et « Occitanie », 47 de l'agenda de la Côte avec une ville hors zone (Marseille, Lyon, Turin…). Ces pages étaient déjà sans index et absentes du plan du site ; leur adresse renvoie maintenant la page 404, comme avant le 19/12. Teufy France reste hors ligne (config france.actif false). Les 47 pages de l'agenda de la Côte doivent rester retirées dans tous les cas.",
+   "options": [
+    "Garder le retrait des 278 pages France et Occitanie (archives seulement de la Côte)",
+    "Remettre les archives des rubriques France et Occitanie (retirer la règle « rubrique » de preuveArchiveHorsZone)"
+   ]
   }
  ]
 }
