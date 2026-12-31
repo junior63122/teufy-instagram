@@ -306,7 +306,10 @@ if (require.main === module && process.argv[2] !== '--poids') (async () => {
     ok(nTH >= nT && nT > 0, `${nom} : styles multiples incorrects (${nT}, ${nTH})`);
     await clic('style', 'tout');
     await clic('prix', 'gratuit'); ok(await n() < total, `${nom} : filtre Gratuit sans effet`); await clic('prix', 'tout');
-    await clic('quand', 'soir'); const nSoir = await n(); ok(nSoir > 0 && nSoir < total, `${nom} : filtre Ce soir incorrect (${nSoir})`); await clic('quand', 'tout');
+    // Veille du 31/12/2026 : le soir du Nouvel An, les 57 soirées de l'accueil sont toutes du 31/12 : « Ce soir » les garde toutes, à
+    // juste titre (le test se place sur le premier jour de l'accueil). Le filtre doit réduire la liste seulement si elle a plusieurs jours.
+    const joursListe = await p.evaluate(() => new Set([...document.querySelectorAll('.liste .carte')].map((c) => c.dataset.jour)).size);
+    await clic('quand', 'soir'); const nSoir = await n(); ok(nSoir > 0 && (nSoir < total || joursListe === 1), `${nom} : filtre Ce soir incorrect (${nSoir})`); await clic('quand', 'tout');
     // Tri par prix puis retour par date ; date précise.
     await clic('tri', 'prix');
     const prixOrdre = await p.$$eval('.grille-triee .carte:not([hidden])', (l) => l.map((c) => (c.dataset.prix === '' ? Infinity : +c.dataset.prix)));

@@ -145,7 +145,9 @@ for (const [id, html] of parId) for (const m of html.matchAll(/class="orga-carte
     const g = path.join(ROOT, page); if (!existsSync(g)) continue;
     const h = readFileSync(g, 'utf8');
     const bloc = page === 'index.html' ? (h.match(/<section id="ce-soir"[\s\S]*?<\/section>/) || [''])[0] : (h.match(/id="soirees-ce-soir"[\s\S]*?<\/section>/) || [''])[0];
-    for (const m of bloc.matchAll(/data-debut="([^"]+)"/g)) { const x = heure(m[1]); if (x >= 6 && x < 17) err(page, `événement de journée (${x} h) affiché dans « Ce soir »`); }
+    // Veille du 31/12/2026 (contrôle qualité rouge depuis le 30/12 à 15 h 30) : même règle que duSoir (src/site.mjs, contrôle terrain du
+    // 30/12, réveillon de Valberg de 16 h 30 à 1 h) : commencer à partir de 14 h et finir après minuit (avant 6 h), c'est une soirée.
+    for (const m of bloc.matchAll(/data-debut="([^"]+)"(?:\s+data-fin="([^"]+)")?/g)) { const x = heure(m[1]); const nuit = x >= 14 && m[2] && Date.parse(m[2]) > Date.parse(m[1]) && heure(m[2]) < 6; if (x >= 6 && x < 17 && !nuit) err(page, `événement de journée (${x} h) affiché dans « Ce soir »`); }
   }
 }
 
