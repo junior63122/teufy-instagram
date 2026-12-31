@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:throwback-wednesdays-live-set-dj-kenzo-2027-01-06@teufy
+DTSTAMP:20261231T073306Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Throwback Wednesdays - Live set DJ Kenzo
+LOCATION:16 Rue de l'Abbaye 06300 Nice
+DESCRIPTION:Info : https://beehiveevents.app/fr/evenements/nice\nVia Teufy 
+ @teufy_official
+URL:https://beehiveevents.app/fr/evenements/nice
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Throwback Wednesdays - Live set DJ Kenzo
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Throwback Wednesdays - Live set DJ Kenzo
+END:VALARM
+END:VEVENT
+END:VCALENDAR
