@@ -454,6 +454,16 @@
         "titre": "Lundi, rentrée à la fac. Dimanche, le groupe sort encore.",
         "sous": "Envoie-le à ton groupe",
         "ajout": "2026-12-30"
+      },
+      {
+        "titre": "Le groupe « Nouvel An » est muet depuis le 1er. Qui le relance ?",
+        "sous": "Envoie-le à ton groupe",
+        "ajout": "2026-12-31"
+      },
+      {
+        "titre": "Partiels lundi. Le groupe : « juste une soirée samedi »",
+        "sous": "Tague ton binôme de révisions",
+        "ajout": "2026-12-31"
       }
     ],
     "techno": [
@@ -692,6 +702,11 @@
         "titre": "Ton récap dit 140 BPM. Ta famille dit « c'est du bruit ».",
         "sous": "Tague ton binôme",
         "ajout": "2026-12-30"
+      },
+      {
+        "titre": "Janvier : la warehouse, seul endroit chauffé de ta vie",
+        "sous": "Tague ton binôme",
+        "ajout": "2026-12-31"
       }
     ],
     "petits-prix": [
@@ -906,6 +921,11 @@
         "titre": "Janvier : le vrai VIP, c'est celui qui a gardé ses étrennes",
         "sous": "Petits prix · Côte d'Azur",
         "ajout": "2026-12-30"
+      },
+      {
+        "titre": "Les étrennes ont duré 48 h. Samedi dure toute la nuit.",
+        "sous": "Petits prix · Côte d'Azur",
+        "ajout": "2026-12-31"
       }
     ]
   },
@@ -999,7 +1019,9 @@
       "Dimanche, chacun repart : Paris, Lyon, Sophia. Samedi, le groupe est encore au complet. Une soirée à Nice, une à Cannes, une à Monaco. Ta ville en com, et envoie-le à ceux qui reprennent le train.",
       "Celui qui a la fève choisit la soirée. Règle de janvier, pas négociable. Trois ambiances ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com et tague celui qui a toujours la fève.",
       "Janvier, tout le monde dit « je sors plus ». Samedi, tout le monde sort. Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui a tenu le moins longtemps.",
-      "Tu sais que t'es de la Côte quand tu sors plus en janvier qu'en août. Trois ambiances ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com et envoie-le au groupe."
+      "Tu sais que t'es de la Côte quand tu sors plus en janvier qu'en août. Trois ambiances ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com et envoie-le au groupe.",
+      "Janvier, une seule question dans le groupe : on ressort quand ? Enregistre ce post. Ton groupe te dira merci.",
+      "La Côte est à nous en janvier. Enregistre, envoie au groupe, le week-end est réglé."
     ],
     "techno": [
       "Les caissons tremblent déjà. Ce week-end, la scène underground du 06 ne fait aucun compromis sur les BPM.",
@@ -1076,11 +1098,13 @@
       "Les partiels approchent, les line-ups de janvier aussi. Les dates qui tapent de Nice à Toulon, à envoyer à ton binôme qui révise avec un casque sur les oreilles.",
       "Les touristes sont partis, les warehouses sont restées. Les soirées techno du week-end sur la Côte. Enregistre, et écris juste le nom de ta date en com.",
       "Ton binôme a déjà sa prévente de janvier. Toi, t'as encore des paillettes du 31. Les dates qui tapent de Nice à Toulon. Envoie-le-lui.",
-      "Janvier : plus de repas de famille, plus d'excuses. Les soirées techno du week-end sur la Côte, à envoyer à ton binôme. Écris juste le nom de ta date en com."
+      "Janvier : plus de repas de famille, plus d'excuses. Les soirées techno du week-end sur la Côte, à envoyer à ton binôme. Écris juste le nom de ta date en com.",
+      "Pas juste un mois calme. Des nuits entières. Les dates qui tapent en janvier sur la Côte.",
+      "Janvier dehors. Les kicks dedans. Les dates techno de la Côte, à garder sous le coude."
     ]
   },
-  "objectif_semaine": 40,
-  "derniere_analyse": "2026-12-30T09:12:43.175Z",
+  "objectif_semaine": 42,
+  "derniere_analyse": "2026-12-31T09:12:31.711Z",
   "concurrents": {
     "_note": "Comptes concurrents ou similaires (guides de sorties, médias nightlife). Le bot regarde chaque jour ce qui marche chez eux (formats, accroches, hashtags, heures). Un nom inexistant est simplement ignoré.",
     "liste": [
@@ -1109,34 +1133,28 @@
   },
   "formats_a_tester": [
     {
-      "format": "Carrousel « idées de dernière minute » pour le week-end, façon capture de groupe WhatsApp",
-      "pourquoi": "Le format plan rapide est celui qu'on transfère au groupe, et il colle au premier week-end de janvier.",
-      "source": "partiful, carrousel « Just some last minute ideas » (score 7011) https://www.instagram.com/p/DhWt7G3EZTB/",
-      "ajout": "2026-12-30"
+      "format": "Carrousel « plans de dernière minute » pour le week-end, une slide par soirée avec ville, ambiance et heure de fin",
+      "pourquoi": "Le carrousel le plus performant des comptes suivis répond à l'urgence ; chez nous, l'utilitaire court « Enregistre ce post » a fait 9 partages le 29/12.",
+      "source": "https://www.instagram.com/p/DhWt7G3EZTB/ (partiful, score 7011) + post Teufy du 29/12",
+      "ajout": "2026-12-31"
     },
     {
-      "format": "Post unique sur un seul événement fort (lieu emblématique, date, prix vérifiés)",
-      "pourquoi": "9 partages et 2 abonnés avec seulement 515 de portée : le meilleur ratio partage/portée du mois.",
-      "source": "Compte : Bal des Fous au Palais des Festivals, 18/12, 100/100",
-      "ajout": "2026-12-30"
+      "format": "Carrousel « Envoie ça à… » : chaque slide désigne un type de pote de soirée de la Côte",
+      "pourquoi": "Le geste demandé est explicitement l'envoi privé, premier signal d'Instagram pour toucher de nouveaux comptes.",
+      "source": "https://www.instagram.com/p/DhizEA8G_1Q/ (partiful « Send this to your loved ones »)",
+      "ajout": "2026-12-31"
     },
     {
-      "format": "Reel situation du samedi à 17 h UTC, sans aucune mention de site",
-      "pourquoi": "Meilleure portée des reels récents, alors que les reels promo plafonnent à 13-16/100.",
-      "source": "Compte : reel du 19/12, 926 de portée, 41/100, contre 13/100 le 26/12",
-      "ajout": "2026-12-30"
+      "format": "Fiche d'une seule grosse soirée avec date et lieu dans le titre",
+      "pourquoi": "Le Bal des Fous (date + lieu dans le titre) a fait 100/100, 9 partages et 2 abonnés, bien mieux que les listes génériques du week-end.",
+      "source": "Post Teufy du 18/12 (Bal des Fous, Palais des Festivals)",
+      "ajout": "2026-12-31"
     },
     {
-      "format": "Image simple : une seule phrase vécue sur fond de photo de soirée",
-      "pourquoi": "Chez les autres comptes, l'image fait 44 de score contre 21 au carrousel et 18 au reel.",
-      "source": "tendances_autres_comptes, formats (136 images analysées)",
-      "ajout": "2026-12-30"
-    },
-    {
-      "format": "Concours « tague le pote avec qui tu y vas » pour 2 places",
-      "pourquoi": "Le tag de pote crée de la portée hors abonnés, le concours Frigo 16 a fait 49/100 et 2 commentaires.",
-      "source": "dicefm, reel concours (score 163) https://www.instagram.com/reel/DhN6rKggyYn/ et compte 20/11",
-      "ajout": "2026-12-30"
+      "format": "Question à réponse en un mot en com (ta ville, ton heure de retour, ton camp)",
+      "pourquoi": "Le reel de partiful qui demande « comment your birthday below » est le 2e meilleur des comptes suivis ; une réponse courte fait commenter sans effort.",
+      "source": "https://www.instagram.com/reel/Dhg3hYuBg3m/ (partiful, score 5609)",
+      "ajout": "2026-12-31"
     }
   ],
   "inspirations_internationales": {
