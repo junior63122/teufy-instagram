@@ -2,14 +2,13 @@
   "jour": "2026-12-31",
   "plan": [
     {
-      "type": "repost",
+      "type": "question",
       "cles": [
-        "r-18121666664086611"
+        "d-6h-vs-minuit"
       ],
       "frames": [
         {
-          "video": "2026-12-31-repost.mp4",
-          "local": true
+          "image": "2026-12-31-question.jpg"
         }
       ]
     }
