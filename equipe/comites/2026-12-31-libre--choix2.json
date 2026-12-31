@@ -1,0 +1,228 @@
+[
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Les premières soirées de 2027",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "- Maat Club New Year's Eve After Celebration – MAAT Club, Nice\n- Club Francis Key – 10 avenue Princesse Grace, Monaco\n- Girls Night Bringue – Bringue, Nice\n@bringue_party\n- Saturday Night Fever avec DJ Kenzo – 16 Rue de l'Abbaye, Nice\n- DJ Dixon Hill – 15 Rue des Frères Pradignac, Cannes\n@nayaclubcannes @cdr_cannes\n- Dernière soirée avant fermeture – 16 rue Benoit Bunico, Vieux Nice\n@downtown.nice\n\nTu sors où ce week-end ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nightlifecotedazur #soireecotedazur #nightclub #nightlife06"
+  },
+  "decision": "refuse",
+  "motif": "rédaction en chef : La légende contient des informations factuelles (prix, heures) non confirmées par les sources lisibles, ce qui viole la règle absolue de non-invention d'information. De plus, le titre est inexact par rapport aux dates réelles des soirées listées.",
+  "le": "2026-12-31T10:26:26.002Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "erreurs": [],
+   "faits_ok": true
+  },
+  "redaction": {
+   "corrections": [
+    "Supprimer le prix '15 €' de la ligne de la soirée 1 (Maat Club) dans la légende, car la source est illisible et non confirmée par la relecture.",
+    "Supprimer l'heure '00h00' de la ligne de la soirée 3 (Girls Night Bringue) dans la légende, car la source est illisible.",
+    "Supprimer l'heure '00h00' de la ligne de la soirée 5 (DJ Dixon Hill) dans la légende, car la source est illisible.",
+    "Supprimer l'heure '00h00' de la ligne de la soirée 6 (Dernière soirée avant fermeture) dans la légende, car la source confirmée ne mentionne pas d'heure.",
+    "Retirer le style 'club' de la ligne de la soirée 2 (Club Francis Key) dans la légende, car la fiche ne liste que 'soiree' et le nom 'Club' fait partie du nom propre, pas du style musical.",
+    "Changer le titre en 'Les soirées du week-end du 1er et 2 janvier 2027' pour respecter la règle de la promesse du titre et éviter la fausse rareté ou l'inexactitude temporelle."
+   ],
+   "decision": "refuse",
+   "motif": "La légende contient des informations factuelles (prix, heures) non confirmées par les sources lisibles, ce qui viole la règle absolue de non-invention d'information. De plus, le titre est inexact par rapport aux dates réelles des soirées listées."
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Les informations de prix (15 €) et d’horaires (00 h00) pour plusieurs soirées ne sont pas confirmées par les sources lisibles, ce qui viole la règle absolue de non‑invention d’information. Le titre « Les premières soirées de 2027 » est également inexact par rapport aux dates réelles (1er et 2 janvier 2027). Ces éléments bloquants empêchent la publication du post tel qu’il est.",
+   "corrections": []
+  },
+  "avis": [
+   {
+    "id": "sarah-ba",
+    "nom": "Sarah Ba",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1. Plusieurs soirées présentent des horaires ou prix non confirmés (ex. 15 € pour Maat Club, 00h00 pour Girls Night Bringue, DJ Dixon Hill, Dernière soirée) – la règle interdit l’affichage d’informations non vérifiées.",
+     "2. Le style « club » est mentionné pour Club Francis Key alors que la fiche ne l’indique pas ; cela viole la règle de ne pas inventer de style.",
+     "3. Le titre « Les premières soirées de 2027 » ne reflète pas les dates réelles (1‑2 janvier) et ne respecte pas la contrainte de ne pas publier une même soirée avant 10 jours."
+    ],
+    "risque": "Publication d’informations erronées ou non vérifiées, perte de crédibilité et risque de sanction interne.",
+    "amelioration": "Supprimer les prix et horaires non confirmés, retirer le style « club » pour Club Francis Key, ajuster le titre à « Les soirées du week‑end du 1er et 2 janvier 2027 » et vérifier que chaque soirée n’a pas été publiée dans les 10 jours précédents."
+   },
+   {
+    "id": "dylan-traore",
+    "nom": "Dylan Traoré",
+    "pole": "digital",
+    "poste": "Community manager",
+    "amelioration": "Supprimer le prix de 15 € et les heures 00h00 non confirmées, et remplacer le titre par « Le week-end du 1er et 2 janvier » pour coller aux dates réelles.",
+    "arguments": [
+     "Le titre « Les premières soirées de 2027 » est trompeur et générique, il ne respecte pas la règle de tenir la promesse du titre sur la période exacte.",
+     "La présence de prix et d'heures non confirmés par la relecture (source illisible) viole la règle stricte de ne jamais inventer ou afficher de données non vérifiées.",
+     "Le format carrousel de 8 images avec seulement 6 soirées est trop dilué ; les 9 partages du post précédent montrent que la concision et la clarté fonctionnent mieux que la surcharge."
+    ],
+    "note": 4,
+    "risque": "Publier des informations non vérifiées (prix, heures) qui pourraient être fausses et nuire à la crédibilité de Teufy.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "amelioration": "Remplacer le titre par 'Week-end du 1er et 2 janvier : 6 sorties' et supprimer les heures 00h00 des légendes pour les soirées 3, 5 et 6.",
+    "arguments": [
+     "Le titre 'Les premières soirées de 2027' est trompeur et contredit les dates réelles (1er-2 janvier), ce qui viole la règle de la promesse du titre et le test des 15 000.",
+     "Les heures 00h00 pour les soirées 3, 5 et 6 sont absentes des sources lisibles ou non confirmées, ce qui constitue une information inventée ou non vérifiée.",
+     "La répétition du format 'incontournables commercial' avec des performances médiocres (0 enregistrements) suggère une fatigue du format, mais le contenu reste pertinent si les erreurs factuelles sont corrigées."
+    ],
+    "note": 4,
+    "risque": "Erreur factuelle sur les heures et le titre, entraînant une perte de crédibilité et un non-respect des règles de vérification des sources.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "louna-pereira",
+    "nom": "Louna Pereira",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Les premières soirées de 2027 » reste inchangé alors que la correction demandée était de l'aligner sur les dates réelles (vendredi 1er et samedi 2 janvier 2027). Le titre ne tient donc pas sa promesse et le test des 15 000 jeunes décroche dès la première ligne.",
+     "Plusieurs corrections du tour précédent ne sont pas appliquées dans les données : le style « club » reste listé pour la soirée 2 (Club Francis Key) alors que la fiche ne donne que « soiree », et la description de DJ Dixon Hill annonce un « set électro-rap » qui ne figure ni dans styles_sur_la_fiche ni dans la légende officielle.",
+     "Quatre soirées sur six n'ont pas de relecture confirmée (source illisible ou pas encore relue) et l'heure est absente pour toutes. Les tags vérifiés (@bringue_party, @nayaclubcannes, @cdr_cannes, @downtown.nice) sont corrects, mais le format commercial a fait 0 enregistrement et 0 partage sur ses derniers posts, donc l'enjeu est surtout la crédibilité."
+    ],
+    "risque": "Publier un titre faux (« premières soirées de 2027 » alors que ce sont seulement les soirées du week-end du 1er et 2 janvier) et des soirées dont la date ou le style ne sont pas confirmés par une source lisible, ce qui peut donner une information inventée et abîmer la confiance du public et des organisateurs taggés.",
+    "amelioration": "Remplacer le titre par « Les soirées du week-end du 1er et 2 janvier 2027 », retirer « club » pour Francis Key et la mention « électro-rap » de Dixon Hill tant qu'elles ne sont pas sur la fiche, ne garder que les soirées confirmées par relecture ou, à défaut, attendre la relecture de Francis Key, Dixon Hill, Girls Night Bringue et Maat Club avant publication, puis vérifier dans l'historique que ces soirées ne repassent pas avant 10 jours."
+   },
+   {
+    "id": "assia-torres",
+    "nom": "Assia Torres",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 7,
+    "verdict": "corriger",
+    "arguments": [
+     "Les prix et heures ne sont pas confirmés, ce qui viole la règle de non-invention d'information",
+     "Le titre « premières soirées de 2027 » ne reflète pas les dates exactes, ce qui crée une confusion pour le public cible",
+     "Les styles mentionnés (club) ne sont pas présents sur les fiches, ce qui fausse la description"
+    ],
+    "risque": "Perte de crédibilité auprès des 25‑30 ans qui attendent des infos précises, risque de désengagement",
+    "amelioration": "Supprimer les prix et heures non confirmés, ajuster le titre aux dates réelles, retirer les styles non présents, et ajouter un visuel officiel de chaque soirée avec l’affiche officielle."
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "amelioration": "Supprimer le prix de 15 € de la soirée 1 (source illisible), retirer les heures 00h00 des soirées 3, 5 et 6 (non confirmées), corriger le titre en 'Les soirées du week-end du 1er et 2 janvier' et remplacer le style 'club' par 'soiree' pour la soirée 2.",
+    "arguments": [
+     "Le prix de 15 € et les heures 00h00 sont des données non vérifiées (sources illisibles ou absentes), ce qui viole la règle absolue de ne jamais inventer d'information.",
+     "Le titre 'Les premières soirées de 2027' est trompeur et inexact, il doit refléter précisément les dates du week-end concerné pour respecter la promesse du titre.",
+     "Le style 'club' pour la soirée 2 n'est pas présent dans la fiche (seul 'soiree' l'est), ce qui constitue une erreur factuelle sur le contenu musical."
+    ],
+    "note": 4,
+    "risque": "Publier des informations non vérifiées (prix, heures) et un titre inexact, ce qui nuit à la crédibilité de Teufy et peut engendrer des plaintes des utilisateurs.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 7,
+    "verdict": "corriger",
+    "arguments": [
+     "1) Les heures 00h00 et le prix de 15 € ne sont pas confirmés, ce qui viole la règle de non-invention d’information ; il faut les retirer ou les remplacer par des données fiables.",
+     "2) Le titre « Les premières soirées de 2027 » ne reflète pas les dates exactes (1‑2 janvier) et crée une incohérence temporelle, ce qui peut dérouter l’audience et nuire à la crédibilité.",
+     "3) La composition visuelle, avec une couverture sombre et peu de lumière, ne respecte pas la DA de Teufy (couleurs corail/crème, affiches officielles) ; elle donne une impression de grisaille qui ne motive pas à sortir."
+    ],
+    "risque": "Perte de confiance de l’audience et baisse de portée due à des informations non vérifiées et à une esthétique décevante.",
+    "amelioration": "Supprimer les heures et le prix non confirmés, reformuler le titre en « Soirées du week‑end du 1er et 2 janvier 2027 », et remplacer la couverture sombre par une image lumineuse, vraie affiche officielle, avec des couleurs vives (corail/crème) pour susciter l’envie."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Remplacer la couverture actuelle par une photo de foule en mouvement avec un overlay crème et corail, et ajouter un bandeau 'Agenda 1-2 Jan' en typographie grasse pour ancrer l'urgence et la clarté.",
+    "arguments": [
+     "Le titre 'premières soirées de 2027' est factuellement faux et crée un risque de désabonnement immédiat : on est le 29 décembre, les dates sont le 1er et 2 janvier, il faut un titre précis et honnête.",
+     "La présence de 6 soirées dont 3 sans heure ni prix confirmés dilue la valeur perçue : pour un format 'incontournables', la densité d'infos fiables doit être maximale, sinon on publie 3 soirées seulement.",
+     "La couverture actuelle est trop sombre et terne : dans la grille, elle ne se démarque pas et ne donne pas l'énergie d'une soirée, ce qui contredit notre DA qui exige de la lumière et de la couleur."
+    ],
+    "note": 4,
+    "risque": "Perte de crédibilité et baisse d'engagement due à une information datée incorrecte et une esthétique visuelle qui ne reflète pas la vitalité de la Côte d'Azur.",
+    "verdict": "corriger"
+   }
+  ],
+  "debat": [
+   {
+    "id": "sarah-ba",
+    "repond_a": "louna-pereira",
+    "argument": "Louna a raison sur le titre : \"Les premières soirées de 2027\" est trompeur, mais je pense que la priorité est de corriger les heures et prix non vérifiés avant de toucher au titre. Sans données fiables, même un titre correct ne suffit pas.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dylan-traore",
+    "repond_a": "assia-torres",
+    "argument": "Assia met bien en avant la règle de non-invention d'information. Je suis d'accord, mais je pense que la densité du carrousel est un problème majeur. On doit réduire à 4 soirées pour garder l'impact.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "ethan-conti",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux souligne la dilution de la valeur perçue. Je partage son point, mais je préfère garder 6 soirées si on peut retirer les heures non confirmées et garder le format intact.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "louna-pereira",
+    "repond_a": "ethan-conti",
+    "argument": "Ethan a bien identifié le problème du titre, mais je pense que la vraie priorité est de ne pas publier des heures non confirmées. Le titre peut être ajusté une fois les données vérifiées.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "assia-torres",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan mentionne la surcharge visuelle, mais je suis d'accord que sans heures et prix fiables, même un bon visuel ne suffit pas. Il faut d'abord valider les infos.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mia-hamdi",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis soulève la question esthétique, mais je suis d'accord que les heures et prix non vérifiés sont plus critiques. On doit les corriger avant de peaufiner le visuel.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur la couverture sombre, mais je pense que la priorité est de retirer les données non vérifiées. Une belle image vaut mieux qu'une mauvaise info.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "sarah-ba",
+    "argument": "Sarah a bien pointé le problème des heures et prix, mais je pense que le titre trompeur est plus dangereux pour la crédibilité. On doit le corriger en priorité.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "sarah-ba",
+    "dylan-traore",
+    "ethan-conti",
+    "louna-pereira",
+    "assia-torres",
+    "mia-hamdi"
+   ]
+  }
+ }
+]

@@ -7,6 +7,107 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "instagram.com/barracuda.cannes",
+      "name": "Barracuda New Year Party 2027",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "9 Rue du Batéguier - Carré d’Or, Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhlOFHuhmAy/",
+      "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958332594_18060681845815469_4917325852109128449_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=px8JtkGR_PgQ7kNvwGcQXz6&_nc_oc=AdoVoan18kEO_6u7uK1-eUD5RxwlgwsqPW6WZtwykNMlqlcHuFMLH6a8M3Zao02qBtA&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CwaE1adaCNdJ-giDFKXizg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQa_2sJh0TychpVWyObtIZYZWBk2RaE2fOp33DKZ_CFVVQ&oe=6B3B28A5",
+      "price": null,
+      "tags": [
+        "electro",
+        "pop",
+        "house"
+      ],
+      "description": "Le 31 décembre, le Barracuda te propose une nuit de folie pour accueillir 2027. Happy hour de 20h à 22h, 1 acheté = 1 offert, et tous les cocktails à 8 € pour bien commencer la soirée. Les portes ouvrent à 20h et la fête se prolonge jusqu’à 2h30, ambiance pirate et électro garantie. L’entrée est gratuite, mais réserve ta place si le lieu se remplit rapidement. Dress code décontracté, ambiance 17‑30 ans, prépare-toi à danser jusqu’au petit matin.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "buzz": 0.7,
+      "buzz_raison": "Nouvel an, lieu populaire, promotion happy hour.",
+      "accroche": "Une soirée du Nouvel An pirate à Cannes, happy hour 20h‑22h et cocktails à 8€ jusqu’à 2h30.",
+      "instagram": [
+        "barracuda.cannes",
+        "downtown.nice"
+      ],
+      "via_veille": true,
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhiranAlIQ4/",
+      "lien_verifie": "https://www.instagram.com/p/DhiranAlIQ4/",
+      "offres": [],
+      "sources_sites": [
+        "instagram.com/barracuda.cannes",
+        "instagram.com"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com/nayaclubcannes",
+      "name": "NayaClub Cannes – Dixon Hill DJ Night",
+      "start": "2026-12-30T23:00:00.000Z",
+      "venue": "15 Rue des Frères Pradignac, Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhkvH3xNC5O/",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/985663492_18025618217975157_7564108336571939067_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uJoxsDa2ODMQ7kNvwG0LdRL&_nc_oc=Adr20q9twejYhE9-eQFt2uYR9ye802vsc1yv63-MXpQO9WNnKXb28s92cjd0ewsxJxM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=mSMq1kWFfojjjQc9MjCfdA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYnmMp0CNU8M-skAPRFkwjh38GHf9jMUNbi_m2vXPJ_4A&oe=6B3BEB99",
+      "price": null,
+      "tags": [
+        "house",
+        "techno"
+      ],
+      "description": "Ce samedi 31 décembre, NayaClub Cannes ouvre ses portes à minuit pour une session marathon de 5 heures avec Dixon Hill DJ aux platines. Le club, situé au 15 rue des Frères Pradignac, propose une ambiance house/techno qui fait vibrer la Côte d’Azur. Réserve ta table via le lien en bio et prépare‑toi à danser jusqu’à l’aube. L’entrée est payante, le tarif exact est indiqué sur la billetterie du club. Dress code libre, ambiance 17‑30 ans garantie.",
+      "public_cible": 0.8,
+      "confiance": 0.8,
+      "buzz": 0.6,
+      "buzz_raison": "DJ reconnu, lieu branché, soirée tardive le week‑end.",
+      "accroche": "Dixon Hill DJ enflamme NayaClub Cannes dès minuit jusqu’à 5h, ambiance électro non‑stop.",
+      "instagram": [
+        "nayaclubcannes"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "DJ Dixon Hill",
+      "start": "2027-01-01T23:00:00.000Z",
+      "venue": "15 Rue des Frères Pradignac, Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhkwYFkilrG/",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/968996426_18000636732070222_490397891979552205_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fFe-9TjE2gAQ7kNvwHWJDnV&_nc_oc=AdoKhGBX3o6IC7nz4w2gJPgL27bCLRS0oLaC0S89gOqMRcSE-tTksMYRtoWrXnDLDr0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=V3d9GilbcFT9pCBPovFc2A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQaVSiL1mr63loQgqRAR4yugLwiL9R-0A7_TtjYUBENldA&oe=6B3AE577",
+      "price": null,
+      "tags": [
+        "electro",
+        "house",
+        "rap"
+      ],
+      "description": "Le Naya Cannes accueille le DJ Dixon Hill le samedi 2 janvier dès 22 h. Attends‑toi à un set électro‑rap qui fera vibrer la piste, dans une ambiance club ultra‑festive. Réserve ta table ou arrive tôt, le lieu se remplit vite. Dress code : street‑wear, énergie maximale. L’entrée est libre, mais les tables sont limitées, alors préviens le club en DM pour garantir ta place.",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "DJ Dixon Hill au Naya Cannes le 2 janvier 2027.",
+      "instagram": [
+        "nayaclubcannes",
+        "cdr_cannes"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhkwYFkilrG/",
+      "lien_verifie": "https://www.instagram.com/p/DhkwYFkilrG/",
+      "buzz": 0.6,
+      "buzz_raison": "DJ reconnu, soirée week‑end, première date de l'année, risque de sold‑out rapide",
+      "offres": [],
+      "sources_sites": [
+        "instagram.com",
+        "Instagram"
+      ],
+      "images_autres": [
+        "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/968996426_18000636732070222_490397891979552205_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fFe-9TjE2gAQ7kNvwH5QK-5&_nc_oc=Ado3qxGYOYctH8EqZtiKsKh8cZ8No22qtAI3o35YIpMhxkr-SkQW_BQ9zy5CwJxjbDg&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=2z8Z-6G3nbuipbYuQ4E5gQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZXzUYuKBLX66RKjLQ4NMFR0kWi7Kf-KsqGp2a7nV2buQ&oe=6B3BFEB7"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "Nouvel An au Cafetoulonnais",
       "start": "2026-12-31T19:00:00.000Z",
@@ -8687,34 +8788,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "DJ Dixon Hill",
-      "start": "2027-01-01T23:00:00.000Z",
-      "venue": "15 Rue des Frères Pradignac, Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhkwYFkilrG/",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/968996426_18000636732070222_490397891979552205_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fFe-9TjE2gAQ7kNvwHWJDnV&_nc_oc=AdoKhGBX3o6IC7nz4w2gJPgL27bCLRS0oLaC0S89gOqMRcSE-tTksMYRtoWrXnDLDr0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=V3d9GilbcFT9pCBPovFc2A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQaVSiL1mr63loQgqRAR4yugLwiL9R-0A7_TtjYUBENldA&oe=6B3AE577",
-      "price": null,
-      "tags": [
-        "electro",
-        "house"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "DJ Dixon Hill au Naya Cannes le 2 janvier 2027.",
-      "instagram": [
-        "nayaclubcannes",
-        "cdr_cannes"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/DhkwYFkilrG/",
-      "lien_verifie": "https://www.instagram.com/p/DhkwYFkilrG/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Sorella Festival 2027",
       "start": "2027-04-01T23:00:00.000Z",
       "venue": "109, Nice",
@@ -8737,36 +8810,6 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DhkfqlHgPnc/",
       "lien_verifie": "https://www.instagram.com/p/DhkfqlHgPnc/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Barracuda Cannes - New Year Party",
-      "start": "2026-12-31T19:00:00.000Z",
-      "venue": "9 Rue du Batéguier - Carré d’Or",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhiranAlIQ4/",
-      "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958332594_18060681845815469_4917325852109128449_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=px8JtkGR_PgQ7kNvwGcQXz6&_nc_oc=AdoVoan18kEO_6u7uK1-eUD5RxwlgwsqPW6WZtwykNMlqlcHuFMLH6a8M3Zao02qBtA&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CwaE1adaCNdJ-giDFKXizg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQa_2sJh0TychpVWyObtIZYZWBk2RaE2fOp33DKZ_CFVVQ&oe=6B3B28A5",
-      "price": null,
-      "tags": [
-        "electro",
-        "pop",
-        "house"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Happy hour 1 + 1, cocktails à 8 €, porte jusqu’à 2h30.",
-      "instagram": [
-        "downtown.nice",
-        "barracuda.cannes"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/DhiranAlIQ4/",
-      "lien_verifie": "https://www.instagram.com/p/DhiranAlIQ4/",
-      "offres": []
     },
     {
       "source": "web",
@@ -8796,6 +8839,6 @@
       "lien_verifie": "https://www.instagram.com/p/Dhk2IUBAJJX/"
     }
   ],
-  "maj_instagram": "2026-12-31T08:24:33.269Z",
+  "maj_instagram": "2026-12-31T10:16:27.565Z",
   "echec_web": "2026-12-31T07:20:45.352Z"
 }
