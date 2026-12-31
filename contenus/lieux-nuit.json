@@ -98,24 +98,10 @@
    "adresse": "40 Avenue Princesse Grace (Monte-Carlo Bay Hotel & Resort), 98000 Monaco",
    "site": "",
    "description": "Bar lounge du Monte-Carlo Bay Hotel & Resort avec terrasse face à la mer, ouvert tous les soirs.",
-   "soirees": [
-    "new-year-s-eve-party-au-blue-gin-2026-12-31"
-   ],
+   "soirees": [],
    "stylesSoirees": [],
-   "prochaines": [
-    {
-     "id": "new-year-s-eve-party-au-blue-gin-2026-12-31",
-     "nom": "New Year's Eve Party au Blue Gin"
-    }
-   ],
-   "soirs": [
-    [
-     "2026-12-31",
-     "17:00",
-     "new-year-s-eve-party-au-blue-gin-2026-12-31",
-     "New Year's Eve Party au Blue Gin"
-    ]
-   ],
+   "prochaines": [],
+   "soirs": [],
    "photo": "site/lieux/blueginmonaco-176.webp",
    "details": {
     "le": "2026-11-13T17:38:33.455Z",
@@ -2182,6 +2168,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -2189,6 +2180,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -3843,9 +3835,18 @@
    },
    "lat": 43.6567783,
    "lng": 7.1817218,
-   "soirees": [],
-   "stylesSoirees": [],
-   "prochaines": [],
+   "soirees": [
+    "afro-love-kizomba-2027-01-05"
+   ],
+   "stylesSoirees": [
+    "afro"
+   ],
+   "prochaines": [
+    {
+     "id": "afro-love-kizomba-2027-01-05",
+     "nom": "Afro Love Kizomba"
+    }
+   ],
    "soirs": [],
    "instagram_non_verifie": "monkeys_slv",
    "details": {
@@ -4996,6 +4997,11 @@
      "nom": "Morrison's Irish Pub & Morrison's Lounge",
      "ville": "Cannes",
      "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
+    },
+    {
+     "nom": "Morrison's Irish Pub & Morrison's Lounge",
+     "ville": "Cannes",
+     "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
     }
    ],
    "noms": [
@@ -5003,6 +5009,7 @@
     "Morrison's Irish Pub & Morrison's Lounge"
    ],
    "alias": [
+    "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
@@ -5349,6 +5356,11 @@
      "nom": "Le Pam Pam",
      "ville": "Juan-les-Pins",
      "slug": "le-pam-pam-juan-les-pins"
+    },
+    {
+     "nom": "Le Pam Pam",
+     "ville": "Juan-les-Pins",
+     "slug": "le-pam-pam-juan-les-pins"
     }
    ],
    "noms": [
@@ -5523,24 +5535,10 @@
    "instagram": "osullivans_mandelieu",
    "site": "https://www.osullivans-pubs.com/irish-pub/mandelieu-by-the-beach/",
    "description": "Pub irlandais festif face au château avec retransmissions sportives et DJ sets clubbing en fin de semaine.",
-   "soirees": [
-    "new-year-s-eve-le-grand-reveillon-2026-12-31"
-   ],
+   "soirees": [],
    "stylesSoirees": [],
-   "prochaines": [
-    {
-     "id": "new-year-s-eve-le-grand-reveillon-2026-12-31",
-     "nom": "New Year's Eve : Le Grand Réveillon"
-    }
-   ],
-   "soirs": [
-    [
-     "2026-12-31",
-     "17:00",
-     "new-year-s-eve-le-grand-reveillon-2026-12-31",
-     "New Year's Eve : Le Grand Réveillon"
-    ]
-   ],
+   "prochaines": [],
+   "soirs": [],
    "photo": "site/lieux/osullivans_mandelieu-176.webp",
    "insta": {
     "abonnes": 4273
@@ -6421,6 +6419,11 @@
      "nom": "O'Sullivans By The Beach",
      "ville": "Mandelieu-la-Napoule",
      "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
+    },
+    {
+     "nom": "O'Sullivans By The Beach",
+     "ville": "Mandelieu-la-Napoule",
+     "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
     }
    ],
    "noms": [
@@ -6428,6 +6431,7 @@
     "O'Sullivans By The Beach"
    ],
    "alias": [
+    "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
@@ -7736,6 +7740,11 @@
      "nom": "Jimmy’z",
      "ville": "Monaco",
      "slug": "jimmy-z-monaco"
+    },
+    {
+     "nom": "Jimmy’z",
+     "ville": "Monaco",
+     "slug": "jimmy-z-monaco"
     }
    ],
    "noms": [
@@ -7743,6 +7752,7 @@
     "Jimmy’z"
    ],
    "alias": [
+    "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
@@ -7925,10 +7935,24 @@
    "instagram": "twigamontecarlo",
    "site": "",
    "description": "Restaurant puis club au 2e étage du Grimaldi Forum, avec dîner en soirée et club jusqu'à 4-5 h selon les soirs.",
-   "soirees": [],
+   "soirees": [
+    "new-year-s-eve-2026-at-twiga-monte-carlo-2026-12-31"
+   ],
    "stylesSoirees": [],
-   "prochaines": [],
-   "soirs": [],
+   "prochaines": [
+    {
+     "id": "new-year-s-eve-2026-at-twiga-monte-carlo-2026-12-31",
+     "nom": "NEW YEAR'S EVE 2026 AT TWIGA MONTE CARLO"
+    }
+   ],
+   "soirs": [
+    [
+     "2026-12-31",
+     "23:00",
+     "new-year-s-eve-2026-at-twiga-monte-carlo-2026-12-31",
+     "NEW YEAR'S EVE 2026 AT TWIGA MONTE CARLO"
+    ]
+   ],
    "photo": "site/lieux/twigamontecarlo-176.webp",
    "details": {
     "le": "2026-12-22T01:20:58.378Z",
@@ -9361,6 +9385,11 @@
      "nom": "Hôtel La Reine Jane – Rooftop",
      "ville": "Hyères",
      "slug": "hotel-la-reine-jane-rooftop-hyeres"
+    },
+    {
+     "nom": "Hôtel La Reine Jane – Rooftop",
+     "ville": "Hyères",
+     "slug": "hotel-la-reine-jane-rooftop-hyeres"
     }
    ],
    "noms": [
@@ -9368,6 +9397,7 @@
     "Hôtel La Reine Jane – Rooftop"
    ],
    "alias": [
+    "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",

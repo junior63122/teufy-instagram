@@ -1,5 +1,5 @@
 {
- "note": "Adresses de soirées passées gardées en page « soirée terminée » (sans index, renvoi vers l'agenda), 365 jours après la soirée. Complété par src/site.mjs.",
+ "note": "Adresses de soirées passées gardées en page « soirée terminée » (sans index, renvoi vers l'agenda), 365 jours après la soirée. Complété par src/site.mjs. Seulement les soirées de la Côte : celles qui ne l'y étaient pas sont dans hors_zone, avec leur preuve, et n'ont plus de page.",
  "soirees": {
   "10-people-group-nice-karao-quiz-night-fun-karaoke-et-music-q-2026-11-18": "2026-11-18",
   "10-people-group-nice-karao-quiz-night-fun-karaoke-et-music-q-2026-11-25": "2026-11-25",
