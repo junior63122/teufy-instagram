@@ -184,6 +184,33 @@
       "raison": "Doublon de « So Floyd - The Pink Floyd Show » (Ticketmaster, Palais Nikaïa, 31/01/2027, dès 29,50 €) ; la fiche du Mensuel collait un texte brut et n'affichait ni lieu ni prix.",
       "signale_par": "contrôle terrain du 30/12/2026 (Claude)",
       "le": "2026-12-30"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dgx2v7qIG3a/",
+      "nom": "Girls Night Bringue",
+      "date": "2027-01-01",
+      "lieu": "La Nuit Paris (Paris)",
+      "raison": "Ville et date fausses (lues par la veille dans un post Instagram) : le post de @bringue_party annonce « SAMEDI 2 JANVIER » à @la.nuit.paris, à Paris (Bringue Party est un collectif parisien qui tourne en France). Teufy l’avait placée à « Bringue, Nice » le vendredi 1er, avec une heure 00h00 absente de la source ; publiée ainsi dans le post du 31/12.",
+      "signale_par": "contrôle quotidien du 31/12/2026 (Claude), post Instagram relu",
+      "le": "2026-12-31"
+    },
+    {
+      "url": "https://www.instagram.com/p/DhdABJ2FvNr/",
+      "nom": "Bringue Techno Night",
+      "date": "2027-01-09",
+      "lieu": "Le Rafiot (Strasbourg)",
+      "raison": "Ville fausse (veille Instagram) : le post de @bringue_party s’adresse aux « Strasbourgeoises » (lieu Strasbourg, @lerafiot_club) pour le samedi 9 janvier ; Teufy l’avait mise à Paris et l’actu du site la plaçait à Nice. Fiche et actu retirées.",
+      "signale_par": "contrôle quotidien du 31/12/2026 (Claude), post Instagram relu",
+      "le": "2026-12-31"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dgf0ubeiCDd/",
+      "nom": "Bringue Party à Concorde Atlantique",
+      "date": "2026-12-05",
+      "lieu": "Concorde Atlantique (Paris)",
+      "raison": "Actu fausse (veille Instagram) : le post de @bringue_party s’adresse aux « Parisiennes » (lieu Paris, @concordeatlantique) ; l’actu du site l’annonçait à Nice. Actu retirée.",
+      "signale_par": "contrôle quotidien du 31/12/2026 (Claude), post Instagram relu",
+      "le": "2026-12-31"
     }
   ]
 }

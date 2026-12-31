@@ -732,6 +732,14 @@ async function choisirParComite(j, id) {
     const g = candidats.find((c) => c.id === res.gagnant.id);
     if (g.dossier !== id) { await rm(path.join(MEDIA_DIR, id), { recursive: true, force: true }); await rename(path.join(MEDIA_DIR, g.dossier), path.join(MEDIA_DIR, id)); }
     // Légende corrigée dans le même tour par le comité (16/12/2026) : c'est elle qui part.
+    // 31/12/2026 (contrôle du soir) : le post « libre » a été validé « avec corrections » (8 corriger, 0 refuser) et il est parti tel
+    // quel, sans les corrections. Post validé : les phrases que ses corrections citent sont retirées sans IA (aucun mot ajouté, la
+    // date, le nom et le lieu d'une soirée restent toujours).
+    if (!res.gagnant.legende_corrigee) {
+      const cs = res.candidats.find((c) => c.id === res.gagnant.id)?.corrections || [];
+      const l = cs.length ? retirerPhrasesVisees(g.pub.legende, cs) : null;
+      if (l) { res.gagnant.legende_corrigee = l; res.gagnant.corrections_appliquees = cs; console.log(`[${id}] corrections du comité appliquées au post validé (phrases citées retirées).`); }
+    }
     if (res.gagnant.legende_corrigee) { g.pub = { ...g.pub, legende: res.gagnant.legende_corrigee, corrections_appliquees: res.gagnant.corrections_appliquees }; await writeFile(path.join(MEDIA_DIR, id, 'legende.txt'), res.gagnant.legende_corrigee + '\n').catch(() => {}); }
     const pub = { ...g.pub, id, prepare_le: new Date().toISOString(), comite: { decision: 'valide', motif: res.gagnant.motif, votes: res.gagnant.votes, le: res.gagnant.le, choix: res.candidats.map((c) => ({ id: baseId(c.id) === c.id ? c.id : c.id.replace(/^.*--/, ''), titre: c.titre, decision: c.decision, voix: c.voix })) } };
     await writeFile(path.join(MEDIA_DIR, id, 'publication.json'), JSON.stringify(pub, null, 2));

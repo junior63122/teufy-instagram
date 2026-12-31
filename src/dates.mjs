@@ -72,8 +72,16 @@ export const heure = (d) => { const x = fmt({ hour: '2-digit', minute: '2-digit'
 // 26/12/2026 (carrousel du 25/12 : « minuit » affiché pour une soirée sans heure, lue à 23 h 59 sur un agenda) : jamais d'heure inventée.
 // 28/12/2026 (comité, avis simulés : LE CRIME TICKETS HIGH CLUB écrit « minuit » alors que la fiche n'a pas d'heure, lue à 23 h 59) :
 // 23 h 59 sans marque « heure inconnue » est aussi l'heure bouche-trou d'une date sans heure ; « minuit » seulement si la fiche l'écrit.
+// 31/12/2026 (contrôle du soir : « Girls Night Bringue · 00h00 », « DJ Dixon Hill · 00h00 », « Dernière soirée avant fermeture ·
+// 00h00 » dans le post du jour, aucune heure sur les sources) : 00 h 00 est aussi l'heure bouche-trou d'une date lue sans heure
+// dans un post Instagram, une page Facebook ou un agrégateur (sources-auto). Elle n'est affichée que si la fiche l'écrit ; une
+// billetterie (heure exacte de l'API) garde son 00h00.
+const sansHeureFiable = (e) => e?.source === 'source-auto' || e?.via_veille === true || /instagram|facebook/i.test(String(e?.source_site || ''));
+const MINUIT_ECRIT = /\bminuit\b|\b0?0h(?:00)?\b|\b0?0:00\b|\b23[h:]59\b|\bmidnight\b/i;
 export const heureSi = (e) => { if (e?.heure_inconnue === true || e?.heureInconnue) return ''; const h = heure(e.start);
-  return h === 'minuit' && !/\bminuit\b|\b0?0h(?:00)?\b|\b23[h:]59\b|\bmidnight\b/i.test(`${e.name || ''} ${e.description || ''}`) ? '' : h; };
+  const ecrit = MINUIT_ECRIT.test(`${e.name || ''} ${e.description || ''}`);
+  if (h === 'minuit' && !ecrit) return '';
+  return h === '00h00' && sansHeureFiable(e) && !ecrit ? '' : h; };
 export const dateLongue = (d) => fmt({ weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(d));
 export const isoLocal = (d) => { const p = parts(new Date(d)); return `${p.year}-${p.month}-${p.day}`; };
 
