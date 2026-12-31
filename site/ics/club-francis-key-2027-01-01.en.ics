@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:club-francis-key-2027-01-01@teufy
+DTSTAMP:20261231T073306Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Club Francis Key
+LOCATION:10 avenue Princesse Grace\, 10 avenue Princesse Grace\, 98000 Mona
+ co
+DESCRIPTION:Info : https://beehiveevents.app/fr/evenements/nice\nVia Teufy 
+ @teufy_official
+URL:https://beehiveevents.app/fr/evenements/nice
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : Club Francis Key
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : Club Francis Key
+END:VALARM
+END:VEVENT
+END:VCALENDAR

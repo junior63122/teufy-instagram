@@ -1,16 +1,7 @@
 {
- "le": "2026-12-30T19:53:43.755Z",
- "total": 128,
+ "le": "2026-12-31T07:20:45.352Z",
+ "total": 148,
  "sans_image": [
-  {
-   "id": "al-vince-a-perlone-2026-12-30",
-   "nom": "Al Vince à Perlone",
-   "jour": "2026-12-30",
-   "lieu": "Perlone",
-   "ville": "Nice",
-   "instagram": "perlone_nice",
-   "url": "https://ra.co/events/2056230"
-  },
   {
    "id": "reveillon-de-la-saint-sylvestre-2026-12-31",
    "nom": "Réveillon de la Saint Sylvestre",
@@ -84,6 +75,15 @@
    "url": "https://beehiveevents.app/fr/evenements/nice"
   },
   {
+   "id": "reveillon-hollywood-night-2026-12-31",
+   "nom": "Réveillon Hollywood Night",
+   "jour": "2026-12-31",
+   "lieu": "SBK06 Latin Dance School",
+   "ville": "Antibes",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/1195418685441591/"
+  },
+  {
    "id": "flower-power-nouvel-an-2026-12-31",
    "nom": "Flower Power · Nouvel An",
    "jour": "2026-12-31",
@@ -100,6 +100,33 @@
    "ville": "Nice",
    "instagram": "",
    "url": "https://shotgun.live/fr/events/day-one-maison-albar"
+  },
+  {
+   "id": "soiree-latino-avec-fito-et-latin-xperience-2027-01-01",
+   "nom": "Soirée Latino avec Fito & Latin Xperience",
+   "jour": "2027-01-01",
+   "lieu": "Corsic'Havana",
+   "ville": "Villeneuve-Loubet",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/1881880539615785/"
+  },
+  {
+   "id": "afro-love-kizomba-2027-01-05",
+   "nom": "Afro Love Kizomba",
+   "jour": "2027-01-05",
+   "lieu": "Monkeys",
+   "ville": "Saint-Laurent-du-Var",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/1092831062943178/"
+  },
+  {
+   "id": "soiree-salsa-box-avec-leonel-2027-01-06",
+   "nom": "Soirée Salsa Box avec Leonel",
+   "jour": "2027-01-06",
+   "lieu": "Corsic'Havana",
+   "ville": "Villeneuve-Loubet",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/1678837507202458/"
   },
   {
    "id": "rfm-party-80-les-20-ans-2027-01-07",
@@ -136,6 +163,15 @@
    "ville": "Nice",
    "instagram": "highclubnice",
    "url": ""
+  },
+  {
+   "id": "la-palestre-goldmen-concert-100-goldman-2027-01-10",
+   "nom": "★ La Palestre : \"Goldmen – Concert 100% Goldman\"",
+   "jour": "2027-01-10",
+   "lieu": "Le Cannet",
+   "ville": "Le Cannet",
+   "instagram": "",
+   "url": "https://www.le-mensuel.com/evenement/%e2%98%85-la-palestre-goldmen-concert-100-goldman/"
   },
   {
    "id": "time-to-dance-2027-01-15",
@@ -199,6 +235,15 @@
    "ville": "Toulon",
    "instagram": "",
    "url": "https://www.ticketmaster.fr/fr/manifestation/electric-pyramid-billet/idmanif/673550"
+  },
+  {
+   "id": "soiree-100-salsa-guest-jacopo-et-linda-2027-01-23",
+   "nom": "Soirée 100% Salsa - guest Jacopo & Linda",
+   "jour": "2027-01-23",
+   "lieu": "Salsa Nice",
+   "ville": "Nice",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/4744085652535800/"
   },
   {
    "id": "good-times-2027-01-23",
@@ -271,6 +316,15 @@
    "ville": "Nice",
    "instagram": "prizmeconcept",
    "url": "https://www.instagram.com/p/Df7kPhpgDQb/"
+  },
+  {
+   "id": "multi-prizme-ii-2027-02-13",
+   "nom": "Multi Prizme II",
+   "jour": "2027-02-13",
+   "lieu": "Prizme Concept",
+   "ville": "Nice",
+   "instagram": "prizmeconcept",
+   "url": "https://shotgun.live/events/multi-prizme-ii-le-109-nice"
   }
  ]
 }

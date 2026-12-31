@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:multi-prizme-ii-2027-02-13@teufy
+DTSTAMP:20261231T073307Z
+DTSTART:20270213T200000Z
+DTEND:20270214T010000Z
+SUMMARY:Multi Prizme II
+LOCATION:Prizme Concept\, Nice
+DESCRIPTION:التذاكر : https://shotgun.live/events/multi-prizme-ii-le
+ -109-nice\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/multi-prizme-ii-le-109-nice
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Multi Prizme II
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Multi Prizme II
+END:VALARM
+END:VEVENT
+END:VCALENDAR

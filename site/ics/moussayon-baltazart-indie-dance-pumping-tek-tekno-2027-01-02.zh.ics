@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:moussayon-baltazart-indie-dance-pumping-tek-tekno-2027-01-02@teufy
+DTSTAMP:20261231T073306Z
+DTSTART:20270102T200000Z
+DTEND:20270103T010000Z
+SUMMARY:MOUSSAYON BALTAZART - Indie Dance / Pumping Tek / Tekno
+LOCATION:L'Antre\, Nice
+DESCRIPTION:2027年在L’Antre的首映后\n详情 : https://lupop.fr/sort
+ ir/nice/evenement/moussayon-baltazart-indie-dance-pumping-tek-tekno\nVia T
+ eufy @teufy_official
+URL:https://lupop.fr/sortir/nice/evenement/moussayon-baltazart-indie-dance-
+ pumping-tek-tekno
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : MOUSSAYON BALTAZART - Indie Dance / Pumping Tek / Tekn
+ o
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : MOUSSAYON BALTAZART - Indie Dance / Pumping Tek /
+  Tekno
+END:VALARM
+END:VEVENT
+END:VCALENDAR

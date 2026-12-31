@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:charlelie-couture-en-contreband-2027-02-05@teufy
+DTSTAMP:20261231T073307Z
+DTSTART:20270205T193000Z
+DTEND:20270205T220000Z
+SUMMARY:Charlélie Couture "En Contreband"
+LOCATION:Cagnes-sur-Mer
+DESCRIPTION:Info : https://www.le-mensuel.com/evenement/charlelie-couture-e
+ n-contreband/\nVia Teufy @teufy_official
+URL:https://www.le-mensuel.com/evenement/charlelie-couture-en-contreband/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : Charlélie Couture "En Contreband"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : Charlélie Couture "En Contreband"
+END:VALARM
+END:VEVENT
+END:VCALENDAR

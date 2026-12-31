@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cynthia-abraham-minino-garay-bandol-jazz-club-2027-02-06@teufy
+DTSTAMP:20261231T073307Z
+DTSTART:20270206T193000Z
+DTEND:20270206T210000Z
+SUMMARY:Cynthia Abraham + Minino Garay "Bandol Jazz Club"
+LOCATION:Bandol
+DESCRIPTION:معلومات : https://www.le-mensuel.com/evenement/cynthia-a
+ braham-minino-garay-bandol-jazz-club/\nVia Teufy @teufy_official
+URL:https://www.le-mensuel.com/evenement/cynthia-abraham-minino-garay-bando
+ l-jazz-club/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Cynthia Abraham + Minino Garay "Bandol Jazz Club"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Cynthia Abraham + Minino Garay "Bandol Ja
+ zz Club"
+END:VALARM
+END:VEVENT
+END:VCALENDAR

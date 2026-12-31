@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:keen-v-a-nos-20-ans-2027-02-13@teufy
+DTSTAMP:20261231T073307Z
+DTSTART:20270213T193000Z
+DTEND:20270213T213000Z
+SUMMARY:Keen'V "À nos 20 ans"
+LOCATION:Toulon\, Boulevard Commandant Nicolas\, 83000 Toulon
+DESCRIPTION:Info : https://www.le-mensuel.com/evenement/keenv-a-nos-20-ans/
+ \nVia Teufy @teufy_official
+URL:https://www.le-mensuel.com/evenement/keenv-a-nos-20-ans/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Keen'V "À nos 20 ans"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Keen'V "À nos 20 ans"
+END:VALARM
+END:VEVENT
+END:VCALENDAR

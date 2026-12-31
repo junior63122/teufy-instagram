@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:luz-casal-me-voy-a-permitir-2027-01-09@teufy
+DTSTAMP:20261231T073306Z
+DTSTART:20270109T183000Z
+DTEND:20270109T194500Z
+SUMMARY:Luz Casal "Me voy a permitir"
+LOCATION:Cannes
+DESCRIPTION:Info : https://www.le-mensuel.com/evenement/luz-casal-me-voy-a-
+ permitir/\nVia Teufy @teufy_official
+URL:https://www.le-mensuel.com/evenement/luz-casal-me-voy-a-permitir/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Luz Casal "Me voy a permitir"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Luz Casal "Me voy a permitir"
+END:VALARM
+END:VEVENT
+END:VCALENDAR

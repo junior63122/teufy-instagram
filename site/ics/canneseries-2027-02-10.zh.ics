@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:canneseries-2027-02-10@teufy
+DTSTAMP:20261231T073307Z
+DTSTART:20270210T230000Z
+DTEND:20270211T040000Z
+SUMMARY:"Canneseries"
+LOCATION:Cannes
+DESCRIPTION:详情 : https://www.le-mensuel.com/evenement/canneseries/\nVia
+  Teufy @teufy_official
+URL:https://www.le-mensuel.com/evenement/canneseries/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : "Canneseries"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : "Canneseries"
+END:VALARM
+END:VEVENT
+END:VCALENDAR

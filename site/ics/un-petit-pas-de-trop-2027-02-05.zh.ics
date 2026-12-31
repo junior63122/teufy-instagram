@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:un-petit-pas-de-trop-2027-02-05@teufy
+DTSTAMP:20261231T073307Z
+DTSTART:20270205T190000Z
+DTEND:20270206T000000Z
+SUMMARY:Un petit pas de trop
+LOCATION:La Stella\, 1 Place Jean Moulin\, 06340 La Trinité
+DESCRIPTION:详情 : https://www.explorenicecotedazur.com/evenement/un-peti
+ t-pas-de-trop/\nVia Teufy @teufy_official
+URL:https://www.explorenicecotedazur.com/evenement/un-petit-pas-de-trop/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Un petit pas de trop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Un petit pas de trop
+END:VALARM
+END:VEVENT
+END:VCALENDAR

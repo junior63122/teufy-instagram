@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:felix-radu-infini-3-2027-02-12@teufy
+DTSTAMP:20261231T073307Z
+DTSTART:20270212T193000Z
+DTEND:20270212T210000Z
+SUMMARY:Félix Radu "Infini +3"
+LOCATION:Fréjus
+DESCRIPTION:Info : https://www.le-mensuel.com/evenement/felix-radu-infini-3
+ /\nVia Teufy @teufy_official
+URL:https://www.le-mensuel.com/evenement/felix-radu-infini-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : Félix Radu "Infini +3"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : Félix Radu "Infini +3"
+END:VALARM
+END:VEVENT
+END:VCALENDAR

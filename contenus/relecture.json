@@ -831,25 +831,6 @@
    "details": {},
    "fiche_trouvee": true
   },
-  "https://eventbrite.com/e/billets-blind-test-aux-folies-dedmonde-2007428700281#2026-12-28": {
-   "nom": "Blind Test aux Folies d'Edmonde",
-   "jour": "2026-12-28",
-   "url": "https://www.eventbrite.com/e/billets-blind-test-aux-folies-dedmonde-2007428700281",
-   "lieu": "Les Folies d'Edmonde, Nice",
-   "relu_le": "2026-12-28T07:17:43.524Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "prix": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": true
-  },
   "https://ra.co/events/2056230#2026-12-30": {
    "nom": "Al Vince à Perlone",
    "jour": "2026-12-30",
@@ -2605,30 +2586,6 @@
     "artistes": "source_illisible"
    }
   },
-  "https://facebook.com/events/1157920890251618#2026-12-28": {
-   "nom": "Afro Love Kizomba - 4 ans du Monkeys",
-   "jour": "2026-12-28",
-   "url": "https://www.facebook.com/events/1157920890251618/",
-   "lieu": "Monkeys, Saint-Laurent-du-Var",
-   "relu_le": "2026-12-23T12:25:39.840Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
   "https://beehiveevents.app/fr/evenements/nice/decembre-2026#2026-12-30": {
    "nom": "Club Francis Key",
    "jour": "2026-12-30",
@@ -2809,25 +2766,6 @@
    "details": {},
    "fiche_trouvee": true
   },
-  "https://eventbrite.co.uk/e/reading-hour-nice-tickets-1995469513030#2026-12-28": {
-   "nom": "Reading hour (Nice)",
-   "jour": "2026-12-28",
-   "url": "https://www.eventbrite.co.uk/e/reading-hour-nice-tickets-1995469513030",
-   "lieu": "Jardin Albert 1er, Nice",
-   "relu_le": "2026-12-28T07:17:43.524Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
-   "manquants": [],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "prix": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": true
-  },
   "https://facebook.com/events/1152337317720864#2026-12-30": {
    "nom": "Cours et Soirée Latino avec Benjamin",
    "jour": "2026-12-30",
@@ -2998,9 +2936,7 @@
    "relecteur": "Yanis Boudjema (Relecteur)",
    "relecteur_id": "yanis-boudjema",
    "manquants": [
-    "heure",
     "prix",
-    "affiche",
     "billetterie"
    ],
    "statut": "source_illisible",
@@ -3969,6 +3905,156 @@
     "heure",
     "prix",
     "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://cotedazurfrance.fr/offres/reveillon-de-la-saint-sylvestre-valberg-peone-fr-6156154#2026-12-31": {
+   "nom": "Réveillon de la Saint Sylvestre",
+   "jour": "2026-12-31",
+   "url": "https://cotedazurfrance.fr/offres/reveillon-de-la-saint-sylvestre-valberg-peone-fr-6156154/",
+   "lieu": "Front de neige du Garibeuil, Valberg",
+   "relu_le": "2026-12-31T07:17:24.309Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "prix"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://instagram.com/p/dhiranaliq4#2026-12-31": {
+   "nom": "Barracuda Cannes - New Year Party",
+   "jour": "2026-12-31",
+   "url": "https://www.instagram.com/p/DhiranAlIQ4/",
+   "lieu": "Carré d’Or, Cannes",
+   "relu_le": "2026-12-31T07:17:24.309Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "prix",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://explorenicecotedazur.com/evenement/bal-du-nouvel-an#2026-12-31": {
+   "nom": "Bal du Nouvel An",
+   "jour": "2026-12-31",
+   "url": "https://www.explorenicecotedazur.com/evenement/bal-du-nouvel-an/",
+   "lieu": "Salle du Clôt, Valdeblore",
+   "relu_le": "2026-12-31T07:17:24.309Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "absent_de_la_source",
+    "prix": "confirme",
+    "styles": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": false
+  },
+  "https://instagram.com/p/dhkwyfkilrg#2027-01-01": {
+   "nom": "DJ Dixon Hill",
+   "jour": "2027-01-01",
+   "url": "https://www.instagram.com/p/DhkwYFkilrG/",
+   "lieu": "Naya Club Cannes, Cannes",
+   "relu_le": "2026-12-31T07:17:24.309Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "heure",
+    "prix",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://explorenicecotedazur.com/evenement/west-park-band#2027-01-09": {
+   "nom": "West Park Band",
+   "jour": "2027-01-09",
+   "url": "https://www.explorenicecotedazur.com/evenement/west-park-band/",
+   "lieu": "Théâtre de La Tour, Nice",
+   "relu_le": "2026-12-31T07:17:24.309Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "prix"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "styles": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://eventbrite.com/e/billets-afterwork-06-nice-2005973882883#2027-01-13": {
+   "nom": "AFTERWORK 06 - NICE",
+   "jour": "2027-01-13",
+   "url": "https://www.eventbrite.com/e/billets-afterwork-06-nice-2005973882883",
+   "lieu": "Casa Barbara Nice, Nice",
+   "relu_le": "2026-12-31T07:17:24.309Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "absent_de_la_source",
+    "prix": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://instagram.com/p/dg7m8zcpwx4#2027-01-13": {
+   "nom": "Les Plages Comedy Club",
+   "jour": "2027-01-13",
+   "url": "https://www.instagram.com/p/Dg7m8ZcpWx4/",
+   "lieu": "Le Dix‑Huit, Nice",
+   "relu_le": "2026-12-31T07:17:24.309Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "prix",
     "billetterie"
    ],
    "statut": "source_illisible",
@@ -5544,31 +5630,61 @@
     "date": "source_illisible",
     "lieu": "source_illisible"
    }
+  },
+  "actu|2026-12|sorella festival 2027 dates et billets offerts": {
+   "titre": "Sorella Festival 2027 à Nice : dates, lieu et pass gratuits",
+   "source": "https://www.instagram.com/p/DhkfqlHgPnc/",
+   "relu_le": "2026-12-31T07:17:24.309Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "soiree_dans_agenda": "absent_de_l_agenda",
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "nom": "source_illisible",
+    "date": "source_illisible",
+    "lieu": "source_illisible"
+   }
+  },
+  "actu|2026-12|prizme concept dévoile multi prizme ii le 13 février 2027": {
+   "titre": "Prizme Concept annonce MULTI PRIZME II le 13 février 2027",
+   "source": "https://www.instagram.com/p/Dhk2IUBAJJX/",
+   "relu_le": "2026-12-31T07:17:24.309Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "soiree_dans_agenda": "absent_de_l_agenda",
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "nom": "source_illisible",
+    "date": "source_illisible",
+    "lieu": "source_illisible"
+   }
   }
  },
- "tour": 1165,
+ "tour": 1174,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-30T12:58:38.297Z",
+ "maj": "2026-12-31T07:17:24.309Z",
  "resume": {
-  "soirees_a_venir": 139,
-  "relues_ce_passage": 4,
+  "soirees_a_venir": 140,
+  "relues_ce_passage": 7,
   "soirees": {
-   "source_illisible": 145,
-   "confirmee": 31,
+   "source_illisible": 147,
+   "confirmee": 33,
    "non_confirmee": 2,
    "contredite": 3,
    "corrigee": 1
   },
   "actus": {
-   "source_illisible": 98,
+   "source_illisible": 100,
    "non_confirmee": 3,
    "confirmee": 1
   },
   "manquants": {
    "prix": 66,
-   "affiche": 45,
-   "billetterie": 51,
-   "heure": 31
+   "affiche": 39,
+   "billetterie": 49,
+   "heure": 27
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -5578,60 +5694,6 @@
   ]
  },
  "a_completer": [
-  {
-   "nom": "Bararcuda New Year Party",
-   "jour": "2026-12-30",
-   "lieu": "Carré d’Or, Cannes",
-   "manque": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Cours et Soirée Latino avec Benjamin",
-   "jour": "2026-12-30",
-   "lieu": "Rio's Banana Café, Golfe-Juan",
-   "manque": [
-    "heure",
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Soirée Salsa Box avec Leonel",
-   "jour": "2026-12-30",
-   "lieu": "Corsic'Havana, Villeneuve-Loubet",
-   "manque": [
-    "heure",
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Pré-Party Réveillon",
-   "jour": "2026-12-30",
-   "lieu": "SBK06 Latin Dance School, Antibes",
-   "manque": [
-    "heure",
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Nouvel An",
-   "jour": "2026-12-30",
-   "lieu": "Naya Club Cannes, Cannes",
-   "manque": [
-    "heure",
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
   {
    "nom": "New Year’s Eve x Nayaclub Cannes",
    "jour": "2026-12-31",
@@ -5647,8 +5709,7 @@
    "jour": "2026-12-31",
    "lieu": "Front de neige du Garibeuil, Valberg",
    "manque": [
-    "prix",
-    "billetterie"
+    "prix"
    ]
   },
   {
@@ -5689,6 +5750,15 @@
    "jour": "2026-12-31",
    "lieu": "Auberge TAO, Biot",
    "manque": [
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Soirée Latino avec Fito & Latin Xperience - Réveillon 2027 · Fiesta Totale",
+   "jour": "2026-12-31",
+   "lieu": "Corsic'Havana, Villeneuve-Loubet",
+   "manque": [
+    "prix",
     "billetterie"
    ]
   },
@@ -5824,6 +5894,15 @@
    ]
   },
   {
+   "nom": "Barracuda Cannes - New Year Party",
+   "jour": "2026-12-31",
+   "lieu": "Carré d’Or, Cannes",
+   "manque": [
+    "prix",
+    "billetterie"
+   ]
+  },
+  {
    "nom": "Nouvel An Cannes 2027",
    "jour": "2026-12-31",
    "lieu": "Gare Maritime de Cannes, Cannes",
@@ -5910,14 +5989,6 @@
    ]
   },
   {
-   "nom": "NOUVEL AN - Bal Masqué",
-   "jour": "2026-12-31",
-   "lieu": "514 chemin de Saint-Tropez, Puget-sur-Argens",
-   "manque": [
-    "affiche"
-   ]
-  },
-  {
    "nom": "Happy New Year",
    "jour": "2026-12-31",
    "lieu": "Naho, La Garde",
@@ -5942,6 +6013,16 @@
    "lieu": "16 rue Benoit Bunico, Vieux Nice",
    "manque": [
     "prix"
+   ]
+  },
+  {
+   "nom": "Barrel Pub New Year Party",
+   "jour": "2026-12-31",
+   "lieu": "Barrel Pub, Cannes",
+   "manque": [
+    "prix",
+    "affiche",
+    "billetterie"
    ]
   },
   {
@@ -6030,17 +6111,6 @@
    "manque": [
     "heure",
     "prix"
-   ]
-  },
-  {
-   "nom": "Soirée Latino avec Fito & Latin Xperience - Réveillon 2027 · Fiesta Totale",
-   "jour": "2026-12-31",
-   "lieu": "Corsic'Havana, Villeneuve-Loubet",
-   "manque": [
-    "heure",
-    "prix",
-    "affiche",
-    "billetterie"
    ]
   },
   {
@@ -6192,6 +6262,16 @@
    ]
   },
   {
+   "nom": "DJ Dixon Hill",
+   "jour": "2027-01-01",
+   "lieu": "Naya Club Cannes, Cannes",
+   "manque": [
+    "heure",
+    "prix",
+    "billetterie"
+   ]
+  },
+  {
    "nom": "Soirées DJ du Village de Noël de Bandol",
    "jour": "2027-01-02",
    "lieu": "Quai Charles de Gaulle, Bandol",
@@ -6296,6 +6376,37 @@
    "lieu": "Palais Nikaïa, Nice",
    "manque": [
     "prix",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Soirée artistique – gis.l.art",
+   "jour": "2027-01-05",
+   "lieu": "FOAM, Nice",
+   "manque": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Soirée cartes de vœux",
+   "jour": "2027-01-05",
+   "lieu": "FOAM, Nice",
+   "manque": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Afro Love Kizomba",
+   "jour": "2027-01-05",
+   "lieu": "Monkeys, Saint-Laurent-du-Var",
+   "manque": [
+    "heure",
+    "prix",
+    "affiche",
     "billetterie"
    ]
   }
