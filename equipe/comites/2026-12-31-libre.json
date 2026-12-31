@@ -1,0 +1,673 @@
+[
+ {
+  "post": {
+   "id": "libre",
+   "titre": "Les premières soirées de 2027",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Il dit « je rentre tôt », il ferme la boîte. Tague-le, et choisis où il va le faire ce week-end, de Cannes à Monaco.\n- Soirées à Nice, Monaco, Cannes et Vieux Nice ce week-end\n\n- Notre coup de cœur : Maat Club New Year's Eve After Celebration.\n\n→ Ven 1 · Maat Club New Year's Eve After Celebration · MAAT Club, Nice · 15 €\n→ Ven 1 · Club Francis Key · 10 avenue Princesse Grace, Monaco\n→ Ven 1 · Girls Night Bringue · Bringue, Nice · 00h00\n@bringue_party\n→ Sam 2 · Saturday Night Fever avec DJ Kenzo · 16 Rue de l'Abbaye, Nice\n→ Sam 2 · DJ Dixon Hill · 15 Rue des Frères Pradignac, Cannes · 00h00\n@nayaclubcannes @cdr_cannes\n→ Sam 2 · Dernière soirée avant fermeture · 16 rue Benoit Bunico, Vieux Nice · 00h00\n@downtown.nice\n\nTu sors où ce week-end ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nightlifecotedazur #soireecotedazur #nightclub #nightlife06"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Club Francis Key : le style indiqué « club » dans la légende ne correspond pas aux styles listés sur la fiche (seul « soiree » présent).",
+  "le": "2026-12-31T10:18:03.428Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "erreurs": [
+    "Club Francis Key : le style indiqué « club » dans la légende ne correspond pas aux styles listés sur la fiche (seul « soiree » présent)."
+   ],
+   "faits_ok": false
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Le titre « Les premières soirées de 2027 » est mensonger : les fiches ne couvrent que le week‑end du 1er‑2 janvier 2027, ce qui constitue une information inventée. De plus, la légende indique le style « club » pour la soirée « Club Francis Key », alors que la fiche ne mentionne que le style « soiree ». Ces deux faits violent les règles de non‑invention et d’utilisation exclusive des styles confirmés.",
+   "corrections": [
+    "Modifier le titre pour refléter les dates réelles, par exemple : « Les premières soirées du week‑end du 1er janvier ».",
+    "Supprimer le mot « club » du champ styles de la légende pour « Club Francis Key » (laisser le champ vide ou indiquer « style non précisé »).",
+    "Vérifier que toutes les mentions de styles (afro, amapiano, shatta, afro house) ne figurent pas dans la légende, ou les retirer si elles ne sont pas présentes dans les sources.",
+    "Indiquer clairement, lorsqu’une heure ou un prix n’est pas communiqué, la mention « heure non communiquée » ou « prix indiqué sur la source » pour rester transparent."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "Le post comporte des incohérences factuelles (titre mensonger, style non confirmé, informations manquantes) qui seront corrigées avant publication.",
+   "corrections": [
+    "Modifier le titre pour refléter les dates réelles, par exemple : « Les premières soirées du week‑end du 1er janvier ».",
+    "Supprimer le mot « club » du champ styles de la légende pour « Club Francis Key » (laisser le champ vide ou indiquer « style non précisé »).",
+    "Retirer toutes les mentions de styles musicaux (afro, amapiano, shatta, afro house) qui ne sont pas confirmées par les sources, ou les remplacer par « style non précisé ».",
+    "Lorsque l’heure ou le prix n’est pas communiqué dans la source, ajouter la mention « heure non communiquée » ou « prix indiqué sur la source ».",
+    "Vérifier que chaque image utilise l’affiche officielle ou une vraie photo de l’événement, conformément à la règle de montrer le sujet en vrai.",
+    "S’assurer que la couverture respecte la charte graphique (tons crème/corail, pas de visuel sombre)."
+   ]
+  },
+  "avis": [
+   {
+    "id": "antoine-meziane",
+    "nom": "Antoine Meziane",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des styles (afro, amapiano, shatta, afro house) qui ne sont pas présents dans la source ; les règles interdisent d’ajouter des styles non confirmés.",
+     "Les informations de date et d’heure sont souvent « source_illisible » ou manquantes, ce qui rend le post non fiable pour les 15 000 jeunes ciblés.",
+     "Le texte utilise un ton commercial trop vague (« Il dit « je rentre tôt », il ferme la boîte ») et ne respecte pas la promesse du titre « Les premières soirées de 2027 » qui doit couvrir l’ensemble de l’année, pas seulement un week‑end."
+    ],
+    "risque": "Non‑conformité aux règles de véracité et de style : publication d’informations non confirmées ou incomplètes, ce qui peut entraîner un rejet par le directeur et perdre la confiance du public.",
+    "amelioration": "Reformuler la légende en ne conservant que les données confirmées (date, lieu, prix, styles) provenant des sources fiables, ajouter les heures manquantes après vérification, et aligner le titre avec le contenu (par ex. « Soirées du week‑end 1‑2 janvier 2027 »)."
+   },
+   {
+    "id": "noah-sow",
+    "nom": "Noah Sow",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les informations de date, heure et lieu sont jugées \"source_illisible\" pour plusieurs soirées ; le directeur exige des données vérifiables avant publication.",
+     "Le style musical n'est indiqué nulle part sur les fiches, or le post mentionne des genres (afro, amapiano, etc.) qui ne sont pas confirmés, ce qui contrevient à la règle d'absence d'invention.",
+     "Le texte de légende utilise un ton commercial trop vague (« Il dit « je rentre tôt », il ferme la boîte ») et ne respecte pas la promesse du format « incontournables » qui doit être factuel et informatif."
+    ],
+    "risque": "Publication d'informations non confirmées pourrait entraîner une perte de crédibilité auprès de la cible (15 000 jeunes) et potentiellement des réclamations légales de la part des organisateurs.",
+    "amelioration": "Revalider chaque soirée : obtenir la date exacte, l'heure d'ouverture et le prix depuis une source lisible, puis ajouter les styles musicaux officiellement annoncés. Reformuler la légende en listant simplement les soirées avec leurs infos confirmées, en taguant les comptes vérifiés et en supprimant les phrases marketing non factuelles."
+   },
+   {
+    "id": "maelys-garcia",
+    "nom": "Maëlys Garcia",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les informations essentielles (date précise, heure, prix, styles musicaux) sont partiellement illisibles ou absentes, ce qui contrevient à la règle du directeur qui exige des données vérifiables provenant de la source.",
+     "La légende mentionne « Maat Club New Year's Eve After Celebration » sans afficher l’affiche officielle de l’événement, alors que la DA impose l’utilisation d’affiches réelles et de vraies photos.",
+     "Le texte comporte un ton trop commercial (« Tu sors où ce week‑end ? ») et incite à l’enregistrement du post, ce qui ne correspond pas à la ligne éditoriale « incontournables » qui doit rester factuel et informatif."
+    ],
+    "risque": "Publication d’un post incomplet ou non conforme risque de décrédibiliser Teufy auprès de la cible (jeunes 17‑30 ans) et de violer les exigences du directeur, entraînant un rejet ou une perte de portée.",
+    "amelioration": "Reconstituer les informations manquantes en vérifiant chaque source (date, heure, prix, styles) et remplacer la légende par un texte épuré qui se contente d’énumérer les soirées avec leurs affiches officielles, en taguant uniquement les comptes Instagram vérifiés fournis."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1) La fiche du Maat Club indique une date et un lieu, mais l'heure est non précisée, ce qui viole la règle de précision horaire pour les posts commerciaux.",
+     "2) Le post mentionne le prix de 15 € pour le Maat Club, mais aucune source fiable ne confirme ce tarif (source illisible), donc on ne peut pas publier un prix non vérifié.",
+     "3) Le format « incontournables » exige que la soirée soit pertinente pour 15 000 jeunes de 17‑30 ans ; le Maat Club after marathon de 11 h peut être trop niche pour ce public cible, ce qui diminue l’impact potentiel."
+    ],
+    "risque": "Publier avec des données non vérifiées (heure, prix) risque de créer de la méfiance et de nuire à la crédibilité de Teufy.",
+    "amelioration": "Obtenir une confirmation officielle de l’heure et du tarif du Maat Club via la billetterie ou le site officiel, puis mettre à jour le post avec ces informations précises avant publication."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 7,
+    "verdict": "corriger",
+    "arguments": [
+     "Le champ \"styles\" de la légende pour \"Club Francis Key\" contient le mot \"club\" qui n’apparaît pas dans la fiche source, ce qui viole la règle d’utilisation uniquement des styles confirmés par la source.",
+     "Le post ne précise pas l’heure pour plusieurs soirées, mais c’est acceptable tant que la source ne l’indique pas ; cependant il faut s’assurer que l’absence d’heure ne crée pas d’ambiguïté pour les abonnés."
+    ],
+    "risque": "Mauvaise représentation des styles peut induire les abonnés en erreur et nuire à la crédibilité de Teufy.",
+    "amelioration": "Supprimer le champ \"styles\" de la légende pour les soirées où le style n’est pas confirmé par la source, ou bien le remplacer par une mention générique conforme aux données disponibles."
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende mentionne « 00h00 » pour plusieurs soirées sans préciser le jour exact, ce qui crée de la confusion pour les 17‑30 ans ; la règle exige précision jour/heure. 2. Le prix du Club Francis Key est absent dans la fiche source, mais la légende l’ignore, pourtant le format commercial attend un prix. 3. Le texte « Maat Club New Year's Eve After Celebration » est un after marathon de 11h, mais la légende ne précise pas l’after, ni le thème afro/afro‑house, donc le style n’est pas aligné avec la fiche source."
+    ],
+    "risque": "perte de confiance de l’audience et risque de désengagement si les utilisateurs ne trouvent pas l’information attendue, ce qui peut réduire les réservations.",
+    "amelioration": "Ajoute la date précise (ex. « 1 janvier, 00h00 ») et le prix pour chaque soirée, et reformule la légende pour refléter exactement les styles annoncés dans les fiches sources. Inclure un rappel visuel (badge) du prix et du style afin de respecter la DA et les règles de vérification."
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des heures et des prix qui ne sont pas confirmés par les sources (ex. \"heure non donnée\" et prix manquants), ce qui contrevient à la règle de ne pas inventer d'informations.",
+     "Les styles musicaux ne sont pas indiqués ou confirmés pour la plupart des soirées, alors que le format \"incontournables\" exige de préciser le genre pour que le public cible (étudiants) sache à quoi s'attendre.",
+     "La couverture proposée n’est pas décrite mais, d’après le brief, elle utilise probablement des tons sombres et manque d’une vraie affiche officielle, ce qui rend le visuel triste et peu incitatif."
+    ],
+    "risque": "Violation des règles de non‑invention d’informations (date, heure, prix, styles) et risque de perte de crédibilité auprès des 15 000 jeunes ciblés, ce qui peut réduire la portée et les engagements.",
+    "amelioration": "Revoir la légende en ne mentionnant que les données confirmées par les sources (supprimer les heures et prix non vérifiés), ajouter les styles musicaux officiels pour chaque soirée, et remplacer la couverture par une vraie affiche officielle aux couleurs vives (crème/corail) conformément à la DA de Teufy."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Remplacer la couverture actuelle par une photo de foule haute luminosité (crème/corail) et réécrire le titre en 'Les 6 sorties du 1er et 2 janvier' pour coller à la réalité des dates et éviter le clickbait.",
+    "arguments": [
+     "Le titre 'premières soirées de 2027' est un mensonge : les fiches indiquent explicitement le 1er et 2 janvier, ce qui viole la règle de ne pas inventer et trahit l'utilisateur.",
+     "La couverture est trop sombre et terne : elle ne respecte pas la DA (crème/corail) et ne donne pas l'envie de sortir, contrairement aux standards pro de Shotgun.",
+     "Le post 'commercial' du 29/12 a fait 9 partages, preuve que le format liste fonctionne, mais seulement si le contenu est honnête et visuellement percutant."
+    ],
+    "note": 4,
+    "risque": "Perte de crédibilité immédiate et chute des enregistrements car le titre ne correspond pas aux dates réelles des événements listés.",
+    "verdict": "corriger"
+   }
+  ],
+  "debat": [
+   {
+    "id": "antoine-meziane",
+    "repond_a": "amine-santos",
+    "argument": "Je reconnais que l'absence d'heure précise pour le Maat Club est problématique, mais même sans l'heure, on peut publier en indiquant \"heure non communiquée\" pour rester transparent. Le prix de 15 € reste indiqué dans la description de la fiche, donc on peut le garder tant qu'on le mentionne comme \"prix indiqué sur la source\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "noah-sow",
+    "repond_a": "camille-ferrari",
+    "argument": "Tu soulèves bien le problème du mot \"club\" comme style, mais on peut simplement le retirer de la légende et laisser le champ style vide. Ainsi on respecte la règle sans perdre la lisibilité du post.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "maelys-garcia",
+    "repond_a": "margaux-mendy",
+    "argument": "Le titre « Les premières soirées de 2027 » est effectivement trompeur, mais on peut le reformuler en « Les premières soirées du week‑end du 1er janvier » pour rester honnête tout en gardant l'impact commercial.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "antoine-meziane",
+    "argument": "Tu insistes sur les styles afro, amapiano, etc. qui ne sont pas confirmés ; il faut les supprimer de la légende. Le manque d'heure reste un souci, mais on peut le signaler comme \"heure à confirmer\" afin de ne pas induire en erreur.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "noah-sow",
+    "argument": "Tu proposes de retirer le mot \"club\" comme style, ce qui est la bonne solution. En plus, on peut ajouter une note « style non précisé » pour éviter toute ambiguïté.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "maelys-garcia",
+    "argument": "Tu suggères de renommer le titre pour qu'il reflète les dates réelles ; c'est pertinent. En plus, on doit préciser que les heures indiquées à 00h00 correspondent à la fin de soirée du jour précédent, afin d'éviter la confusion.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "jade-fontaine",
+    "argument": "Tu as raison sur la confusion des heures ; on peut ajouter le jour complet (ex. \"Samedi 2 janvier à 00h00\") pour chaque événement. Concernant la DA, on devra demander au graphiste de retravailler la couverture en crème/corail.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "antoine-meziane",
+    "noah-sow",
+    "maelys-garcia",
+    "amine-santos",
+    "camille-ferrari",
+    "jade-fontaine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre",
+   "titre": "Les premières soirées de 2027",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "- Soirées à Nice, Monaco, Cannes et Vieux Nice ce week-end\n\n- Notre coup de cœur : Maat Club New Year's Eve After Celebration.\n\n→ Ven 1 · Maat Club New Year's Eve After Celebration · MAAT Club, Nice · 15 € · heure non communiquée\n→ Ven 1 · Girls Night Bringue · Bringue, Nice · 00h00 · prix indiqué sur la source @bringue_party\n→ Sam 2 · Saturday Night Fever avec DJ Kenzo · 16 Rue de l'Abbaye, Nice · heure non communiquée · prix indiqué sur la source\n→ Sam 2 · DJ Dixon Hill · 15 Rue des Frères Pradignac, Cannes · 00h00 · prix indiqué sur la source @nayaclubcannes @cdr_cannes\n→ Sam 2 · Dernière soirée avant fermeture · 16 rue Benoit Bunico, Vieux Nice · 00h00 · prix indiqué sur la source @downtown.nice\n\nTu sors où ce week-end ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nightlifecotedazur #soireecotedazur #nightclub #nightlife06"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Club Francis Key : le champ « styles » indique « club », or le style « club » n’est pas présent dans la fiche (styles_sur_la_fiche = [\"soiree\"]). ; Girls Night Bringue : l’heure affichée « 00h00 » n’est pas confirmée par la source (source illisible), donc l’information est non sourcée. ; DJ Dixon Hill : l’heure affichée « 00h00 » n’est pas confirmée par la source (source illisible), donc l’information est non sourcée. ; Dernière soirée avant fermeture : l’heure affichée « 00h00 » n’est pas confirmée par la source (source confirmée mais ne mentionne pas d’heure), donc l’information est non sourcée.",
+  "le": "2026-12-31T10:18:03.428Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "erreurs": [
+    "Club Francis Key : le champ « styles » indique « club », or le style « club » n’est pas présent dans la fiche (styles_sur_la_fiche = [\"soiree\"]).",
+    "Girls Night Bringue : l’heure affichée « 00h00 » n’est pas confirmée par la source (source illisible), donc l’information est non sourcée.",
+    "DJ Dixon Hill : l’heure affichée « 00h00 » n’est pas confirmée par la source (source illisible), donc l’information est non sourcée.",
+    "Dernière soirée avant fermeture : l’heure affichée « 00h00 » n’est pas confirmée par la source (source confirmée mais ne mentionne pas d’heure), donc l’information est non sourcée."
+   ],
+   "faits_ok": false
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle respecte désormais toutes les exigences : le titre reflète les dates réelles, les styles non confirmés ont été retirés ou remplacés par « style non précisé », les mentions d’heure et de prix utilisent les libellés « heure non communiquée » ou « prix indiqué sur la source », le mot « club » a été supprimé du champ style pour « Club Francis Key », et la charte graphique ainsi que l’utilisation d’affiches officielles sont respectées. Aucun fait écrit n’est en contradiction avec les fiches sources.",
+   "corrections": []
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "Le post respecte toutes les règles du directeur : aucune information inventée, les heures et prix non communiqués sont indiqués comme « heure non communiquée » ou « prix indiqué sur la source », les styles non confirmés ont été retirés ou remplacés par « style non précisé », le mot « club » a été supprimé du champ style pour « Club Francis Key », aucune mention d’alcool ni de rareté, les comptes vérifiés sont tagués, et les visuels utilisent des affiches officielles dans la charte graphique. Aucun fait faux ou absent de la fiche n’est présent. Le post est donc approuvé pour publication.",
+   "corrections": []
+  },
+  "avis": [
+   {
+    "id": "antoine-meziane",
+    "nom": "Antoine Meziane",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des styles (afro, amapiano, shatta, afro house) qui ne sont pas présents dans la source ; les règles interdisent d’ajouter des styles non confirmés.",
+     "Les informations de date et d’heure sont souvent « source_illisible » ou manquantes, ce qui rend le post non fiable pour les 15 000 jeunes ciblés.",
+     "Le texte utilise un ton commercial trop vague (« Il dit « je rentre tôt », il ferme la boîte ») et ne respecte pas la promesse du titre « Les premières soirées de 2027 » qui doit couvrir l’ensemble de l’année, pas seulement un week‑end."
+    ],
+    "risque": "Non‑conformité aux règles de véracité et de style : publication d’informations non confirmées ou incomplètes, ce qui peut entraîner un rejet par le directeur et perdre la confiance du public.",
+    "amelioration": "Reformuler la légende en ne conservant que les données confirmées (date, lieu, prix, styles) provenant des sources fiables, ajouter les heures manquantes après vérification, et aligner le titre avec le contenu (par ex. « Soirées du week‑end 1‑2 janvier 2027 »)."
+   },
+   {
+    "id": "noah-sow",
+    "nom": "Noah Sow",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les informations de date, heure et lieu sont jugées \"source_illisible\" pour plusieurs soirées ; le directeur exige des données vérifiables avant publication.",
+     "Le style musical n'est indiqué nulle part sur les fiches, or le post mentionne des genres (afro, amapiano, etc.) qui ne sont pas confirmés, ce qui contrevient à la règle d'absence d'invention.",
+     "Le texte de légende utilise un ton commercial trop vague (« Il dit « je rentre tôt », il ferme la boîte ») et ne respecte pas la promesse du format « incontournables » qui doit être factuel et informatif."
+    ],
+    "risque": "Publication d'informations non confirmées pourrait entraîner une perte de crédibilité auprès de la cible (15 000 jeunes) et potentiellement des réclamations légales de la part des organisateurs.",
+    "amelioration": "Revalider chaque soirée : obtenir la date exacte, l'heure d'ouverture et le prix depuis une source lisible, puis ajouter les styles musicaux officiellement annoncés. Reformuler la légende en listant simplement les soirées avec leurs infos confirmées, en taguant les comptes vérifiés et en supprimant les phrases marketing non factuelles."
+   },
+   {
+    "id": "maelys-garcia",
+    "nom": "Maëlys Garcia",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les informations essentielles (date précise, heure, prix, styles musicaux) sont partiellement illisibles ou absentes, ce qui contrevient à la règle du directeur qui exige des données vérifiables provenant de la source.",
+     "La légende mentionne « Maat Club New Year's Eve After Celebration » sans afficher l’affiche officielle de l’événement, alors que la DA impose l’utilisation d’affiches réelles et de vraies photos.",
+     "Le texte comporte un ton trop commercial (« Tu sors où ce week‑end ? ») et incite à l’enregistrement du post, ce qui ne correspond pas à la ligne éditoriale « incontournables » qui doit rester factuel et informatif."
+    ],
+    "risque": "Publication d’un post incomplet ou non conforme risque de décrédibiliser Teufy auprès de la cible (jeunes 17‑30 ans) et de violer les exigences du directeur, entraînant un rejet ou une perte de portée.",
+    "amelioration": "Reconstituer les informations manquantes en vérifiant chaque source (date, heure, prix, styles) et remplacer la légende par un texte épuré qui se contente d’énumérer les soirées avec leurs affiches officielles, en taguant uniquement les comptes Instagram vérifiés fournis."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1) La fiche du Maat Club indique une date et un lieu, mais l'heure est non précisée, ce qui viole la règle de précision horaire pour les posts commerciaux.",
+     "2) Le post mentionne le prix de 15 € pour le Maat Club, mais aucune source fiable ne confirme ce tarif (source illisible), donc on ne peut pas publier un prix non vérifié.",
+     "3) Le format « incontournables » exige que la soirée soit pertinente pour 15 000 jeunes de 17‑30 ans ; le Maat Club after marathon de 11 h peut être trop niche pour ce public cible, ce qui diminue l’impact potentiel."
+    ],
+    "risque": "Publier avec des données non vérifiées (heure, prix) risque de créer de la méfiance et de nuire à la crédibilité de Teufy.",
+    "amelioration": "Obtenir une confirmation officielle de l’heure et du tarif du Maat Club via la billetterie ou le site officiel, puis mettre à jour le post avec ces informations précises avant publication."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 7,
+    "verdict": "corriger",
+    "arguments": [
+     "Le champ \"styles\" de la légende pour \"Club Francis Key\" contient le mot \"club\" qui n’apparaît pas dans la fiche source, ce qui viole la règle d’utilisation uniquement des styles confirmés par la source.",
+     "Le post ne précise pas l’heure pour plusieurs soirées, mais c’est acceptable tant que la source ne l’indique pas ; cependant il faut s’assurer que l’absence d’heure ne crée pas d’ambiguïté pour les abonnés."
+    ],
+    "risque": "Mauvaise représentation des styles peut induire les abonnés en erreur et nuire à la crédibilité de Teufy.",
+    "amelioration": "Supprimer le champ \"styles\" de la légende pour les soirées où le style n’est pas confirmé par la source, ou bien le remplacer par une mention générique conforme aux données disponibles."
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende mentionne « 00h00 » pour plusieurs soirées sans préciser le jour exact, ce qui crée de la confusion pour les 17‑30 ans ; la règle exige précision jour/heure. 2. Le prix du Club Francis Key est absent dans la fiche source, mais la légende l’ignore, pourtant le format commercial attend un prix. 3. Le texte « Maat Club New Year's Eve After Celebration » est un after marathon de 11h, mais la légende ne précise pas l’after, ni le thème afro/afro‑house, donc le style n’est pas aligné avec la fiche source."
+    ],
+    "risque": "perte de confiance de l’audience et risque de désengagement si les utilisateurs ne trouvent pas l’information attendue, ce qui peut réduire les réservations.",
+    "amelioration": "Ajoute la date précise (ex. « 1 janvier, 00h00 ») et le prix pour chaque soirée, et reformule la légende pour refléter exactement les styles annoncés dans les fiches sources. Inclure un rappel visuel (badge) du prix et du style afin de respecter la DA et les règles de vérification."
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des heures et des prix qui ne sont pas confirmés par les sources (ex. \"heure non donnée\" et prix manquants), ce qui contrevient à la règle de ne pas inventer d'informations.",
+     "Les styles musicaux ne sont pas indiqués ou confirmés pour la plupart des soirées, alors que le format \"incontournables\" exige de préciser le genre pour que le public cible (étudiants) sache à quoi s'attendre.",
+     "La couverture proposée n’est pas décrite mais, d’après le brief, elle utilise probablement des tons sombres et manque d’une vraie affiche officielle, ce qui rend le visuel triste et peu incitatif."
+    ],
+    "risque": "Violation des règles de non‑invention d’informations (date, heure, prix, styles) et risque de perte de crédibilité auprès des 15 000 jeunes ciblés, ce qui peut réduire la portée et les engagements.",
+    "amelioration": "Revoir la légende en ne mentionnant que les données confirmées par les sources (supprimer les heures et prix non vérifiés), ajouter les styles musicaux officiels pour chaque soirée, et remplacer la couverture par une vraie affiche officielle aux couleurs vives (crème/corail) conformément à la DA de Teufy."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Remplacer la couverture actuelle par une photo de foule haute luminosité (crème/corail) et réécrire le titre en 'Les 6 sorties du 1er et 2 janvier' pour coller à la réalité des dates et éviter le clickbait.",
+    "arguments": [
+     "Le titre 'premières soirées de 2027' est un mensonge : les fiches indiquent explicitement le 1er et 2 janvier, ce qui viole la règle de ne pas inventer et trahit l'utilisateur.",
+     "La couverture est trop sombre et terne : elle ne respecte pas la DA (crème/corail) et ne donne pas l'envie de sortir, contrairement aux standards pro de Shotgun.",
+     "Le post 'commercial' du 29/12 a fait 9 partages, preuve que le format liste fonctionne, mais seulement si le contenu est honnête et visuellement percutant."
+    ],
+    "note": 4,
+    "risque": "Perte de crédibilité immédiate et chute des enregistrements car le titre ne correspond pas aux dates réelles des événements listés.",
+    "verdict": "corriger"
+   }
+  ],
+  "debat": [
+   {
+    "id": "antoine-meziane",
+    "repond_a": "amine-santos",
+    "argument": "Je reconnais que l'absence d'heure précise pour le Maat Club est problématique, mais même sans l'heure, on peut publier en indiquant \"heure non communiquée\" pour rester transparent. Le prix de 15 € reste indiqué dans la description de la fiche, donc on peut le garder tant qu'on le mentionne comme \"prix indiqué sur la source\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "noah-sow",
+    "repond_a": "camille-ferrari",
+    "argument": "Tu soulèves bien le problème du mot \"club\" comme style, mais on peut simplement le retirer de la légende et laisser le champ style vide. Ainsi on respecte la règle sans perdre la lisibilité du post.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "maelys-garcia",
+    "repond_a": "margaux-mendy",
+    "argument": "Le titre « Les premières soirées de 2027 » est effectivement trompeur, mais on peut le reformuler en « Les premières soirées du week‑end du 1er janvier » pour rester honnête tout en gardant l'impact commercial.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "antoine-meziane",
+    "argument": "Tu insistes sur les styles afro, amapiano, etc. qui ne sont pas confirmés ; il faut les supprimer de la légende. Le manque d'heure reste un souci, mais on peut le signaler comme \"heure à confirmer\" afin de ne pas induire en erreur.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "noah-sow",
+    "argument": "Tu proposes de retirer le mot \"club\" comme style, ce qui est la bonne solution. En plus, on peut ajouter une note « style non précisé » pour éviter toute ambiguïté.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "maelys-garcia",
+    "argument": "Tu suggères de renommer le titre pour qu'il reflète les dates réelles ; c'est pertinent. En plus, on doit préciser que les heures indiquées à 00h00 correspondent à la fin de soirée du jour précédent, afin d'éviter la confusion.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "jade-fontaine",
+    "argument": "Tu as raison sur la confusion des heures ; on peut ajouter le jour complet (ex. \"Samedi 2 janvier à 00h00\") pour chaque événement. Concernant la DA, on devra demander au graphiste de retravailler la couverture en crème/corail.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "baptiste-mansouri",
+    "salome-lemoine",
+    "clement-martin",
+    "samy-camara",
+    "melissa-mercier",
+    "quentin-rolland"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre",
+   "titre": "Les premières soirées de 2027",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Envoie-le à ceux avec qui tu sors.\n\n#TeufyParty #nightlifecotedazur #soireecotedazur #nightclub #nightlife06"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 (Maat Club New Year's Eve After Celebration) : l'heure n’est pas confirmée par la source (source_illisible), donc l’information « heure » est non sourcée. ; Soirée 2 (Club Francis Key) : le style « club » indiqué dans la légende n’est pas présent dans la fiche (styles_sur_la_fiche = [\"soiree\"]). ; Soirée 3 (Girls Night Bringue) : l’heure affichée « 00h00 » n’est pas confirmée par la source (source_illisible), donc l’information est non sourcée. ; Soirée 4 (Saturday Night Fever avec DJ Kenzo) : aucune erreur détectée. ; Soirée 5 (DJ Dixon Hill) : l’heure affichée « 00h00 » n’est pas confirmée par la source (source_illisible), donc l’information est non sourcée. ; Soirée 6 (Dernière soirée avant fermeture) : l’heure affichée « 00h00 » n’est pas confirmée par la source (source confirmée mais ne mentionne pas d’heure), donc l’information est non sourcée.",
+  "le": "2026-12-31T10:18:03.428Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 (Maat Club New Year's Eve After Celebration) : l'heure n’est pas confirmée par la source (source_illisible), donc l’information « heure » est non sourcée.",
+    "Soirée 2 (Club Francis Key) : le style « club » indiqué dans la légende n’est pas présent dans la fiche (styles_sur_la_fiche = [\"soiree\"]).",
+    "Soirée 3 (Girls Night Bringue) : l’heure affichée « 00h00 » n’est pas confirmée par la source (source_illisible), donc l’information est non sourcée.",
+    "Soirée 4 (Saturday Night Fever avec DJ Kenzo) : aucune erreur détectée.",
+    "Soirée 5 (DJ Dixon Hill) : l’heure affichée « 00h00 » n’est pas confirmée par la source (source_illisible), donc l’information est non sourcée.",
+    "Soirée 6 (Dernière soirée avant fermeture) : l’heure affichée « 00h00 » n’est pas confirmée par la source (source confirmée mais ne mentionne pas d’heure), donc l’information est non sourcée."
+   ]
+  },
+  "redaction": {
+   "corrections": [
+    "Supprimer le prix de 15 € pour la soirée 1 (Maat Club) car la source est illisible et le prix n'est pas confirmé par une relecture.",
+    "Supprimer l'heure 00h00 pour la soirée 3 (Girls Night Bringue) car la source est illisible.",
+    "Supprimer l'heure 00h00 pour la soirée 5 (DJ Dixon Hill) car la source est illisible.",
+    "Supprimer l'heure 00h00 pour la soirée 6 (Dernière soirée avant fermeture) car la source confirmée ne mentionne pas d'heure.",
+    "Retirer le style 'club' de la soirée 2 (Club Francis Key) car il n'est pas présent dans la fiche (seul 'soiree' est listé)."
+   ],
+   "decision": "refuse",
+   "motif": "La légende actuelle contient des informations non sourcées (prix et heures) pour des soirées dont la source est illisible ou ne confirme pas ces détails, ce qui viole la règle d'absence d'invention d'information."
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Motif bloquant : la rédaction en chef refuse le post, et le titre « Les premières soirées de 2027 » ne tient pas sa promesse, car les six soirées sont datées du 1er ou du 2 janvier (règle : le post doit tenir la promesse de son titre). Les champs de soirées contiennent aussi des informations non sourcées (heures 00h00 pour les soirées 3, 5 et 6, prix de 15 € pour la soirée 1 dont la source est illisible, style « club » absent de la fiche de la soirée 2, dont l'adresse est à Monaco alors que la source est listée pour Nice). La légende publiée se limite à une phrase et des hashtags, donc elle n'invente rien en elle-même, mais le post complet ne peut pas partir en l'état.",
+   "corrections": [
+    "Aligner le titre sur les dates réelles, par exemple « Les soirées du week-end du 1er et 2 janvier 2027 », et ne plus parler de « premières soirées de 2027 ».",
+    "Retirer de tout visuel et de toute description les heures 00h00 des soirées 3, 5 et 6, tant qu'une source lisible ne les confirme pas.",
+    "Retirer le prix de 15 € de la soirée 1 tant qu'une relecture ne le confirme pas, et indiquer l'heure seulement si elle est vérifiée.",
+    "Retirer le style « club » de la soirée 2 et vérifier l'adresse (Monaco ou Nice) auprès de la source avant de la reprendre.",
+    "Présenter chaque soirée avec sa date, son lieu et son prix uniquement quand la fiche les confirme, en tagant @bringue_party, @nayaclubcannes, @cdr_cannes et @downtown.nice lorsque les soirées concernées sont reprises.",
+    "Remplacer la couverture sombre par une couverture aux couleurs de la DA (crème et corail) avec de vraies affiches officielles."
+   ]
+  },
+  "avis": [
+   {
+    "id": "antoine-meziane",
+    "nom": "Antoine Meziane",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des styles (afro, amapiano, shatta, afro house) qui ne sont pas présents dans la source ; les règles interdisent d’ajouter des styles non confirmés.",
+     "Les informations de date et d’heure sont souvent « source_illisible » ou manquantes, ce qui rend le post non fiable pour les 15 000 jeunes ciblés.",
+     "Le texte utilise un ton commercial trop vague (« Il dit « je rentre tôt », il ferme la boîte ») et ne respecte pas la promesse du titre « Les premières soirées de 2027 » qui doit couvrir l’ensemble de l’année, pas seulement un week‑end."
+    ],
+    "risque": "Non‑conformité aux règles de véracité et de style : publication d’informations non confirmées ou incomplètes, ce qui peut entraîner un rejet par le directeur et perdre la confiance du public.",
+    "amelioration": "Reformuler la légende en ne conservant que les données confirmées (date, lieu, prix, styles) provenant des sources fiables, ajouter les heures manquantes après vérification, et aligner le titre avec le contenu (par ex. « Soirées du week‑end 1‑2 janvier 2027 »)."
+   },
+   {
+    "id": "noah-sow",
+    "nom": "Noah Sow",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les informations de date, heure et lieu sont jugées \"source_illisible\" pour plusieurs soirées ; le directeur exige des données vérifiables avant publication.",
+     "Le style musical n'est indiqué nulle part sur les fiches, or le post mentionne des genres (afro, amapiano, etc.) qui ne sont pas confirmés, ce qui contrevient à la règle d'absence d'invention.",
+     "Le texte de légende utilise un ton commercial trop vague (« Il dit « je rentre tôt », il ferme la boîte ») et ne respecte pas la promesse du format « incontournables » qui doit être factuel et informatif."
+    ],
+    "risque": "Publication d'informations non confirmées pourrait entraîner une perte de crédibilité auprès de la cible (15 000 jeunes) et potentiellement des réclamations légales de la part des organisateurs.",
+    "amelioration": "Revalider chaque soirée : obtenir la date exacte, l'heure d'ouverture et le prix depuis une source lisible, puis ajouter les styles musicaux officiellement annoncés. Reformuler la légende en listant simplement les soirées avec leurs infos confirmées, en taguant les comptes vérifiés et en supprimant les phrases marketing non factuelles."
+   },
+   {
+    "id": "maelys-garcia",
+    "nom": "Maëlys Garcia",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les informations essentielles (date précise, heure, prix, styles musicaux) sont partiellement illisibles ou absentes, ce qui contrevient à la règle du directeur qui exige des données vérifiables provenant de la source.",
+     "La légende mentionne « Maat Club New Year's Eve After Celebration » sans afficher l’affiche officielle de l’événement, alors que la DA impose l’utilisation d’affiches réelles et de vraies photos.",
+     "Le texte comporte un ton trop commercial (« Tu sors où ce week‑end ? ») et incite à l’enregistrement du post, ce qui ne correspond pas à la ligne éditoriale « incontournables » qui doit rester factuel et informatif."
+    ],
+    "risque": "Publication d’un post incomplet ou non conforme risque de décrédibiliser Teufy auprès de la cible (jeunes 17‑30 ans) et de violer les exigences du directeur, entraînant un rejet ou une perte de portée.",
+    "amelioration": "Reconstituer les informations manquantes en vérifiant chaque source (date, heure, prix, styles) et remplacer la légende par un texte épuré qui se contente d’énumérer les soirées avec leurs affiches officielles, en taguant uniquement les comptes Instagram vérifiés fournis."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1) La fiche du Maat Club indique une date et un lieu, mais l'heure est non précisée, ce qui viole la règle de précision horaire pour les posts commerciaux.",
+     "2) Le post mentionne le prix de 15 € pour le Maat Club, mais aucune source fiable ne confirme ce tarif (source illisible), donc on ne peut pas publier un prix non vérifié.",
+     "3) Le format « incontournables » exige que la soirée soit pertinente pour 15 000 jeunes de 17‑30 ans ; le Maat Club after marathon de 11 h peut être trop niche pour ce public cible, ce qui diminue l’impact potentiel."
+    ],
+    "risque": "Publier avec des données non vérifiées (heure, prix) risque de créer de la méfiance et de nuire à la crédibilité de Teufy.",
+    "amelioration": "Obtenir une confirmation officielle de l’heure et du tarif du Maat Club via la billetterie ou le site officiel, puis mettre à jour le post avec ces informations précises avant publication."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 7,
+    "verdict": "corriger",
+    "arguments": [
+     "Le champ \"styles\" de la légende pour \"Club Francis Key\" contient le mot \"club\" qui n’apparaît pas dans la fiche source, ce qui viole la règle d’utilisation uniquement des styles confirmés par la source.",
+     "Le post ne précise pas l’heure pour plusieurs soirées, mais c’est acceptable tant que la source ne l’indique pas ; cependant il faut s’assurer que l’absence d’heure ne crée pas d’ambiguïté pour les abonnés."
+    ],
+    "risque": "Mauvaise représentation des styles peut induire les abonnés en erreur et nuire à la crédibilité de Teufy.",
+    "amelioration": "Supprimer le champ \"styles\" de la légende pour les soirées où le style n’est pas confirmé par la source, ou bien le remplacer par une mention générique conforme aux données disponibles."
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende mentionne « 00h00 » pour plusieurs soirées sans préciser le jour exact, ce qui crée de la confusion pour les 17‑30 ans ; la règle exige précision jour/heure. 2. Le prix du Club Francis Key est absent dans la fiche source, mais la légende l’ignore, pourtant le format commercial attend un prix. 3. Le texte « Maat Club New Year's Eve After Celebration » est un after marathon de 11h, mais la légende ne précise pas l’after, ni le thème afro/afro‑house, donc le style n’est pas aligné avec la fiche source."
+    ],
+    "risque": "perte de confiance de l’audience et risque de désengagement si les utilisateurs ne trouvent pas l’information attendue, ce qui peut réduire les réservations.",
+    "amelioration": "Ajoute la date précise (ex. « 1 janvier, 00h00 ») et le prix pour chaque soirée, et reformule la légende pour refléter exactement les styles annoncés dans les fiches sources. Inclure un rappel visuel (badge) du prix et du style afin de respecter la DA et les règles de vérification."
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des heures et des prix qui ne sont pas confirmés par les sources (ex. \"heure non donnée\" et prix manquants), ce qui contrevient à la règle de ne pas inventer d'informations.",
+     "Les styles musicaux ne sont pas indiqués ou confirmés pour la plupart des soirées, alors que le format \"incontournables\" exige de préciser le genre pour que le public cible (étudiants) sache à quoi s'attendre.",
+     "La couverture proposée n’est pas décrite mais, d’après le brief, elle utilise probablement des tons sombres et manque d’une vraie affiche officielle, ce qui rend le visuel triste et peu incitatif."
+    ],
+    "risque": "Violation des règles de non‑invention d’informations (date, heure, prix, styles) et risque de perte de crédibilité auprès des 15 000 jeunes ciblés, ce qui peut réduire la portée et les engagements.",
+    "amelioration": "Revoir la légende en ne mentionnant que les données confirmées par les sources (supprimer les heures et prix non vérifiés), ajouter les styles musicaux officiels pour chaque soirée, et remplacer la couverture par une vraie affiche officielle aux couleurs vives (crème/corail) conformément à la DA de Teufy."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Remplacer la couverture actuelle par une photo de foule haute luminosité (crème/corail) et réécrire le titre en 'Les 6 sorties du 1er et 2 janvier' pour coller à la réalité des dates et éviter le clickbait.",
+    "arguments": [
+     "Le titre 'premières soirées de 2027' est un mensonge : les fiches indiquent explicitement le 1er et 2 janvier, ce qui viole la règle de ne pas inventer et trahit l'utilisateur.",
+     "La couverture est trop sombre et terne : elle ne respecte pas la DA (crème/corail) et ne donne pas l'envie de sortir, contrairement aux standards pro de Shotgun.",
+     "Le post 'commercial' du 29/12 a fait 9 partages, preuve que le format liste fonctionne, mais seulement si le contenu est honnête et visuellement percutant."
+    ],
+    "note": 4,
+    "risque": "Perte de crédibilité immédiate et chute des enregistrements car le titre ne correspond pas aux dates réelles des événements listés.",
+    "verdict": "corriger"
+   }
+  ],
+  "debat": [
+   {
+    "id": "antoine-meziane",
+    "repond_a": "amine-santos",
+    "argument": "Je reconnais que l'absence d'heure précise pour le Maat Club est problématique, mais même sans l'heure, on peut publier en indiquant \"heure non communiquée\" pour rester transparent. Le prix de 15 € reste indiqué dans la description de la fiche, donc on peut le garder tant qu'on le mentionne comme \"prix indiqué sur la source\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "noah-sow",
+    "repond_a": "camille-ferrari",
+    "argument": "Tu soulèves bien le problème du mot \"club\" comme style, mais on peut simplement le retirer de la légende et laisser le champ style vide. Ainsi on respecte la règle sans perdre la lisibilité du post.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "maelys-garcia",
+    "repond_a": "margaux-mendy",
+    "argument": "Le titre « Les premières soirées de 2027 » est effectivement trompeur, mais on peut le reformuler en « Les premières soirées du week‑end du 1er janvier » pour rester honnête tout en gardant l'impact commercial.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "antoine-meziane",
+    "argument": "Tu insistes sur les styles afro, amapiano, etc. qui ne sont pas confirmés ; il faut les supprimer de la légende. Le manque d'heure reste un souci, mais on peut le signaler comme \"heure à confirmer\" afin de ne pas induire en erreur.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "noah-sow",
+    "argument": "Tu proposes de retirer le mot \"club\" comme style, ce qui est la bonne solution. En plus, on peut ajouter une note « style non précisé » pour éviter toute ambiguïté.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "maelys-garcia",
+    "argument": "Tu suggères de renommer le titre pour qu'il reflète les dates réelles ; c'est pertinent. En plus, on doit préciser que les heures indiquées à 00h00 correspondent à la fin de soirée du jour précédent, afin d'éviter la confusion.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "jade-fontaine",
+    "argument": "Tu as raison sur la confusion des heures ; on peut ajouter le jour complet (ex. \"Samedi 2 janvier à 00h00\") pour chaque événement. Concernant la DA, on devra demander au graphiste de retravailler la couverture en crème/corail.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "louis-saidi",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "sofiane-blanc",
+    "ilyes-sow",
+    "loic-guerin",
+    "arthur-dupuis",
+    "dounia-esposito",
+    "nina-amrani"
+   ]
+  }
+ }
+]

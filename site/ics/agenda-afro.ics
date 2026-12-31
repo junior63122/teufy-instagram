@@ -7,20 +7,4 @@ X-WR-CALNAME:Teufy · Afro
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-UID:afro-love-kizomba-2027-01-05@teufy
-DTSTAMP:20261231T073307Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:Afro Love Kizomba
-LOCATION:Monkeys\, Saint-Laurent-du-Var
-DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/afro-love-kizo
- mba-2027-01-05/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/afro-love-kizomba-2027-01-05/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Afro Love Kizomba
-END:VALARM
-END:VEVENT
 END:VCALENDAR
