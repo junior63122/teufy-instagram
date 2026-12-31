@@ -928,3 +928,7 @@ Aucun point.
 - 2026-12-31 13:56 UTC · choix entre 2 posts : **aucun approuvé, rien n’est publié** (libre refuse -1 ; libre--choix2 refuse 0.5)
 - 2026-12-31 14:08 UTC · libre--choix3 « Les premières soirées de 2027 » : **valide** (pour 0, à corriger 8, contre 0) · Le fact-check ne relève aucune erreur et la rédaction en chef a validé le post. Les fiches en source illisible ne sont pas un motif de refus. Les défauts relevés (fausse rareté « Dernière soirée avant fermeture », titre flou, styles non confirmés, visuels non vérifiés) se corrigent avant publication · equipe/comites/2026-12-31-libre--choix3.json
 - 2026-12-31 14:08 UTC · choix entre 1 posts : **libre--choix3** « Les premières soirées de 2027 » retenu (libre--choix3 valide 0.5)
+
+## Questions tranchées par le comité, 2026-12-31 21:12 (avis simulés)
+
+- archives-france-occitanie : pas tranchée ce passage (question archives-france-occitanie : comité impossible à réunir (0 avis)), reprise au suivant.
