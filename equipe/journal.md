@@ -936,3 +936,7 @@ Aucun point.
 ## Questions tranchées par le comité, 2026-12-31 22:08 (avis simulés)
 
 - archives-france-occitanie : pas tranchée ce passage (question archives-france-occitanie : comité impossible à réunir (0 avis)), reprise au suivant.
+
+## Questions tranchées par le comité, 2026-12-31 22:40 (avis simulés)
+
+- archives-france-occitanie : pas tranchée ce passage (question archives-france-occitanie : comité impossible à réunir (0 avis)), reprise au suivant.
