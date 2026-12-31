@@ -1,14 +1,22 @@
 {
-  "jour": "2026-12-30",
+  "jour": "2026-12-31",
   "plan": [
     {
-      "type": "question",
+      "type": "soirees",
       "cles": [
-        "q-lendemain"
+        "Cerrone X Jimmy'Z MC - New Year's Eve",
+        "Nouvel An : Je Dis Techno + After",
+        "NEW YEAR'S EVE 2026 AT TWIGA MONTE CARLO"
       ],
       "frames": [
         {
-          "image": "2026-12-30-question.jpg"
+          "image": "2026-12-31-soirees-0.jpg"
+        },
+        {
+          "image": "2026-12-31-soirees-1.jpg"
+        },
+        {
+          "image": "2026-12-31-soirees-2.jpg"
         }
       ]
     }
