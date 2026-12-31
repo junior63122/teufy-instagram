@@ -11,7 +11,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const sansAccent = (s) => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’`]/g, "'");
+// Traits d'union typographiques (« Aix‑en‑Provence » avec U+2011, relevé le 31/12/2026) ramenés au trait d'union simple.
+const sansAccent = (s) => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’`]/g, "'").replace(/[\u2010-\u2015]/g, '-');
 const echap = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 // Communes et noms de la zone couverte (Alpes-Maritimes, Monaco, Var). Les villes des posts (config.villes) et du site
@@ -27,7 +28,9 @@ const HABITANTS_ZONE = ['nicois', 'cannois', 'antibois', 'monegasque', 'mentonna
 // Grandes villes hors zone (et leurs habitants). Marseille, Aix et Avignon sont hors zone (Bouches-du-Rhône, Vaucluse).
 const VILLES_HORS = ['paris', 'lyon', 'marseille', 'strasbourg', 'lille', 'bordeaux', 'toulouse', 'nantes', 'montpellier', 'nimes', 'rennes', 'grenoble',
   'aix-en-provence', 'avignon', 'dijon', 'reims', 'metz', 'nancy', 'rouen', 'clermont-ferrand', 'limoges', 'perpignan', 'brest', 'angers', 'le havre', 'saint-etienne',
-  'orleans', 'mulhouse', 'caen', 'annecy', 'bruxelles', 'geneve', 'lausanne', 'londres', 'london', 'barcelone', 'barcelona', 'madrid', 'berlin', 'amsterdam'];
+  'orleans', 'mulhouse', 'caen', 'annecy', 'bruxelles', 'geneve', 'lausanne', 'londres', 'london', 'barcelone', 'barcelona', 'madrid', 'berlin', 'amsterdam',
+  // 31/12/2026 (archives des soirées passées) : villes hors zone relevées sur d'anciennes fiches de l'agenda de la Côte.
+  'torino', 'turin', 'genova', 'vitrolles', 'arles', 'beziers'];
 const HABITANTS_HORS = { parisien: 'Paris', lyonnais: 'Lyon', marseillais: 'Marseille', strasbourgeois: 'Strasbourg', lillois: 'Lille', bordelais: 'Bordeaux',
   toulousain: 'Toulouse', nantais: 'Nantes', montpellierain: 'Montpellier', nimois: 'Nîmes', rennais: 'Rennes', grenoblois: 'Grenoble', bruxellois: 'Bruxelles',
   genevois: 'Genève', londonien: 'Londres' };
@@ -244,4 +247,18 @@ export function controlerFicheReseau(e, texte = '', { comptes = [], villes = [] 
   if (j?.date_source) f = { ...f, start: parisMinuit(j.date_source), heure_inconnue: true, _jour_corrige: j.preuve };
   else if (j) f = { ...f, douteux: true, verifie: false, _jour_contredit: j.preuve };
   return { fiche: f };
+}
+
+// --- Archives des soirées passées (31/12/2026) -------------------------------------------------------------------
+// Une soirée passée garde une page « soirée terminée » (src/site.mjs, contenus/soirees-passees.json) seulement si elle était sur
+// la Côte. Preuve écrite qu'elle ne l'était pas, d'après son ancienne fiche : rubrique « Ailleurs en France » ou « Occitanie » du
+// site, ou ville et lieu de la fiche (avec les mots de son adresse) qui citent une ville hors zone sans commune de la zone. Sans
+// ville ni lieu, l'adresse seule ne prouve rien (« dj-k-net-after-berlin-techno » est à L'Antre, Nice) : null.
+export const RUBRIQUES_HORS_ZONE = ['Ailleurs en France', 'Occitanie'];
+export function preuveArchiveHorsZone({ id = '', ville = '', lieu = '', rubrique = '' } = {}, { villes = [] } = {}) {
+  if (RUBRIQUES_HORS_ZONE.includes(String(rubrique || '').trim())) return `rubrique « ${String(rubrique).trim()} » de l'ancienne fiche`;
+  if (!String(ville || '').trim() && !String(lieu || '').trim()) return null;
+  const mots = String(id || '').replace(/-\d{4}-\d{2}-\d{2}(?:-\d+)?$/, '').replace(/-/g, ' ');
+  const z = zoneDeLaSource(`à ${ville || ''} \n ${lieu || ''} \n ${mots}`, { villes, horsConnus: {}, zoneConnus: new Set(), bios: false });
+  return z.verdict === 'hors' ? `fiche : ${[ville, lieu].filter(Boolean).join(', ')} (${z.hors.join(' ; ')})` : null;
 }

@@ -44,7 +44,9 @@ test('soirées passées gardées 365 jours, identifiants vérifiés', () => {
 
 test('site.mjs : les fiches passées ne sont plus supprimées sans page, la liste est relue et enregistrée', () => {
   assert.match(site, /contenus', 'soirees-passees\.json'/);
-  assert.match(site, /if \(jour < aujourdhuiParis\) \{ if \(ID_FICHE\.test\(x\) && passeeAGarder\(jour, now\)\) PASSEES\[x\] = jour; continue; \}/);
+  // 31/12/2026 : sauf les soirées passées hors zone (contenus/soirees-passees.json, hors_zone ; tests/archives-zone.test.mjs).
+  assert.match(site, /if \(jour < aujourdhuiParis\) \{ if \(ID_FICHE\.test\(x\) && passeeAGarder\(jour, now\) && !ARCHIVES_HORS\[x\]\) PASSEES\[x\] = jour; continue; \}/);
+  assert.match(site, /if \(faites\.has\(x\) \|\| jour >= aujourdhuiParis \|\| !ID_FICHE\.test\(x\) \|\| ARCHIVES_HORS\[x\]\) continue;/);
   assert.match(site, /for \(const \[x, jour\] of Object\.entries\(PASSEES\)\) \{\n\s+if \(faites\.has\(x\)/);
   assert.match(site, /pageSoireeTerminee\(\{ lang: l,/);
   assert.match(site, /await writeFile\(FICHIER_PASSEES,/);

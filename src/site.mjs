@@ -26,6 +26,7 @@ const nomDomaine = (u) => { try { return new URL(u).hostname.replace(/^www\./, '
 import * as LLM from './llm.mjs';
 import { compteOrganisateur, comptesConfirmes, cleLieu as cleNomLieu, origineAgregateur, accueilDUnAutre } from './comptes.mjs';
 import { dansZoneSite } from './sources.mjs';
+import { preuveArchiveHorsZone } from './zone-source.mjs';
 import { horsSaison } from './guide.mjs';
 import { avantagesAffichables, adresseSure, nettoyerDetailsLieu, sourceLieuValable, actifHorsSaison, dansSaisonMmjj, saisonNuitDuLieu, joursContredits } from './lieux-regles.mjs';
 import { fusionnerLieux, motsDuLieu } from './lieux-doublons.mjs';
@@ -1651,9 +1652,24 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   // Son adresse garde une page « soirée terminée » (sans index, renvoi immédiat vers l'agenda), pendant 365 jours après la soirée.
   // Liste des adresses à garder : contenus/soirees-passees.json (identifiant → jour), complétée à chaque reconstruction.
   const FICHIER_PASSEES = path.join(ROOT, 'contenus', 'soirees-passees.json');
-  const PASSEES = soireesPasseesAGarder(lire(FICHIER_PASSEES, {}).soirees || {}, now);
+  // 31/12/2026 (soirées passées de Grenoble, Rennes, Montpellier encore en ligne) : seulement les soirées de la Côte. Une soirée
+  // passée hors zone (preuve écrite : src/zone-source.mjs, preuveArchiveHorsZone) va dans « hors_zone » du même fichier et
+  // n'a plus de page (adresse jamais indexée ni dans le plan du site).
+  const ARCHIVES_HORS = archivesHorsZone(lire(FICHIER_PASSEES, {}).hors_zone, now);
+  const PASSEES = soireesPasseesAGarder(lire(FICHIER_PASSEES, {}).soirees || {}, now, ARCHIVES_HORS);
   const aujourdhuiParis = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(now);
   const brutes = brutesParId([...(events || []), ...(eventsFrance || []), ...(eventsOccitanie || [])]);
+  { // Fiches françaises qui deviennent passées à ce passage : ville, lieu et rubrique lus dans la fiche avant qu'elle soit remplacée.
+    const faitesFr = new Set(pages.map(([c]) => c.match(/^soiree\/([^/]+)\/$/)?.[1]).filter(Boolean)), d = path.join(ROOT, 'soiree');
+    if (existsSync(d)) for (const x of readdirSync(d)) {
+      const jour = x.match(/-(\d{4}-\d{2}-\d{2})(?:-\d+)?$/)?.[1];
+      if (faitesFr.has(x) || !jour || jour >= aujourdhuiParis || !ID_FICHE.test(x) || ARCHIVES_HORS[x]) continue;
+      let h = ''; try { h = readFileSync(path.join(d, x, 'index.html'), 'utf8'); } catch { continue; }
+      const info = infosAncienneFiche(h), r = RETIREES[x] || {};
+      const preuve = preuveArchiveHorsZone({ id: x, ville: info.ville || r.ville || '', lieu: info.lieu || r.lieu || '', rubrique: rubriqueAncienneFiche(h) });
+      if (preuve) { ARCHIVES_HORS[x] = { jour, preuve }; delete PASSEES[x]; }
+    }
+  }
   // Contrôle terrain du 19/12/2026 (C-01 : favori d'une soirée France ou Occitanie dit « n'est plus au programme » ; C-02 : favori d'une
   // fiche renommée perdu) : liste de toutes les fiches en ligne et table ancien identifiant → nouvelle fiche (site/soirees-en-ligne.json).
   const ENLIGNE = { u: [], a: {} };
@@ -1677,7 +1693,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       // nuit au nom le plus proche, sinon vers l'agenda ; jamais indexée.
       const jour = x.match(/-(\d{4}-\d{2}-\d{2})$/)?.[1];
       if (!jour) continue;
-      if (jour < aujourdhuiParis) { if (ID_FICHE.test(x) && passeeAGarder(jour, now)) PASSEES[x] = jour; continue; } // page « soirée terminée » écrite plus bas
+      if (jour < aujourdhuiParis) { if (ID_FICHE.test(x) && passeeAGarder(jour, now) && !ARCHIVES_HORS[x]) PASSEES[x] = jour; continue; } // page « soirée terminée » écrite plus bas
       const rel = pre(l) ? '../../../' : '../../';
       // Contrôle terrain du 16/12/2026 (« Rap & Pop-Rock Night » renommée « Le Mome & Adamé ») : une fiche dont seul le nom a changé
       // (même nuit, même lieu, une seule soirée ce soir-là à ce lieu, pas démentie) renvoie vers sa nouvelle adresse.
@@ -1694,7 +1710,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
     }
     // Soirées passées (celles de ce passage et celles des passages précédents) : page « soirée terminée » vers l'agenda.
     for (const [x, jour] of Object.entries(PASSEES)) {
-      if (faites.has(x) || jour >= aujourdhuiParis || !ID_FICHE.test(x)) continue;
+      if (faites.has(x) || jour >= aujourdhuiParis || !ID_FICHE.test(x) || ARCHIVES_HORS[x]) continue;
       const f = path.join(d, x, 'index.html');
       mkdirSync(path.join(d, x), { recursive: true });
       writeFileSync(f, pageSoireeTerminee({ lang: l, rel: pre(l) ? '../../../' : '../../', nom: RETIREES[x]?.nom || nomDepuisId(x) }));
@@ -1756,7 +1772,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   // Panel tour 22 (directeur, iPhone : la loupe rechargeait l'accueil) : index léger des soirées pour la couche de recherche.
   await writeFile(path.join(SITE, 'recherche-soirees.json'), JSON.stringify(indexSoirees(soirees)));
   await writeFile(path.join(SITE, 'soirees-en-ligne.json'), JSON.stringify(ENLIGNE));
-  await writeFile(FICHIER_PASSEES, `${JSON.stringify({ note: 'Adresses de soirées passées gardées en page « soirée terminée » (sans index, renvoi vers l\'agenda), 365 jours après la soirée. Complété par src/site.mjs.', soirees: Object.fromEntries(Object.entries(soireesPasseesAGarder(PASSEES, now)).sort()) }, null, 1)}\n`);
+  await writeFile(FICHIER_PASSEES, `${JSON.stringify({ note: 'Adresses de soirées passées gardées en page « soirée terminée » (sans index, renvoi vers l\'agenda), 365 jours après la soirée. Complété par src/site.mjs. Seulement les soirées de la Côte : celles qui ne l\'y étaient pas sont dans hors_zone, avec leur preuve, et n\'ont plus de page.', soirees: Object.fromEntries(Object.entries(soireesPasseesAGarder(PASSEES, now, ARCHIVES_HORS)).sort()), hors_zone: Object.fromEntries(Object.entries(archivesHorsZone(ARCHIVES_HORS, now)).sort()) }, null, 1)}\n`);
   await writeFile(path.join(ROOT, '.nojekyll'), '');
   // IndexNow (Bing, Yandex, Seznam… et donc la recherche de ChatGPT) : fichier de clé publique ; l'envoi des pages se fait après publication (outils/indexnow.mjs).
   if (/^[a-f0-9]{16,128}$/.test(T.indexnow_cle || '')) await writeFile(path.join(ROOT, `${T.indexnow_cle}.txt`), T.indexnow_cle);
@@ -6510,8 +6526,19 @@ export const ALIAS_PAGES_LANGUE = { en: { partners: 'partenaires/' }, it: { part
 export const ID_FICHE = /^[a-z0-9][a-z0-9-]*-\d{4}-\d{2}-\d{2}(?:-\d+)?$/;
 export const JOURS_PASSEES = 365;
 export const passeeAGarder = (jour, now = new Date()) => /^\d{4}-\d{2}-\d{2}$/.test(jour || '') && Date.parse(`${jour}T12:00:00Z`) >= now.getTime() - JOURS_PASSEES * 864e5;
-export const soireesPasseesAGarder = (m = {}, now = new Date()) => Object.fromEntries(Object.entries(m && typeof m === 'object' ? m : {})
-  .filter(([id, jour]) => ID_FICHE.test(id) && id.match(/-(\d{4}-\d{2}-\d{2})(?:-\d+)?$/)?.[1] === jour && passeeAGarder(jour, now)));
+export const soireesPasseesAGarder = (m = {}, now = new Date(), horsZone = {}) => Object.fromEntries(Object.entries(m && typeof m === 'object' ? m : {})
+  .filter(([id, jour]) => ID_FICHE.test(id) && id.match(/-(\d{4}-\d{2}-\d{2})(?:-\d+)?$/)?.[1] === jour && passeeAGarder(jour, now) && !Object.hasOwn(horsZone || {}, id)));
+// 31/12/2026 : soirées passées hors zone (identifiant → { jour, preuve }), gardées 365 jours comme les autres, pour ne jamais leur
+// refaire de page. Une entrée sans preuve écrite est ignorée.
+export const archivesHorsZone = (m = {}, now = new Date()) => Object.fromEntries(Object.entries(m && typeof m === 'object' ? m : {})
+  .filter(([id, v]) => ID_FICHE.test(id) && v && typeof v.preuve === 'string' && v.preuve.trim() && id.match(/-(\d{4}-\d{2}-\d{2})(?:-\d+)?$/)?.[1] === v.jour && passeeAGarder(v.jour, now)));
+// Rubrique de l'ancienne fiche (fil d'Ariane des données Google : « Agenda », « Ailleurs en France », « Occitanie »).
+export function rubriqueAncienneFiche(html) {
+  for (const m of String(html || '').matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    try { const b = [JSON.parse(m[1])].flat().find((x) => x && x['@type'] === 'BreadcrumbList'); const l = b?.itemListElement; const n = Array.isArray(l) && l.length >= 3 ? l.find((i) => i?.position === 2)?.name : ''; if (n) return String(n); } catch { /* données illisibles */ }
+  }
+  return '';
+}
 const LIB_TERMINEE = { fr: 'Soirée terminée', en: 'This party is over', it: 'Serata terminata', es: 'Fiesta terminada', zh: '派对已结束', ar: 'انتهت الحفلة' };
 export function pageSoireeTerminee({ lang = 'fr', rel = '../../', nom = '' } = {}) {
   const t = TXT[lang] || TXT.fr, url = `${rel}${pre(lang)}#agenda`, csp = "default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";
