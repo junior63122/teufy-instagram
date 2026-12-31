@@ -673,7 +673,7 @@
   },
   {
    "jour": "2026-12-31",
-   "le": "2026-12-31T18:07:57.905Z",
+   "le": "2026-12-31T19:12:03.680Z",
    "passages": [
     "09:19",
     "10:30",
@@ -686,12 +686,14 @@
     "16:13",
     "17:11",
     "17:12",
-    "18:07"
+    "18:07",
+    "19:12"
    ],
    "ok": [
     "libre : en ligne et conforme (https://www.instagram.com/p/DhnoQwLl1BS/)",
     "story soirees : 3 image(s) en ligne",
     "story repost : 1 image(s) en ligne",
+    "story question : 1 image(s) en ligne",
     "Facebook incontournables-commercial|2026-12-30 : relais désactivé (désactivé (config facebook.actif))",
     "Facebook libre|2026-12-31 : relais désactivé (désactivé (config facebook.actif))"
    ],
@@ -699,8 +701,7 @@
    "facebook": [
     "Facebook incontournables-commercial|2026-12-30 : relais désactivé (désactivé (config facebook.actif))",
     "Facebook libre|2026-12-31 : relais désactivé (désactivé (config facebook.actif))"
-   ],
-   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+   ]
   }
  ]
 }
