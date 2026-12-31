@@ -1,5 +1,5 @@
 {
- "le": "2026-12-31T12:42:32.494Z",
+ "le": "2026-12-31T13:20:03.452Z",
  "jours": [
   {
    "date": "2026-12-31",
@@ -43,9 +43,9 @@
    "pause": null,
    "publications": [
     {
-     "id": "bonplan-petits-prix",
-     "type": "bonplan",
-     "variante": "petits-prix",
+     "id": "pret-2027-01-01-reel-nouvel-an",
+     "type": "pret",
+     "variante": "2027-01-01-reel-nouvel-an",
      "heure": "17 h 07",
      "suite": false,
      "fait": false,
