@@ -7,6 +7,60 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "Nouvel An au Cafetoulonnais",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "Cafetoulonnais",
+      "city": "Toulon",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dhka-DHABLx/",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "house"
+      ],
+      "description": "Le dernier jeudi de l’année, le Cafetoulonnais te propose une soirée Nouvel An électrisante. DjMathias_D et Nalo_Palia enflamment le dancefloor avec du house qui te fera danser jusqu’à 3 h du matin. L’ambiance est festive, le lieu est central à Toulon et l’entrée est gratuite. Viens célébrer 2027 entouré·e·s d’amis, sans dress code imposé, et profite d’un compte à rebours mémorable.",
+      "public_cible": 0.9,
+      "confiance": 0.7,
+      "buzz": 0.6,
+      "buzz_raison": "Première soirée du jour de l’an, DJ locaux connus, entrée libre, risque de forte affluence.",
+      "accroche": "Finis l’année en beauté avec Djmathias D & Nalo Palia jusqu’à 3h au Cafetoulonnais !",
+      "instagram": [
+        "cafetoulonnais",
+        "djmathias_d",
+        "nalo_palia"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "Do Brasil by TweltyProd",
+      "start": "2027-01-02T19:00:00.000Z",
+      "venue": "Gare Maritime de Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhlSR_AIE7S/",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "afro",
+        "samba",
+        "electro"
+      ],
+      "description": "Le samedi 2 janvier, la Gare Croisette de Cannes se transforme en fête brésilienne. Commence à 20 h avec un cours de samba gratuit (inscription via le lien en bio), suivi d’un show de danse, puis le set DJ Do Brasil de TweltyProd jusqu’à 4 h du matin. Entrée libre, bar & food sur place, ambiance tropicale avec plumes et rythmes afro‑latins. Idéal pour les 17‑30 ans qui veulent démarrer 2027 en danse et bonne humeur.",
+      "public_cible": 0.95,
+      "confiance": 0.85,
+      "buzz": 0.7,
+      "buzz_raison": "Première soirée de 2027, thème brésilien original, cours gratuit, forte visibilité sur Instagram.",
+      "accroche": "Samba, plumes et dancefloor brûlant : le Brésil débarque à la Gare Croisette le 2 janvier !",
+      "instagram": [
+        "garecroisette"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "Instagram (larascassemc)",
       "name": "New Year's Eve at La Rascasse",
       "start": "2026-12-31T21:00:00.000Z",
@@ -8742,6 +8796,6 @@
       "lien_verifie": "https://www.instagram.com/p/Dhk2IUBAJJX/"
     }
   ],
-  "maj_instagram": "2026-12-31T07:20:45.352Z",
+  "maj_instagram": "2026-12-31T08:24:33.269Z",
   "echec_web": "2026-12-31T07:20:45.352Z"
 }
