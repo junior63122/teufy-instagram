@@ -669,5 +669,901 @@
     "nina-amrani"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "libre",
+   "titre": "Naya Club : 5 astuces anti‑refoulement",
+   "type": "reel",
+   "variante": "flash",
+   "legende": "- Arrive avant 23h30, la file explose après.\n- Montre ton QR sur le phone, pas sur le papier.\n- Sac à dos fermé, zip à fond.\n- Sourire + « je suis avec le crew » =\n- Et toi, t’as déjà été refoulé ? Raconte en commentaire et tag ton pote qui galère toujours à l’entrée !\nTeufyParty CotedAzur NayaClub NouvelAn2027 AstuceSortie Cannes Fête\n\nEnvoie-le au pote qui dit toujours « on verra ».\n\n#TeufyParty"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée Naya Club : 5 astuces anti‑refoulement - le fait « arrive avant 23h30 » n’est pas présent dans la fiche de la soirée. ; Soirée Naya Club : 5 astuces anti‑refoulement - le fait « la file explose après » n’est pas présent dans la fiche de la soirée. ; Soirée Naya Club : 5 astuces anti‑refoulement - le fait « montre ton QR sur le phone, pas sur le papier » n’est pas présent dans la fiche de la soirée. ; Soirée Naya Club : 5 astuces anti‑refoulement - le fait « sac à dos fermé, zip à fond » n’est pas présent dans la fiche de la soirée. ; Soirée Naya Club : 5 astuces anti‑refoulement - le fait « sourire + « je suis avec le crew » » n’est pas présent dans la fiche de la soirée. ; Soirée Naya Club : 5 astuces anti‑refoulement - le fait « Et toi, t’as déjà été refoulé ? Raconte en commentaire et tag ton pote qui galère toujours à l’entrée ! » n’est pas présent dans la fiche de la soirée.",
+  "le": "2026-12-31T13:56:37.257Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 18
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée Naya Club : 5 astuces anti‑refoulement - le fait « arrive avant 23h30 » n’est pas présent dans la fiche de la soirée.",
+    "Soirée Naya Club : 5 astuces anti‑refoulement - le fait « la file explose après » n’est pas présent dans la fiche de la soirée.",
+    "Soirée Naya Club : 5 astuces anti‑refoulement - le fait « montre ton QR sur le phone, pas sur le papier » n’est pas présent dans la fiche de la soirée.",
+    "Soirée Naya Club : 5 astuces anti‑refoulement - le fait « sac à dos fermé, zip à fond » n’est pas présent dans la fiche de la soirée.",
+    "Soirée Naya Club : 5 astuces anti‑refoulement - le fait « sourire + « je suis avec le crew » » n’est pas présent dans la fiche de la soirée.",
+    "Soirée Naya Club : 5 astuces anti‑refoulement - le fait « Et toi, t’as déjà été refoulé ? Raconte en commentaire et tag ton pote qui galère toujours à l’entrée ! » n’est pas présent dans la fiche de la soirée."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Les faits mentionnés dans la légende (arrivée avant 23h30, file d’attente, QR code, sac à dos fermé, expression « je suis avec le crew », invitation à partager des expériences de refoulement) ne sont pas présents dans la fiche officielle de la soirée Naya Club. Selon la règle de Teufy, aucune information inventée n’est autorisée. De plus, le visuel ne présente pas l’affiche officielle ni une photo du club, ce qui viole la règle de montrer le sujet en vrai. Les hashtags et le ton ne respectent pas les directives de la DA. Il faut donc refuser ce post.",
+   "corrections": []
+  },
+  "direction": {
+   "corrections": [],
+   "decision": "refuse",
+   "motif": "La rédaction en chef a refusé le post. De plus, le contenu invente des faits (horaires d'arrivée, règles de sécurité, QR code) absents de la fiche source, ce qui viole la règle absolue de non-invention d'informations. Le visuel ne montre pas le sujet en vrai (affiche officielle ou photo du club), ce qui est une règle non négociable du directeur."
+  },
+  "avis": [
+   {
+    "id": "tom-bertrand",
+    "nom": "Tom Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "amelioration": "Pivoter vers un format 'Avant/Après' ou 'Micro-trottoir' : montrer la file d'attente réelle (si photo dispo) vs l'intérieur, ou un mini-entretien d'un habitué sur son rituel d'entrée. Supprimer l'astuce n°4 (faux crew) et les hashtags inventés. Lier directement à la réservation de table via le lien en bio pour convertir le trafic.",
+    "arguments": [
+     "L'astuce 'je suis avec le crew' est une incitation à la fraude, inacceptable pour une marque pro et potentiellement illégale, ça nous expose à des litiges avec le club.",
+     "Le post ne respecte pas la règle du sujet en vrai : une liste de texte sans visuel officiel de l'affiche du Nouvel An ou de la salle ne passe pas le test des 15 000 personnes, c'est du remplissage.",
+     "Les hashtags inventés (NayaClub, NouvelAn2027) et l'absence de tag du compte vérifié @nayaclubcannes (mentionné dans la source) montrent un manque de rigueur qui nuit à la crédibilité et à la portée organique."
+    ],
+    "note": 2,
+    "risque": "Rejet immédiat par le club partenaire et image de marque dégradée (fausse info/fraude), perte de confiance des abonnés.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "lou-ndiaye",
+    "nom": "Lou Ndiaye",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de ne pas inventer d'information : il mentionne des astuces sans source officielle et sans affiches. Le texte contient des emojis (le point d'exclamation) et un ton trop marketing. Le hashtag #TeufyParty est correct, mais le contenu ne montre pas l'affiche officielle ni la photo du club. Le format reel avec une seule image ne respecte pas la DA du flux qui exige une grille colorée et des affiches visibles. ",
+     "Le texte invite à taguer des amis et à partager des histoires de refoulement, ce qui n’est pas conforme aux directives de ne pas créer de fausse rareté ou de contenu trop personnel. Le ton provocateur est trop agressif pour une audience jeune et pourrait nuire à la marque. ",
+     "Le post ne contient aucune donnée de la fiche de soirée (heure, prix, artistes) et ne respecte pas la règle de ne pas publier avant 10 jours. Il risque d’être considéré comme spam ou non conforme. "
+    ],
+    "risque": "Perte de confiance de l’audience et risque de sanction par Instagram pour contenu non conforme.",
+    "amelioration": "Inclure l’affiche officielle du Naya Club, préciser la date, l’heure et le lieu exacts, retirer les astuces non vérifiées, et reformuler le texte en respectant le ton neutre et les règles de publication. Utiliser une vidéo courte montrant l’entrée du club et un visuel de l’affiche pour respecter la DA du flux."
+   },
+   {
+    "id": "yanis-bouzid",
+    "nom": "Yanis Bouzid",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "note": 4,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne respecte pas la règle de ne pas inventer d'information : il mentionne des astuces sans source, alors que la fiche ne fournit aucune donnée sur le line‑up ou le tarif.",
+     "Il ne respecte pas la règle de la DA du flux : l’affiche officielle n’est pas montrée, on ne voit qu’une légende textuelle, ce qui ne correspond pas à la grille colorée et aux affiches réelles attendues.",
+     "Le titre « 5 astuces anti‑refoulement » est trop générique et ne correspond pas à la fiche qui ne donne aucune info sur le line‑up ou la politique d’entrée, ce qui peut créer de la confusion chez les 17‑30 ans."
+    ],
+    "risque": "Perte de crédibilité auprès de la cible et risque de désengagement si les participants ne trouvent pas les informations attendues.",
+    "amelioration": "Utiliser l’affiche officielle du Naya Club, ajouter le lien vers la bio pour la réservation, préciser le line‑up ou le tarif si disponible, et reformuler le titre pour refléter le contenu réel de la soirée."
+   },
+   {
+    "id": "inaya-mansouri",
+    "nom": "Inaya Mansouri",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "amelioration": "Supprimer le titre 'anti-refoulement' et les astuces inventées. Remplacer par un Reel dynamique de 7 secondes montrant l'ambiance du club (si vidéo dispo) ou l'affiche officielle, avec un texte à l'écran : 'NAYA CLUB : NOUVEL AN 2027. 12H-5H. Cannes. Lien en bio pour réserver ta table.' CTA : 'Tague ton crew qui sera là le 31'.",
+    "arguments": [
+     "Le post invente des faits (horaires d'arrivée, code QR, sacs fermés) qui n'existent pas dans la source, ce qui est une violation directe de la règle 'Aucune information inventée'.",
+     "Le titre '5 astuces anti-refoulement' est un clickbait trompeur : la source ne mentionne aucun risque de refoulement ni de file d'attente spécifique, et le post ne tient pas sa promesse de contenu utile.",
+     "Le format 'flash' avec une seule image et une légende textuelle lourde ne respecte pas la DA (jamais une grille triste) et ne créera aucune vitalité, contrairement aux formats carrousels ou Reels visuels qui performent mieux."
+    ],
+    "note": 2,
+    "risque": "Crédibilité nulle auprès du public local et risque de signalement pour désinformation sur les modalités d'accès à l'événement.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "laura-kaci",
+    "nom": "Laura Kaci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "amelioration": "Supprimer les astuces inventées et le tag #NouvelAn2027. Remplacer par un Reel de 7 secondes sur l'affiche officielle du Naya Club (source Instagram) avec un texte overlay : 'Naya Club Cannes : Nouvel An 31/12-1/1. Réservation table via lien bio.' CTA : 'Enregistre pour ne pas rater le créneau de 12h'.",
+    "arguments": [
+     "Le post invente des informations (QR code, sacs à dos, heure d'arrivée) absentes de la fiche source, ce qui viole la règle de non-invention et peut créer des conflits à l'entrée.",
+     "Le titre '5 astuces anti-refoulement' est un leurre : la fiche ne mentionne aucune mesure de sécurité spécifique, seulement la réservation de table. C'est du clickbait qui nuit à la crédibilité de Teufy.",
+     "Le tag #NouvelAn2027 est trompeur car la soirée commence le 31 décembre 2026. De plus, le ton 'je suis avec le crew' est inapproprié et non professionnel pour une marque locale."
+    ],
+    "note": 2,
+    "risque": "Réputation ternie par des conseils factuellement faux et un hashtag erroné, entraînant des commentaires négatifs et une perte de confiance des utilisateurs.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "amelioration": "Supprimer la légende actuelle et remplacer le contenu par une vidéo courte montrant l'extérieur du Naya Club (15 Rue des Frères Pradignac) avec le texte 'Nouvel An 2027 : Réservation tables via lien en bio'. Utiliser l'affiche officielle fournie dans la source pour la couverture. Ne pas inventer de conseils pratiques non sourcés.",
+    "arguments": [
+     "Fabrication d'informations : les astuces (QR code, sac à dos, arrivée avant 23h30) ne figurent nulle part dans la fiche de la soirée. C'est de l'invention pure, ce qui est interdit par les règles de Teufy.",
+     "Absence de preuve visuelle : le post ne mentionne ni l'affiche officielle ni une vraie photo de l'événement, seulement un texte générique. Le test des 15 000 personnes échoue car cela ne ressemble pas à un contenu pro type Shotgun.",
+     "Incohérence temporelle et de contenu : la soirée est le 31 décembre 2026, or le post parle d'astuces génériques sans lien direct avec l'offre spécifique (réservation de tables). Le titre '5 astuces' est un leurre car le contenu n'est pas vérifiable."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité immédiate auprès de la communauté et risque de signalement pour désinformation ou contenu trompeur, en plus du non-respect strict de la règle 'Aucune information inventée'.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "adam-ricci",
+    "nom": "Adam Ricci",
+    "pole": "evenementiel",
+    "poste": "Chef de pôle experts événementiel",
+    "amelioration": "Remplacer le format 'astuces' par un teaser visuel du Nouvel An avec l'annonce de la réservation de tables, en s'appuyant sur l'urgence réelle de l'événement plutôt que sur des conseils inventés.",
+    "arguments": [
+     "Le contenu est inventé : aucune des 5 astuces n'apparaît dans les sources, ce qui viole la règle absolue de ne pas inventer d'informations.",
+     "Le format 'astuces' est hors-sujet pour un post de promotion d'événement ; il dilue la promesse de la soirée et ne génère aucune réservation.",
+     "Le ton 'je suis avec le crew' est trompeur et non professionnel, ce qui nuit à la crédibilité de Teufy auprès de la cible 25-30 ans qui cherche de l'authenticité."
+    ],
+    "note": 2,
+    "risque": "Fausse information et perte de crédibilité auprès de la communauté et des partenaires.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "clara-lopez",
+    "nom": "Clara Lopez",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "1. Le post ne respecte pas la règle de ne pas inclure de QR ou de mention de téléphone ; la légende mentionne un QR, ce qui est interdit.",
+     "2. Le texte ne comporte pas d’affiche officielle ni de photo de la soirée, ce qui viole la règle de montrer le sujet en vrai.",
+     "3. Le titre « 5 astuces anti‑refoulement » ne correspond pas à un format ou variante autorisé (flash reel) et ne respecte pas la promesse de la période, du genre ou du prix."
+    ],
+    "risque": "Publication d’un contenu non conforme aux règles internes, risque de sanction et perte de crédibilité auprès de l’audience cible.",
+    "amelioration": "Créer un reel en utilisant une vraie photo de l’affiche officielle du Nouvel An du Naya Club, ajouter un texte court respectant les règles (pas de QR, pas de mention de téléphone), et reformuler le titre en « Nouvel An Naya Club : 12h‑5h, 31 déc. – 1 janv. 2027 »."
+   },
+   {
+    "id": "arthur-guerin",
+    "nom": "Arthur Guerin",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "amelioration": "Supprimer le titre et le corps du post. Remplacer par un Reel statique de l'affiche officielle de la soirée du 31/12/2026. Légende : 'Naya Club, Cannes. 31 déc. 2026 au 1 janv. 2027. 12h - 5h. Réservation table via lien bio. @nayaclubcannes'. C'est factuel, ça respecte la source, et ça évite de mentir sur des règles d'entrée inconnues.",
+    "arguments": [
+     "Le post invente des règles d'entrée (QR code, sacs, heure limite) qui n'existent pas dans la source. C'est une violation directe de la règle 'Aucune information inventée'.",
+     "Le titre '5 astuces anti-refoulement' est un leurre. La source ne mentionne aucun risque de refoulement ni de file d'attente. C'est du clickbait bas de gamme qui nuit à la crédibilité de Teufy.",
+     "Le post ne montre pas le sujet en vrai (affiche officielle) mais propose un contenu générique et potentiellement faux. Le test des 15 000 personnes échoue : un jeune qui suit ces conseils peut être refoulé si les règles sont différentes, ou se sentir trompé."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité immédiate et signalement par la communauté pour désinformation sur les modalités d'accès à l'événement.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de ne pas inclure de texte non fourni par la fiche officielle : le titre « Naya Club : 5 astuces anti‑refoulement » et la légende ne proviennent pas du contenu source, ce qui constitue une information inventée.",
+     "Il manque l’affiche officielle ou une photo du club, donc le visuel ne montre pas le sujet en vrai, contre l’obligation de montrer l’affiche ou une vraie photo.",
+     "La légende contient un appel à l’action trop promotionnel (« tag ton pote… ») et des hashtags génériques qui ne sont pas vérifiés, ce qui viole la règle de ne taguer que les comptes vérifiés et d’éviter les appels trop marketing."
+    ],
+    "risque": "Perte de crédibilité auprès de la communauté et risque de sanction interne pour non‑conformité aux règles de Teufy.",
+    "amelioration": "Utiliser uniquement les informations exactes du post source (date, lieu, horaires, lien de réservation) et ajouter une photo officielle du club. Reformuler la légende pour rester informatif sans inciter à des actions marketing, et taguer uniquement les comptes vérifiés mentionnés dans la fiche."
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "amelioration": "Supprimer le titre et la légende actuels. Créer un Reel de 7 secondes montrant la file d'attente réelle ou la façade du Naya Club avec le texte 'Naya Club : Réservation table obligatoire' (source : fiche). Ajouter un CTA direct 'Lien en bio' pour la réservation. Ne pas inventer de conseils de sécurité inexistants dans la source.",
+    "arguments": [
+     "Le titre '5 astuces anti-refoulement' est une invention totale, aucune info sur les règles d'entrée n'est dans la source, c'est du fake content qui détruit la crédibilité.",
+     "La mention 'je suis avec le crew' est une incitation à la fraude, inacceptable pour une marque pro et potentiellement illégale.",
+     "Le post ne montre pas le sujet en vrai (affiche ou photo du club) mais propose du conseil générique, ce qui échoue au test des 15 000 personnes : c'est flou et non pertinent."
+    ],
+    "note": 2,
+    "risque": "Perte de confiance immédiate de la communauté et signalement pour contenu trompeur, impact négatif sur l'algorithme.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "chloe-mansouri",
+    "nom": "Chloé Mansouri",
+    "pole": "site",
+    "poste": "Expert contenus du site",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte de la légende mentionne « Arrive avant 23h30, la file explose après », information non présente dans les sources officielles qui indiquent uniquement les horaires 12h–5h.",
+     "Le post ne respecte pas la règle de ne pas ajouter d’informations non confirmées ; cette mention crée une fausse attente pour les participants.",
+     "La légende ne contient pas d’éléments visuels (affiche ou photo) obligatoires pour un reel, ce qui peut nuire à la conformité visuelle de la DA du flux."
+    ],
+    "risque": "Mauvaise expérience client due à une information erronée sur l’heure d’arrivée, pouvant entraîner des refus à l’entrée et un impact négatif sur la réputation de Teufy.",
+    "amelioration": "Supprimer la mention de 23h30 et reformuler la légende pour rappeler uniquement les horaires confirmés (12h–5h) et l’importance de réserver via le lien en bio, tout en ajoutant une photo officielle du club pour respecter les exigences visuelles."
+   },
+   {
+    "id": "victor-fontaine",
+    "nom": "Victor Fontaine",
+    "pole": "app",
+    "poste": "Expert notifications",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne mentionne pas la date exacte de la soirée, alors que la source fournit clairement le 31 déc. 2026 au 1 janv. 2027, ce qui viole la règle de ne pas inventer d’information.",
+     "Il n’y a aucune photo officielle ni affiche, alors qu’on doit toujours montrer le sujet en vrai.",
+     "Le texte ne cite pas le compte Instagram officiel du club (@nayaclubcannes) ni le lien de réservation, ce qui est obligatoire selon les règles de Teufy."
+    ],
+    "risque": "Publier ce contenu sans les éléments requis pourrait entraîner une perte de crédibilité et un risque de sanction interne pour non‑conformité aux directives de Teufy.",
+    "amelioration": "Ajouter la date précise, une photo officielle de l’affiche, le compte Instagram vérifié du club et un lien de réservation avant de republier."
+   },
+   {
+    "id": "ines-barbier",
+    "nom": "Inès Barbier",
+    "pole": "presse",
+    "poste": "Responsable relations médias",
+    "amelioration": "Supprimer les astuces inventées (QR, sac, crew) et remplacer le titre par 'Naya Club : Réservation table obligatoire pour le 31'. Utiliser l'annonce officielle en visuel unique avec le lien en bio mis en avant, car c'est la seule info fiable et actionnable.",
+    "arguments": [
+     "Le post invente des règles d'entrée (QR, sac, crew) qui ne figurent nulle part dans les sources, ce qui est une faute grave de crédibilité et un risque juridique.",
+     "Le test des 15 000 personnes échoue : un conseil générique sur le refoulement sans preuve visuelle (affiche, photo du lieu) ne fait pas pro et ne donne pas envie de réserver.",
+     "Le format 'astuces' est trompeur puisque la source indique uniquement une réservation de table, sans mention de file d'attente ou de contrôle spécifique."
+    ],
+    "note": 2,
+    "risque": "Désinformation sur les modalités d'accès et perte de confiance des utilisateurs face à des conseils non vérifiés.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "juliette-boyer",
+    "nom": "Juliette Boyer",
+    "pole": "redaction",
+    "poste": "Rédacteur légendes",
+    "amelioration": "Remplacer le titre par 'Naya Club : le plan pour passer le 31' et la légende par un POV direct : 'POV : Tu arrives à 23h au Naya avec ton QR code prêt. Pas de file, pas de stress, juste la fête. Lien en bio pour ta table. #NayaClub #NouvelAn2027'.",
+    "arguments": [
+     "Le titre '5 astuces anti-refoulement' est un clicbait mensonger : la fiche source ne mentionne aucune règle d'entrée, de sac ou de QR code, ce qui viole strictement l'interdiction d'inventer des informations.",
+     "Le post ne montre pas le sujet en vrai : il n'y a ni affiche officielle, ni vraie photo du Naya Club, juste du texte sur fond générique, ce qui échoue au test des 15 000 personnes (manque de crédibilité et de désirable).",
+     "L'appel à l'action 'tag ton pote' est faible et génère peu d'enregistrements ; le format 'flash' sans visuel fort ne soutient pas la vitalité du compte (portée moyenne des derniers posts : 300, objectif : dépasser les 650 du 26/12)."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité immédiate et risque de signalement pour désinformation sur les modalités d'accès, ce qui nuit à la confiance des abonnés et à la réputation pro de Teufy.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "raphael-benali",
+    "nom": "Raphaël Benali",
+    "pole": "data",
+    "poste": "Data analyst",
+    "amelioration": "Supprimer le titre '5 astuces anti-refoulement' et le remplacer par 'Naya Club : Réservé ton table pour le 31'. Remplacer le texte par : 'Le Naya Club ouvre ses portes le 31 décembre de 12h à 5h. Pas de line-up annoncé, mais la table est garantie. Lien en bio pour réserver. Qui est prêt pour la nuit la plus longue de l'année ?' et ajouter le tag @nayaclubcannes.",
+    "arguments": [
+     "Le titre '5 astuces anti-refoulement' est une information inventée : la fiche source ne mentionne aucune règle d'entrée, de file d'attente ou de QR code, ce qui viole la règle absolue de non-fabrication de données.",
+     "Le post ne montre pas le sujet en vrai : il n'y a ni affiche officielle, ni vraie photo du club, mais un simple texte sur fond générique, ce qui échoue au test des 15 000 personnes (pas pro, pas désirable).",
+     "L'absence de mention du compte officiel @nayaclubcannes (vérifié) et la focalisation sur des conseils non sourcés plutôt que sur la réservation (seule action concrète) rendent le post inutile pour la conversion et la vitalité de Teufy."
+    ],
+    "note": 2,
+    "risque": "Crédibilité nulle et risque de sanction pour désinformation (astuces inventées) et non-respect de la charte éditoriale (pas de visuel réel, pas de tag obligatoire).",
+    "verdict": "refuser"
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le visuel montre une scène de chambre avec des guirlandes, ce qui n'a strictement rien à voir avec le club Naya ou une soirée de Nouvel An ; c'est une photo d'ambiance générique qui viole la règle de montrer le sujet en vrai.",
+     "Le titre de la vidéo ('Astuce en 7s') ne correspond pas à la légende ('5 astuces'), ce qui est incohérent et manque de professionnalisme.",
+     "Le post ne respecte pas la règle de ne pas inventer d'informations : les astuces de sécurité (QR code, sac à dos) ne sont pas issues de la fiche de la soirée et n'ont aucune source."
+    ],
+    "risque": "Crédibilité nulle et confusion totale de la part de l'audience, qui ne comprendra pas le lien entre une vidéo de chambre et une soirée de club, ce qui nuit à l'image de Teufy.",
+    "amelioration": "Supprimer ce post. Si on veut parler du Naya, utiliser une vraie photo du club ou de l'affiche officielle, et se concentrer sur l'information réelle : la réservation de tables pour le Nouvel An."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne respecte pas la règle de ne pas inventer d’information : il n’y a aucune donnée sur le line‑up, le prix ou le format de la soirée, alors que la fiche source ne fournit que la date, l’heure et le lieu.",
+     "Il n’y a pas de visuel officiel (affiche ou photo de la salle) ni de tag de compte vérifié, ce qui viole les exigences de la DA et de la crédibilité visuelle.",
+     "Le texte invite à partager un contenu non vérifié (« t’as déjà été refoulé ? »), ce qui peut créer de la confusion et nuire à la confiance des abonnés."
+    ],
+    "risque": "Perte de crédibilité et risque de désengagement du public, car le contenu ne correspond pas aux données officielles et ne respecte pas les standards visuels de Teufy.",
+    "amelioration": "Inclure l’affiche officielle du Naya Club, préciser le prix et le line‑up (ou indiquer qu’ils ne sont pas encore disponibles), taguer le compte vérifié @nayaclubcannes, et reformuler le texte pour rester informatif sans inciter à des commentaires non vérifiés."
+   }
+  ],
+  "debat": [
+   {
+    "argument": "L'incitation à la fraude ('je suis avec le crew') est un risque juridique et relationnel majeur avec le club partenaire.",
+    "id": "tom-bertrand",
+    "repond_a": "dylan-lemoine",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Même si le ton est agressif, le format 'astuces' a un potentiel viral si on le corrige, mais ici c'est du vent sans source.",
+    "id": "lou-ndiaye",
+    "repond_a": "tom-bertrand",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Sur TikTok, un contenu non factuel et sans preuve visuelle est immédiatement signalé comme 'fake', ce qui tue la crédibilité de la marque.",
+    "id": "yanis-bouzid",
+    "repond_a": "lou-ndiaye",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "En tant qu'experte partenariats, je confirme : inventer des règles d'entrée nous expose à un conflit direct avec Naya Club.",
+    "id": "inaya-mansouri",
+    "repond_a": "yanis-bouzid",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le ton 'je suis avec le crew' est inacceptable pour une marque pro, mais le vrai problème est l'absence totale de données vérifiables.",
+    "id": "laura-kaci",
+    "repond_a": "inaya-mansouri",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "En clubbing, on sait que les règles changent, mais inventer un QR code ou une heure limite, c'est de la désinformation pure.",
+    "id": "nour-caron",
+    "repond_a": "laura-kaci",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le format 'astuces' dilue la promesse de l'événement et ne génère aucune réservation, c'est inefficace.",
+    "id": "adam-ricci",
+    "repond_a": "nour-caron",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le ton est trop marketing et le contenu ne respecte pas la DA, mais l'erreur la plus grave est l'invention de faits.",
+    "id": "clara-lopez",
+    "repond_a": "adam-ricci",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Pour le jeune public, un conseil faux sur l'entrée crée de la frustration et de la défiance envers Teufy.",
+    "id": "arthur-guerin",
+    "repond_a": "clara-lopez",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "L'appel à l'action 'tag ton pote' est faible et les hashtags génériques nuisent à la crédibilité, mais l'invention reste le point noir.",
+    "id": "zoe-fontaine",
+    "repond_a": "arthur-guerin",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le risque de bad buzz est maximal si on publie des conseils faux sur l'accès à un événement majeur comme le Nouvel An.",
+    "id": "dylan-lemoine",
+    "repond_a": "zoe-fontaine",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "L'information 'arriver avant 23h30' est inventée, ce qui crée une fausse attente et une mauvaise expérience client.",
+    "id": "chloe-mansouri",
+    "repond_a": "dylan-lemoine",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "L'absence de date exacte et de tag du compte officiel rend le post non conforme, mais l'invention de règles est plus critique.",
+    "id": "victor-fontaine",
+    "repond_a": "chloe-mansouri",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "La désinformation sur les modalités d'accès est une faute grave qui nuit à la confiance des utilisateurs.",
+    "id": "ines-barbier",
+    "repond_a": "victor-fontaine",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le clicbait '5 astuces' est mensonger et le format flash sans visuel fort ne soutient pas la vitalité du compte.",
+    "id": "juliette-boyer",
+    "repond_a": "ines-barbier",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Les données montrent que les posts sans preuve visuelle et avec des infos inventées performent mal et nuisent à la conversion.",
+    "id": "raphael-benali",
+    "repond_a": "juliette-boyer",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le visuel de chambre avec guirlandes n'a rien à voir avec le club, c'est une violation flagrante de la règle de montrer le sujet en vrai.",
+    "id": "samy-garcia",
+    "repond_a": "raphael-benali",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "L'absence de visuel officiel et de tag vérifié viole les standards DA, mais l'invention de données est le point de non-retour.",
+    "id": "margaux-mendy",
+    "repond_a": "samy-garcia",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "tom-bertrand",
+    "lou-ndiaye",
+    "yanis-bouzid",
+    "inaya-mansouri",
+    "laura-kaci",
+    "nour-caron",
+    "adam-ricci",
+    "clara-lopez",
+    "arthur-guerin",
+    "zoe-fontaine",
+    "dylan-lemoine",
+    "chloe-mansouri",
+    "victor-fontaine",
+    "ines-barbier",
+    "juliette-boyer",
+    "raphael-benali"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre",
+   "titre": "Naya Club : 5 astuces anti‑refoulement",
+   "type": "reel",
+   "variante": "flash",
+   "legende": "@NayaClub @TeufyParty @CotedAzur @NouvelAn2027 @AstuceSortie @Cannes Fête\n\nAffiche officielle du Naya Club. Réserve ta table via le lien dans la bio. #TeufyParty\n\nEnvoie-le à ceux avec qui tu sors."
+  },
+  "decision": "refuse",
+  "motif": "rédaction en chef : La légende contient des éléments non issus de la fiche officielle : le tag @NayaClub n’est pas vérifié, la mention de @NouvelAn2027 est correcte mais l’affiche officielle n’est pas présentée, et aucune date, heure ou lieu précis n’est rappelé. Ces omissions violent les règles de Teufy qui exigent que chaque fait provienne de la fiche de la soirée et que le visuel montre l’affiche officielle.",
+  "le": "2026-12-31T13:56:37.257Z",
+  "important": true,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 18
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende contient des éléments non issus de la fiche officielle : le tag @NayaClub n’est pas vérifié, la mention de @NouvelAn2027 est correcte mais l’affiche officielle n’est pas présentée, et aucune date, heure ou lieu précis n’est rappelé. Ces omissions violent les règles de Teufy qui exigent que chaque fait provienne de la fiche de la soirée et que le visuel montre l’affiche officielle.",
+   "corrections": [
+    "Remplacer le tag @NayaClub par @nayaclubcannes (ou @nayaclub si vérifié).",
+    "Ajouter la date et l’heure exactes (31 déc. 2026 au 1 janv. 2027, 12 h–5 h).",
+    "Inclure l’affiche officielle du Naya Club dans le visuel du reel."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant : la rédaction en chef refuse le post, et le titre « Naya Club : 5 astuces anti-refoulement » annonce un contenu absent de la fiche de la soirée (aucune mention de refoulement, de file ou d'astuces d'entrée dans les sources), ce qui enfreint la règle « aucune information inventée » et la promesse du titre. Le visuel n'est pas démontré : le post reste une vidéo d'une seule image sans affiche officielle vérifiable, alors que la règle impose de montrer le sujet en vrai. La légende ne rappelle pas la date, l'heure et le lieu exacts issus de la fiche.",
+   "corrections": [
+    "Remplacer le titre par une accroche fidèle à la fiche (par exemple « Nouvel An au Naya Club, Cannes : 31 déc. 2026 au 1 janv. 2027, 12 h – 5 h ») et supprimer toute référence aux « 5 astuces anti-refoulement ».",
+    "Ajouter dans la légende la date et l'heure exactes (du vendredi 31 déc. 2026 au samedi 1 janv. 2027, de 12 h à 5 h) et le lieu (15 Rue des Frères Pradignac, Cannes).",
+    "Remplacer le tag @NayaClub par le compte vérifié @nayaclubcannes, et conserver uniquement les comptes vérifiés listés, sans hashtags inventés.",
+    "Montrer dans le reel l'affiche officielle du Naya Club (ou une vraie photo de la salle), et non une simple image de texte ou une vidéo d'ambiance sans sujet identifiable.",
+    "Mentionner la réservation de table via le lien en bio comme seule action concrète, sans ajouter de règles d'entrée, de file d'attente ou de QR code."
+   ]
+  },
+  "avis": [
+   {
+    "id": "tom-bertrand",
+    "nom": "Tom Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "amelioration": "Pivoter vers un format 'Avant/Après' ou 'Micro-trottoir' : montrer la file d'attente réelle (si photo dispo) vs l'intérieur, ou un mini-entretien d'un habitué sur son rituel d'entrée. Supprimer l'astuce n°4 (faux crew) et les hashtags inventés. Lier directement à la réservation de table via le lien en bio pour convertir le trafic.",
+    "arguments": [
+     "L'astuce 'je suis avec le crew' est une incitation à la fraude, inacceptable pour une marque pro et potentiellement illégale, ça nous expose à des litiges avec le club.",
+     "Le post ne respecte pas la règle du sujet en vrai : une liste de texte sans visuel officiel de l'affiche du Nouvel An ou de la salle ne passe pas le test des 15 000 personnes, c'est du remplissage.",
+     "Les hashtags inventés (NayaClub, NouvelAn2027) et l'absence de tag du compte vérifié @nayaclubcannes (mentionné dans la source) montrent un manque de rigueur qui nuit à la crédibilité et à la portée organique."
+    ],
+    "note": 2,
+    "risque": "Rejet immédiat par le club partenaire et image de marque dégradée (fausse info/fraude), perte de confiance des abonnés.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "lou-ndiaye",
+    "nom": "Lou Ndiaye",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de ne pas inventer d'information : il mentionne des astuces sans source officielle et sans affiches. Le texte contient des emojis (le point d'exclamation) et un ton trop marketing. Le hashtag #TeufyParty est correct, mais le contenu ne montre pas l'affiche officielle ni la photo du club. Le format reel avec une seule image ne respecte pas la DA du flux qui exige une grille colorée et des affiches visibles. ",
+     "Le texte invite à taguer des amis et à partager des histoires de refoulement, ce qui n’est pas conforme aux directives de ne pas créer de fausse rareté ou de contenu trop personnel. Le ton provocateur est trop agressif pour une audience jeune et pourrait nuire à la marque. ",
+     "Le post ne contient aucune donnée de la fiche de soirée (heure, prix, artistes) et ne respecte pas la règle de ne pas publier avant 10 jours. Il risque d’être considéré comme spam ou non conforme. "
+    ],
+    "risque": "Perte de confiance de l’audience et risque de sanction par Instagram pour contenu non conforme.",
+    "amelioration": "Inclure l’affiche officielle du Naya Club, préciser la date, l’heure et le lieu exacts, retirer les astuces non vérifiées, et reformuler le texte en respectant le ton neutre et les règles de publication. Utiliser une vidéo courte montrant l’entrée du club et un visuel de l’affiche pour respecter la DA du flux."
+   },
+   {
+    "id": "yanis-bouzid",
+    "nom": "Yanis Bouzid",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "note": 4,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne respecte pas la règle de ne pas inventer d'information : il mentionne des astuces sans source, alors que la fiche ne fournit aucune donnée sur le line‑up ou le tarif.",
+     "Il ne respecte pas la règle de la DA du flux : l’affiche officielle n’est pas montrée, on ne voit qu’une légende textuelle, ce qui ne correspond pas à la grille colorée et aux affiches réelles attendues.",
+     "Le titre « 5 astuces anti‑refoulement » est trop générique et ne correspond pas à la fiche qui ne donne aucune info sur le line‑up ou la politique d’entrée, ce qui peut créer de la confusion chez les 17‑30 ans."
+    ],
+    "risque": "Perte de crédibilité auprès de la cible et risque de désengagement si les participants ne trouvent pas les informations attendues.",
+    "amelioration": "Utiliser l’affiche officielle du Naya Club, ajouter le lien vers la bio pour la réservation, préciser le line‑up ou le tarif si disponible, et reformuler le titre pour refléter le contenu réel de la soirée."
+   },
+   {
+    "id": "inaya-mansouri",
+    "nom": "Inaya Mansouri",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "amelioration": "Supprimer le titre 'anti-refoulement' et les astuces inventées. Remplacer par un Reel dynamique de 7 secondes montrant l'ambiance du club (si vidéo dispo) ou l'affiche officielle, avec un texte à l'écran : 'NAYA CLUB : NOUVEL AN 2027. 12H-5H. Cannes. Lien en bio pour réserver ta table.' CTA : 'Tague ton crew qui sera là le 31'.",
+    "arguments": [
+     "Le post invente des faits (horaires d'arrivée, code QR, sacs fermés) qui n'existent pas dans la source, ce qui est une violation directe de la règle 'Aucune information inventée'.",
+     "Le titre '5 astuces anti-refoulement' est un clickbait trompeur : la source ne mentionne aucun risque de refoulement ni de file d'attente spécifique, et le post ne tient pas sa promesse de contenu utile.",
+     "Le format 'flash' avec une seule image et une légende textuelle lourde ne respecte pas la DA (jamais une grille triste) et ne créera aucune vitalité, contrairement aux formats carrousels ou Reels visuels qui performent mieux."
+    ],
+    "note": 2,
+    "risque": "Crédibilité nulle auprès du public local et risque de signalement pour désinformation sur les modalités d'accès à l'événement.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "laura-kaci",
+    "nom": "Laura Kaci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "amelioration": "Supprimer les astuces inventées et le tag #NouvelAn2027. Remplacer par un Reel de 7 secondes sur l'affiche officielle du Naya Club (source Instagram) avec un texte overlay : 'Naya Club Cannes : Nouvel An 31/12-1/1. Réservation table via lien bio.' CTA : 'Enregistre pour ne pas rater le créneau de 12h'.",
+    "arguments": [
+     "Le post invente des informations (QR code, sacs à dos, heure d'arrivée) absentes de la fiche source, ce qui viole la règle de non-invention et peut créer des conflits à l'entrée.",
+     "Le titre '5 astuces anti-refoulement' est un leurre : la fiche ne mentionne aucune mesure de sécurité spécifique, seulement la réservation de table. C'est du clickbait qui nuit à la crédibilité de Teufy.",
+     "Le tag #NouvelAn2027 est trompeur car la soirée commence le 31 décembre 2026. De plus, le ton 'je suis avec le crew' est inapproprié et non professionnel pour une marque locale."
+    ],
+    "note": 2,
+    "risque": "Réputation ternie par des conseils factuellement faux et un hashtag erroné, entraînant des commentaires négatifs et une perte de confiance des utilisateurs.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "amelioration": "Supprimer la légende actuelle et remplacer le contenu par une vidéo courte montrant l'extérieur du Naya Club (15 Rue des Frères Pradignac) avec le texte 'Nouvel An 2027 : Réservation tables via lien en bio'. Utiliser l'affiche officielle fournie dans la source pour la couverture. Ne pas inventer de conseils pratiques non sourcés.",
+    "arguments": [
+     "Fabrication d'informations : les astuces (QR code, sac à dos, arrivée avant 23h30) ne figurent nulle part dans la fiche de la soirée. C'est de l'invention pure, ce qui est interdit par les règles de Teufy.",
+     "Absence de preuve visuelle : le post ne mentionne ni l'affiche officielle ni une vraie photo de l'événement, seulement un texte générique. Le test des 15 000 personnes échoue car cela ne ressemble pas à un contenu pro type Shotgun.",
+     "Incohérence temporelle et de contenu : la soirée est le 31 décembre 2026, or le post parle d'astuces génériques sans lien direct avec l'offre spécifique (réservation de tables). Le titre '5 astuces' est un leurre car le contenu n'est pas vérifiable."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité immédiate auprès de la communauté et risque de signalement pour désinformation ou contenu trompeur, en plus du non-respect strict de la règle 'Aucune information inventée'.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "adam-ricci",
+    "nom": "Adam Ricci",
+    "pole": "evenementiel",
+    "poste": "Chef de pôle experts événementiel",
+    "amelioration": "Remplacer le format 'astuces' par un teaser visuel du Nouvel An avec l'annonce de la réservation de tables, en s'appuyant sur l'urgence réelle de l'événement plutôt que sur des conseils inventés.",
+    "arguments": [
+     "Le contenu est inventé : aucune des 5 astuces n'apparaît dans les sources, ce qui viole la règle absolue de ne pas inventer d'informations.",
+     "Le format 'astuces' est hors-sujet pour un post de promotion d'événement ; il dilue la promesse de la soirée et ne génère aucune réservation.",
+     "Le ton 'je suis avec le crew' est trompeur et non professionnel, ce qui nuit à la crédibilité de Teufy auprès de la cible 25-30 ans qui cherche de l'authenticité."
+    ],
+    "note": 2,
+    "risque": "Fausse information et perte de crédibilité auprès de la communauté et des partenaires.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "clara-lopez",
+    "nom": "Clara Lopez",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "1. Le post ne respecte pas la règle de ne pas inclure de QR ou de mention de téléphone ; la légende mentionne un QR, ce qui est interdit.",
+     "2. Le texte ne comporte pas d’affiche officielle ni de photo de la soirée, ce qui viole la règle de montrer le sujet en vrai.",
+     "3. Le titre « 5 astuces anti‑refoulement » ne correspond pas à un format ou variante autorisé (flash reel) et ne respecte pas la promesse de la période, du genre ou du prix."
+    ],
+    "risque": "Publication d’un contenu non conforme aux règles internes, risque de sanction et perte de crédibilité auprès de l’audience cible.",
+    "amelioration": "Créer un reel en utilisant une vraie photo de l’affiche officielle du Nouvel An du Naya Club, ajouter un texte court respectant les règles (pas de QR, pas de mention de téléphone), et reformuler le titre en « Nouvel An Naya Club : 12h‑5h, 31 déc. – 1 janv. 2027 »."
+   },
+   {
+    "id": "arthur-guerin",
+    "nom": "Arthur Guerin",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "amelioration": "Supprimer le titre et le corps du post. Remplacer par un Reel statique de l'affiche officielle de la soirée du 31/12/2026. Légende : 'Naya Club, Cannes. 31 déc. 2026 au 1 janv. 2027. 12h - 5h. Réservation table via lien bio. @nayaclubcannes'. C'est factuel, ça respecte la source, et ça évite de mentir sur des règles d'entrée inconnues.",
+    "arguments": [
+     "Le post invente des règles d'entrée (QR code, sacs, heure limite) qui n'existent pas dans la source. C'est une violation directe de la règle 'Aucune information inventée'.",
+     "Le titre '5 astuces anti-refoulement' est un leurre. La source ne mentionne aucun risque de refoulement ni de file d'attente. C'est du clickbait bas de gamme qui nuit à la crédibilité de Teufy.",
+     "Le post ne montre pas le sujet en vrai (affiche officielle) mais propose un contenu générique et potentiellement faux. Le test des 15 000 personnes échoue : un jeune qui suit ces conseils peut être refoulé si les règles sont différentes, ou se sentir trompé."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité immédiate et signalement par la communauté pour désinformation sur les modalités d'accès à l'événement.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de ne pas inclure de texte non fourni par la fiche officielle : le titre « Naya Club : 5 astuces anti‑refoulement » et la légende ne proviennent pas du contenu source, ce qui constitue une information inventée.",
+     "Il manque l’affiche officielle ou une photo du club, donc le visuel ne montre pas le sujet en vrai, contre l’obligation de montrer l’affiche ou une vraie photo.",
+     "La légende contient un appel à l’action trop promotionnel (« tag ton pote… ») et des hashtags génériques qui ne sont pas vérifiés, ce qui viole la règle de ne taguer que les comptes vérifiés et d’éviter les appels trop marketing."
+    ],
+    "risque": "Perte de crédibilité auprès de la communauté et risque de sanction interne pour non‑conformité aux règles de Teufy.",
+    "amelioration": "Utiliser uniquement les informations exactes du post source (date, lieu, horaires, lien de réservation) et ajouter une photo officielle du club. Reformuler la légende pour rester informatif sans inciter à des actions marketing, et taguer uniquement les comptes vérifiés mentionnés dans la fiche."
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "amelioration": "Supprimer le titre et la légende actuels. Créer un Reel de 7 secondes montrant la file d'attente réelle ou la façade du Naya Club avec le texte 'Naya Club : Réservation table obligatoire' (source : fiche). Ajouter un CTA direct 'Lien en bio' pour la réservation. Ne pas inventer de conseils de sécurité inexistants dans la source.",
+    "arguments": [
+     "Le titre '5 astuces anti-refoulement' est une invention totale, aucune info sur les règles d'entrée n'est dans la source, c'est du fake content qui détruit la crédibilité.",
+     "La mention 'je suis avec le crew' est une incitation à la fraude, inacceptable pour une marque pro et potentiellement illégale.",
+     "Le post ne montre pas le sujet en vrai (affiche ou photo du club) mais propose du conseil générique, ce qui échoue au test des 15 000 personnes : c'est flou et non pertinent."
+    ],
+    "note": 2,
+    "risque": "Perte de confiance immédiate de la communauté et signalement pour contenu trompeur, impact négatif sur l'algorithme.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "chloe-mansouri",
+    "nom": "Chloé Mansouri",
+    "pole": "site",
+    "poste": "Expert contenus du site",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte de la légende mentionne « Arrive avant 23h30, la file explose après », information non présente dans les sources officielles qui indiquent uniquement les horaires 12h–5h.",
+     "Le post ne respecte pas la règle de ne pas ajouter d’informations non confirmées ; cette mention crée une fausse attente pour les participants.",
+     "La légende ne contient pas d’éléments visuels (affiche ou photo) obligatoires pour un reel, ce qui peut nuire à la conformité visuelle de la DA du flux."
+    ],
+    "risque": "Mauvaise expérience client due à une information erronée sur l’heure d’arrivée, pouvant entraîner des refus à l’entrée et un impact négatif sur la réputation de Teufy.",
+    "amelioration": "Supprimer la mention de 23h30 et reformuler la légende pour rappeler uniquement les horaires confirmés (12h–5h) et l’importance de réserver via le lien en bio, tout en ajoutant une photo officielle du club pour respecter les exigences visuelles."
+   },
+   {
+    "id": "victor-fontaine",
+    "nom": "Victor Fontaine",
+    "pole": "app",
+    "poste": "Expert notifications",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne mentionne pas la date exacte de la soirée, alors que la source fournit clairement le 31 déc. 2026 au 1 janv. 2027, ce qui viole la règle de ne pas inventer d’information.",
+     "Il n’y a aucune photo officielle ni affiche, alors qu’on doit toujours montrer le sujet en vrai.",
+     "Le texte ne cite pas le compte Instagram officiel du club (@nayaclubcannes) ni le lien de réservation, ce qui est obligatoire selon les règles de Teufy."
+    ],
+    "risque": "Publier ce contenu sans les éléments requis pourrait entraîner une perte de crédibilité et un risque de sanction interne pour non‑conformité aux directives de Teufy.",
+    "amelioration": "Ajouter la date précise, une photo officielle de l’affiche, le compte Instagram vérifié du club et un lien de réservation avant de republier."
+   },
+   {
+    "id": "ines-barbier",
+    "nom": "Inès Barbier",
+    "pole": "presse",
+    "poste": "Responsable relations médias",
+    "amelioration": "Supprimer les astuces inventées (QR, sac, crew) et remplacer le titre par 'Naya Club : Réservation table obligatoire pour le 31'. Utiliser l'annonce officielle en visuel unique avec le lien en bio mis en avant, car c'est la seule info fiable et actionnable.",
+    "arguments": [
+     "Le post invente des règles d'entrée (QR, sac, crew) qui ne figurent nulle part dans les sources, ce qui est une faute grave de crédibilité et un risque juridique.",
+     "Le test des 15 000 personnes échoue : un conseil générique sur le refoulement sans preuve visuelle (affiche, photo du lieu) ne fait pas pro et ne donne pas envie de réserver.",
+     "Le format 'astuces' est trompeur puisque la source indique uniquement une réservation de table, sans mention de file d'attente ou de contrôle spécifique."
+    ],
+    "note": 2,
+    "risque": "Désinformation sur les modalités d'accès et perte de confiance des utilisateurs face à des conseils non vérifiés.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "juliette-boyer",
+    "nom": "Juliette Boyer",
+    "pole": "redaction",
+    "poste": "Rédacteur légendes",
+    "amelioration": "Remplacer le titre par 'Naya Club : le plan pour passer le 31' et la légende par un POV direct : 'POV : Tu arrives à 23h au Naya avec ton QR code prêt. Pas de file, pas de stress, juste la fête. Lien en bio pour ta table. #NayaClub #NouvelAn2027'.",
+    "arguments": [
+     "Le titre '5 astuces anti-refoulement' est un clicbait mensonger : la fiche source ne mentionne aucune règle d'entrée, de sac ou de QR code, ce qui viole strictement l'interdiction d'inventer des informations.",
+     "Le post ne montre pas le sujet en vrai : il n'y a ni affiche officielle, ni vraie photo du Naya Club, juste du texte sur fond générique, ce qui échoue au test des 15 000 personnes (manque de crédibilité et de désirable).",
+     "L'appel à l'action 'tag ton pote' est faible et génère peu d'enregistrements ; le format 'flash' sans visuel fort ne soutient pas la vitalité du compte (portée moyenne des derniers posts : 300, objectif : dépasser les 650 du 26/12)."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité immédiate et risque de signalement pour désinformation sur les modalités d'accès, ce qui nuit à la confiance des abonnés et à la réputation pro de Teufy.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "raphael-benali",
+    "nom": "Raphaël Benali",
+    "pole": "data",
+    "poste": "Data analyst",
+    "amelioration": "Supprimer le titre '5 astuces anti-refoulement' et le remplacer par 'Naya Club : Réservé ton table pour le 31'. Remplacer le texte par : 'Le Naya Club ouvre ses portes le 31 décembre de 12h à 5h. Pas de line-up annoncé, mais la table est garantie. Lien en bio pour réserver. Qui est prêt pour la nuit la plus longue de l'année ?' et ajouter le tag @nayaclubcannes.",
+    "arguments": [
+     "Le titre '5 astuces anti-refoulement' est une information inventée : la fiche source ne mentionne aucune règle d'entrée, de file d'attente ou de QR code, ce qui viole la règle absolue de non-fabrication de données.",
+     "Le post ne montre pas le sujet en vrai : il n'y a ni affiche officielle, ni vraie photo du club, mais un simple texte sur fond générique, ce qui échoue au test des 15 000 personnes (pas pro, pas désirable).",
+     "L'absence de mention du compte officiel @nayaclubcannes (vérifié) et la focalisation sur des conseils non sourcés plutôt que sur la réservation (seule action concrète) rendent le post inutile pour la conversion et la vitalité de Teufy."
+    ],
+    "note": 2,
+    "risque": "Crédibilité nulle et risque de sanction pour désinformation (astuces inventées) et non-respect de la charte éditoriale (pas de visuel réel, pas de tag obligatoire).",
+    "verdict": "refuser"
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le visuel montre une scène de chambre avec des guirlandes, ce qui n'a strictement rien à voir avec le club Naya ou une soirée de Nouvel An ; c'est une photo d'ambiance générique qui viole la règle de montrer le sujet en vrai.",
+     "Le titre de la vidéo ('Astuce en 7s') ne correspond pas à la légende ('5 astuces'), ce qui est incohérent et manque de professionnalisme.",
+     "Le post ne respecte pas la règle de ne pas inventer d'informations : les astuces de sécurité (QR code, sac à dos) ne sont pas issues de la fiche de la soirée et n'ont aucune source."
+    ],
+    "risque": "Crédibilité nulle et confusion totale de la part de l'audience, qui ne comprendra pas le lien entre une vidéo de chambre et une soirée de club, ce qui nuit à l'image de Teufy.",
+    "amelioration": "Supprimer ce post. Si on veut parler du Naya, utiliser une vraie photo du club ou de l'affiche officielle, et se concentrer sur l'information réelle : la réservation de tables pour le Nouvel An."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne respecte pas la règle de ne pas inventer d’information : il n’y a aucune donnée sur le line‑up, le prix ou le format de la soirée, alors que la fiche source ne fournit que la date, l’heure et le lieu.",
+     "Il n’y a pas de visuel officiel (affiche ou photo de la salle) ni de tag de compte vérifié, ce qui viole les exigences de la DA et de la crédibilité visuelle.",
+     "Le texte invite à partager un contenu non vérifié (« t’as déjà été refoulé ? »), ce qui peut créer de la confusion et nuire à la confiance des abonnés."
+    ],
+    "risque": "Perte de crédibilité et risque de désengagement du public, car le contenu ne correspond pas aux données officielles et ne respecte pas les standards visuels de Teufy.",
+    "amelioration": "Inclure l’affiche officielle du Naya Club, préciser le prix et le line‑up (ou indiquer qu’ils ne sont pas encore disponibles), taguer le compte vérifié @nayaclubcannes, et reformuler le texte pour rester informatif sans inciter à des commentaires non vérifiés."
+   }
+  ],
+  "debat": [
+   {
+    "argument": "L'incitation à la fraude ('je suis avec le crew') est un risque juridique et relationnel majeur avec le club partenaire.",
+    "id": "tom-bertrand",
+    "repond_a": "dylan-lemoine",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Même si le ton est agressif, le format 'astuces' a un potentiel viral si on le corrige, mais ici c'est du vent sans source.",
+    "id": "lou-ndiaye",
+    "repond_a": "tom-bertrand",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Sur TikTok, un contenu non factuel et sans preuve visuelle est immédiatement signalé comme 'fake', ce qui tue la crédibilité de la marque.",
+    "id": "yanis-bouzid",
+    "repond_a": "lou-ndiaye",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "En tant qu'experte partenariats, je confirme : inventer des règles d'entrée nous expose à un conflit direct avec Naya Club.",
+    "id": "inaya-mansouri",
+    "repond_a": "yanis-bouzid",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le ton 'je suis avec le crew' est inacceptable pour une marque pro, mais le vrai problème est l'absence totale de données vérifiables.",
+    "id": "laura-kaci",
+    "repond_a": "inaya-mansouri",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "En clubbing, on sait que les règles changent, mais inventer un QR code ou une heure limite, c'est de la désinformation pure.",
+    "id": "nour-caron",
+    "repond_a": "laura-kaci",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le format 'astuces' dilue la promesse de l'événement et ne génère aucune réservation, c'est inefficace.",
+    "id": "adam-ricci",
+    "repond_a": "nour-caron",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le ton est trop marketing et le contenu ne respecte pas la DA, mais l'erreur la plus grave est l'invention de faits.",
+    "id": "clara-lopez",
+    "repond_a": "adam-ricci",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Pour le jeune public, un conseil faux sur l'entrée crée de la frustration et de la défiance envers Teufy.",
+    "id": "arthur-guerin",
+    "repond_a": "clara-lopez",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "L'appel à l'action 'tag ton pote' est faible et les hashtags génériques nuisent à la crédibilité, mais l'invention reste le point noir.",
+    "id": "zoe-fontaine",
+    "repond_a": "arthur-guerin",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le risque de bad buzz est maximal si on publie des conseils faux sur l'accès à un événement majeur comme le Nouvel An.",
+    "id": "dylan-lemoine",
+    "repond_a": "zoe-fontaine",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "L'information 'arriver avant 23h30' est inventée, ce qui crée une fausse attente et une mauvaise expérience client.",
+    "id": "chloe-mansouri",
+    "repond_a": "dylan-lemoine",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "L'absence de date exacte et de tag du compte officiel rend le post non conforme, mais l'invention de règles est plus critique.",
+    "id": "victor-fontaine",
+    "repond_a": "chloe-mansouri",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "La désinformation sur les modalités d'accès est une faute grave qui nuit à la confiance des utilisateurs.",
+    "id": "ines-barbier",
+    "repond_a": "victor-fontaine",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le clicbait '5 astuces' est mensonger et le format flash sans visuel fort ne soutient pas la vitalité du compte.",
+    "id": "juliette-boyer",
+    "repond_a": "ines-barbier",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Les données montrent que les posts sans preuve visuelle et avec des infos inventées performent mal et nuisent à la conversion.",
+    "id": "raphael-benali",
+    "repond_a": "juliette-boyer",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le visuel de chambre avec guirlandes n'a rien à voir avec le club, c'est une violation flagrante de la règle de montrer le sujet en vrai.",
+    "id": "samy-garcia",
+    "repond_a": "raphael-benali",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "L'absence de visuel officiel et de tag vérifié viole les standards DA, mais l'invention de données est le point de non-retour.",
+    "id": "margaux-mendy",
+    "repond_a": "samy-garcia",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "juliette-conti",
+    "mehdi-arnaud",
+    "ilyes-aubert",
+    "diego-colombo",
+    "karim-santos",
+    "anais-vidal",
+    "emma-bouzid",
+    "lilou-mercier",
+    "clara-cohen",
+    "valentin-esposito",
+    "dylan-barbier",
+    "agathe-vidal",
+    "baptiste-meziane",
+    "tom-benali",
+    "lucas-arnaud",
+    "ali-cohen"
+   ]
+  }
  }
 ]

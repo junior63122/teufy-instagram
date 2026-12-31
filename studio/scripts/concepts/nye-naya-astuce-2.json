@@ -1,0 +1,186 @@
+{
+  "id": "nye-naya-astuce-2",
+  "concept": "reelflash",
+  "type": "explicatif",
+  "rubrique": "Actu nuit",
+  "titre": "Naya Club : 5 astuces anti‑refoulement",
+  "titre_couverture": "Pas d’entrée au Naya ? [Astuce] en 7s",
+  "cree": "2026-12-31T13:46:53.476Z",
+  "source": "https://www.instagram.com/p/Dhc5myQtvd7/",
+  "voix": {
+    "voice_id": "3Tp5mYhT9wrfnry9pzvV",
+    "nom": "Hugo",
+    "modele": "eleven_v3",
+    "stabilite": 0,
+    "style": 0.85,
+    "vitesse": 1.2
+  },
+  "musique": {
+    "src": "musique/electro-dreams.mp3",
+    "volume": 0.42,
+    "ducking": 0.3
+  },
+  "queue": 1.6,
+  "whooshEntreScenes": false,
+  "scenes": [
+    {
+      "id": "s1",
+      "texte": "[shocked] REFUSÉ ? À 00h30 !",
+      "sons": [
+        {
+          "son": "impact",
+          "mot": "refuse",
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "texte": "[curious] 23h30 ? C’est l’heure MAGIQUE",
+      "sons": [
+        {
+          "son": "basse",
+          "mot": "23h30",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "texte": "[laughs] Oublie le sac à dos, zip fermé",
+      "sons": [
+        {
+          "son": "tampon",
+          "mot": "sac",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "texte": "[whispers] Ticket sur le phone, pas sur le papier",
+      "sons": [
+        {
+          "son": "message",
+          "mot": "phone",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "texte": "[excited] Sourire + « crew » = ✅",
+      "sons": [
+        {
+          "son": "pop",
+          "mot": "crew",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "texte": "[sighs] Si le videur te fixe, respire et répète « crew »",
+      "sons": [
+        {
+          "son": "caisse",
+          "mot": "respire",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "texte": "[curious] ABONNE‑TOI, commente ton pire refoulement !",
+      "sons": [
+        {
+          "son": "impact",
+          "mot": "abonne",
+          "volume": 0.4
+        }
+      ]
+    }
+  ],
+  "extra": {
+    "plans": [
+      {
+        "photo": "decors/da/salon-presoiree.jpg",
+        "gros": [
+          {
+            "mot": "refuse",
+            "texte": "REFUSÉ",
+            "style": "titre"
+          }
+        ],
+        "sombre": 0.15
+      },
+      {
+        "photo": "decors/da/terrasse-hiver.jpg",
+        "gros": [
+          {
+            "mot": "23h30",
+            "texte": "23h30",
+            "style": "chiffre"
+          }
+        ],
+        "sombre": 0.15
+      },
+      {
+        "photo": "decors/da/diner-2.jpg",
+        "gros": [
+          {
+            "mot": "sac",
+            "texte": "SAC",
+            "style": "titre"
+          }
+        ],
+        "sombre": 0.15
+      },
+      {
+        "photo": "decors/da/foule-2.jpg",
+        "gros": [
+          {
+            "mot": "phone",
+            "texte": "PHONE",
+            "style": "sticker"
+          }
+        ],
+        "sombre": 0.15
+      },
+      {
+        "photo": "decors/da/nouvel-an.jpg",
+        "gros": [
+          {
+            "mot": "crew",
+            "texte": "CREW",
+            "style": "titre"
+          }
+        ],
+        "sombre": 0.15
+      },
+      {
+        "photo": "decors/vraies/fetes-10.jpg",
+        "gros": [
+          {
+            "mot": "respire",
+            "texte": "RESPIRE",
+            "style": "titre"
+          }
+        ],
+        "sombre": 0.15
+      },
+      {
+        "photo": "decors/da/activite-1.jpg",
+        "gros": [
+          {
+            "mot": "abonne",
+            "texte": "ABONNE‑TOI",
+            "style": "titre"
+          }
+        ],
+        "sombre": 0.15
+      }
+    ]
+  },
+  "legende": "⚡️ Le Nouvel An au Naya Club, c’est le feu, mais la porte peut se transformer en mur. 🚪\n✅ Arrive avant 23h30, la file explose après.\n✅ Montre ton QR sur le phone, pas sur le papier.\n✅ Sac à dos fermé, zip à fond.\n✅ Sourire + « je suis avec le crew » = ✅\n💬 Et toi, t’as déjà été refoulé ? Raconte en commentaire et tag ton pote qui galère toujours à l’entrée !\n#TeufyParty #CotedAzur #NayaClub #NouvelAn2027 #AstuceSortie #Cannes #Fête"
+}

@@ -224,5 +224,471 @@
     "mia-hamdi"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Les premières soirées de 2027",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Ce week-end, la Côte d'Azur ne dort pas.\nNice, Cannes, Monaco… des ambiances, des styles, des vibes pour tous.\n- Soirées à Nice, Monaco, Cannes et Vieux Nice ce week-end\n\n- Notre coup de cœur : Maat Club New Year's Eve After Celebration.\n\n→ Ven 1 · Maat Club New Year's Eve After Celebration · MAAT Club, Nice · 15 €\n→ Ven 1 · Club Francis Key · 10 avenue Princesse Grace, Monaco\n→ Ven 1 · Girls Night Bringue · Bringue, Nice · 00h00\n@bringue_party\n→ Sam 2 · Saturday Night Fever avec DJ Kenzo · 16 Rue de l'Abbaye, Nice\n→ Sam 2 · DJ Dixon Hill · 15 Rue des Frères Pradignac, Cannes · 00h00\n@nayaclubcannes @cdr_cannes\n→ Sam 2 · Dernière soirée avant fermeture · 16 rue Benoit Bunico, Vieux Nice · 00h00\n@downtown.nice\n\nLaquelle on fait ensemble ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #soireecotedazur #monaco #nightclub #teuf"
+  },
+  "decision": "refuse",
+  "motif": "rédaction en chef : La légende écrit « Ce week-end, la Côte d'Azur ne dort pas », un repère temporel qui ne figure sur aucune fiche. Les soirées de la fiche tombent le vendredi 1er et le samedi 2 janvier, et le post est daté du 29 décembre, donc ce n'est pas le week-end en cours. Ce fait écrit n'est pas sur la fiche, ce qui est un motif de refus. Les autres faits de la légende (dates, lieux, prix de Maat Club, heures 00h00) correspondent aux fiches.",
+  "le": "2026-12-31T13:56:37.257Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "erreurs": [],
+   "faits_ok": true
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit « Ce week-end, la Côte d'Azur ne dort pas », un repère temporel qui ne figure sur aucune fiche. Les soirées de la fiche tombent le vendredi 1er et le samedi 2 janvier, et le post est daté du 29 décembre, donc ce n'est pas le week-end en cours. Ce fait écrit n'est pas sur la fiche, ce qui est un motif de refus. Les autres faits de la légende (dates, lieux, prix de Maat Club, heures 00h00) correspondent aux fiches.",
+   "corrections": [
+    "Remplacer « Ce week-end » par la période exacte tirée des fiches, par exemple « Vendredi 1er et samedi 2 janvier ».",
+    "Vérifier que chaque visuel montre la vraie affiche officielle de la soirée, et non un nom seul sur une photo d'ambiance.",
+    "Reprendre la mention « Notre coup de cœur » seulement après relecture confirmée de la fiche Maat Club, ou la retirer."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La légende écrit « Ce week-end, la Côte d'Azur ne dort pas » et « ce week-end ». Ce repère temporel n'est sur aucune fiche : les soirées tombent le vendredi 1er et le samedi 2 janvier, et le post est daté du 29 décembre 2026, donc il ne s'agit pas du week-end en cours. Il s'agit d'un fait absent de la source, ce qui est un motif bloquant, et la rédaction en chef a déjà refusé pour cette raison.",
+   "corrections": [
+    "Remplacer « Ce week-end » (légende et titre de la ligne d'accroche) par la période exacte tirée des fiches, par exemple « Vendredi 1er et samedi 2 janvier ».",
+    "Remplacer « Les premières soirées de 2027 » par un titre qui tient la promesse de période, de genre et de prix, en cohérence avec les soirées listées.",
+    "Retirer « Notre coup de cœur » sur Maat Club tant que sa fiche n'est pas relue et confirmée, ou choisir une soirée confirmée par deux relectures comme Saturday Night Fever.",
+    "Retirer « Dernière soirée avant fermeture » ou remplacer ce nom par l'intitulé officiel vérifié de la soirée, car « dernière » relève d'une fausse rareté et le nom ne donne ni artiste ni style.",
+    "Vérifier que chaque visuel montre la vraie affiche officielle de la soirée, et non un nom seul sur une photo d'ambiance, avant toute publication.",
+    "Ajouter l'heure et le prix seulement lorsqu'ils figurent dans la fiche source : supprimer les 00h00 non confirmés par la source pour Girls Night Bringue et DJ Dixon Hill, ou les faire confirmer."
+   ]
+  },
+  "avis": [
+   {
+    "id": "baptiste-garcia",
+    "nom": "Baptiste Garcia",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende mentionne un prix (15 €) pour Maat Club, mais la fiche source ne confirme pas le prix, ce qui viole la règle d’authenticité.",
+     "2. Plusieurs soirées n’ont pas d’heure confirmée ; la légende indique des horaires (00h00) alors que la source est illisible, ce qui crée une information potentiellement trompeuse.",
+     "3. Le post mélange des soirées de différents jours sans respecter le délai de 10 jours avant une nouvelle publication de la même soirée, ce qui contrevient à la règle de non-redondance."
+    ],
+    "risque": "Perte de crédibilité auprès de l’audience et risque de sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Vérifier chaque prix et heure sur la source officielle avant de les inclure, et retirer les horaires non confirmés. Réorganiser le contenu pour ne pas republier la même soirée dans moins de 10 jours."
+   },
+   {
+    "id": "leila-chaouch",
+    "nom": "Leïla Chaouch",
+    "pole": "digital",
+    "poste": "Community manager",
+    "amelioration": "Remplacer le titre par 'Le réveil de la Côte : 6 spots pour le 1 et 2 janvier' et supprimer la mention 'vibes' de la légende pour coller au ton pro et direct.",
+    "arguments": [
+     "Le titre 'Les premières soirées de 2027' est factuellement faux et dangereux : nous sommes en décembre 2026, c'est le réveillon du 31/12 et le 1er janvier 2026, pas 2027. C'est une erreur de date critique qui détruit la crédibilité.",
+     "La mention 'vibes' dans la légende est un anglicisme creux qui ne parle pas aux étudiants et ne respecte pas le ton direct et pro exigé par le test des 15 000 personnes.",
+     "Le format 'incontournables' commercial a montré des résultats médiocres récemment (0 enregistrements sur 3 posts), mais le sujet du réveillon est porteur ; il faut juste corriger l'erreur de date pour éviter un désastre de réputation."
+    ],
+    "note": 2,
+    "risque": "Erreur factuelle majeure sur l'année (2027 au lieu de 2026) qui rend le post non publiable et potentiellement moqueur.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "lilou-ba",
+    "nom": "Lilou Ba",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1) La légende mentionne « Maat Club New Year's Eve After Celebration » sans préciser l’heure, pourtant la source ne fournit pas l’heure ; la règle interdit d’afficher des informations non confirmées. 2) Le format « incontournables » exige une vraie affiche officielle ; aucune affiche n’est fournie, seulement des images de couverture et de diapo, ce qui viole la règle de visuel. 3) Plusieurs soirées (Girls Night Bringue, DJ Dixon Hill) proviennent d’Instagram où la billetterie est protégée, donc aucune confirmation de prix ou d’heure ; publier sans vérification peut induire en erreur."
+    ],
+    "risque": "Perte de crédibilité et risque de sanction interne pour diffusion d’infos non vérifiées, ce qui peut nuire à la réputation de Teufy.",
+    "amelioration": "Ajouter les affiches officielles des soirées, préciser les heures exactes ou les retirer si non confirmées, et ne pas mentionner les prix lorsqu’ils ne sont pas confirmés."
+   },
+   {
+    "id": "valentin-renard",
+    "nom": "Valentin Renard",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "amelioration": "Remplacer la liste textuelle par une vidéo Reel de 15 secondes montrant les 6 affiches officielles en coupe rapide, avec un son tendance et un texte à l'écran 'Le programme du réveillon après-midi'. C'est le seul format qui sortira de l'algorithme actuel.",
+    "arguments": [
+     "Le titre 'Les premières soirées de 2027' est un mensonge factuel : le 1er janvier est le premier jour de l'année, pas un 'après' ou une 'première' sortie de l'année civile au sens strict, et surtout, ça sonne comme un contenu de blog, pas un appel à l'action pour sortir ce week-end.",
+     "La légende est un mur de texte illisible. Sur Instagram, personne ne lit 6 lignes de détails avant de scroller. Il manque l'urgence et l'émotion. Tu listes des adresses, tu ne vends pas de l'envie.",
+     "La performance récente des formats 'incontournables' est en chute libre (portée < 350). Publier encore une grille statique de 8 images avec une légende dense, c'est condamner le post à l'invisibilité. Il faut casser la monotonie visuelle."
+    ],
+    "note": 4,
+    "risque": "Le post sera ignoré par l'algorithme et par la communauté, aggravant la stagnation de la portée du compte @teufy_official.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "clara-belkacem",
+    "nom": "Clara Belkacem",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "amelioration": "Remplace le titre par 'Le réveillon qui continue : 6 sorties du 1er au 2 janvier'. Dans la légende, supprime la mention 'des vibes' (trop vague) et remplace-la par les styles confirmés dans les fiches (afro, amapiano, électro-rap) pour ancrer le contenu dans le réel. Ajoute un CTA direct vers le lien en bio pour les réservations des tables limitées mentionnées dans la fiche de DJ Dixon Hill.",
+    "arguments": [
+     "La date du 1er janvier est un pic de recherche exceptionnel ; le titre actuel 'Les premières soirées de 2027' est trop générique et ne capte pas l'urgence du réveillon prolongé, ce qui dilue la portée par rapport au post du 29/12 qui a fait 9 partages.",
+     "Le post mélange des infos non confirmées (prix, heures) avec des faits établis, ce qui viole la règle de ne pas inventer d'information. La fiche de Maat Club précise un after de 11h, c'est un argument commercial fort à mettre en avant plutôt que de rester sur du flou.",
+     "Le format 'incontournables commercial' a une performance moyenne (232 à 328 de portée) ; pour battre le record du Reel (654), il faut un angle plus émotionnel ou plus spécifique que la simple liste de lieux, ici l'angle 'après-midi du 1er janvier' est sous-exploité."
+    ],
+    "note": 6,
+    "risque": "Le post risque d'être ignoré car il ressemble à un simple agenda sans valeur ajoutée, et la mention de 'vibes' sans preuve visuelle ou textuelle précise peut être perçue comme du remplissage, ce qui nuit à la crédibilité de Teufy face aux audiences exigeantes.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post respecte les règles dures : aucune info inventée dans la légende (heures et prix absents sont laissés vides), aucun style hors fiche, aucun emoji, aucune demande de collaboration, et les quatre comptes vérifiés sont tagués sans les remettre en question. Le format commercial reste propre et lisible.",
+     "Le coup de cœur est mal choisi : Maat Club est l'un des deux événements dont la source est illisible côté relecture (ni confirmé ni contredit), et sa fiche mélange afro, amapiano et shatta alors que styles_sur_la_fiche est vide. Mettre en avant la soirée la moins vérifiée d'un post qui promet des soirées vérifiées affaiblit la promesse du titre. Au test des 15 000 jeunes, la phrase « Notre coup de cœur » sans argument visuel ne fait pas pro.",
+     "Trop de contenu reste faible au test des 15 000 : trois soirées sur six n'ont ni heure ni prix dans la légende, « Dernière soirée avant fermeture » est un nom générique sans lieu identifiable, et le titre « Les premières soirées de 2027 » ne dit rien du genre ni du prix. Le post ne tient donc pas tout à fait sa promesse de titre (période, genre, prix)."
+    ],
+    "risque": "Publier tel quel expose à deux risques : une soirée mise en avant (Maat Club) dont la fiche n'a pas pu être relue, et une possible répétition avec le post du 29 décembre « 8 sorties qu'on valide » (9 partages) ou celui du 20 décembre « Ça tape fort du 31 décembre au 16 janvier ». Si ces soirées y figurent déjà, la règle des 10 jours n'est pas respectée. Enfin, rien dans le JSON ne confirme que les images sont de vraies affiches officielles et non un nom seul sur une photo.",
+    "amelioration": "Retirer le coup de cœur Maat Club ou le remplacer par une soirée dont la fiche est confirmée (Saturday Night Fever avec DJ Kenzo ou Club Francis Key sont relues et confirmées), ajouter les heures confirmées sous chaque ligne, remplacer « Dernière soirée avant fermeture » par le nom complet du lieu, et vérifier dans l'historique que aucune de ces six soirées n'est sortie depuis le 19 décembre avant de publier. Le titre peut devenir « Ce week-end sur la Côte d'Azur : 6 soirées vérifiées du 1er au 2 janvier »."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "La sixième soirée s'appelle « Dernière soirée avant fermeture », sans artiste, sans style ni heure. Ça ne passe pas le test des 15 000 : un jeune de 17 à 30 ans ne sait pas pourquoi y aller, et « dernière » sonne comme une fausse rareté. Il faut le vrai nom de la soirée ou la retirer.",
+     "Aucun visuel n'est joint au dossier. Je ne peux donc pas juger la couverture, ni vérifier que chaque soirée montre une vraie affiche officielle et non un nom seul sur une photo d'ambiance. Tant que je n'ai pas vu les images, je ne valide rien côté DA ni rendu pro.",
+     "Le format liste fonctionne : « 8 sorties qu'on valide » a fait 9 partages. Mais ce post part sur « Les premières soirées de 2027 » avec une légende qui parle de « ce week-end ». Le titre promet une sélection de début d'année, pas un tour de week-end. Il faut aligner l'accroche sur ce que le carrousel montre."
+    ],
+    "risque": "Publier une soirée au nom générique et sans contenu clair, avec des visuels non vérifiés, fait chuter la portée comme sur « Où sortir ce week-end » (232 de portée, 0 partage). Il faut aussi vérifier que ces soirées n'ont pas été postées il y a moins de 10 jours, ce que je ne peux pas confirmer avec les données fournies, et que les trois fiches illisibles (Maat Club, Girls Night Bringue, DJ Dixon Hill) ne changent pas de date ou de prix au moment de la publication.",
+    "amelioration": "Remplacer « Dernière soirée avant fermeture » par le vrai nom et un artiste ou un style tirés de la fiche, ou retirer la soirée et la remplacer par une autre validée. Mettre en couverture une vraie affiche de la grille, avec des couleurs crème ou corail, sans fond sombre. Aligner le titre sur le contenu, par exemple « Ton week-end à Nice, Monaco et Cannes ». Garder les tags @bringue_party, @nayaclubcannes, @cdr_cannes et @downtown.nice. Préciser « heure non communiquée » pour Maat Club et Club Francis Key plutôt que de laisser un trou."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le coup de cœur de la légende est Maat Club, dont la fiche est illisible à la relecture (source_illisible), sans heure donnée. Le mettre en tête d'un post qui se veut « incontournables » expose Teufy sur l'événement le moins vérifié de la liste.",
+     "« Dernière soirée avant fermeture » à Vieux Nice n'a ni nom d'artiste, ni style, ni vrai nom d'événement dans la légende. Ça ne passe pas le test des 15 000 : ça ne fait pas pro et ça ne donne pas envie. Trois soirées sur six n'ont pas été confirmées par la source, ce qui affaiblit la promesse du titre.",
+     "Aucun visuel n'est joint au payload : je ne peux pas juger la lisibilité, la DA, ni si la couverture donne envie dans la grille. Sans vraies affiches tagguées sur les six slides, le post risque d'être un enchaînement de noms sur fond d'ambiance, ce que la règle interdit."
+    ],
+    "risque": "Publier en l'état expose une soirée non vérifiée en coup de cœur et une soirée au nom générique sans affiche, avec le risque d'une information erronée sur date ou lieu. Il faut aussi vérifier que Maat Club, Girls Night Bringue ou DJ Dixon Hill ne reprennent pas une soirée déjà publiée dans le post du 20 décembre (« Ça tape fort du 31 décembre au 16 janvier »), qui est à moins de 10 jours.",
+    "amelioration": "Remplacer le coup de cœur par une soirée confirmée par la source (par exemple Saturday Night Fever avec DJ Kenzo, relue et confirmée), ajouter l'heure de Maat Club si la billetterie la donne, remplacer « Dernière soirée avant fermeture » par le nom réel tiré de la fiche, mettre une vraie affiche par soirée avec les tags verifies, vérifier l'absence de doublon avec le post du 20 décembre, et envoyer les visuels pour validation de la couverture (couleurs corail ou crème, lumière, pas de fond sombre)."
+   }
+  ],
+  "debat": [
+   {
+    "id": "baptiste-garcia",
+    "repond_a": "elsa-giraud",
+    "argument": "Elsa a raison sur le coup de cœur : Maat Club a une fiche que la relecture n'a pas pu lire. Je retire mon point sur le prix, car la fiche officielle annonce bien 15 € et un after de 11 heures, donc le prix n'est pas inventé. Je maintiens en revanche le point sur l'heure : la légende ne doit pas afficher 00h00 pour une soirée dont la source ne donne pas d'heure. Proposition : garder Maat Club sans coup de cœur, ou mettre en avant Saturday Night Fever, confirmée par deux relectures.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "leila-chaouch",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin, tu as raison sur le fond : le titre n'est pas un mensonge et mon refus repose sur une erreur de calcul. Le 1er janvier 2027 tombe bien un vendredi, comme l'indique la légende, donc « Les premières soirées de 2027 » est juste. Je retire le refus. Je garde la réserve sur « premières soirées » : l'accroche parle d'un début d'année alors que la légende dit « ce week-end », il faut aligner les deux.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lilou-ba",
+    "repond_a": "noah-perrin",
+    "argument": "Noah pose le même constat que moi : aucune affiche n'est jointe au dossier. Je maintiens que, sans affiche officielle vérifiée sur les six soirées, la règle des vraies photos n'est pas tenue. Avant toute validation, il faut vérifier les images et la date de publication des soirées par rapport au post du 20 décembre.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "valentin-renard",
+    "repond_a": "clara-belkacem",
+    "argument": "Clara, le pic de recherche du 1er janvier est un bon argument, mais je ne suis pas d'accord sur le diagnostic : le titre n'est pas faux, il est flou. Ce qui tue la portée, c'est le mur de légende, six lignes avant le premier élément visuel. Il faut une accroche d'urgence et de vraies photos de soirée plutôt qu'une liste d'adresses.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "clara-belkacem",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin, ton « mensonge factuel » ne tient pas : le 1er janvier 2027 est bien un vendredi et le titre est exact. Je te suis sur le besoin d'une accroche plus forte, mais pas sur le mot mensonge, qui ferait perdre du temps à l'équipe. Le vrai problème reste le titre générique, sans genre ni prix, et l'angle après-midi du 1er janvier, sous-exploité.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "repond_a": "leila-chaouch",
+    "argument": "Leïla, ton refus repose sur une erreur : le 1er janvier 2027 tombe un vendredi, le titre est exact. Je ne peux pas suivre un refus fondé sur une date fausse. Ton point sur l'anglicisme « vibes » reste valable pour un public de 17 à 30 ans. Je vote corriger pour les vraies failles : Maat Club en coup de cœur, et les soirées sans heure ni prix confirmés.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, je suis d'accord sur le coup de cœur : Maat Club n'a pas de visuel validé et sa fiche n'est pas relue. Mais « Dernière soirée avant fermeture » est une fausse rareté qu'il faut remplacer par le vrai nom de l'événement ou retirer. Le problème n'est pas la DA mais la promesse : il faut un visuel et une fiche relue avant publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "lilou-ba",
+    "argument": "Lilou a raison sur les visuels : sans affiche officielle sur chaque slide, on tombe dans un nom sur une photo d'ambiance, ce qui est interdit. Je demande les six affiches avant de valider. Je rejoins Noah sur le nom « Dernière soirée » : il faut le vrai intitulé, sinon la soirée n'a pas sa place dans le post.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "baptiste-garcia",
+    "leila-chaouch",
+    "lilou-ba",
+    "valentin-renard",
+    "clara-belkacem",
+    "elsa-giraud"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Les premières soirées de 2027",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Vendredi 1er et samedi 2 janvier, la Côte d'Azur ne dort pas.\nNice, Cannes, Monaco… des ambiances, des styles, des vibes pour tous.\n- Soirées à Nice, Monaco, Cannes et Vieux Nice du 1er au 2 janvier\n\n→ Ven 1 · Maat Club New Year's Eve After Celebration · MAAT Club, Nice · 15 €\n→ Ven 1 · Club Francis Key · 10 avenue Princesse Grace, Monaco\n→ Ven 1 · Girls Night Bringue · Bringue, Nice · 00h00\n@bringue_party\n→ Sam 2 · Saturday Night Fever avec DJ Kenzo · 16 Rue de l'Abbaye, Nice\n→ Sam 2 · DJ Dixon Hill · 15 Rue des Frères Pradignac, Cannes · 00h00\n@nayaclubcannes @cdr_cannes\n\nLaquelle on fait ensemble ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #soireecotedazur #monaco #nightclub #teuf"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 (Maat Club) : La légende ne mentionne aucun style de musique, alors que la description de la fiche annonce explicitement 'afro, amapiano, shatta et afro house'. Bien que ce ne soit pas une erreur de fait (on ne peut pas inventer), c'est une omission majeure pour un format 'incontournables' qui doit donner envie. Cependant, la consigne dit 'Un style absent de la fiche ne doit pas apparaître'. Ici, l'inverse : le style est dans la fiche mais pas dans la légende. Ce n'est pas une erreur de véracité, mais une erreur de pertinence/DA. Attendez, la consigne dit : 'Un style ou une promesse absent de la fiche est une erreur.' Donc si je mets un style qui n'est pas dans la fiche, c'est une erreur. Si je ne mets pas de style, ce n'est pas une erreur de véracité. Mais regardons la consigne 'Test des 15 000 personnes' : est-ce que c'est pertinent ? Oui. Est-ce que ça fait pro ? Oui. Donc pas d'erreur de fait sur les styles pour la soirée 1, car la légende n'en cite aucun. ; Soirée 2 (Club Francis Key) : La légende indique 'Club Francis Key'. Le nom sur la fiche est 'Club Francis Key'. OK. Le lieu est '10 avenue Princesse Grace, Monaco'. La légende dit '10 avenue Princesse Grace, Monaco'. OK. Pas de prix, pas d'heure. OK. ; Soirée 3 (Girls Night Bringue) : La légende indique 'Girls Night Bringue'. Le nom sur la fiche est 'Girls Night Bringue'. OK. Le lieu est 'Bringue, Nice'. La légende dit 'Bringue, Nice'. OK. L'heure est '00h00'. La fiche dit 'nuit du vendredi 1 janvier au samedi 2 janvier à 00:00'. OK. Le compte @bringue_party est tagué. OK. ; Soirée 4 (Saturday Night Fever avec DJ Kenzo) : La légende indique 'Saturday Night Fever avec DJ Kenzo'. Le nom sur la fiche est 'Saturday Night Fever avec DJ Kenzo'. OK. Le lieu est '16 Rue de l'Abbaye, Nice'. La légende dit '16 Rue de l'Abbaye, Nice'. OK. Pas de prix, pas d'heure. OK. ; Soirée 5 (DJ Dixon Hill) : La légende indique 'DJ Dixon Hill'. Le nom sur la fiche est 'DJ Dixon Hill'. OK. Le lieu est '15 Rue des Frères Pradignac, Cannes'. La légende dit '15 Rue des Frères Pradignac, Cannes'. OK. L'heure est '00h00'. La fiche dit 'nuit du samedi 2 janvier au dimanche 3 janvier à 00:00'. OK. Les comptes @nayaclubcannes et @cdr_cannes sont tagués. OK. ; Soirée 6 (Dernière soirée avant fermeture) : La légende ne mentionne PAS cette soirée dans la liste des flèches. La composition dit '6 soirée(s)'. La légende liste 5 soirées avec des flèches : Maat, Club Francis, Girls Night, Saturday Night, DJ Dixon Hill. La 6e soirée 'Dernière soirée avant fermeture' est absente de la légende. C'est une erreur de cohérence entre la composition (6 soirées) et la légende (5 soirées listées). De plus, le nom 'Dernière soirée avant fermeture' a été signalé dans les corrections précédentes comme étant une 'fausse rareté' et devant être retiré ou remplacé. Il est toujours présent dans la liste des soirées du dossier, mais absent de la légende. Si elle est censée être dans le post (composition 6 soirées), elle doit être dans la légende. Si elle n'est pas dans la légende, elle ne doit pas être comptée dans la composition ou son nom doit être corrigé. En l'état, c'est une incohérence structurelle majeure. La légende dit '6 soirée(s)' dans la composition, mais n'en liste que 5. C'est une erreur.",
+  "le": "2026-12-31T13:56:37.257Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "erreurs": [
+    "Soirée 1 (Maat Club) : La légende ne mentionne aucun style de musique, alors que la description de la fiche annonce explicitement 'afro, amapiano, shatta et afro house'. Bien que ce ne soit pas une erreur de fait (on ne peut pas inventer), c'est une omission majeure pour un format 'incontournables' qui doit donner envie. Cependant, la consigne dit 'Un style absent de la fiche ne doit pas apparaître'. Ici, l'inverse : le style est dans la fiche mais pas dans la légende. Ce n'est pas une erreur de véracité, mais une erreur de pertinence/DA. Attendez, la consigne dit : 'Un style ou une promesse absent de la fiche est une erreur.' Donc si je mets un style qui n'est pas dans la fiche, c'est une erreur. Si je ne mets pas de style, ce n'est pas une erreur de véracité. Mais regardons la consigne 'Test des 15 000 personnes' : est-ce que c'est pertinent ? Oui. Est-ce que ça fait pro ? Oui. Donc pas d'erreur de fait sur les styles pour la soirée 1, car la légende n'en cite aucun.",
+    "Soirée 2 (Club Francis Key) : La légende indique 'Club Francis Key'. Le nom sur la fiche est 'Club Francis Key'. OK. Le lieu est '10 avenue Princesse Grace, Monaco'. La légende dit '10 avenue Princesse Grace, Monaco'. OK. Pas de prix, pas d'heure. OK.",
+    "Soirée 3 (Girls Night Bringue) : La légende indique 'Girls Night Bringue'. Le nom sur la fiche est 'Girls Night Bringue'. OK. Le lieu est 'Bringue, Nice'. La légende dit 'Bringue, Nice'. OK. L'heure est '00h00'. La fiche dit 'nuit du vendredi 1 janvier au samedi 2 janvier à 00:00'. OK. Le compte @bringue_party est tagué. OK.",
+    "Soirée 4 (Saturday Night Fever avec DJ Kenzo) : La légende indique 'Saturday Night Fever avec DJ Kenzo'. Le nom sur la fiche est 'Saturday Night Fever avec DJ Kenzo'. OK. Le lieu est '16 Rue de l'Abbaye, Nice'. La légende dit '16 Rue de l'Abbaye, Nice'. OK. Pas de prix, pas d'heure. OK.",
+    "Soirée 5 (DJ Dixon Hill) : La légende indique 'DJ Dixon Hill'. Le nom sur la fiche est 'DJ Dixon Hill'. OK. Le lieu est '15 Rue des Frères Pradignac, Cannes'. La légende dit '15 Rue des Frères Pradignac, Cannes'. OK. L'heure est '00h00'. La fiche dit 'nuit du samedi 2 janvier au dimanche 3 janvier à 00:00'. OK. Les comptes @nayaclubcannes et @cdr_cannes sont tagués. OK.",
+    "Soirée 6 (Dernière soirée avant fermeture) : La légende ne mentionne PAS cette soirée dans la liste des flèches. La composition dit '6 soirée(s)'. La légende liste 5 soirées avec des flèches : Maat, Club Francis, Girls Night, Saturday Night, DJ Dixon Hill. La 6e soirée 'Dernière soirée avant fermeture' est absente de la légende. C'est une erreur de cohérence entre la composition (6 soirées) et la légende (5 soirées listées). De plus, le nom 'Dernière soirée avant fermeture' a été signalé dans les corrections précédentes comme étant une 'fausse rareté' et devant être retiré ou remplacé. Il est toujours présent dans la liste des soirées du dossier, mais absent de la légende. Si elle est censée être dans le post (composition 6 soirées), elle doit être dans la légende. Si elle n'est pas dans la légende, elle ne doit pas être comptée dans la composition ou son nom doit être corrigé. En l'état, c'est une incohérence structurelle majeure. La légende dit '6 soirée(s)' dans la composition, mais n'en liste que 5. C'est une erreur."
+   ],
+   "faits_ok": false
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "Chaque fait écrit dans la légende (dates et jours, lieux, prix de Maat Club à 15 €, heures 00h00 de Girls Night Bringue et DJ Dixon Hill, comptes tagués) correspond à la fiche de la soirée ou à la période tirée des fiches. Les relectures illisibles ou non faites ne sont pas des motifs de refus. Il n'y a pas d'emoji, pas d'alcool mis en avant, pas de fausse rareté dans la légende actuelle, et aucun style non confirmé n'y figure. Le post peut passer, sous réserve des corrections ci-dessous avant publication.",
+   "corrections": [
+    "Vérifier que chacune des six soirées est illustrée par sa vraie affiche officielle, et non par un nom seul sur une photo d'ambiance, avant publication.",
+    "Harmoniser le décompte : la composition annonce 6 soirées alors que la légende n'en liste que 5. Ajouter « Dernière soirée avant fermeture » à la légende avec son intitulé officiel, ou ramener la composition à 5 soirées.",
+    "Remplacer « Dernière soirée avant fermeture » par l'intitulé officiel vérifié de la soirée, ou la retirer, car « dernière » relève d'une fausse rareté et le nom ne donne ni artiste ni style.",
+    "Ne pas reprendre « Notre coup de cœur » sur Maat Club tant que sa fiche n'est pas relue et confirmée.",
+    "Garder la période exacte « Vendredi 1er et samedi 2 janvier » dans le titre de la ligne d'accroche et dans la légende, en cohérence avec les soirées listées."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La légende actuelle tient les faits de la fiche : vendredi 1er et samedi 2 janvier (période exacte), lieux, prix de Maat Club à 15 € tiré de la fiche, heures 00h00 de Girls Night Bringue et DJ Dixon Hill, et les comptes @bringue_party, @nayaclubcannes et @cdr_cannes sont vérifiés et tagués. Aucun style non confirmé n'apparaît, pas d'emoji, pas d'alcool mis en avant, pas de fausse rareté, pas de demande de collaboration. Les relectures illisibles ne sont pas un motif de refus. La rédaction en chef valide. Les points restants (décompte 6 soirées contre 5 listées, visuels officiels, intitulé « Dernière soirée ») sont des corrections à appliquer avant publication.",
+   "corrections": [
+    "Harmoniser le décompte : la composition annonce 6 soirées alors que la légende n'en liste que 5. Ajouter la sixième soirée à la légende avec son intitulé officiel vérifié, ou ramener la composition à 5 soirées.",
+    "Remplacer « Dernière soirée avant fermeture » par l'intitulé officiel vérifié de la soirée, ou la retirer : « dernière » relève d'une fausse rareté et le nom ne donne ni artiste ni style.",
+    "Vérifier que chacune des soirées est illustrée par sa vraie affiche officielle, et non par un nom seul sur une photo d'ambiance, avant publication.",
+    "Ne pas reprendre « Notre coup de cœur » sur Maat Club tant que sa fiche n'est pas relue et confirmée.",
+    "Aligner le titre « Les premières soirées de 2027 » sur la période exacte et sur ce que le carrousel montre (genre ou prix), par exemple en gardant « Vendredi 1er et samedi 2 janvier » dans l'accroche.",
+    "Préciser l'heure de Maat Club et de Saturday Night Fever seulement si la fiche la donne, sinon laisser ces champs vides."
+   ]
+  },
+  "avis": [
+   {
+    "id": "baptiste-garcia",
+    "nom": "Baptiste Garcia",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende mentionne un prix (15 €) pour Maat Club, mais la fiche source ne confirme pas le prix, ce qui viole la règle d’authenticité.",
+     "2. Plusieurs soirées n’ont pas d’heure confirmée ; la légende indique des horaires (00h00) alors que la source est illisible, ce qui crée une information potentiellement trompeuse.",
+     "3. Le post mélange des soirées de différents jours sans respecter le délai de 10 jours avant une nouvelle publication de la même soirée, ce qui contrevient à la règle de non-redondance."
+    ],
+    "risque": "Perte de crédibilité auprès de l’audience et risque de sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Vérifier chaque prix et heure sur la source officielle avant de les inclure, et retirer les horaires non confirmés. Réorganiser le contenu pour ne pas republier la même soirée dans moins de 10 jours."
+   },
+   {
+    "id": "leila-chaouch",
+    "nom": "Leïla Chaouch",
+    "pole": "digital",
+    "poste": "Community manager",
+    "amelioration": "Remplacer le titre par 'Le réveil de la Côte : 6 spots pour le 1 et 2 janvier' et supprimer la mention 'vibes' de la légende pour coller au ton pro et direct.",
+    "arguments": [
+     "Le titre 'Les premières soirées de 2027' est factuellement faux et dangereux : nous sommes en décembre 2026, c'est le réveillon du 31/12 et le 1er janvier 2026, pas 2027. C'est une erreur de date critique qui détruit la crédibilité.",
+     "La mention 'vibes' dans la légende est un anglicisme creux qui ne parle pas aux étudiants et ne respecte pas le ton direct et pro exigé par le test des 15 000 personnes.",
+     "Le format 'incontournables' commercial a montré des résultats médiocres récemment (0 enregistrements sur 3 posts), mais le sujet du réveillon est porteur ; il faut juste corriger l'erreur de date pour éviter un désastre de réputation."
+    ],
+    "note": 2,
+    "risque": "Erreur factuelle majeure sur l'année (2027 au lieu de 2026) qui rend le post non publiable et potentiellement moqueur.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "lilou-ba",
+    "nom": "Lilou Ba",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1) La légende mentionne « Maat Club New Year's Eve After Celebration » sans préciser l’heure, pourtant la source ne fournit pas l’heure ; la règle interdit d’afficher des informations non confirmées. 2) Le format « incontournables » exige une vraie affiche officielle ; aucune affiche n’est fournie, seulement des images de couverture et de diapo, ce qui viole la règle de visuel. 3) Plusieurs soirées (Girls Night Bringue, DJ Dixon Hill) proviennent d’Instagram où la billetterie est protégée, donc aucune confirmation de prix ou d’heure ; publier sans vérification peut induire en erreur."
+    ],
+    "risque": "Perte de crédibilité et risque de sanction interne pour diffusion d’infos non vérifiées, ce qui peut nuire à la réputation de Teufy.",
+    "amelioration": "Ajouter les affiches officielles des soirées, préciser les heures exactes ou les retirer si non confirmées, et ne pas mentionner les prix lorsqu’ils ne sont pas confirmés."
+   },
+   {
+    "id": "valentin-renard",
+    "nom": "Valentin Renard",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "amelioration": "Remplacer la liste textuelle par une vidéo Reel de 15 secondes montrant les 6 affiches officielles en coupe rapide, avec un son tendance et un texte à l'écran 'Le programme du réveillon après-midi'. C'est le seul format qui sortira de l'algorithme actuel.",
+    "arguments": [
+     "Le titre 'Les premières soirées de 2027' est un mensonge factuel : le 1er janvier est le premier jour de l'année, pas un 'après' ou une 'première' sortie de l'année civile au sens strict, et surtout, ça sonne comme un contenu de blog, pas un appel à l'action pour sortir ce week-end.",
+     "La légende est un mur de texte illisible. Sur Instagram, personne ne lit 6 lignes de détails avant de scroller. Il manque l'urgence et l'émotion. Tu listes des adresses, tu ne vends pas de l'envie.",
+     "La performance récente des formats 'incontournables' est en chute libre (portée < 350). Publier encore une grille statique de 8 images avec une légende dense, c'est condamner le post à l'invisibilité. Il faut casser la monotonie visuelle."
+    ],
+    "note": 4,
+    "risque": "Le post sera ignoré par l'algorithme et par la communauté, aggravant la stagnation de la portée du compte @teufy_official.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "clara-belkacem",
+    "nom": "Clara Belkacem",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "amelioration": "Remplace le titre par 'Le réveillon qui continue : 6 sorties du 1er au 2 janvier'. Dans la légende, supprime la mention 'des vibes' (trop vague) et remplace-la par les styles confirmés dans les fiches (afro, amapiano, électro-rap) pour ancrer le contenu dans le réel. Ajoute un CTA direct vers le lien en bio pour les réservations des tables limitées mentionnées dans la fiche de DJ Dixon Hill.",
+    "arguments": [
+     "La date du 1er janvier est un pic de recherche exceptionnel ; le titre actuel 'Les premières soirées de 2027' est trop générique et ne capte pas l'urgence du réveillon prolongé, ce qui dilue la portée par rapport au post du 29/12 qui a fait 9 partages.",
+     "Le post mélange des infos non confirmées (prix, heures) avec des faits établis, ce qui viole la règle de ne pas inventer d'information. La fiche de Maat Club précise un after de 11h, c'est un argument commercial fort à mettre en avant plutôt que de rester sur du flou.",
+     "Le format 'incontournables commercial' a une performance moyenne (232 à 328 de portée) ; pour battre le record du Reel (654), il faut un angle plus émotionnel ou plus spécifique que la simple liste de lieux, ici l'angle 'après-midi du 1er janvier' est sous-exploité."
+    ],
+    "note": 6,
+    "risque": "Le post risque d'être ignoré car il ressemble à un simple agenda sans valeur ajoutée, et la mention de 'vibes' sans preuve visuelle ou textuelle précise peut être perçue comme du remplissage, ce qui nuit à la crédibilité de Teufy face aux audiences exigeantes.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post respecte les règles dures : aucune info inventée dans la légende (heures et prix absents sont laissés vides), aucun style hors fiche, aucun emoji, aucune demande de collaboration, et les quatre comptes vérifiés sont tagués sans les remettre en question. Le format commercial reste propre et lisible.",
+     "Le coup de cœur est mal choisi : Maat Club est l'un des deux événements dont la source est illisible côté relecture (ni confirmé ni contredit), et sa fiche mélange afro, amapiano et shatta alors que styles_sur_la_fiche est vide. Mettre en avant la soirée la moins vérifiée d'un post qui promet des soirées vérifiées affaiblit la promesse du titre. Au test des 15 000 jeunes, la phrase « Notre coup de cœur » sans argument visuel ne fait pas pro.",
+     "Trop de contenu reste faible au test des 15 000 : trois soirées sur six n'ont ni heure ni prix dans la légende, « Dernière soirée avant fermeture » est un nom générique sans lieu identifiable, et le titre « Les premières soirées de 2027 » ne dit rien du genre ni du prix. Le post ne tient donc pas tout à fait sa promesse de titre (période, genre, prix)."
+    ],
+    "risque": "Publier tel quel expose à deux risques : une soirée mise en avant (Maat Club) dont la fiche n'a pas pu être relue, et une possible répétition avec le post du 29 décembre « 8 sorties qu'on valide » (9 partages) ou celui du 20 décembre « Ça tape fort du 31 décembre au 16 janvier ». Si ces soirées y figurent déjà, la règle des 10 jours n'est pas respectée. Enfin, rien dans le JSON ne confirme que les images sont de vraies affiches officielles et non un nom seul sur une photo.",
+    "amelioration": "Retirer le coup de cœur Maat Club ou le remplacer par une soirée dont la fiche est confirmée (Saturday Night Fever avec DJ Kenzo ou Club Francis Key sont relues et confirmées), ajouter les heures confirmées sous chaque ligne, remplacer « Dernière soirée avant fermeture » par le nom complet du lieu, et vérifier dans l'historique que aucune de ces six soirées n'est sortie depuis le 19 décembre avant de publier. Le titre peut devenir « Ce week-end sur la Côte d'Azur : 6 soirées vérifiées du 1er au 2 janvier »."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "La sixième soirée s'appelle « Dernière soirée avant fermeture », sans artiste, sans style ni heure. Ça ne passe pas le test des 15 000 : un jeune de 17 à 30 ans ne sait pas pourquoi y aller, et « dernière » sonne comme une fausse rareté. Il faut le vrai nom de la soirée ou la retirer.",
+     "Aucun visuel n'est joint au dossier. Je ne peux donc pas juger la couverture, ni vérifier que chaque soirée montre une vraie affiche officielle et non un nom seul sur une photo d'ambiance. Tant que je n'ai pas vu les images, je ne valide rien côté DA ni rendu pro.",
+     "Le format liste fonctionne : « 8 sorties qu'on valide » a fait 9 partages. Mais ce post part sur « Les premières soirées de 2027 » avec une légende qui parle de « ce week-end ». Le titre promet une sélection de début d'année, pas un tour de week-end. Il faut aligner l'accroche sur ce que le carrousel montre."
+    ],
+    "risque": "Publier une soirée au nom générique et sans contenu clair, avec des visuels non vérifiés, fait chuter la portée comme sur « Où sortir ce week-end » (232 de portée, 0 partage). Il faut aussi vérifier que ces soirées n'ont pas été postées il y a moins de 10 jours, ce que je ne peux pas confirmer avec les données fournies, et que les trois fiches illisibles (Maat Club, Girls Night Bringue, DJ Dixon Hill) ne changent pas de date ou de prix au moment de la publication.",
+    "amelioration": "Remplacer « Dernière soirée avant fermeture » par le vrai nom et un artiste ou un style tirés de la fiche, ou retirer la soirée et la remplacer par une autre validée. Mettre en couverture une vraie affiche de la grille, avec des couleurs crème ou corail, sans fond sombre. Aligner le titre sur le contenu, par exemple « Ton week-end à Nice, Monaco et Cannes ». Garder les tags @bringue_party, @nayaclubcannes, @cdr_cannes et @downtown.nice. Préciser « heure non communiquée » pour Maat Club et Club Francis Key plutôt que de laisser un trou."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le coup de cœur de la légende est Maat Club, dont la fiche est illisible à la relecture (source_illisible), sans heure donnée. Le mettre en tête d'un post qui se veut « incontournables » expose Teufy sur l'événement le moins vérifié de la liste.",
+     "« Dernière soirée avant fermeture » à Vieux Nice n'a ni nom d'artiste, ni style, ni vrai nom d'événement dans la légende. Ça ne passe pas le test des 15 000 : ça ne fait pas pro et ça ne donne pas envie. Trois soirées sur six n'ont pas été confirmées par la source, ce qui affaiblit la promesse du titre.",
+     "Aucun visuel n'est joint au payload : je ne peux pas juger la lisibilité, la DA, ni si la couverture donne envie dans la grille. Sans vraies affiches tagguées sur les six slides, le post risque d'être un enchaînement de noms sur fond d'ambiance, ce que la règle interdit."
+    ],
+    "risque": "Publier en l'état expose une soirée non vérifiée en coup de cœur et une soirée au nom générique sans affiche, avec le risque d'une information erronée sur date ou lieu. Il faut aussi vérifier que Maat Club, Girls Night Bringue ou DJ Dixon Hill ne reprennent pas une soirée déjà publiée dans le post du 20 décembre (« Ça tape fort du 31 décembre au 16 janvier »), qui est à moins de 10 jours.",
+    "amelioration": "Remplacer le coup de cœur par une soirée confirmée par la source (par exemple Saturday Night Fever avec DJ Kenzo, relue et confirmée), ajouter l'heure de Maat Club si la billetterie la donne, remplacer « Dernière soirée avant fermeture » par le nom réel tiré de la fiche, mettre une vraie affiche par soirée avec les tags verifies, vérifier l'absence de doublon avec le post du 20 décembre, et envoyer les visuels pour validation de la couverture (couleurs corail ou crème, lumière, pas de fond sombre)."
+   }
+  ],
+  "debat": [
+   {
+    "id": "baptiste-garcia",
+    "repond_a": "elsa-giraud",
+    "argument": "Elsa a raison sur le coup de cœur : Maat Club a une fiche que la relecture n'a pas pu lire. Je retire mon point sur le prix, car la fiche officielle annonce bien 15 € et un after de 11 heures, donc le prix n'est pas inventé. Je maintiens en revanche le point sur l'heure : la légende ne doit pas afficher 00h00 pour une soirée dont la source ne donne pas d'heure. Proposition : garder Maat Club sans coup de cœur, ou mettre en avant Saturday Night Fever, confirmée par deux relectures.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "leila-chaouch",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin, tu as raison sur le fond : le titre n'est pas un mensonge et mon refus repose sur une erreur de calcul. Le 1er janvier 2027 tombe bien un vendredi, comme l'indique la légende, donc « Les premières soirées de 2027 » est juste. Je retire le refus. Je garde la réserve sur « premières soirées » : l'accroche parle d'un début d'année alors que la légende dit « ce week-end », il faut aligner les deux.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lilou-ba",
+    "repond_a": "noah-perrin",
+    "argument": "Noah pose le même constat que moi : aucune affiche n'est jointe au dossier. Je maintiens que, sans affiche officielle vérifiée sur les six soirées, la règle des vraies photos n'est pas tenue. Avant toute validation, il faut vérifier les images et la date de publication des soirées par rapport au post du 20 décembre.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "valentin-renard",
+    "repond_a": "clara-belkacem",
+    "argument": "Clara, le pic de recherche du 1er janvier est un bon argument, mais je ne suis pas d'accord sur le diagnostic : le titre n'est pas faux, il est flou. Ce qui tue la portée, c'est le mur de légende, six lignes avant le premier élément visuel. Il faut une accroche d'urgence et de vraies photos de soirée plutôt qu'une liste d'adresses.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "clara-belkacem",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin, ton « mensonge factuel » ne tient pas : le 1er janvier 2027 est bien un vendredi et le titre est exact. Je te suis sur le besoin d'une accroche plus forte, mais pas sur le mot mensonge, qui ferait perdre du temps à l'équipe. Le vrai problème reste le titre générique, sans genre ni prix, et l'angle après-midi du 1er janvier, sous-exploité.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "repond_a": "leila-chaouch",
+    "argument": "Leïla, ton refus repose sur une erreur : le 1er janvier 2027 tombe un vendredi, le titre est exact. Je ne peux pas suivre un refus fondé sur une date fausse. Ton point sur l'anglicisme « vibes » reste valable pour un public de 17 à 30 ans. Je vote corriger pour les vraies failles : Maat Club en coup de cœur, et les soirées sans heure ni prix confirmés.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, je suis d'accord sur le coup de cœur : Maat Club n'a pas de visuel validé et sa fiche n'est pas relue. Mais « Dernière soirée avant fermeture » est une fausse rareté qu'il faut remplacer par le vrai nom de l'événement ou retirer. Le problème n'est pas la DA mais la promesse : il faut un visuel et une fiche relue avant publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "lilou-ba",
+    "argument": "Lilou a raison sur les visuels : sans affiche officielle sur chaque slide, on tombe dans un nom sur une photo d'ambiance, ce qui est interdit. Je demande les six affiches avant de valider. Je rejoins Noah sur le nom « Dernière soirée » : il faut le vrai intitulé, sinon la soirée n'a pas sa place dans le post.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "antoine-ouali",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "emma-pereira",
+    "agathe-dupuis",
+    "solene-fabre",
+    "arthur-nguyen",
+    "paul-bonnet",
+    "clement-diallo"
+   ]
+  }
  }
 ]
