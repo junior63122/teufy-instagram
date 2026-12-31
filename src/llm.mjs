@@ -90,16 +90,21 @@ export function budgetOk(f, L = {}, secondaire = false) { // L est réaffecté p
   // La réserve compte donc aussi les requêtes et les jetons réellement consommés (`requetes_jour`, `jetons_jour`).
   const reqG = Math.max(b.aujourdhui.groq || 0, b.requetes_jour.groq || 0), jetG = b.jetons_jour.groq || 0;
   if (f === 'groq' && !publication() && groqSeulPourLeComite(L, b) && (reqG >= (L.max_appels_groq_hors_publication_jour ?? 40) || jetG >= (L.max_jetons_groq_hors_publication_jour ?? 150000))) {
-    if (!budgetOk.reserveGroq) console.error(`Budget IA : Groq gardé pour le comité et les publications (${reqG} requêtes et ${jetG} jetons aujourd'hui, Claude au plafond du mois) : tâche reportée.`);
+    if (!budgetOk.reserveGroq) console.error(`Budget IA : Groq gardé pour le comité et les publications (${reqG} requêtes et ${jetG} jetons aujourd'hui, Claude au plafond du mois ou presque) : tâche reportée.`);
     budgetOk.reserveGroq = true; return false;
   }
   if (exception && okM && okEM && (!okJ || !okEJ)) { if (!budgetOk.exc) console.error(`Budget IA (${f}) : plafond du jour dépassé en exception pour publier.`); budgetOk.exc = true; return true; }
   return okJ && okM && okEJ && okEM;
 }
 // Claude ne peut plus servir de secours au comité (secours désactivé ou plafond du mois atteint) : Groq est son dernier recours.
+// 31/12/2026 (veille quotidienne) : le 30/12, le comité a consommé 257 appels Claude dans la journée (11 tours avant validation) ;
+// il n'en restait que 177 sur 3 000 le matin du 31/12. La réserve Groq ne s'ouvrait qu'au plafond atteint, donc trop tard : les
+// passages du matin pouvaient vider Groq avant que Claude ne s'épuise en plein comité. Elle s'ouvre maintenant dès qu'il reste
+// moins de `reserve_groq_si_claude_restant_sous` appels Claude dans le mois (300 par défaut, un peu plus qu'une grosse journée).
 export function groqSeulPourLeComite(L = {}, b = lireBudget()) {
   if (!L.payant_autorise || L.secours_comite === false) return true;
-  return (b.total?.anthropic || 0) >= (L.max_appels_anthropic_mois ?? PLAFONDS.anthropic[1]);
+  const plafond = L.max_appels_anthropic_mois ?? PLAFONDS.anthropic[1];
+  return (b.total?.anthropic || 0) >= plafond - Math.max(0, L.reserve_groq_si_claude_restant_sous ?? 300);
 }
 // Coût estimé d'un appel (euros), réglable dans config.llm.cout_eur : une recherche web coûte bien plus qu'une rédaction.
 const COUT_DEFAUT = { gemini_recherche: 0.04, gemini_appel: 0.004, gemini_image: 0.04, gemini_image_pro: 0.13, anthropic_recherche: 0.6, anthropic_appel: 0.12, anthropic_appel_leger: 0.01 };

@@ -286,6 +286,8 @@
     "max_appels_anthropic_mois": 3000,
     "_max_appels_anthropic_mois": "28/12/2026, directeur (« à toi de voir ») : 2 500 → 3 000 appels par mois, plafond de dépense inchangé (budget_mois_eur 75 €), pour que le comité ait de l'IA jusqu'au 31/12 (Gemini sans crédit, Groq épuisé chaque jour).",
     "max_appels_groq_hors_publication_jour": 40,
+    "reserve_groq_si_claude_restant_sous": 300,
+    "_reserve_groq_si_claude_restant_sous": "31/12/2026 (veille) : la réserve Groq du comité s'ouvre dès qu'il reste moins de ce nombre d'appels Claude dans le mois (le 30/12, le comité en a pris 257 en un jour ; 177 restaient le 31/12 au matin), et plus seulement au plafond atteint.",
     "max_jetons_groq_hors_publication_jour": 150000,
     "_max_jetons_groq_hors_publication_jour": "28/12/2026 (contrôle du soir) : la réserve compte aussi les requêtes envoyées (pas seulement les appels réussis) et les jetons consommés ; hors publication, Groq s'arrête aussi à ce nombre de jetons par jour (UTC), sur 3 modèles à 200 000 jetons par jour chacun.",
     "_max_appels_groq_hors_publication_jour": "28/12/2026 (veille) : seulement quand Claude ne peut plus relayer le comité (plafond du mois atteint) : hors publication, Groq s'arrête à ce nombre d'appels réussis par jour (UTC), le reste de sa limite (100 requêtes par jour et par modèle) est gardé pour le comité et le post.",
