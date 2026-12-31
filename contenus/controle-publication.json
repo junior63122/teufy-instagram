@@ -2,18 +2,6 @@
  "_note": "Auto-contrôle des publications (src/run.mjs controle), à chaque passage horaire. Le plus récent en dernier.",
  "jours": [
   {
-   "jour": "2026-12-01",
-   "le": "2026-12-01T22:07:58.854Z",
-   "ok": [
-    "bonplan-a-reserver : en ligne et conforme (https://www.instagram.com/p/DgatD2siT-1/)",
-    "story soirees : rien de conforme à montrer aujourd'hui (rien publié plutôt qu'un visuel raté)",
-    "story repost : 1 image(s) en ligne",
-    "story question : 1 image(s) en ligne",
-    "story astuce : 1 image(s) en ligne"
-   ],
-   "problemes": []
-  },
-  {
    "jour": "2026-12-02",
    "le": "2026-12-02T22:11:43.867Z",
    "ok": [
@@ -682,6 +670,21 @@
     "Facebook incontournables-commercial|2026-12-30 : relais désactivé (désactivé (config facebook.actif))"
    ],
    "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+  },
+  {
+   "jour": "2026-12-31",
+   "le": "2026-12-31T09:19:27.511Z",
+   "passages": [
+    "09:19"
+   ],
+   "ok": [
+    "libre : pas encore publié (repris au prochain passage)",
+    "Facebook incontournables-commercial|2026-12-30 : relais désactivé (désactivé (config facebook.actif))"
+   ],
+   "problemes": [],
+   "facebook": [
+    "Facebook incontournables-commercial|2026-12-30 : relais désactivé (désactivé (config facebook.actif))"
+   ]
   }
  ]
 }
