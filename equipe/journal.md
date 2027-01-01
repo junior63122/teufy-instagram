@@ -947,3 +947,7 @@ Aucun point.
 - 2027-01-01 10:16 UTC · pret-2027-01-01-reel-nouvel-an « Ton Nouvel An, c'était comme ça ? » : **refuse** (pour 0, à corriger 15, contre 3) · faits non vérifiés : Légende : « Le premier week-end de 2027 commence demain » est faux. Le 1er janvier 2027 est un vendredi, donc le week-end commence le soir même, et la publication du 01/01 ne peut pas le présenter comme démarrant le lendemain. Aucune fiche ne sourcé cette date. ; Légende : « Tou · equipe/comites/2027-01-01-pret-2027-01-01-reel-nouvel-an.json
 - 2027-01-01 10:16 UTC · pret-2027-01-01-reel-nouvel-an « Ton Nouvel An, c'était comme ça ? » : **valide** (pour 0, à corriger 15, contre 3) · La légende actuelle n'écrit aucun fait d'agenda : ni date de soirée, ni heure, ni lieu, ni prix, ni artiste, ni style. Les promesses problématiques (« le premier week-end commence demain », « toutes les soirées avec horaires, prix et billets ») ont été retirées, et le CTA est reformulé pour une publ · equipe/comites/2027-01-01-pret-2027-01-01-reel-nouvel-an.json
 - 2027-01-01 10:16 UTC · choix entre 1 posts : **pret-2027-01-01-reel-nouvel-an** « Ton Nouvel An, c'était comme ça ? » retenu (pret-2027-01-01-reel-nouvel-an valide 0.25)
+
+## Questions tranchées par le comité, 2027-01-01 10:20 (avis simulés)
+
+- archives-france-occitanie : pas tranchée ce passage (question archives-france-occitanie : comité impossible à réunir (0 avis)), reprise au suivant.
