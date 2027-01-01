@@ -951,3 +951,8 @@ Aucun point.
 ## Questions tranchées par le comité, 2027-01-01 10:20 (avis simulés)
 
 - archives-france-occitanie : pas tranchée ce passage (question archives-france-occitanie : comité impossible à réunir (0 avis)), reprise au suivant.
+
+## Questions tranchées par le comité, 2027-01-01 11:12 (avis simulés)
+
+- archives-france-occitanie : pas tranchée ce passage (Aucune IA disponible (groq : Groq : limite du jour atteinte sur tous les modèles JSON (re ; gemini : budget gardé)), reprise au suivant.
+- jeudi-techno-07-01 : pas tranchée ce passage (question jeudi-techno-07-01 : comité impossible à réunir (0 avis)), reprise au suivant.
