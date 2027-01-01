@@ -63,7 +63,8 @@
       "#toulonbynight",
       "#nouvelan2027",
       "#tekno",
-      "#fête"
+      "#fête",
+      "#djset"
     ],
     "techno": [
       "#techno",
@@ -464,6 +465,16 @@
         "titre": "Partiels lundi. Le groupe : « juste une soirée samedi »",
         "sous": "Tague ton binôme de révisions",
         "ajout": "2026-12-31"
+      },
+      {
+        "titre": "Le 6 janvier, celui qui a la fève choisit la boîte",
+        "sous": "Tague le roi du groupe",
+        "ajout": "2027-01-01"
+      },
+      {
+        "titre": "Il a juré « janvier sobre en sorties ». On est le 2.",
+        "sous": "Tague-le",
+        "ajout": "2027-01-01"
       }
     ],
     "techno": [
@@ -707,6 +718,11 @@
         "titre": "Janvier : la warehouse, seul endroit chauffé de ta vie",
         "sous": "Tague ton binôme",
         "ajout": "2026-12-31"
+      },
+      {
+        "titre": "Partiels lundi. Premier rang samedi.",
+        "sous": "Tague ton binôme",
+        "ajout": "2027-01-01"
       }
     ],
     "petits-prix": [
@@ -926,6 +942,11 @@
         "titre": "Les étrennes ont duré 48 h. Samedi dure toute la nuit.",
         "sous": "Petits prix · Côte d'Azur",
         "ajout": "2026-12-31"
+      },
+      {
+        "titre": "Janvier : 0 € sur le compte, 100 % d'envie",
+        "sous": "Petits prix · Côte d'Azur",
+        "ajout": "2027-01-01"
       }
     ]
   },
@@ -1021,7 +1042,9 @@
       "Janvier, tout le monde dit « je sors plus ». Samedi, tout le monde sort. Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui a tenu le moins longtemps.",
       "Tu sais que t'es de la Côte quand tu sors plus en janvier qu'en août. Trois ambiances ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com et envoie-le au groupe.",
       "Janvier, une seule question dans le groupe : on ressort quand ? Enregistre ce post. Ton groupe te dira merci.",
-      "La Côte est à nous en janvier. Enregistre, envoie au groupe, le week-end est réglé."
+      "La Côte est à nous en janvier. Enregistre, envoie au groupe, le week-end est réglé.",
+      "Janvier, le groupe pose une seule question : on ressort quand ? Enregistre ce post, la réponse est dedans. Envoie-le à celui qui a juré « plus jamais » le 1er.",
+      "Brioche des rois le midi, dancefloor le soir. Les soirées du week-end de Nice à Monaco. Celui qui a la fève choisit, tague-le."
     ],
     "techno": [
       "Les caissons tremblent déjà. Ce week-end, la scène underground du 06 ne fait aucun compromis sur les BPM.",
@@ -1100,11 +1123,13 @@
       "Ton binôme a déjà sa prévente de janvier. Toi, t'as encore des paillettes du 31. Les dates qui tapent de Nice à Toulon. Envoie-le-lui.",
       "Janvier : plus de repas de famille, plus d'excuses. Les soirées techno du week-end sur la Côte, à envoyer à ton binôme. Écris juste le nom de ta date en com.",
       "Pas juste un mois calme. Des nuits entières. Les dates qui tapent en janvier sur la Côte.",
-      "Janvier dehors. Les kicks dedans. Les dates techno de la Côte, à garder sous le coude."
+      "Janvier dehors. Les kicks dedans. Les dates techno de la Côte, à garder sous le coude.",
+      "Janvier froid, kicks chauds. Les dates qui tapent de Nice à Toulon. Enregistre, envoie à ton binôme.",
+      "Les révisions attendront dimanche. Les dates techno du week-end sur la Côte, à envoyer à ton binôme de premier rang."
     ]
   },
   "objectif_semaine": 42,
-  "derniere_analyse": "2026-12-31T09:12:31.711Z",
+  "derniere_analyse": "2027-01-01T09:12:51.063Z",
   "concurrents": {
     "_note": "Comptes concurrents ou similaires (guides de sorties, médias nightlife). Le bot regarde chaque jour ce qui marche chez eux (formats, accroches, hashtags, heures). Un nom inexistant est simplement ignoré.",
     "liste": [
@@ -1133,28 +1158,22 @@
   },
   "formats_a_tester": [
     {
-      "format": "Carrousel « plans de dernière minute » pour le week-end, une slide par soirée avec ville, ambiance et heure de fin",
-      "pourquoi": "Le carrousel le plus performant des comptes suivis répond à l'urgence ; chez nous, l'utilitaire court « Enregistre ce post » a fait 9 partages le 29/12.",
-      "source": "https://www.instagram.com/p/DhWt7G3EZTB/ (partiful, score 7011) + post Teufy du 29/12",
-      "ajout": "2026-12-31"
+      "format": "Image unique façon mème, une phrase locale forte sur fond de photo de nuit de la Côte.",
+      "pourquoi": "Chez les autres comptes, l'image unique fait 139 de score moyen contre 22 pour le carrousel et 17 pour le reel.",
+      "source": "Tendances autres comptes (141 images analysées) et Partiful https://www.instagram.com/p/Dhnoj48JSiD/",
+      "ajout": "2027-01-01"
     },
     {
-      "format": "Carrousel « Envoie ça à… » : chaque slide désigne un type de pote de soirée de la Côte",
-      "pourquoi": "Le geste demandé est explicitement l'envoi privé, premier signal d'Instagram pour toucher de nouveaux comptes.",
-      "source": "https://www.instagram.com/p/DhizEA8G_1Q/ (partiful « Send this to your loved ones »)",
-      "ajout": "2026-12-31"
+      "format": "Post question ouverte : « Le DJ que tu veux voir sur la Côte en 2027 ? » avec réponse en un nom en com.",
+      "pourquoi": "Ça fait commenter la famille techno sans effort et nourrit les prochains posts.",
+      "source": "DICE « Who do you want to see live in 2027? » https://www.instagram.com/p/DhWZLKYsj_f/",
+      "ajout": "2027-01-01"
     },
     {
-      "format": "Fiche d'une seule grosse soirée avec date et lieu dans le titre",
-      "pourquoi": "Le Bal des Fous (date + lieu dans le titre) a fait 100/100, 9 partages et 2 abonnés, bien mieux que les listes génériques du week-end.",
-      "source": "Post Teufy du 18/12 (Bal des Fous, Palais des Festivals)",
-      "ajout": "2026-12-31"
-    },
-    {
-      "format": "Question à réponse en un mot en com (ta ville, ton heure de retour, ton camp)",
-      "pourquoi": "Le reel de partiful qui demande « comment your birthday below » est le 2e meilleur des comptes suivis ; une réponse courte fait commenter sans effort.",
-      "source": "https://www.instagram.com/reel/Dhg3hYuBg3m/ (partiful, score 5609)",
-      "ajout": "2026-12-31"
+      "format": "Reel situation « moi qui avais dit… » de 7 à 12 s, texte lisible sans le son, fin « tague-le ».",
+      "pourquoi": "C'est le reel le mieux noté du compte (40) avec 3 enregistrements, contre 14 à 24 pour les reels génériques.",
+      "source": "Chiffres du compte : reel du 19/12 « Moi qui avais dit je sors pas »",
+      "ajout": "2027-01-01"
     }
   ],
   "inspirations_internationales": {

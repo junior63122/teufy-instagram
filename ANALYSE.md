@@ -1,6 +1,6 @@
-## Analyse de la semaine du 2026-12-31
+## Analyse de la semaine du 2027-01-01
 
-Semaine contrastée : le carrousel du 29/12 « 8 sorties qu'on valide » fait 100/100 avec 9 partages grâce à une accroche courte et utile (« Enregistre ce post. Ton groupe te dira merci. »). À l'inverse, le reel du 26/12 avec « lien en bio » et teufyparty.com s'écrase à 13, et l'incontournable du 25/12 qui ouvre sur une seule soirée listée tombe à 8. Sur un mois, les gagnants sont des accroches courtes et sensorielles (« Pas juste des soirées. Des nuits entières. », « Le 31, tout le monde pose la même question ») et des posts centrés sur un événement fort (Bal des Fous, 9 partages). Aucune annonce officielle Instagram ces 14 jours : les règles restent inchangées. Créneau 16 h UTC confirmé comme le meilleur (49 de moyenne sur 15 posts), objectif relevé à 42.
+Décembre a été porté par le Nouvel An et la techno. Les meilleurs posts sont des carrousels utiles et partageables : « La techno en décembre » (1402 de portée, 34 partages), « Les soirées du Nouvel An » (9 enregistrements, 14 partages) et « 8 sorties qu'on valide » (9 partages). Les reels touchent plus de monde (700 à 1250 de portée) mais sont peu partagés, sauf quand ils racontent une situation vécue (« Moi qui avais dit je sors pas » : 40/100). Deux erreurs à ne plus refaire : le reel avec « lien en bio » (14/100) et les listes froides type date, lieu, prix (8/100). On a une quarantaine de posts notés, mais chaque option n'a que 2 à 5 essais : on garde ce qui marche (16 h UTC, suivre:tgkzd2, #soireecotedazur, #hardtechno) et on teste des formats variés pour janvier. Aucune annonce officielle Instagram ces 14 derniers jours, les règles restent identiques.
 
 **Objectif des prochains posts : 42/100**
 
@@ -8,34 +8,34 @@ Semaine contrastée : le carrousel du 29/12 « 8 sorties qu'on valide » fait 10
 - Rien de nouveau cette semaine.
 
 ### Pourquoi certains posts marchent mieux
-- **Les accroches courtes qui posent une phrase forte battent les longues accroches « à envoyer à… ».** (« Pas juste des soirées. Des nuits entières. » : 1402 de portée, 34 partages, 100/100. « Enregistre ce post. Ton groupe te dira merci. » : 9 partages, 100/100. Les accroches longues « Il dit j'suis devant… », « Ton groupe a déjà débattu 47 messages… » : 7 et 14.) → Limiter la 1re phrase de légende à 10 mots maximum, une seule idée, puis le contexte. Garder l'appel au partage en fin de légende.
-- **Le ton publicitaire et le renvoi vers un site tuent le reel, même avec une bonne portée.** (Reel du 26/12 « découvrez teufyparty.com (lien en bio) » : 654 de portée mais 0 partage, 0 enregistrement, note 13.) → Bannir toute mention de site, de « lien en bio » et d'invitation à télécharger. Le reel doit finir sur une situation à taguer.
-- **Ouvrir un incontournable sur un seul événement listé fait fuir.** (25/12 « Sortir ce week-end sur la Côte : samedi 26, Les Folies d'Edmonde… » : 232 de portée, 0 interaction, note 8.) → Toujours ouvrir sur une émotion ou une question de groupe, jamais sur une ligne d'agenda. Les détails pratiques vont dans les slides.
-- **Le créneau 16 h UTC et le style techno dur restent les leviers les plus fiables.** (creneau:16 = 49 de moyenne (15 posts) contre 33 pour 17 h et 29 pour 15 h. hashtags-techno:#hardtechno = 89 de moyenne. Styles house, tech-house, reggaeton : effets de -38 à -42.) → Publier les carrousels à 16 h, réserver 17 h aux reels. Mettre en avant hard techno et trance plutôt que house dans les visuels de couverture.
-- **Certaines variantes de texte sont clairement perdantes et doivent sortir de la rotation.** (question-commercial:zua2ws = 11, 1yehf49 = 19, titre-commercial:140lf6o = 19, fvehbq = 20, mise-couverture:centre = 7, suivre:15xhszt = 29. À l'inverse suivre:tgkzd2 = 61, fin-petits-prix:1cprfgr = 82, intro-petits-prix:ehrl9o = 74.) → Retirer les variantes perdantes, garder tgkzd2, ehrl9o, 1cprfgr et mise-couverture bas. Tester les nouvelles intros courtes contre ces gagnantes.
+- **Les posts qui répondent à une question que tout le groupe se pose à ce moment précis se partagent le plus.** (Intro « on le passe où ? » (u8plyn) : moyenne 81/100, 14 partages et 9 enregistrements le 16/12. « 8 sorties qu'on valide » : 9 partages.) → En janvier, ouvrir chaque incontournable par LA question du moment (on ressort quand, partiels, galette) puis une liste courte à enregistrer.
+- **La techno est la niche qui partage le plus quand l'accroche est une phrase identitaire courte.** (« Pas juste des soirées. Des nuits entières. » : 34 partages, note 100. titre-techno:1r3r9v3 à 68 de moyenne, #hardtechno à 90.) → Garder une accroche techno de 6 mots max, #hardtechno systématique, et un post techno dès le premier week-end de janvier.
+- **Les listes sèches et les posts à réserver ne donnent rien.** (« Où sortir ce week-end » du 25/12 (date, lieu, prix) : 8/100. type bonplan-a-reserver : effet -39 sur 4 posts, aucun partage.) → Arrêter le format « à réserver ». Toujours une situation ou une tension avant les infos pratiques.
+- **Les reels ont de la portée mais trop peu de partages : il manque la situation où l'on tague quelqu'un.** (Reels samedi : 704 à 1251 de portée mais 0 à 2 partages. Le mieux noté (40) raconte « moi qui avais dit je sors pas ». Celui avec « lien en bio » : 14.) → Chaque reel = une situation vécue + un « tague-le » final. Jamais de mention du site ou de l'app dans le reel.
+- **Le créneau 16 h UTC reste le plus fiable, et l'appel à suivre tgkzd2 surperforme.** (creneau:16 : 49 de moyenne sur 16 posts, contre 33 pour 17 h et 29 pour 15 h. suivre:tgkzd2 : 60 contre 27 à 37 pour les autres.) → Publier les carrousels à 16 h, garder 17 h pour les reels, et conserver suivre:tgkzd2 partout.
 
 ### Formats et manières de poster à tester
-- **Carrousel « plans de dernière minute » pour le week-end, une slide par soirée avec ville, ambiance et heure de fin** : Le carrousel le plus performant des comptes suivis répond à l'urgence ; chez nous, l'utilitaire court « Enregistre ce post » a fait 9 partages le 29/12. ([source](https://www.instagram.com/p/DhWt7G3EZTB/ (partiful, score 7011) + post Teufy du 29/12))
-- **Carrousel « Envoie ça à… » : chaque slide désigne un type de pote de soirée de la Côte** : Le geste demandé est explicitement l'envoi privé, premier signal d'Instagram pour toucher de nouveaux comptes. ([source](https://www.instagram.com/p/DhizEA8G_1Q/ (partiful « Send this to your loved ones »)))
-- **Fiche d'une seule grosse soirée avec date et lieu dans le titre** : Le Bal des Fous (date + lieu dans le titre) a fait 100/100, 9 partages et 2 abonnés, bien mieux que les listes génériques du week-end. ([source](Post Teufy du 18/12 (Bal des Fous, Palais des Festivals)))
-- **Question à réponse en un mot en com (ta ville, ton heure de retour, ton camp)** : Le reel de partiful qui demande « comment your birthday below » est le 2e meilleur des comptes suivis ; une réponse courte fait commenter sans effort. ([source](https://www.instagram.com/reel/Dhg3hYuBg3m/ (partiful, score 5609)))
+- **Image unique façon mème, une phrase locale forte sur fond de photo de nuit de la Côte.** : Chez les autres comptes, l'image unique fait 139 de score moyen contre 22 pour le carrousel et 17 pour le reel. ([source](Tendances autres comptes (141 images analysées) et Partiful https://www.instagram.com/p/Dhnoj48JSiD/))
+- **Post question ouverte : « Le DJ que tu veux voir sur la Côte en 2027 ? » avec réponse en un nom en com.** : Ça fait commenter la famille techno sans effort et nourrit les prochains posts. ([source](DICE « Who do you want to see live in 2027? » https://www.instagram.com/p/DhWZLKYsj_f/))
+- **Reel situation « moi qui avais dit… » de 7 à 12 s, texte lisible sans le son, fin « tague-le ».** : C'est le reel le mieux noté du compte (40) avec 3 enregistrements, contre 14 à 24 pour les reels génériques. ([source](Chiffres du compte : reel du 19/12 « Moi qui avais dit je sors pas »))
 
 ### Concepts de reels inventés cette semaine (à valider)
-- **Ta série de samedis est en danger** (personnage, inspiré de Duolingo (notifications insistantes de la chouette)) : « Ta série de samedis va s'arrêter. Tu fais quoi ? » → Parodie d'un code connu de tous (la série Duolingo) appliquée au pote qui annule. Reconnaissable en 1 seconde, chute positive.
-- **La Côte en août contre la Côte en janvier** (avant-apres, inspiré de partiful (https://www.instagram.com/p/DhghTntB7YV/, « It ain't half bad »)) : « La Côte en août contre la Côte en janvier » → Fierté locale pure, débat été contre hiver, contenu impossible à copier depuis une autre ville.
-- **Le commandant de bord de ta soirée** (personnage, inspiré de Ryanair (autodérision façon annonces de vol)) : « Ici ton commandant : le before décolle en retard » → Format personnage drôle et répétable, chaque plan est une situation vécue (retard, veste oubliée, plan qui change).
+- **Le contrat du groupe 2027** (autre, inspiré de Partiful « Send this to your loved ones » https://www.instagram.com/p/DhizEA8G_1Q/) : « Le contrat du groupe 2027. Signe ou quitte. » → Chaque article vise un pote précis du groupe. On l'envoie pour « faire signer » : partage en message privé quasi obligatoire.
+- **Partiels lundi, le groupe sort samedi** (POV, inspiré de Partiful « It ain't half bad » https://www.instagram.com/p/DhghTntB7YV/) : « POV : partiel lundi, le groupe dit « juste samedi » » → Situation vécue par tous les étudiants de Nice en janvier, chronologie qui fait sourire à chaque plan, tag évident.
+- **Le vent de la Prom' juge ta tenue** (personnage, inspiré de Partiful « If you're a Capricorn it's okay to ask for help » https://www.instagram.com/p/Dhnoj48JSiD/) : « Le vent de la Prom' a vu ta tenue. Il a un avis. » → Un personnage local qui parle comme un pote moqueur, une situation que tout fêtard de la Côte connaît en hiver.
 
 ### Ce que le bot a changé
-- accroche weekend : « Le groupe « Nouvel An » est muet depuis le 1er. Qui le relance ? »
-- accroche weekend : « Partiels lundi. Le groupe : « juste une soirée samedi » »
-- accroche techno : « Janvier : la warehouse, seul endroit chauffé de ta vie »
-- accroche petits-prix : « Les étrennes ont duré 48 h. Samedi dure toute la nuit. »
-- intro commercial : « Janvier, une seule question dans le groupe : on ressort quand ? Enregistre ce post. Ton groupe te dira merci. »
-- intro commercial : « La Côte est à nous en janvier. Enregistre, envoie au groupe, le week-end est réglé. »
-- intro techno : « Pas juste un mois calme. Des nuits entières. Les dates qui tapent en janvier sur la Côte. »
-- intro techno : « Janvier dehors. Les kicks dedans. Les dates techno de la Côte, à garder sous le coude. »
-- débat « Janvier sur la Côte : tu sors plus qu'en août ou tu hibernes ? »
-- débat « Ta première soirée de 2027 : warehouse ou club ? »
-- concept de reel « Ta série de samedis est en danger » (personnage, inspiré de Duolingo (notifications insistantes de la chouette))
-- concept de reel « La Côte en août contre la Côte en janvier » (avant-apres, inspiré de partiful (https://www.instagram.com/p/DhghTntB7YV/, « It ain't half bad »))
-- concept de reel « Le commandant de bord de ta soirée » (personnage, inspiré de Ryanair (autodérision façon annonces de vol))
+- accroche weekend : « Le 6 janvier, celui qui a la fève choisit la boîte »
+- accroche weekend : « Il a juré « janvier sobre en sorties ». On est le 2. »
+- accroche techno : « Partiels lundi. Premier rang samedi. »
+- accroche petits-prix : « Janvier : 0 € sur le compte, 100 % d'envie »
+- intro commercial : « Janvier, le groupe pose une seule question : on ressort quand ? Enregistre ce post, la réponse est dedans. Envoie-le à celui qui a juré « plus jamais » le 1er. »
+- intro commercial : « Brioche des rois le midi, dancefloor le soir. Les soirées du week-end de Nice à Monaco. Celui qui a la fève choisit, tague-le. »
+- intro techno : « Janvier froid, kicks chauds. Les dates qui tapent de Nice à Toulon. Enregistre, envoie à ton binôme. »
+- intro techno : « Les révisions attendront dimanche. Les dates techno du week-end sur la Côte, à envoyer à ton binôme de premier rang. »
+- hashtag #djset
+- débat « Galette de la Côte : tu es team frangipane ou team brioche des rois ? »
+- débat « Premier samedi de 2027 : before chez quelqu'un ou direct en soirée ? »
+- concept de reel « Le contrat du groupe 2027 » (autre, inspiré de Partiful « Send this to your loved ones » https://www.instagram.com/p/DhizEA8G_1Q/)
+- concept de reel « Partiels lundi, le groupe sort samedi » (POV, inspiré de Partiful « It ain't half bad » https://www.instagram.com/p/DhghTntB7YV/)
+- concept de reel « Le vent de la Prom' juge ta tenue » (personnage, inspiré de Partiful « If you're a Capricorn it's okay to ask for help » https://www.instagram.com/p/Dhnoj48JSiD/)

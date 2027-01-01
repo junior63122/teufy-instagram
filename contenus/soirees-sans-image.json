@@ -1,6 +1,6 @@
 {
- "le": "2027-01-01T08:19:53.530Z",
- "total": 84,
+ "le": "2027-01-01T09:14:50.742Z",
+ "total": 91,
  "sans_image": [
   {
    "id": "day-one-maison-albar-le-victoria-2027-01-01",
@@ -39,15 +39,6 @@
    "url": "https://www.highclub.fr/events/care-yourself/"
   },
   {
-   "id": "dj-k-net-after-techno-hypnotique-2027-01-09",
-   "nom": "DJ K‑NET – After techno hypnotique",
-   "jour": "2027-01-09",
-   "lieu": "L'Antre",
-   "ville": "Nice",
-   "instagram": "lantretechno",
-   "url": "https://shotgun.live/events/dj-k-net-techno-hypnotique"
-  },
-  {
    "id": "sugar-mama-2027-01-09",
    "nom": "SUGAR MAMA",
    "jour": "2027-01-09",
@@ -66,13 +57,13 @@
    "url": ""
   },
   {
-   "id": "dj-k-net-after-techno-berlinoise-2027-01-10",
-   "nom": "DJ K‑NET – After techno berlinoise",
-   "jour": "2027-01-10",
-   "lieu": "L'Antre",
-   "ville": "Nice",
-   "instagram": "lantretechno",
-   "url": "https://shotgun.live/events/dj-k-net-techno-berlinoise"
+   "id": "nalo-palia-dj-set-2027-01-09",
+   "nom": "NALO PALIA – DJ SET",
+   "jour": "2027-01-09",
+   "lieu": "Le Barathym",
+   "ville": "Toulon",
+   "instagram": "lebarathymtoulon",
+   "url": ""
   },
   {
    "id": "la-palestre-goldmen-concert-100-goldman-2027-01-10",
@@ -120,6 +111,15 @@
    "url": "https://www.highclub.fr/events/to-have-fun/"
   },
   {
+   "id": "baba-dj-set-open-format-2027-01-16",
+   "nom": "BABA – DJ SET OPEN FORMAT",
+   "jour": "2027-01-16",
+   "lieu": "Le Barathym",
+   "ville": "Toulon",
+   "instagram": "lebarathymtoulon",
+   "url": ""
+  },
+  {
    "id": "etienne-daho-joue-pop-satori-et-eden-symphonique-2027-01-19",
    "nom": "Étienne Daho joue Pop Satori et Eden Symphonique",
    "jour": "2027-01-19",
@@ -154,6 +154,15 @@
    "ville": "Nice",
    "instagram": "highclubnice",
    "url": "https://www.highclub.fr/events/good-times/"
+  },
+  {
+   "id": "yann-s-dj-set-2027-01-23",
+   "nom": "YANN‑S – DJ SET",
+   "jour": "2027-01-23",
+   "lieu": "Le Barathym",
+   "ville": "Toulon",
+   "instagram": "lebarathymtoulon",
+   "url": ""
   },
   {
    "id": "pierre-marcus-2027-01-28",
@@ -192,6 +201,15 @@
    "url": "https://www.highclub.fr/events/you-turn-me/"
   },
   {
+   "id": "delta-jnt-dj-set-2027-01-30",
+   "nom": "DELTA JNT – DJ SET",
+   "jour": "2027-01-30",
+   "lieu": "Le Barathym",
+   "ville": "Toulon",
+   "instagram": "lebarathymtoulon",
+   "url": ""
+  },
+  {
    "id": "so-floyd-the-pink-floyd-show-2027-01-31",
    "nom": "So Floyd - The Pink Floyd Show",
    "jour": "2027-01-31",
@@ -199,33 +217,6 @@
    "ville": "Nice",
    "instagram": "",
    "url": "https://www.ticketmaster.fr/fr/manifestation/so-floyd-the-pink-floyd-show-billet/idmanif/661858"
-  },
-  {
-   "id": "kemmler-finalement-l-amour-tour-2027-02-05",
-   "nom": "Kemmler - Finalement l'amour Tour",
-   "jour": "2027-02-05",
-   "lieu": "Théâtre Lino Ventura",
-   "ville": "Nice",
-   "instagram": "pandaevents06",
-   "url": "https://shotgun.live/fr/events/kemmler-theatre-lino-ventura"
-  },
-  {
-   "id": "le-piume-di-morris-concert-live-au-quartier-du-poulpe-2027-02-12",
-   "nom": "Le Piume di Morris – Concert live au Quartier du Poulpe",
-   "jour": "2027-02-12",
-   "lieu": "Le Quartier du Poulpe",
-   "ville": "Nice",
-   "instagram": "",
-   "url": "https://www.eventbrite.com/e/le-piume-di-morris-concert-live-au-quartier-du-poulpe-tickets-2005529462610"
-  },
-  {
-   "id": "acidpach-2027-02-13",
-   "nom": "Acidpach",
-   "jour": "2027-02-13",
-   "lieu": "Le 109",
-   "ville": "Nice",
-   "instagram": "prizmeconcept",
-   "url": "https://www.instagram.com/p/Df7kPhpgDQb/"
   },
   {
    "id": "multi-prizme-ii-2027-02-13",
