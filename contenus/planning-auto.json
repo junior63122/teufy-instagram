@@ -44,6 +44,21 @@
       "variante": "2027-01-02-reel-samedi",
       "raison": "Réel du samedi en vraies vidéos de soirée (Mixkit, licence libre), préparé le 31/12 ; angle « Résolution 2027 : sortir chaque samedi », distinct de l'after movie du 01/01 ; soirée du 02/01 confirmée sur sa page officielle (Bandol). En plus du post du jour (liste techno décidée par le comité le 25/12).",
       "cree_le": "2026-12-31T14:30:00.000Z"
+    },
+    {
+      "date": "2027-01-07",
+      "type": "libre",
+      "raison": "Décision du comité marketing simulé du 01/01/2027 (question jeudi-techno-07-01) : post libre le jeudi 07/01 au lieu de la liste techno, cinq jours après la liste techno du samedi 02/01 (règle des 10 jours sans répéter une soirée).",
+      "cree_le": "2027-01-01T19:50:00.000Z",
+      "remplace": "post"
+    },
+    {
+      "date": "2027-01-14",
+      "type": "incontournables",
+      "variante": "techno",
+      "raison": "Même décision (jeudi-techno-07-01) : liste techno le jeudi 14/01, douze jours après celle du 02/01, aucune soirée du 02/01 reprise ; au moins 3 affiches officielles, sinon le secours habituel.",
+      "cree_le": "2027-01-01T19:50:00.000Z",
+      "remplace": "post"
     }
   ],
   "jours": {

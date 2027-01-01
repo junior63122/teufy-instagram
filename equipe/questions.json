@@ -2253,7 +2253,9 @@
     ],
     "par": "Rayan Gomez (Direction marketing)",
     "le": "2027-01-01"
-   }
+   },
+   "applique_le": "2027-01-01",
+   "application": "Contrôle du soir (Claude) : décision du comité appliquée telle quelle, rien à changer dans le code : le retrait des 278 pages d'archive France et Occitanie reste en place (preuveArchiveHorsZone), les 47 pages de l'agenda de la Côte à ville hors zone restent retirées, config france.actif reste false. Les pages des soirées à venir des rubriques Occitanie et Ailleurs en France ne sont pas concernées (la question portait sur les archives)."
   },
   {
    "id": "jeudi-techno-07-01",
@@ -2340,7 +2342,9 @@
     ],
     "par": "Rayan Gomez (Direction marketing)",
     "le": "2027-01-01"
-   }
+   },
+   "applique_le": "2027-01-01",
+   "application": "Contrôle du soir (Claude) : contenus/planning-auto.json, post libre le jeudi 07/01/2027 à la place de la liste techno, liste techno (incontournables techno) le jeudi 14/01, douze jours après celle du 02/01 ; la règle des 10 jours (src/repetition.mjs) écarte toute soirée du 02/01. Conditions du comité tenues par le code : 3 affiches officielles minimum sinon secours, comptes vérifiés, comité avant publication. Test : tests/controle-0101.test.mjs."
   }
  ]
 }

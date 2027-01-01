@@ -235,8 +235,12 @@ export function ecartsSchema(schema, obj) {
 const conforme = (schema, r, qui) => { const pb = ecartsSchema(schema, r); if (pb.length) throw new Error(`${qui} : réponse non conforme au schéma (${pb.join(', ')})`); return r; };
 
 export const ORDRE_MARKETING = ['gemini', 'anthropic', 'groq', 'github'];
-export async function json({ config, system, prompt, schema, nom = 'reponse', gratuit = false, secondaire = false, sansGroq = false, marketing = false }) {
+export async function json({ config, system, prompt, schema, nom = 'reponse', gratuit = false, secondaire = false, sansGroq = false, marketing = false, images = [] }) {
   const L = config.llm || {}; reglerCouts(L);
+  // 01/01/2027 : la DA du comité jugeait sans voir les visuels quand Groq (seul à lire les images) était au quota du jour : le
+  // comité passait sur Claude Haiku en texte seul (« les visuels joints ne sont pas disponibles »). Images JPEG (chemins) jointes
+  // aussi à Gemini et à Claude ; Groq et GitHub Models restent en texte.
+  const imgs = imagesJointes(images);
   // sansGroq : réponses aux commentaires Instagram (directeur, 20/11/2026 : jamais Groq pour les commentaires).
   // marketing (directeur, 24/11/2026 : « Gemini doit surtout servir au marketing ») : scénarios et légendes des réels →
   // Gemini d'abord, Claude en secours (Claude est gardé pour l'analyse et la stratégie), puis Groq.
@@ -247,21 +251,21 @@ export async function json({ config, system, prompt, schema, nom = 'reponse', gr
     if (!budgetOk(f, L, secondaire)) { essais.push(`${f} : budget gardé`); continue; }
     try {
       if (f === 'gemini') {
-        const base = { systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: [{ text: prompt }] }] };
+        const base = { systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: [{ text: prompt }, ...imgs.map((data) => ({ inline_data: { mime_type: 'image/jpeg', data } }))] }] };
         let j;
         try {
           j = await postGemini(L, { ...base, generationConfig: { responseMimeType: 'application/json', responseJsonSchema: schema } });
         } catch (err) {
           if (err.status !== 400) throw err;
           // Ancien format : schéma dans la consigne, sortie JSON simple.
-          j = await postGemini(L, { ...base, contents: [{ role: 'user', parts: [{ text: `${prompt}\n\nRéponds uniquement en JSON valide selon ce schéma :\n${JSON.stringify(schema)}` }] }], generationConfig: { responseMimeType: 'application/json' } });
+          j = await postGemini(L, { ...base, contents: [{ role: 'user', parts: [{ text: `${prompt}\n\nRéponds uniquement en JSON valide selon ce schéma :\n${JSON.stringify(schema)}` }, ...imgs.map((data) => ({ inline_data: { mime_type: 'image/jpeg', data } }))] }], generationConfig: { responseMimeType: 'application/json' } });
         }
         compter(f);
         return conforme(schema, JSON.parse(texteGemini(j)), 'Gemini');
       }
       if (f === 'github') return conforme(schema, await githubModels({ L, system, prompt, schema, nom }), 'GitHub Models');
       if (f === 'groq') { const r = await groqJson({ L, system, prompt, schema, nom }); compter(f); return conforme(schema, r, 'Groq'); }
-      if (f === 'anthropic') { const r = JSON.parse(await claude({ system, prompt, schema, L })); compter(f, /haiku/.test(L.modele_claude || '') ? 'appel_leger' : 'appel'); return conforme(schema, r, 'Claude'); }
+      if (f === 'anthropic') { const r = JSON.parse(await claude({ system, prompt, schema, L, images: imgs })); compter(f, /haiku/.test(L.modele_claude || '') ? 'appel_leger' : 'appel'); return conforme(schema, r, 'Claude'); }
     } catch (err) { marquerASec(f, err); essais.push(`${f} : ${err.message.slice(0, 60)}`); console.error(`IA ${f} impossible : ${err.message.slice(0, 160)}`); }
   }
   throw new Error(essais.length ? `Aucune IA disponible (${essais.join(' ; ')})` : 'Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)');
@@ -316,10 +320,21 @@ export function schemaClaude(schema) {
   return copie(schema);
 }
 
-async function claude({ system, prompt, schema, outils = false, L = {} }) {
+/** Images jointes (chemins de fichiers JPEG) en base64 : 3 au plus, fichiers absents ou de plus de 4 Mo ignorés. */
+export function imagesJointes(chemins = []) {
+  const out = [];
+  for (const f of (Array.isArray(chemins) ? chemins : []).slice(0, 3)) {
+    try { if (existsSync(f)) { const b = readFileSync(f); if (b.length && b.length <= 4e6) out.push(b.toString('base64')); } } catch { /* image illisible : ignorée */ }
+  }
+  return out;
+}
+/** Contenu du message Claude : texte seul, ou images (JPEG base64) puis texte. */
+export const contenuClaude = (prompt, images = []) => (images.length ? [...images.map((data) => ({ type: 'image', source: { type: 'base64', media_type: 'image/jpeg', data } })), { type: 'text', text: prompt }] : prompt);
+
+async function claude({ system, prompt, schema, outils = false, L = {}, images = [] }) {
   const { default: Anthropic } = await import('@anthropic-ai/sdk');
   const client = new Anthropic();
-  const messages = [{ role: 'user', content: prompt }];
+  const messages = [{ role: 'user', content: contenuClaude(prompt, images) }];
   for (let tour = 0; tour < 6; tour++) {
     const res = await client.beta.messages.stream({
       // Haiku 5.5 (secours du comité, 15/12/2026) n'a pas de repli côté serveur en cas de refus : paramètre envoyé aux autres seulement.
