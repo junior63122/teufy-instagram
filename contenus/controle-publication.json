@@ -699,13 +699,14 @@
   },
   {
    "jour": "2027-01-01",
-   "le": "2027-01-01T13:12:29.443Z",
+   "le": "2027-01-01T14:12:35.019Z",
    "passages": [
     "09:25",
     "10:20",
     "11:12",
     "12:12",
-    "13:12"
+    "13:12",
+    "14:12"
    ],
    "ok": [
     "pret-2027-01-01-reel-nouvel-an : pas encore publié (repris au prochain passage)",
@@ -714,8 +715,7 @@
    "problemes": [],
    "facebook": [
     "Facebook libre|2026-12-31 : relais désactivé (désactivé (config facebook.actif))"
-   ],
-   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+   ]
   }
  ]
 }
