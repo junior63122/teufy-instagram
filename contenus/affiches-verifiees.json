@@ -16632,7 +16632,7 @@
  "v2|e2194d231017": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-30T13:26:58.085Z",
+  "le": "2027-01-01T18:23:11.455Z",
   "nom": "West Park Band",
   "lu": {
    "titre": "",
@@ -16645,7 +16645,7 @@
  "v2|8b16a7ba717a": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-30T13:27:03.345Z",
+  "le": "2027-01-01T18:24:50.550Z",
   "nom": "Michel Fugain",
   "lu": {
    "titre": "",
@@ -16687,7 +16687,7 @@
  "v2|88ba2302b870": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-30T13:27:55.062Z",
+  "le": "2027-01-01T18:25:19.167Z",
   "nom": "Zannalee",
   "lu": {
    "titre": "",
@@ -16988,6 +16988,174 @@
    "dates": [],
    "artistes": [],
    "lieu": "Le Barathym"
+  },
+  "commun": []
+ },
+ "v2|030cd4078f42": {
+  "ok": true,
+  "le": "2027-01-01T18:21:43.471Z",
+  "nom": "WELCOME 2027",
+  "lu": {
+   "titre": "WELCOME 2027",
+   "dates": [
+    "2027-01-01"
+   ],
+   "artistes": [
+    "GIANNI"
+   ],
+   "lieu": "HONEY club"
+  },
+  "commun": [
+   "welcome"
+  ]
+ },
+ "v2|836f4aa31b3f": {
+  "ok": true,
+  "le": "2027-01-01T18:21:44.783Z",
+  "nom": "Club Francis Key",
+  "lu": {
+   "titre": "Soirée",
+   "dates": [
+    "2026-01-02"
+   ],
+   "artistes": [
+    "CLUB FRANCIS KEY"
+   ],
+   "lieu": "TWIGA MONTE-CARLO"
+  },
+  "commun": [
+   "francis"
+  ]
+ },
+ "v2|7e9f53951427": {
+  "ok": true,
+  "le": "2027-01-01T18:22:04.659Z",
+  "nom": "SHATTA PARADISE",
+  "lu": {
+   "titre": "SHATTA Paradise",
+   "dates": [
+    "2026-01-02"
+   ],
+   "artistes": [
+    "JM",
+    "SHAYLAN",
+    "CIANNI"
+   ],
+   "lieu": "HONEY club"
+  },
+  "commun": [
+   "shatta",
+   "paradise"
+  ]
+ },
+ "v2|f922aaf5d4ee": {
+  "ok": true,
+  "le": "2027-01-01T18:22:24.478Z",
+  "nom": "LYLLIAN - Electro Dirty / Techno / Tribe",
+  "lu": {
+   "titre": "prog",
+   "dates": [
+    "2027-01-03"
+   ],
+   "artistes": [
+    "LYLLIAN"
+   ],
+   "lieu": "L'ANIRE TECHNO"
+  },
+  "commun": [
+   "lyllian"
+  ]
+ },
+ "v2|1c19923b9c11": {
+  "ok": false,
+  "le": "2027-01-01T18:22:48.772Z",
+  "nom": "DJ K-NET (résident) - Techno Hypnotique - AFTER",
+  "lu": {
+   "titre": "prog",
+   "dates": [
+    "2027-01-09"
+   ],
+   "artistes": [
+    "DJ K-NET"
+   ],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|045faef8f63d": {
+  "ok": false,
+  "le": "2027-01-01T18:23:31.387Z",
+  "nom": "After techno berlinoise avec DJ K-NET",
+  "lu": {
+   "titre": "JANVIER",
+   "dates": [
+    "2027-01-10"
+   ],
+   "artistes": [
+    "DJ K-NET"
+   ],
+   "lieu": "L'ANIRE_TECHNO"
+  },
+  "commun": []
+ },
+ "v2|6fef7093a935": {
+  "ok": false,
+  "le": "2027-01-01T18:23:51.157Z",
+  "nom": "After techno berlinoise avec DJ K-NET",
+  "lu": {
+   "titre": "prog",
+   "dates": [
+    "2027-01-10"
+   ],
+   "artistes": [
+    "DJ K-NET"
+   ],
+   "lieu": "L'ANTRE TECHNO"
+  },
+  "commun": []
+ },
+ "v2|78419b7f614a": {
+  "ok": false,
+  "le": "2027-01-01T18:24:11.242Z",
+  "nom": "DJ K-NET - Techno After",
+  "lu": {
+   "titre": "prog /JANVIER",
+   "dates": [
+    "2027-01-16"
+   ],
+   "artistes": [
+    "DJ K-NET"
+   ],
+   "lieu": "L'AMIRE"
+  },
+  "commun": []
+ },
+ "v2|3b0398dd4462": {
+  "ok": false,
+  "le": "2027-01-01T18:24:30.778Z",
+  "nom": "DJ K-NET - House/Techno After",
+  "lu": {
+   "titre": "prog /JANVIER",
+   "dates": [
+    "2027-01-23"
+   ],
+   "artistes": [
+    "DJ K-NET"
+   ],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|94875e67dc6b": {
+  "ok": false,
+  "vide": true,
+  "le": "2027-01-01T18:25:35.352Z",
+  "nom": "Charlélie Couture \"En Contreband\"",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
   },
   "commun": []
  }
