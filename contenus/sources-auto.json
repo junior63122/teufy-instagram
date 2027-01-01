@@ -330,7 +330,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -393,7 +393,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 0,
    "raison": "page illisible ou refusée (fetch failed)",
    "statut": "a_retester",
@@ -457,7 +457,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -1275,7 +1275,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -1346,7 +1346,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -4539,7 +4539,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4574,7 +4574,7 @@
      "lieu": "Nice, Nice"
     }
    ],
-   "soirees_publiees": 2,
+   "soirees_publiees": 3,
    "activee_le": "2026-12-20"
   },
   {
@@ -5531,40 +5531,17 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
-   "soirees": 5,
-   "raison": "5 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2027-01-01T07:18:50.353Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 31.12",
-     "debut": "2026-12-31T18:00:00.000Z",
-     "lieu": "Aztek Ofc, Mandelieu-la-Napoule"
-    },
-    {
-     "nom": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
-     "debut": "2026-12-31T21:00:00.000Z",
-     "lieu": "Les Nuits Insolentes, Nice"
-    },
-    {
-     "nom": "31 · THE OTHER SIDE · NEW YEAR’S EVE · SKY CLUB",
-     "debut": "2026-12-31T22:00:00.000Z",
-     "lieu": "Casino de Beaulieu, Beaulieu-sur-Mer"
-    },
-    {
-     "nom": "Nouvel An : Je Dis Techno + After",
-     "debut": "2026-12-31T22:00:00.000Z",
-     "lieu": "Je Dis Techno, Nice"
-    },
-    {
-     "nom": "NYE 2027 - SPÉCIAL GUEST « DAVY »- OMA CLUB - 31.12",
-     "debut": "2026-12-31T22:30:00.000Z",
-     "lieu": "Oma Club, Nice"
-    }
-   ],
-   "soirees_publiees": 5,
-   "activee_le": "2026-12-22"
+   "exemples": [],
+   "soirees_publiees": 0,
+   "activee_le": "2026-12-22",
+   "pages": [
+    "https://lupop.fr/sortir/departement/alpes-maritimes/techno"
+   ]
   },
   {
    "url": "https://stop-solitude.fr/sorties/grasse/rencontre-entre-les-etablissements-scolaires-entreprises-2026-12-01-ece75a09",
@@ -5949,28 +5926,38 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
-   "soirees": 3,
-   "raison": "3 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-01T07:18:50.353Z",
+   "soirees": 9,
+   "raison": "9 soirée(s) future(s) dans la zone",
    "statut": "active",
    "exemples": [
     {
-     "nom": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
-     "debut": "2026-12-31T21:00:00.000Z",
-     "lieu": "Les Nuits Insolentes, Nice"
+     "nom": "MAAT CLUB NEW YEAR'S EVE AFTER CELEBRATION",
+     "debut": "2027-01-01T22:59:00.000Z",
+     "lieu": "Maat Club, Nice"
     },
     {
-     "nom": "Nouvel An : Je Dis Techno + After",
-     "debut": "2026-12-31T22:00:00.000Z",
-     "lieu": "Je Dis Techno, Nice"
+     "nom": "MOUSSAYON BALTAZART - Indie Dance / Pumping Tek / Tekno",
+     "debut": "2027-01-02T20:00:00.000Z",
+     "lieu": "L'Antre, Nice"
     },
     {
-     "nom": "NYE 2027 - SPÉCIAL GUEST « DAVY »- OMA CLUB - 31.12",
-     "debut": "2026-12-31T22:30:00.000Z",
-     "lieu": "Oma Club, Nice"
+     "nom": "LYLLIAN - Electro Dirty / Techno / Tribe",
+     "debut": "2027-01-03T04:00:00.000Z",
+     "lieu": "L'Antre, Nice"
+    },
+    {
+     "nom": "DJ K-NET - Techno Hypnotique",
+     "debut": "2027-01-09T04:00:00.000Z",
+     "lieu": "L'Antre, Nice"
+    },
+    {
+     "nom": "DJ K-NET - Techno Berlinoise",
+     "debut": "2027-01-10T04:00:00.000Z",
+     "lieu": "L'Antre, Nice"
     }
    ],
-   "soirees_publiees": 3,
+   "soirees_publiees": 8,
    "activee_le": "2026-12-23"
   },
   {
@@ -6009,9 +5996,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
-   "soirees": 15,
-   "raison": "15 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-01T07:18:50.353Z",
+   "soirees": 9,
+   "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
@@ -6020,32 +6007,32 @@
    "statut": "active",
    "exemples": [
     {
-     "nom": "Réveillon Live & DJ",
-     "debut": "2026-12-31T22:59:00.000Z",
+     "nom": "Club Francis Key",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "10 avenue Princesse Grace, Monaco"
+    },
+    {
+     "nom": "Concert : Los Liiiicos",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "Port Hercule – quai Albert Ier, Monaco"
+    },
+    {
+     "nom": "Saturday Night Fever avec DJ Kenzo",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "16 Rue de l'Abbaye, Nice"
+    },
+    {
+     "nom": "Showcase de LE CRIME au High",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "45 Promenade des Anglais 06200 Nice, Nice"
+    },
+    {
+     "nom": "Dernière soirée avant fermeture",
+     "debut": "2027-01-02T23:00:00.000Z",
      "lieu": "16 rue Benoit Bunico, Vieux Nice"
-    },
-    {
-     "nom": "2027 New Year Party",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice"
-    },
-    {
-     "nom": "New Year 2027 · High Club",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "45 Promenade des Anglais, Nice"
-    },
-    {
-     "nom": "Nouvel An : Je Dis Techno + After",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "8 Rue Sacha-Guitry, Nice"
-    },
-    {
-     "nom": "Soirée du Nouvel An 2027 à La Môme Monte-Carlo",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "Port Palace, Monaco"
     }
    ],
-   "soirees_publiees": 15,
+   "soirees_publiees": 9,
    "activee_le": "2026-12-23"
   },
   {
@@ -6059,20 +6046,17 @@
     "nom": "Clara Delorme",
     "poste": "Chef de pôle ingénieurs sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
-   "soirees": 1,
-   "raison": "1 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2027-01-01T07:18:50.353Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "HONEY CLUB - New Year Party",
-     "debut": "2026-12-31T22:00:00.000Z",
-     "lieu": "Honey Club, Antibes"
-    }
-   ],
-   "soirees_publiees": 1,
-   "activee_le": "2026-12-23"
+   "exemples": [],
+   "soirees_publiees": 0,
+   "activee_le": "2026-12-23",
+   "pages": [
+    "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing"
+   ]
   },
   {
    "url": "https://www.salsa06.com",
@@ -6086,21 +6070,11 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
-   "soirees": 6,
-   "raison": "6 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-01T07:18:50.353Z",
+   "soirees": 4,
+   "raison": "4 soirée(s) future(s) dans la zone",
    "statut": "active",
    "exemples": [
-    {
-     "nom": "Soirée Latino avec Fito & Latin Xperience - Réveillon 2027 · Fiesta Totale",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "Corsic'Havana, Villeneuve-Loubet"
-    },
-    {
-     "nom": "Réveillon Hollywood Night",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "SBK06 Latin Dance School, Antibes"
-    },
     {
      "nom": "Soirée Latino avec Fito & Latin Xperience",
      "debut": "2027-01-01T22:59:00.000Z",
@@ -6115,9 +6089,14 @@
      "nom": "Soirée Salsa Box avec Leonel",
      "debut": "2027-01-06T22:59:00.000Z",
      "lieu": "Corsic'Havana, Villeneuve-Loubet"
+    },
+    {
+     "nom": "Soirée 100% Salsa - guest Jacopo & Linda",
+     "debut": "2027-01-23T22:59:00.000Z",
+     "lieu": "Salsa Nice, Nice"
     }
    ],
-   "soirees_publiees": 2,
+   "soirees_publiees": 0,
    "activee_le": "2026-12-23"
   },
   {
@@ -6813,7 +6792,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 10,
    "raison": "10 soirée(s) future(s) dans la zone",
    "pages": [
@@ -6849,7 +6828,7 @@
      "lieu": "Nice, Nice"
     }
    ],
-   "soirees_publiees": 3,
+   "soirees_publiees": 4,
    "activee_le": "2026-12-30"
   },
   {
@@ -6886,7 +6865,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 9,
    "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
@@ -6921,7 +6900,7 @@
      "lieu": "Nice, Nice"
     }
    ],
-   "soirees_publiees": 4,
+   "soirees_publiees": 5,
    "activee_le": "2026-12-30"
   },
   {
@@ -6957,7 +6936,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -6992,7 +6971,7 @@
      "lieu": "Nice, Nice"
     }
    ],
-   "soirees_publiees": 1,
+   "soirees_publiees": 2,
    "activee_le": "2026-12-30"
   },
   {
@@ -7029,7 +7008,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7064,7 +7043,7 @@
      "lieu": "Nice, Nice"
     }
    ],
-   "soirees_publiees": 2,
+   "soirees_publiees": 3,
    "activee_le": "2026-12-30"
   },
   {
@@ -7099,7 +7078,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7134,7 +7113,7 @@
      "lieu": "Nice, Nice"
     }
    ],
-   "soirees_publiees": 2,
+   "soirees_publiees": 3,
    "activee_le": "2026-12-30"
   },
   {
@@ -7166,7 +7145,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 12,
    "raison": "12 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7202,7 +7181,7 @@
      "lieu": "Le Cannet, Le Cannet"
     }
    ],
-   "soirees_publiees": 4,
+   "soirees_publiees": 5,
    "activee_le": "2026-12-30"
   },
   {
@@ -7238,7 +7217,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 7,
    "raison": "7 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7273,7 +7252,7 @@
      "lieu": "Nice, Nice"
     }
    ],
-   "soirees_publiees": 2,
+   "soirees_publiees": 3,
    "activee_le": "2026-12-30"
   },
   {
@@ -7310,7 +7289,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 8,
    "raison": "8 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7346,7 +7325,7 @@
      "lieu": "Nice, Nice"
     }
    ],
-   "soirees_publiees": 3,
+   "soirees_publiees": 4,
    "activee_le": "2026-12-30"
   },
   {
@@ -7381,7 +7360,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
+   "teste_le": "2027-01-01T07:18:50.353Z",
    "soirees": 9,
    "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7416,7 +7395,7 @@
      "lieu": "Nice, Nice"
     }
    ],
-   "soirees_publiees": 2,
+   "soirees_publiees": 3,
    "activee_le": "2026-12-30"
   },
   {
@@ -7497,23 +7476,18 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
-   "soirees": 2,
-   "raison": "2 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-01T07:18:50.353Z",
+   "soirees": 1,
+   "raison": "1 soirée(s) future(s) dans la zone",
    "statut": "active",
    "exemples": [
-    {
-     "nom": "HONEY CLUB - New Year Party",
-     "debut": "2026-12-31T22:00:00.000Z",
-     "lieu": "Honey Club, Antibes"
-    },
     {
      "nom": "MOUSSAYON BALTAZART - Indie Dance / Pumping Tek / Tekno",
      "debut": "2027-01-02T20:00:00.000Z",
      "lieu": "L'Antre, Nice"
     }
    ],
-   "soirees_publiees": 2,
+   "soirees_publiees": 1,
    "activee_le": "2026-12-30"
   },
   {
@@ -7647,9 +7621,9 @@
     "poste": "Chef de pôle ingénieurs sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
-   "soirees": 15,
-   "raison": "15 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-01T07:18:50.353Z",
+   "soirees": 9,
+   "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau"
@@ -7657,32 +7631,32 @@
    "statut": "active",
    "exemples": [
     {
-     "nom": "Soirée du Nouvel An 2027 à La Môme Monte-Carlo",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "Port Palace, Monaco"
+     "nom": "Club Francis Key",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "10 avenue Princesse Grace, Monaco"
     },
     {
-     "nom": "Réveillon du Nouvel An : dîner 5 services & DJ set",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "6 quai Antoine Ier, Monaco"
+     "nom": "Concert : Los Liiiicos",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "Port Hercule – quai Albert Ier, Monaco"
     },
     {
-     "nom": "Réveillon Live & DJ",
-     "debut": "2026-12-31T22:59:00.000Z",
+     "nom": "Saturday Night Fever avec DJ Kenzo",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "16 Rue de l'Abbaye, Nice"
+    },
+    {
+     "nom": "Showcase de LE CRIME au High",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "45 Promenade des Anglais 06200 Nice, Nice"
+    },
+    {
+     "nom": "Dernière soirée avant fermeture",
+     "debut": "2027-01-02T23:00:00.000Z",
      "lieu": "16 rue Benoit Bunico, Vieux Nice"
-    },
-    {
-     "nom": "Soirée du 31 décembre au BDA Bar",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "13 Rue Cassini 06300 Nice, Nice"
-    },
-    {
-     "nom": "Eiffel Follie's - Soirée du Réveillon",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "45 A boulevard du Jardin Exotique, Monaco"
     }
    ],
-   "soirees_publiees": 15,
+   "soirees_publiees": 9,
    "activee_le": "2026-12-31"
   },
   {
@@ -7719,9 +7693,9 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
-   "soirees": 16,
-   "raison": "16 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-01T07:18:50.353Z",
+   "soirees": 10,
+   "raison": "10 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
@@ -7745,17 +7719,17 @@
      "lieu": "22 bis rue Benoît Bunico, Nice"
     },
     {
-     "nom": "Soirée du Nouvel An 2027 à La Môme Monte-Carlo",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "Port Palace, Monaco"
+     "nom": "Club Francis Key",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "10 avenue Princesse Grace, Monaco"
     },
     {
-     "nom": "Réveillon du Nouvel An : dîner 5 services & DJ set",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "6 quai Antoine Ier, Monaco"
+     "nom": "Saturday Night Fever avec DJ Kenzo",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "16 Rue de l'Abbaye, Nice"
     }
    ],
-   "soirees_publiees": 16,
+   "soirees_publiees": 10,
    "activee_le": "2026-12-31"
   },
   {
@@ -7769,9 +7743,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
-   "soirees": 18,
-   "raison": "18 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-01T07:18:50.353Z",
+   "soirees": 12,
+   "raison": "12 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
@@ -7795,17 +7769,17 @@
      "lieu": "Auditorium, Saint-Paul-de-Vence"
     },
     {
-     "nom": "Soirée du Nouvel An 2027 à La Môme Monte-Carlo",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "Port Palace, Monaco"
+     "nom": "Club Francis Key",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "10 avenue Princesse Grace, Monaco"
     },
     {
-     "nom": "Réveillon du Nouvel An : dîner 5 services & DJ set",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "6 quai Antoine Ier, Monaco"
+     "nom": "Concert : Los Liiiicos",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "Port Hercule – quai Albert Ier, Monaco"
     }
    ],
-   "soirees_publiees": 15,
+   "soirees_publiees": 12,
    "activee_le": "2026-12-31"
   },
   {
@@ -7837,9 +7811,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-31T13:15:08.997Z",
-   "soirees": 16,
-   "raison": "16 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-01T07:18:50.353Z",
+   "soirees": 10,
+   "raison": "10 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
@@ -7853,27 +7827,27 @@
      "lieu": "Salle Espélidou – Route des Moulins de Paillas, Gassin"
     },
     {
-     "nom": "Soirée du Nouvel An 2027 à La Môme Monte-Carlo",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "Port Palace, Monaco"
+     "nom": "Club Francis Key",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "10 avenue Princesse Grace, Monaco"
     },
     {
-     "nom": "Réveillon du Nouvel An : dîner 5 services & DJ set",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "6 quai Antoine Ier, Monaco"
+     "nom": "Concert : Los Liiiicos",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "Port Hercule – quai Albert Ier, Monaco"
     },
     {
-     "nom": "Réveillon Live & DJ",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "16 rue Benoit Bunico, Vieux Nice"
+     "nom": "Saturday Night Fever avec DJ Kenzo",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "16 Rue de l'Abbaye, Nice"
     },
     {
-     "nom": "Soirée du 31 décembre au BDA Bar",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "13 Rue Cassini 06300 Nice, Nice"
+     "nom": "Showcase de LE CRIME au High",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "45 Promenade des Anglais 06200 Nice, Nice"
     }
    ],
-   "soirees_publiees": 15,
+   "soirees_publiees": 10,
    "activee_le": "2026-12-31"
   },
   {
@@ -8346,18 +8320,31 @@
    "pistes_trouvees": 5,
    "requetes": 0,
    "exclues_mentions": 0
+  },
+  {
+   "le": "2027-01-01T07:18:50.353Z",
+   "testes": 25,
+   "nouvelles": 0,
+   "activees": 0,
+   "rejetees": 0,
+   "a_retester": 4,
+   "soirees_en_plus": 144,
+   "sites_explores": 6,
+   "pistes_trouvees": 2,
+   "requetes": 3,
+   "exclues_mentions": 0
   }
  ],
  "tour": 339,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-31T13:15:08.997Z",
+ "maj": "2027-01-01T07:18:50.353Z",
  "resume": {
   "actives": 21,
   "rejetees": 309,
   "a_retester": 10,
-  "candidats_restants": 29,
-  "pistes_en_attente": 33,
-  "recherches_restantes": 270,
+  "candidats_restants": 45,
+  "pistes_en_attente": 35,
+  "recherches_restantes": 231,
   "exclues_mentions": 0,
   "ingenieurs": [
    "Clara Delorme",
@@ -8599,8 +8586,26 @@
    "type": "page-voisine",
    "depuis": "https://beehiveevents.app/fr/evenements/saint-tropez",
    "trouvee_le": "2026-12-31"
+  },
+  {
+   "url": "https://www.hotel-lareserve.com/",
+   "nom": "Hôtel La Réserve, Saint-Jean-de-Luz",
+   "type": "lien-billetterie",
+   "depuis": "https://www.lescavesduroy.com",
+   "trouvee_le": "2027-01-01"
+  },
+  {
+   "url": "https://www.billetweb.fr/en-attendant-le-divorce-marions-nous9",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "depuis": "https://www.le-mensuel.com/agenda/hyeres",
+   "trouvee_le": "2027-01-01"
   }
  ],
- "recherches": {},
- "curseur_liens": 24
+ "recherches": {
+  "soirée techno Nice": "2027-01-01",
+  "soirée techno Cannes": "2027-01-01",
+  "soirée techno Antibes": "2027-01-01"
+ },
+ "curseur_liens": 30
 }

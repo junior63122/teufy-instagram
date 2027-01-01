@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-31T13:17:20.907Z",
+ "maj": "2027-01-01T07:21:38.935Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 12
+   "evenements": 8
   },
   {
    "source": "openagenda",
@@ -11,8 +11,8 @@
   }
  ],
  "par_rubrique": {
-  "occitanie": 7,
-  "france": 5
+  "occitanie": 4,
+  "france": 4
  },
  "evenements": [
   {
@@ -34,49 +34,6 @@
     "CulturalEvent"
    ],
    "description": "JEUDI 21 JANVIER | ÉMERGENCE\r\n\r\n2 place Claude Nougaro – Montauban\r\n\r\nOuverture des portes 18H avec Happy Hour – Concert Debout / Assis • Placement libre – Possibilité de restauration Food-truck\r\nEntrée gratuite (pas de réservation) / Concert 19h15",
-   "popularite": null
-  },
-  {
-   "source": "datatourisme",
-   "name": "LE KALINKA FÊTE 2027",
-   "start": "2026-12-31T20:00:00.000Z",
-   "end": "2027-01-01T02:00:00.000Z",
-   "venue": "LE KALINKA",
-   "city": "Toulouse",
-   "address": "10 Rue des Teinturiers, 31300, Toulouse",
-   "lat": 43.5968761,
-   "lng": 1.434394,
-   "url": "https://www.facebook.com/lekalinka/",
-   "image": "",
-   "price": 160,
-   "tags": [
-    "SocialEvent",
-    "CulturalEvent",
-    "LocalAnimation",
-    "ShowEvent"
-   ],
-   "description": "Une soirée de réveillon jusqu’au bout de la nuit, un spectacle inédit, une décoration travaillée et un menu d’exception pour démarrer la nouvelle année en beauté !",
-   "popularite": null
-  },
-  {
-   "source": "datatourisme",
-   "name": "RÉVEILLON DU NOUVEL AN AU BIKINI",
-   "start": "2026-12-31T22:00:00.000Z",
-   "end": "2027-01-01T04:30:00.000Z",
-   "venue": "Parc Technologique du Canal",
-   "city": "Toulouse",
-   "address": "LE BIKINI, 31000, Toulouse",
-   "lat": 43.5482529,
-   "lng": 1.48537968,
-   "url": "https://lebikini.com/2026/12/31/reveillon-44-ans-de-musique-au-bikini",
-   "image": "",
-   "price": 20.5,
-   "tags": [
-    "MusicEvent",
-    "Concert",
-    "CulturalEvent"
-   ],
-   "description": "Venez fêter le réveillon au Bikini avec un mix pop/rock/électro/new-wave des années 70 aux années 2010 !",
    "popularite": null
   },
   {
@@ -144,26 +101,6 @@
   },
   {
    "source": "datatourisme",
-   "name": "SPECTACLES LES OISEAUX DE NUITS",
-   "start": "2026-12-31T19:30:00.000Z",
-   "end": "2026-12-31T21:00:00.000Z",
-   "venue": "",
-   "city": "Canet-en-Roussillon",
-   "address": "Ave de la Méditerranée ( Ramblas), 66140, Canet-en-Roussillon",
-   "lat": null,
-   "lng": null,
-   "url": "",
-   "image": "https://cdt66.media.tourinsoft.eu/upload/Bando-oisequx-de-nuit.jpg",
-   "price": null,
-   "tags": [
-    "CulturalEvent",
-    "ShowEvent"
-   ],
-   "description": "✨Le 31 décembre, rendez-vous sur les Ramblas pour débuter votre soirée de réveillon sous le signe de la fête, du glamour et de l’émerveillement avec le spectacle « Les Oiseaux de Nuit » !🌙🎭",
-   "popularite": null
-  },
-  {
-   "source": "datatourisme",
    "name": "Brahim Samba",
    "start": "2027-01-08T19:30:00.000Z",
    "end": "2027-01-08T22:30:00.000Z",
@@ -219,23 +156,6 @@
    "price": null,
    "tags": [],
    "description": "Bal Electro-Trad organisé par Aix Balèti gratuit pour le monde étudiant, afin de faire découvrir les musiques et les danses trad au plus grand nombre au cœur du campus universitaire.",
-   "popularite": null
-  },
-  {
-   "source": "datatourisme",
-   "name": "Dîner concert de la Saint-Sylvestre",
-   "start": "2026-12-31T18:30:00.000Z",
-   "end": "2027-01-01T00:30:00.000Z",
-   "venue": "Latté",
-   "city": "Marseille 2e Arrondissement",
-   "address": "16 Rue De l'Evêché, 13002, Marseille 2e Arrondissement",
-   "lat": 43.298176,
-   "lng": 5.365987,
-   "url": "",
-   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/43/24/43980843.jpg",
-   "price": 15,
-   "tags": [],
-   "description": "Et si vous terminiez l'année autour d'une belle table avant de la commencer sur la piste de danse ?",
    "popularite": null
   },
   {

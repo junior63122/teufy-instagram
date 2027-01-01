@@ -1,5 +1,5 @@
 {
- "le": "2026-12-31T13:09:12.868Z",
+ "le": "2027-01-01T07:13:08.537Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -144,42 +144,42 @@
   },
   "https://www.bizouk.com/": {
    "http": 200,
-   "soirees": 1,
+   "soirees": 2,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://www.bizouk.com/?region=provence-alpes-cote-d-azur": {
    "http": 200,
-   "soirees": 8,
+   "soirees": 7,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 26,
+   "soirees": 23,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 14,
+   "soirees": 22,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
-   "http": 502,
-   "soirees": 0,
+   "http": 200,
+   "soirees": 17,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
    "http": 200,
-   "soirees": 13,
+   "soirees": 12,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 15,
+   "soirees": 14,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
    "http": 200,
-   "soirees": 23,
+   "soirees": 17,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/saint-tropez/parties": {
@@ -189,12 +189,12 @@
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 15,
+   "soirees": 13,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
    "http": 200,
-   "soirees": 2
+   "soirees": 1
   },
   "https://xceed.me/fr/cannes/events": {
    "http": 200,
@@ -202,15 +202,15 @@
   },
   "https://xceed.me/fr/monaco/events": {
    "http": 200,
-   "soirees": 1
+   "soirees": 0
   },
   "https://xceed.me/fr/nice/venue/high-club": {
    "http": 200,
-   "soirees": 2
+   "soirees": 1
   },
   "https://xceed.me/fr/monaco/venue/twiga-monte-carlo": {
    "http": 200,
-   "soirees": 1
+   "soirees": 0
   },
   "https://xceed.me/fr/monaco/venue/lillys-club-monte-carlo": {
    "http": 200,
@@ -231,7 +231,7 @@
   },
   "https://zenith-toulon.com/": {
    "http": 200,
-   "soirees": 64,
+   "soirees": 63,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://tandem83.com/programmation/": {
@@ -245,7 +245,9 @@
    "mesure": "fiches de soirées de la Côte"
   },
   "https://www.panda-events.com/agenda/": {
-   "erreur": "fetch failed"
+   "http": 200,
+   "soirees": 17,
+   "mesure": "fiches de soirées de la Côte"
   },
   "https://www.explorenicecotedazur.com/evenements/agenda-de-tous-les-evenements/": {
    "http": 200,
@@ -254,51 +256,32 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-31T07:28:04.295Z",
-  "lus": 41,
+  "maj": "2026-12-31T21:17:28.224Z",
+  "lus": 42,
   "avec_soirees": 1,
   "total": 52
  },
  "donnees": {
-  "semaine": 118,
-  "sans_heure": 11,
-  "sans_prix": 39,
-  "sans_affiche": 28,
-  "sans_billetterie": 6,
+  "semaine": 32,
+  "sans_heure": 9,
+  "sans_prix": 16,
+  "sans_affiche": 14,
+  "sans_billetterie": 1,
   "par_ville": {
-   "Cannes": 12,
-   "Toulon": 13,
-   "Monaco": 9,
-   "Nice": 49,
-   "Hyères": 2,
-   "Fréjus": 5,
+   "Cannes": 2,
+   "Nice": 20,
+   "Fréjus": 2,
+   "Toulon": 4,
    "Paris": 1,
-   "Mandelieu-la-Napoule": 4,
-   "Mougins": 1,
-   "Roquebrune-sur-Argens": 1,
-   "Valberg": 1,
-   "Carqueiranne": 1,
-   "Six-Fours-les-Plages": 1,
-   "La Garde": 3,
-   "La Seyne-sur-Mer": 1,
-   "Tourrette-Levens": 1,
-   "Juan-les-Pins": 1,
-   "Le Plan-de-la-Tour": 1,
-   "Beaulieu-sur-Mer": 2,
-   "Grasse": 1,
+   "Mandelieu-la-Napoule": 1,
    "Bandol": 1,
-   "Saint-Raphaël": 1,
-   "Puget-sur-Argens": 1,
-   "Draguignan": 1,
-   "Montpellier": 1,
-   "Saint-Tropez": 2,
-   "Biot": 1
+   "Montpellier": 1
   }
  },
  "images": {
-  "total": 143,
-  "sans_image": 30,
-  "dans_7_jours": 10
+  "total": 130,
+  "sans_image": 27,
+  "dans_7_jours": 8
  },
  "sites_lieux": {
   "verifies": 276,
@@ -308,11 +291,15 @@
  "alertes": [
   {
    "sujet": "Sources",
-   "detail": "19 source(s) sans soirée lue : https://shotgun.live/fr/cities/nice (429) ; https://www.eventbrite.fr/d/france--nice/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/parties/ (405) ; https://www.eventbrite.fr/d/france--cannes/parties/ (405) ; https://www.eventbrite.fr/d/france--antibes/nightlife/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/nightlife/ (405) ; https://www.eventbrite.fr/d/france--toulon/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/music--events/ (405) ; https://www.eventbrite.fr/d/france--cannes/music--events/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/music--events/ (405) ; https://www.eventbrite.fr/d/france--saint-tropez/events/ (405) ; https://www.eventbrite.fr/d/france--frejus/events/ (405) ; https://www.eventbrite.fr/d/france--toulon/music--events/ (405) ; https://allevents.in/antibes/parties (502) ; https://xceed.me/fr/cannes/events (200) ; https://xceed.me/f"
+   "detail": "19 source(s) sans soirée lue : https://shotgun.live/fr/cities/nice (429) ; https://www.eventbrite.fr/d/france--nice/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/parties/ (405) ; https://www.eventbrite.fr/d/france--cannes/parties/ (405) ; https://www.eventbrite.fr/d/france--antibes/nightlife/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/nightlife/ (405) ; https://www.eventbrite.fr/d/france--toulon/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/music--events/ (405) ; https://www.eventbrite.fr/d/france--cannes/music--events/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/music--events/ (405) ; https://www.eventbrite.fr/d/france--saint-tropez/events/ (405) ; https://www.eventbrite.fr/d/france--frejus/events/ (405) ; https://www.eventbrite.fr/d/france--toulon/music--events/ (405) ; https://xceed.me/fr/cannes/events (200) ; https://xceed.me/fr/monaco/events (200) ; https://xceed.me/fr/m"
+  },
+  {
+   "sujet": "Soirées",
+   "detail": "seulement 32 soirée(s) dans les 7 prochains jours : sources à renforcer."
   },
   {
    "sujet": "Images",
-   "detail": "10 soirée(s) des 7 prochains jours sans affiche ni photo : Réveillon de la Saint Sylvestre (Front de neige du Garibeuil, 2026-12-31) ; Réveillon 2026 – FENUA FOOD (FENUA FOOD By Te Aki, 2026-12-31) ; Réveillon du Nouvel An (Magnolia Café, 2026-12-31) ; Réveillon du Nouvel An au Port Hercule (Port Hercule, 2026-12-31) ; Happy New Year (Les Incompris, 2026-12-31) ; La Mescla 2027 - Le 31 En Lieu Secret (Lieu secret, 2026-12-31) ; Réveillon du Nouvel An : dîner 5 services & DJ set (6 quai Antoine Ier, 2026-12-31) ; Soirée du 31 décembre au BDA Bar (13 Rue Cassini 06300 Nice, 2026-12-31) ; Flower Power · Nouvel An (Podium Bistrot Festif, 2026-12-31) ; DAY ONE - Maison Albar - Le Victoria (Maison Albar – Le Victoria, 2027-01-01)"
+   "detail": "8 soirée(s) des 7 prochains jours sans affiche ni photo : Fābŭla (Fort Napoléon, 2026-12-31) ; Réveillon du Nouvel An au Port Hercule (Port Hercule, 2026-12-31) ; Happy New Year (Les Incompris, 2026-12-31) ; La Mescla 2027 - Le 31 En Lieu Secret (Lieu secret, 2026-12-31) ; Réveillon du Nouvel An : dîner 5 services & DJ set (6 quai Antoine Ier, 2026-12-31) ; Flower Power · Nouvel An (Podium Bistrot Festif, 2026-12-31) ; DAY ONE - Maison Albar - Le Victoria (Maison Albar – Le Victoria, 2027-01-01) ; RFM PARTY 80 - LES 20 ANS ! (Zénith de Toulon, 2027-01-07)"
   },
   {
    "sujet": "Relecture",
@@ -320,7 +307,7 @@
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-31T13:15:08.997Z",
+  "maj": "2027-01-01T07:18:50.353Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
@@ -335,47 +322,47 @@
     "nom": "Agenda Hyères : sorties, concerts, spectacles et événements | Le Mensuel",
     "type": "recherche-web",
     "soirees": 6,
-    "soirees_publiees": 2,
+    "soirees_publiees": 3,
     "trouvee_par": "Hugo Mercadier"
    },
    {
     "url": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
     "nom": "Les meilleures soirées techno de décembre 2026 dans les Alpes-Maritimes",
     "type": "recherche-web",
-    "soirees": 5,
-    "soirees_publiees": 5,
+    "soirees": 0,
+    "soirees_publiees": 0,
     "trouvee_par": "Kylian Brémond"
    },
    {
     "url": "https://lupop.fr/sortir/nice/techno",
     "nom": "Les meilleures soirées techno à Nice en décembre 2026",
     "type": "recherche-web",
-    "soirees": 3,
-    "soirees_publiees": 3,
+    "soirees": 9,
+    "soirees_publiees": 8,
     "trouvee_par": "Kylian Brémond"
    },
    {
     "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
     "nom": "Que faire à Nice en décembre 2026 ? | BeeHive",
     "type": "recherche-web",
-    "soirees": 15,
-    "soirees_publiees": 15,
+    "soirees": 9,
+    "soirees_publiees": 9,
     "trouvee_par": "Bilal Haddouche"
    },
    {
     "url": "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing",
     "nom": "Les meilleures soirées en club de décembre 2026 dans les Alpes-Maritimes",
     "type": "recherche-web",
-    "soirees": 1,
-    "soirees_publiees": 1,
+    "soirees": 0,
+    "soirees_publiees": 0,
     "trouvee_par": "Clara Delorme"
    },
    {
     "url": "https://www.salsa06.com",
     "nom": "Salsa 06 | Soirées Salsa Bachata Kizomba sur la Côte d'Azur (06)",
     "type": "recherche-web",
-    "soirees": 6,
-    "soirees_publiees": 2,
+    "soirees": 4,
+    "soirees_publiees": 0,
     "trouvee_par": "Hugo Mercadier"
    },
    {
@@ -383,7 +370,7 @@
     "nom": "Cagnes-sur-Mer",
     "type": "page-voisine",
     "soirees": 10,
-    "soirees_publiees": 3,
+    "soirees_publiees": 4,
     "trouvee_par": "Kylian Brémond"
    },
    {
@@ -391,7 +378,7 @@
     "nom": "Cannes",
     "type": "page-voisine",
     "soirees": 9,
-    "soirees_publiees": 4,
+    "soirees_publiees": 5,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -399,7 +386,7 @@
     "nom": "Carros",
     "type": "page-voisine",
     "soirees": 6,
-    "soirees_publiees": 1,
+    "soirees_publiees": 2,
     "trouvee_par": "Hugo Mercadier"
    },
    {
@@ -407,7 +394,7 @@
     "nom": "Fréjus",
     "type": "page-voisine",
     "soirees": 6,
-    "soirees_publiees": 2,
+    "soirees_publiees": 3,
     "trouvee_par": "Kylian Brémond"
    },
    {
@@ -415,7 +402,7 @@
     "nom": "Grasse",
     "type": "page-voisine",
     "soirees": 6,
-    "soirees_publiees": 2,
+    "soirees_publiees": 3,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -423,7 +410,7 @@
     "nom": "Le Cannet",
     "type": "page-voisine",
     "soirees": 12,
-    "soirees_publiees": 4,
+    "soirees_publiees": 5,
     "trouvee_par": "Hugo Mercadier"
    },
    {
@@ -431,7 +418,7 @@
     "nom": "Nice",
     "type": "page-voisine",
     "soirees": 7,
-    "soirees_publiees": 2,
+    "soirees_publiees": 3,
     "trouvee_par": "Kylian Brémond"
    },
    {
@@ -439,7 +426,7 @@
     "nom": "Sainte-Maxime",
     "type": "page-voisine",
     "soirees": 8,
-    "soirees_publiees": 3,
+    "soirees_publiees": 4,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -447,55 +434,55 @@
     "nom": "Toulon",
     "type": "page-voisine",
     "soirees": 9,
-    "soirees_publiees": 2,
+    "soirees_publiees": 3,
     "trouvee_par": "Hugo Mercadier"
    },
    {
     "url": "https://lupop.fr/sortir/nice",
     "nom": "Nice",
     "type": "page-voisine",
-    "soirees": 2,
-    "soirees_publiees": 2,
+    "soirees": 1,
+    "soirees_publiees": 1,
     "trouvee_par": "Bilal Haddouche"
    },
    {
     "url": "https://beehiveevents.app/fr/evenements/nice",
     "nom": "Nice",
     "type": "page-voisine",
-    "soirees": 15,
-    "soirees_publiees": 15,
+    "soirees": 9,
+    "soirees_publiees": 9,
     "trouvee_par": "Clara Delorme"
    },
    {
     "url": "https://beehiveevents.app/fr/evenements/nice/musique-concerts",
     "nom": "Musique &amp; concerts",
     "type": "page-voisine",
-    "soirees": 16,
-    "soirees_publiees": 16,
+    "soirees": 10,
+    "soirees_publiees": 10,
     "trouvee_par": "Sarah Benali"
    },
    {
     "url": "https://beehiveevents.app/fr/evenements/cannes",
     "nom": "Cannes",
     "type": "page-voisine",
-    "soirees": 18,
-    "soirees_publiees": 15,
+    "soirees": 12,
+    "soirees_publiees": 12,
     "trouvee_par": "Kylian Brémond"
    },
    {
     "url": "https://beehiveevents.app/fr/evenements/saint-tropez",
     "nom": "Saint-Tropez",
     "type": "page-voisine",
-    "soirees": 16,
-    "soirees_publiees": 15,
+    "soirees": 10,
+    "soirees_publiees": 10,
     "trouvee_par": "Bilal Haddouche"
    }
   ],
   "rejetees": 309,
   "a_retester": 10,
-  "candidats_restants": 29,
-  "pistes_en_attente": 33,
-  "recherches_restantes": 270,
+  "candidats_restants": 45,
+  "pistes_en_attente": 35,
+  "recherches_restantes": 231,
   "exclues_mentions": 0,
   "ingenieurs": [
    "Clara Delorme",
@@ -506,26 +493,26 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-31T13:15:08.997Z",
+   "le": "2027-01-01T07:18:50.353Z",
    "testes": 25,
-   "nouvelles": 6,
-   "activees": 2,
-   "rejetees": 3,
-   "a_retester": 1,
-   "soirees_en_plus": 177,
+   "nouvelles": 0,
+   "activees": 0,
+   "rejetees": 0,
+   "a_retester": 4,
+   "soirees_en_plus": 144,
    "sites_explores": 6,
-   "pistes_trouvees": 5,
-   "requetes": 0,
+   "pistes_trouvees": 2,
+   "requetes": 3,
    "exclues_mentions": 0
   }
  },
  "relecture": {
-  "maj": "2026-12-31T13:16:19.009Z",
-  "soirees_a_venir": 145,
-  "relues_ce_passage": 29,
+  "maj": "2027-01-01T07:20:28.631Z",
+  "soirees_a_venir": 59,
+  "relues_ce_passage": 13,
   "soirees": {
-   "source_illisible": 153,
-   "confirmee": 36,
+   "source_illisible": 150,
+   "confirmee": 39,
    "non_confirmee": 2,
    "contredite": 5,
    "corrigee": 1
@@ -536,10 +523,10 @@
    "confirmee": 1
   },
   "manquants": {
-   "prix": 70,
-   "billetterie": 52,
-   "affiche": 41,
-   "heure": 29
+   "affiche": 23,
+   "billetterie": 25,
+   "prix": 37,
+   "heure": 21
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -621,225 +608,135 @@
   ],
   "infos_manquantes": [
    {
-    "nom": "New Year’s Eve x Nayaclub Cannes",
-    "jour": "2026-12-31",
-    "lieu": "15 Rue des Frères Pradignac, Cannes",
+    "nom": "Brunch festif",
+    "jour": "2027-01-01",
+    "lieu": "Mama Claus, Nice",
     "manque": [
-     "prix",
+     "affiche",
      "billetterie"
     ]
    },
    {
-    "nom": "Réveillon de la Saint Sylvestre",
-    "jour": "2026-12-31",
-    "lieu": "Front de neige du Garibeuil, Valberg",
+    "nom": "Tantrüm Riviera X Playa Chica — New Year's Day",
+    "jour": "2027-01-01",
+    "lieu": "Playa Chica, Mandelieu-la-Napoule",
     "manque": [
      "prix"
     ]
    },
    {
-    "nom": "New Year's Eve Party au Blue Gin",
-    "jour": "2026-12-31",
-    "lieu": "Blue Gin – Monte-Carlo Bay Hotel & Resort, Monaco",
+    "nom": "New Year’s Eve 2026/2027 – Kosma Club",
+    "jour": "2027-01-01",
+    "lieu": "Le Kosma, Nice",
+    "manque": [
+     "heure",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Keen V",
+    "jour": "2027-01-01",
+    "lieu": "Zénith de Toulon, Toulon",
+    "manque": [
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Rooftop New Year",
+    "jour": "2027-01-01",
+    "lieu": "Victoria Maison Albar, Nice",
     "manque": [
      "prix"
     ]
    },
    {
-    "nom": "Grande Soirée du Nouvel An 2027 à Fréjus",
-    "jour": "2026-12-31",
-    "lieu": "Place Jean Camille Formigé, Fréjus",
-    "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Réveillon du Nouvel An",
-    "jour": "2026-12-31",
-    "lieu": "Magnolia Café, Nice",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "The Last Ink — New Year's Eve",
-    "jour": "2026-12-31",
-    "lieu": "La Petite Garçonnière Tattoo, Nice",
-    "manque": [
-     "affiche"
-    ]
-   },
-   {
-    "nom": "Le Réveillon du Bar Éphémère",
-    "jour": "2026-12-31",
-    "lieu": "Auberge TAO, Biot",
-    "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Soirée Latino avec Fito & Latin Xperience - Réveillon 2027 · Fiesta Totale",
-    "jour": "2026-12-31",
-    "lieu": "Corsic'Havana, Villeneuve-Loubet",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Le nouvel an des Frenchy",
-    "jour": "2026-12-31",
-    "lieu": "Salons VIP Est – Stade Allianz Riviera, Nice",
-    "manque": [
-     "prix"
-    ]
-   },
-   {
-    "nom": "Nameless LIVE",
-    "jour": "2026-12-31",
-    "lieu": "O'Sullivan Mandelieu, Nice",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "NEW YEAR'S EVE - La compil' Hits 90s 2000s",
-    "jour": "2026-12-31",
-    "lieu": "Hyatt Regency Palais de la Méditerranée, Nice",
-    "manque": [
-     "prix"
-    ]
-   },
-   {
-    "nom": "Barracuda New Year Party 2027",
-    "jour": "2026-12-31",
-    "lieu": "Carré d’Or, Cannes",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Nouvel An au Cafetoulonnais",
-    "jour": "2026-12-31",
-    "lieu": "Cafetoulonnais, Toulon",
+    "nom": "MÊME PAS CAP !",
+    "jour": "2027-01-01",
+    "lieu": "CALYPSO, Fréjus",
     "manque": [
      "affiche",
      "billetterie"
     ]
    },
    {
-    "nom": "Journée de l’An 2027",
-    "jour": "2026-12-31",
-    "lieu": "Town, Nice",
-    "manque": [
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Dîner Caribéen du Réveillon",
-    "jour": "2026-12-31",
-    "lieu": "3261 avenue de la Résistance, Toulon",
-    "manque": [
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Nouvel An Mama Shelter Nice",
-    "jour": "2026-12-31",
+    "nom": "Mama Shelter DJ Set",
+    "jour": "2027-01-01",
     "lieu": "Mama Shelter Nice, Nice",
     "manque": [
      "prix",
+     "affiche",
      "billetterie"
     ]
    },
    {
-    "nom": "New Year’s Eve at DIVA",
-    "jour": "2026-12-31",
-    "lieu": "DIVA, Nice",
+    "nom": "Club Francis Key",
+    "jour": "2027-01-01",
+    "lieu": "10 avenue Princesse Grace, Monaco",
     "manque": [
+     "heure",
+     "prix"
+    ]
+   },
+   {
+    "nom": "Soirée Latino avec Fito & Latin Xperience",
+    "jour": "2027-01-01",
+    "lieu": "Corsic'Havana, Villeneuve-Loubet",
+    "manque": [
+     "heure",
      "prix",
      "affiche",
      "billetterie"
     ]
    },
    {
-    "nom": "New Year's Eve : Prohibition Edition",
-    "jour": "2026-12-31",
-    "lieu": "Casino de Beaulieu, Beaulieu-sur-Mer",
+    "nom": "Maat Club New Year's Eve After Celebration",
+    "jour": "2027-01-01",
+    "lieu": "MAAT Club, Nice",
     "manque": [
-     "affiche"
+     "heure"
     ]
    },
    {
-    "nom": "Réveillon Place de l'Équerre",
-    "jour": "2026-12-31",
-    "lieu": "Place de l'Équerre, Toulon",
+    "nom": "REF Festival 2027",
+    "jour": "2027-01-01",
+    "lieu": "Théâtre de Verdure (Parc Phoenix), Nice",
     "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "RÉVEILLON 2027 – Dîner Royal & Soirée Orientale",
-    "jour": "2026-12-31",
-    "lieu": "90 Rue de l'Industrie, Fréjus",
-    "manque": [
+     "heure",
      "prix",
      "affiche"
     ]
    },
    {
-    "nom": "Tropicalia Amazónico – Réveillon du Nouvel An 2027",
-    "jour": "2026-12-31",
-    "lieu": "Amazónico Monte-Carlo, Monaco",
+    "nom": "BOKA Club Showcase – Wilson + DJ Badberone",
+    "jour": "2027-01-01",
+    "lieu": "Boka Club, Toulon",
+    "manque": [
+     "heure",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Girls Night Bringue",
+    "jour": "2027-01-01",
+    "lieu": "Bringue, Nice",
+    "manque": [
+     "heure",
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Soirées DJ du Village de Noël de Bandol",
+    "jour": "2027-01-02",
+    "lieu": "Quai Charles de Gaulle, Bandol",
     "manque": [
      "prix"
     ]
    },
    {
-    "nom": "Nouvel An Saint-Sylvestre au Zelli's Club / AREV Saint-Tropez",
-    "jour": "2026-12-31",
-    "lieu": "AREV Saint-Tropez, Saint-Tropez",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "NYE Trafalbar",
-    "jour": "2026-12-31",
-    "lieu": "3 Rue Barillerie, Nice",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Blakeys – Set spécial de fin d'année",
-    "jour": "2026-12-31",
-    "lieu": "Nice (lieu à préciser), Nice",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Closing Season Club Sonore",
-    "jour": "2026-12-31",
-    "lieu": "Club Sonore, Nice",
-    "manque": [
-     "prix"
-    ]
-   },
-   {
-    "nom": "Nouvel An Cannes 2027",
-    "jour": "2026-12-31",
+    "nom": "Do Brasil by TweltyProd",
+    "jour": "2027-01-02",
     "lieu": "Gare Maritime de Cannes, Cannes",
     "manque": [
      "affiche",
@@ -847,113 +744,108 @@
     ]
    },
    {
-    "nom": "DAMN PEACH x NOUVEL AN BARILLON",
-    "jour": "2026-12-31",
-    "lieu": "87 rue Muiron, Toulon",
+    "nom": "Coup Canon",
+    "jour": "2027-01-02",
+    "lieu": "3 Rue Barillerie, Nice",
     "manque": [
      "prix",
+     "affiche",
      "billetterie"
     ]
    },
    {
-    "nom": "Réveillon au Barathym - Happy New Year 2027",
-    "jour": "2026-12-31",
-    "lieu": "Le Barathym, Toulon",
-    "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Le Nouvel An de Ginger & Misstik x Pamela’s Restaurant",
-    "jour": "2026-12-31",
-    "lieu": "Pamela's, Nice",
-    "manque": [
-     "affiche"
-    ]
-   },
-   {
-    "nom": "Réveillon et DJ set Place du Casino",
-    "jour": "2026-12-31",
-    "lieu": "Place du Casino, Monaco",
+    "nom": "MOUSSAYON BALTAZART - Indie Dance / Pumping Tek / Tekno",
+    "jour": "2027-01-02",
+    "lieu": "L'Antre, Nice",
     "manque": [
      "prix"
     ]
    },
    {
-    "nom": "Le Nouvel An au Sheraton",
-    "jour": "2026-12-31",
-    "lieu": "Sheraton Nice, Nice",
-    "manque": [
-     "prix",
-     "affiche"
-    ]
-   },
-   {
-    "nom": "Happy New Year",
-    "jour": "2026-12-31",
-    "lieu": "Les Incompris, Menton",
-    "manque": [
-     "prix",
-     "affiche"
-    ]
-   },
-   {
-    "nom": "Ange ou Démon ? Nouvel An 2026 au Bal Pop'",
-    "jour": "2026-12-31",
-    "lieu": "Le Bal Pop', Toulon",
-    "manque": [
-     "affiche"
-    ]
-   },
-   {
-    "nom": "Réveillon du Nouvel An 2027 – Calypso Frejus",
-    "jour": "2026-12-31",
+    "nom": "PILOU PILOU CLUB",
+    "jour": "2027-01-02",
     "lieu": "CALYPSO, Fréjus",
     "manque": [
      "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Nouvel An Naya Club Cannes",
-    "jour": "2026-12-31",
-    "lieu": "Naya Club Cannes, Cannes",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Happy New Year",
-    "jour": "2026-12-31",
-    "lieu": "Naho, La Garde",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Naho Club New Year’s Eve Party",
-    "jour": "2026-12-31",
-    "lieu": "116 Av. de Digne, La Garde",
-    "manque": [
-     "prix",
      "affiche",
      "billetterie"
     ]
    },
    {
-    "nom": "Réveillon Live & DJ",
-    "jour": "2026-12-31",
-    "lieu": "16 rue Benoit Bunico, Vieux Nice",
+    "nom": "Mojito DJ Set",
+    "jour": "2027-01-02",
+    "lieu": "Le Barathym, Toulon",
     "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Back To 2000 At Oma - By Made",
+    "jour": "2027-01-02",
+    "lieu": "OMA, Nice",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "LE CRIME TICKETS HIGH CLUB",
+    "jour": "2027-01-02",
+    "lieu": "High Club, Nice",
+    "manque": [
+     "heure"
+    ]
+   },
+   {
+    "nom": "Concert : Los Liiiicos",
+    "jour": "2027-01-02",
+    "lieu": "Port Hercule, Monaco",
+    "manque": [
+     "heure",
      "prix"
     ]
    },
    {
-    "nom": "Barrel Pub New Year Party",
-    "jour": "2026-12-31",
-    "lieu": "Barrel Pub, Cannes",
+    "nom": "Saturday Night Fever avec DJ Kenzo",
+    "jour": "2027-01-02",
+    "lieu": "16 Rue de l'Abbaye, Nice",
+    "manque": [
+     "heure",
+     "prix"
+    ]
+   },
+   {
+    "nom": "Marc Mastro Trio en live",
+    "jour": "2027-01-02",
+    "lieu": "10 Rue Teisseire, Cannes",
+    "manque": [
+     "heure",
+     "prix"
+    ]
+   },
+   {
+    "nom": "Dernière soirée avant fermeture",
+    "jour": "2027-01-02",
+    "lieu": "16 rue Benoit Bunico, Vieux Nice",
+    "manque": [
+     "heure",
+     "prix"
+    ]
+   },
+   {
+    "nom": "DJ Dixon Hill",
+    "jour": "2027-01-02",
+    "lieu": "15 Rue des Frères Pradignac, Cannes",
+    "manque": [
+     "heure",
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "After LYLLIAN",
+    "jour": "2027-01-02",
+    "lieu": "L'Antre, Nice",
     "manque": [
      "prix",
      "affiche",
@@ -961,11 +853,125 @@
     ]
    },
    {
-    "nom": "Nouvel An : Je Dis Techno + After",
-    "jour": "2026-12-31",
-    "lieu": "Le Kosma, Nice",
+    "nom": "Open Music Night",
+    "jour": "2027-01-03",
+    "lieu": "10 Rue Teisseire, Cannes",
     "manque": [
-     "heure"
+     "heure",
+     "prix"
+    ]
+   },
+   {
+    "nom": "Palais Nikaia – New Year Office Break Party",
+    "jour": "2027-01-04",
+    "lieu": "Palais Nikaïa, Nice",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Soirée artistique – gis.l.art",
+    "jour": "2027-01-05",
+    "lieu": "FOAM, Nice",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Soirée cartes de vœux",
+    "jour": "2027-01-05",
+    "lieu": "FOAM, Nice",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Ladies Night",
+    "jour": "2027-01-05",
+    "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice",
+    "manque": [
+     "heure",
+     "prix"
+    ]
+   },
+   {
+    "nom": "Afro Love Kizomba",
+    "jour": "2027-01-05",
+    "lieu": "Monkeys, Saint-Laurent-du-Var",
+    "manque": [
+     "heure",
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "La Kermesse Festival 2027",
+    "jour": "2027-01-05",
+    "lieu": "Théâtre de Verdure (Parc Phoenix), Nice",
+    "manque": [
+     "heure",
+     "prix",
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Throwback Wednesdays - Live set DJ Kenzo",
+    "jour": "2027-01-06",
+    "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice",
+    "manque": [
+     "heure",
+     "prix"
+    ]
+   },
+   {
+    "nom": "Soirée Salsa Box avec Leonel",
+    "jour": "2027-01-06",
+    "lieu": "Corsic'Havana, Villeneuve-Loubet",
+    "manque": [
+     "heure",
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "RFM PARTY 80 - LES 20 ANS !",
+    "jour": "2027-01-07",
+    "lieu": "Zénith de Toulon, Toulon",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Ritual of Bass Vol. 5",
+    "jour": "2027-01-08",
+    "lieu": "Spot underground Côte d'Azur, Nice",
+    "manque": [
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Ritual of Bass vol 5 – Lounjah set",
+    "jour": "2027-01-08",
+    "lieu": "Nice, Nice",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "DJ Lucky (Cactus Jack DJ)",
+    "jour": "2027-01-08",
+    "lieu": "OMA, Nice",
+    "manque": [
+     "affiche"
     ]
    }
   ]
