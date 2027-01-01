@@ -36,6 +36,7 @@ import { sansFraisAnnexes, sourceOfficielle, texteAfficheProgramme, imagePartage
 import { afficheAutreDate, afficheInstaDouteuse, datesDeLAffiche, texteDeLAffiche, afficheLueProgramme } from './affiches-dates.mjs';
 import { organisateurDeLaSoiree, compteDuNom, creditOrganisateur, organisateurNonPrecise, lieuEnTeteDuTitre, compteVerifie, partenaireDuTitre, titreNomOfficiel } from './organisateur-texte.mjs';
 import { fourchetteFiche } from './legende-sourcee.mjs';
+import { imageGenerique, pagesCommunes, pageCommune } from './affiches-sources.mjs';
 // Panel tour 15 (lot données) : organisateur écrit dans la soirée (« X présente », « organisé par X », « le collectif X ») ou sur son
 // affiche (texte lu sans IA). Jamais à côté d'un compte Instagram qui ne lui correspond pas.
 export const orgaEcrit = (e, affiche = '') => { const n = organisateurDeLaSoiree(e, affiche ? texteDeLAffiche(path.join(ROOT, affiche)) : ''); const c = compteOrganisateur(e); return n && (!c || compteDuNom(c, n)) ? n : ''; };
@@ -283,6 +284,7 @@ let MODELES = null;
 // Budget de temps : les enrichissements (lieux, partenaires, transports…) s'arrêtent à temps pour que la mise à jour
 // se termine et s'enregistre toujours (GitHub coupe un passage au bout d'une heure). Le reste se fait au passage suivant.
 let LIMITE = Infinity;
+let PAGES_COMMUNES = new Set(); // pages de liste citées par plusieurs soirées (01/01/2027), calculées au début de construireSite
 // Budget de temps pour les outils lancés seuls (outils/geo-proches.mjs) : sans lui, la recherche des transports tournait
 // jusqu'à la coupure de GitHub (15 min) et rien n'était enregistré (20/11/2026).
 export function limiterTemps(minutes) { LIMITE = Date.now() + minutes * 60e3; }
@@ -337,15 +339,17 @@ async function imageDePartage(url) {
     if (!r.ok) return null;
     const html = (await r.text()).slice(0, 300000);
     const m = html.match(/<meta[^>]+property=["']og:image(?::secure_url)?["'][^>]+content=["']([^"']+)["']/i) || html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i);
-    return m && /^https?:\/\//.test(m[1]) ? m[1].replace(/&amp;/g, '&') : '';
+    return m && /^https?:\/\//.test(m[1]) && !imageGenerique(m[1]) ? m[1].replace(/&amp;/g, '&') : '';
   } catch { return null; }
 }
 /** Image de partage d'une page, avec le cache des affiches : une image trouvée est gardée ; « aucune image » est relue après 3 jours
  *  (les anciennes entrées vides, sans date, sont relues une fois) ; un échec de lecture n'est jamais gardé. */
 export async function ogEnCache(cache, url, lire = imageDePartage, now = Date.now()) {
   const k = `og|${url}`, kl = `og-le|${url}`, v = cache[k];
+  // 01/01/2027 : image par défaut du site (logo « og-default.png » de Bypass) gardée dans le cache avant ce filtre : jamais une affiche.
+  if (typeof v === 'string' && imageGenerique(v)) return '';
   if (typeof v === 'string' && (v || (cache[kl] && now - Date.parse(cache[kl]) < 3 * 864e5))) return v;
-  const r = await lire(url);
+  const r0 = await lire(url), r = typeof r0 === 'string' && imageGenerique(r0) ? '' : r0;
   if (r == null) return typeof v === 'string' ? v : '';
   cache[k] = r; if (r) delete cache[kl]; else cache[kl] = new Date(now).toISOString();
   return r;
@@ -1360,6 +1364,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
     .sort((a, b) => a.start.localeCompare(b.start));
 
   const pris = new Set();
+  PAGES_COMMUNES = pagesCommunes([...(events || []), ...(eventsFrance || []), ...(eventsOccitanie || [])]);
   const preparer = async (e, zone) => {
     // Panel tour 18 : promesses et alcool retirés de tous les textes, rubriques France et Occitanie comprises (« avec une conso incluse »).
     e = { ...e, ...(e.accroche ? { accroche: sansStyleNonVerifie(sansFraisAnnexes(sansPromesse(e.accroche)), e) } : {}), ...(e.description ? { description: sansStyleNonVerifie(sansFraisAnnexes(sansPromesse(e.description)), e) } : {}) }; // 10/12/2026 : aucun style écrit par la recherche web // panel tour 31 : jamais un « booking fee » pris pour un prix
@@ -1388,7 +1393,9 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
     }
     // Pas d'affiche valable : l'image de partage officielle (og:image) de la page de billetterie, vérifiée elle aussi.
     // Panel tour 18 : image retirée (couverture de reel, programme) : jamais reprise par l'image de partage de la même publication.
-    if (!affiche && /^https?:\/\//.test(e.url || '') && !imagePartageInterdite(e) /* panel tour 19 : jamais la couverture d'un reel */ && tempsOk()) {
+    // 01/01/2027 (Klofama et Dub to Techno du 16/01 avec le logo de Bypass) : jamais l'image de partage d'une page de liste citée par
+    // plusieurs soirées (« bypass-app.com/soirees/techno ») : elle n'est l'affiche d'aucune.
+    if (!affiche && /^https?:\/\//.test(e.url || '') && !imagePartageInterdite(e) /* panel tour 19 : jamais la couverture d'un reel */ && !pageCommune(PAGES_COMMUNES, e.url) && tempsOk()) {
       const og = await ogEnCache(cache, e.url);
       if (og && og !== e.image) {
         const f = path.join(SITE, 'affiches', `${h(og)}.jpg`);
@@ -1396,7 +1403,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       }
     }
     // Toujours rien : l'image de partage des autres billetteries qui vendent la même soirée (Shotgun, DICE, RA…).
-    for (const o of (e.offres || []).filter((x) => /^https?:\/\//.test(x.url || '') && x.url !== e.url).slice(0, 3)) {
+    for (const o of (e.offres || []).filter((x) => /^https?:\/\//.test(x.url || '') && x.url !== e.url && !pageCommune(PAGES_COMMUNES, x.url)).slice(0, 3)) {
       if (affiche || !tempsOk()) break;
       const og = await ogEnCache(cache, o.url);
       if (!og) continue;
@@ -1464,21 +1471,8 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   { const avant = soirees.length;
     for (let i = soirees.length - 1; i >= 0; i--) { const e = fiables[i]; if (DATES_CONTREDITES.has(`${e.name}|${e.start}`)) { log(`Site : « ${e.name} » (${cle(e.start)}) retirée : ${DATES_CONTREDITES.has(`${e.name}|${e.start}`) ? 'l\'affiche montre une autre date' : 'date de la veille non confirmée par l\'affiche'}`); soirees.splice(i, 1); } }
     if (soirees.length < avant) log(`Site : ${avant - soirees.length} soirée(s) retirée(s) pour date non confirmée.`); }
-  // Une affiche ne sert qu'à UNE soirée (12/11/2026) : si plusieurs soirées ont reçu la même image (affiche générale d'un
-  // festival, erreur de source), on la garde pour celle dont le nom figure dans le nom de fichier lu (titre de l'affiche)
-  // ou, à défaut, la première ; les autres passent à la photo de leur lieu.
-  { const groupes = new Map(); for (const x of soirees) if (x.affiche) groupes.set(x.affiche, [...(groupes.get(x.affiche) || []), x]);
-    const verifs = lire(VERIF, {});
-    for (const [, l] of groupes) {
-      if (l.length < 2) continue;
-      const lu = (x) => Object.values(verifs).find((v) => v?.lu && v.nom === x.nom)?.lu;
-      const titreCorrespond = (x) => { const t = lu(x)?.titre; return t && [...motsAffiche(t)].some((m) => motsAffiche(x.nom).has(m)); };
-      const garde = l.find(titreCorrespond) || [...l].sort((a, b) => a.debut.localeCompare(b.debut))[0];
-      // Sauf le programme du mois d'un lieu (08/12/2026, L'Antre) : l'affiche lue montre plusieurs dates dont celle de la soirée.
-      const auProgramme = (x) => { if (x.afficheProgramme) return true; /* panel tour 12 : programme qui nomme la soirée à sa date (qualite-soirees.mjs) */ const d = lu(x)?.dates || []; return d.length >= 2 && d.includes(x.jour); };
-      for (const x of l) if (!gardeAffichePartagee(x, garde, auProgramme)) { x.affiche = ''; x.dims = null; }
-    }
-  }
+  // Une affiche ne sert qu'à UNE soirée (12/11/2026) : voir uneAfficheParSoiree.
+  uneAfficheParSoiree(soirees, lire(VERIF, {}));
   fixerSiglesOrgas(soirees); // panel tour 25 : « jdt » trouve toutes les soirées qui nomment Je Dis Techno
   { const b = soirees.map((x) => x.buzz || 0).sort((x, y) => y - x); SEUIL_DEMANDE = Math.max(0.85, b[Math.floor(b.length / 8)] ?? 1); }
   // Grandes villes de France : rubrique à part (jamais mélangée à l'agenda de la Côte d'Azur et du Var).
@@ -1487,6 +1481,9 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   // Occitanie : toute la région, rubrique du site (jamais sur Instagram).
   const soireesOccitanie = [];
   for (const e of fusionner([...(eventsOccitanie || []), ...(eventsFrance || []).filter((x) => villeOccitanie(x))]).filter((x) => !x.douteux && (x.confiance ?? 0) >= 0.75).filter((x) => { const t = Date.parse(x.start); return t >= debut && t <= fin; }).sort((x, y) => x.start.localeCompare(y.start))) soireesOccitanie.push(await preparer(e, 'occitanie'));
+  // 01/01/2027 : la règle « une affiche = une soirée » s'applique aussi aux rubriques France et Occitanie (le logo de Bypass était resté
+  // sur deux soirées toulousaines du 16/01).
+  { const verifs = lire(VERIF, {}); uneAfficheParSoiree(soireesFrance, verifs); uneAfficheParSoiree(soireesOccitanie, verifs); }
   for (const x of [...soireesFrance, ...soireesOccitanie]) { x.description = sansGratuitContredit(x.description, x.prix); x.accroche = sansGratuitContredit(x.accroche, x.prix); x.description = sansContradictionTete(x.description, x); x.accroche = sansContradictionTete(x.accroche, x); }
   await writeFile(VERIF, JSON.stringify(cache, null, 1) + '\n');
   // Chaque enrichissement a son propre temps (avant, un seul budget partagé s'épuisait avant les clubs, festivals
@@ -2304,6 +2301,25 @@ export function annonceLaDate(texte, jour) { // jour = AAAA-MM-JJ (date de la so
 // 08/12/2026 (lot donnees5) : une soirée marquée affiche_non_specifique (programme du lieu, image de plusieurs dates) ne
 // reçoit jamais d'affiche retrouvée ensuite (programme du lieu, publication) : carte texte ou photo du lieu.
 export const peutRecevoirAffiche = (s) => s.afficheNonSpecifique !== true;
+/** Une affiche ne sert qu'à UNE soirée (12/11/2026) : si plusieurs soirées ont reçu la même image (affiche générale d'un festival,
+ *  erreur de source), on la garde pour celle dont le titre lu sur l'affiche cite le nom ; les autres passent à la photo de leur lieu.
+ *  Même soirée sur plusieurs dates (même nom) : la première date la garde. 01/01/2027 (logo de Bypass sur Klofama et Dub to Techno) :
+ *  soirées de noms différents dont aucune n'est nommée par l'affiche = aucune ne la garde (jamais « la première » au hasard). */
+export function uneAfficheParSoiree(soirees = [], verifs = {}) {
+  const groupes = new Map(); for (const x of soirees) if (x.affiche) groupes.set(x.affiche, [...(groupes.get(x.affiche) || []), x]);
+  const nomSans = (x) => sansAccent(x.nom).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  for (const [, l] of groupes) {
+    if (l.length < 2) continue;
+    const lu = (x) => Object.values(verifs).find((v) => v?.lu && v.nom === x.nom)?.lu;
+    const titreCorrespond = (x) => { const t = lu(x)?.titre; return t && [...motsAffiche(t)].some((m) => motsAffiche(x.nom).has(m)); };
+    const memeNom = new Set(l.map(nomSans)).size === 1;
+    const garde = l.find(titreCorrespond) || (memeNom ? [...l].sort((a, b) => a.debut.localeCompare(b.debut))[0] : null);
+    // Sauf le programme du mois d'un lieu (08/12/2026, L'Antre) : l'affiche lue montre plusieurs dates dont celle de la soirée.
+    const auProgramme = (x) => { if (x.afficheProgramme) return true; /* panel tour 12 : programme qui nomme la soirée à sa date (qualite-soirees.mjs) */ const d = lu(x)?.dates || []; return d.length >= 2 && d.includes(x.jour); };
+    for (const x of l) if (!gardeAffichePartagee(x, garde, auProgramme)) { x.affiche = ''; x.dims = null; }
+  }
+  return soirees;
+}
 // Image partagée par plusieurs soirées : gardée pour la soirée retenue, ou pour une soirée du programme lu du lieu, jamais
 // pour une soirée marquée affiche_non_specifique.
 export const gardeAffichePartagee = (x, garde, auProgramme) => x.afficheNonSpecifique !== true && (x === garde || auProgramme(x));

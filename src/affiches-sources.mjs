@@ -29,13 +29,31 @@ export function nomSurLaPage(html, nom) {
   return mots.length > 0 && mots.filter((w) => txt.includes(w)).length / mots.length >= 0.6;
 }
 
+/** Image générique d'un site (logo, image de partage par défaut : « og-default.png » de l'agenda Bypass, 01/01/2027) : jamais l'affiche
+ *  d'une soirée. */
+export const imageGenerique = (u) => /logo|favicon|default|placeholder|share-default|opengraph-default/i.test(String(u || '').split(/[?#]/)[0]);
+
+/** Pages citées comme source par plusieurs soirées de noms différents (page de liste d'un agenda, « bypass-app.com/soirees/techno ») :
+ *  leur image de partage n'est l'affiche d'aucune d'elles (01/01/2027 : le logo de Bypass donné à Klofama et à Dub to Techno). */
+export function pagesCommunes(evenements = []) {
+  const noms = new Map();
+  const cle = (n) => sansAccent(n).replace(/[^a-z0-9]+/g, ' ').trim();
+  for (const e of evenements) {
+    if (!e || !/^https?:\/\//.test(e.url || '')) continue;
+    const u = String(e.url).replace(/[?#].*$/, '').replace(/\/+$/, '');
+    noms.set(u, (noms.get(u) || new Set()).add(cle(e.name)));
+  }
+  return new Set([...noms].filter(([, n]) => n.size >= 2).map(([u]) => u));
+}
+export const pageCommune = (communes, u) => !!u && communes.has(String(u).replace(/[?#].*$/, '').replace(/\/+$/, ''));
+
 /** Image de partage (og:image / twitter:image) de la page, en adresse absolue, sauf logo ou image par défaut. */
 export function imageDePartage(html, base) {
   const m = String(html || '').match(/<meta[^>]+(?:property|name)=["'](?:og:image|twitter:image)(?::src)?["'][^>]*content=["']([^"']+)["']/i)
     || String(html || '').match(/<meta[^>]+content=["']([^"']+)["'][^>]*(?:property|name)=["'](?:og:image|twitter:image)(?::src)?["']/i);
   if (!m) return '';
   let u; try { u = new URL(m[1].replace(/&amp;/g, '&'), base).href; } catch { return ''; }
-  if (!/^https?:/.test(u) || /logo|favicon|default|placeholder|share-default|opengraph-default/i.test(u)) return '';
+  if (!/^https?:/.test(u) || imageGenerique(u)) return '';
   return u;
 }
 
