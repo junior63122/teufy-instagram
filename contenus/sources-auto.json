@@ -1275,7 +1275,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4171,7 +4171,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -4539,7 +4539,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -5228,7 +5228,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-28T14:26:01.757Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (The operation was aborted due to timeout)",
    "statut": "a_retester",
@@ -5531,13 +5531,39 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 1,
-   "teste_le": "2027-01-01T07:18:50.353Z",
-   "soirees": 0,
-   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "vides": 0,
+   "teste_le": "2027-01-01T13:45:39.027Z",
+   "soirees": 9,
+   "raison": "9 soirée(s) future(s) dans la zone",
    "statut": "active",
-   "exemples": [],
-   "soirees_publiees": 0,
+   "exemples": [
+    {
+     "nom": "MAAT CLUB NEW YEAR'S EVE AFTER CELEBRATION",
+     "debut": "2027-01-01T22:59:00.000Z",
+     "lieu": "Maat Club, Nice"
+    },
+    {
+     "nom": "MOUSSAYON BALTAZART - Indie Dance / Pumping Tek / Tekno",
+     "debut": "2027-01-02T20:00:00.000Z",
+     "lieu": "L'Antre, Nice"
+    },
+    {
+     "nom": "LYLLIAN - Electro Dirty / Techno / Tribe",
+     "debut": "2027-01-03T04:00:00.000Z",
+     "lieu": "L'Antre, Nice"
+    },
+    {
+     "nom": "DJ K-NET - Techno Hypnotique",
+     "debut": "2027-01-09T04:00:00.000Z",
+     "lieu": "L'Antre, Nice"
+    },
+    {
+     "nom": "DJ K-NET - Techno Berlinoise",
+     "debut": "2027-01-10T04:00:00.000Z",
+     "lieu": "L'Antre, Nice"
+    }
+   ],
+   "soirees_publiees": 9,
    "activee_le": "2026-12-22",
    "pages": [
     "https://lupop.fr/sortir/departement/alpes-maritimes/techno"
@@ -5842,7 +5868,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-29T13:39:27.262Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -5926,7 +5952,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 9,
    "raison": "9 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -5957,7 +5983,7 @@
      "lieu": "L'Antre, Nice"
     }
    ],
-   "soirees_publiees": 8,
+   "soirees_publiees": 9,
    "activee_le": "2026-12-23"
   },
   {
@@ -5996,7 +6022,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 9,
    "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
@@ -6046,8 +6072,8 @@
     "nom": "Clara Delorme",
     "poste": "Chef de pôle ingénieurs sources"
    },
-   "vides": 1,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "vides": 2,
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 0,
    "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
    "statut": "active",
@@ -6070,7 +6096,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 4,
    "raison": "4 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6792,7 +6818,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 10,
    "raison": "10 soirée(s) future(s) dans la zone",
    "pages": [
@@ -6865,7 +6891,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 9,
    "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
@@ -6936,7 +6962,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7008,7 +7034,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7078,7 +7104,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7145,7 +7171,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 12,
    "raison": "12 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7217,7 +7243,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 7,
    "raison": "7 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7289,7 +7315,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 8,
    "raison": "8 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7360,7 +7386,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 9,
    "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7476,7 +7502,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -7621,7 +7647,7 @@
     "poste": "Chef de pôle ingénieurs sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 9,
    "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7693,7 +7719,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 10,
    "raison": "10 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7743,7 +7769,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 12,
    "raison": "12 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7811,7 +7837,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T07:18:50.353Z",
+   "teste_le": "2027-01-01T13:45:39.027Z",
    "soirees": 10,
    "raison": "10 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7906,6 +7932,56 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "nom": "Soirées",
+   "type": "page-voisine",
+   "trouvee_le": "2027-01-01",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2027-01-01T13:45:39.027Z",
+   "soirees": 12,
+   "raison": "12 soirée(s) future(s) dans la zone",
+   "pages": [
+    "https://beehiveevents.app/fr/events",
+    "https://beehiveevents.app/fr/evenements/pau",
+    "https://beehiveevents.app/fr/evenements/nice"
+   ],
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "Club Francis Key",
+     "debut": "2027-01-01T22:59:00.000Z",
+     "lieu": "10 avenue Princesse Grace, Monaco"
+    },
+    {
+     "nom": "Saturday Night Fever avec DJ Kenzo",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "16 Rue de l'Abbaye, Nice"
+    },
+    {
+     "nom": "Dernière soirée avant fermeture",
+     "debut": "2027-01-02T23:00:00.000Z",
+     "lieu": "16 rue Benoit Bunico, Vieux Nice"
+    },
+    {
+     "nom": "Ladies Night",
+     "debut": "2027-01-05T22:59:00.000Z",
+     "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice"
+    },
+    {
+     "nom": "Throwback Wednesdays - Live set DJ Kenzo",
+     "debut": "2027-01-06T22:59:00.000Z",
+     "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice"
+    }
+   ],
+   "soirees_publiees": 11,
+   "activee_le": "2027-01-01"
   }
  ],
  "passages": [
@@ -8333,17 +8409,30 @@
    "pistes_trouvees": 2,
    "requetes": 3,
    "exclues_mentions": 0
+  },
+  {
+   "le": "2027-01-01T13:45:39.027Z",
+   "testes": 25,
+   "nouvelles": 1,
+   "activees": 1,
+   "rejetees": 0,
+   "a_retester": 3,
+   "soirees_en_plus": 165,
+   "sites_explores": 6,
+   "pistes_trouvees": 0,
+   "requetes": 0,
+   "exclues_mentions": 0
   }
  ],
- "tour": 339,
+ "tour": 340,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2027-01-01T07:18:50.353Z",
+ "maj": "2027-01-01T13:45:39.027Z",
  "resume": {
-  "actives": 21,
+  "actives": 22,
   "rejetees": 309,
   "a_retester": 10,
-  "candidats_restants": 45,
-  "pistes_en_attente": 35,
+  "candidats_restants": 34,
+  "pistes_en_attente": 34,
   "recherches_restantes": 231,
   "exclues_mentions": 0,
   "ingenieurs": [
@@ -8356,13 +8445,6 @@
   ]
  },
  "pistes": [
-  {
-   "url": "https://beehiveevents.app/fr/evenements/nice/soiree",
-   "nom": "Soirées",
-   "type": "page-voisine",
-   "depuis": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "trouvee_le": "2026-12-30"
-  },
   {
    "url": "https://beehiveevents.app/fr/evenements/nice/concert",
    "nom": "Concerts",
@@ -8607,5 +8689,5 @@
   "soirée techno Cannes": "2027-01-01",
   "soirée techno Antibes": "2027-01-01"
  },
- "curseur_liens": 30
+ "curseur_liens": 36
 }
