@@ -2,21 +2,13 @@
   "jour": "2027-01-01",
   "plan": [
     {
-      "type": "soirees",
+      "type": "offre",
       "cles": [
-        "New Year’s Eve 2026/2027 – Kosma Club",
-        "BOKA Club Showcase – Wilson + DJ Badberone",
-        "WELCOME 2027"
+        "code-TEUFYxPANDA20"
       ],
       "frames": [
         {
-          "image": "2027-01-01-soirees-0.jpg"
-        },
-        {
-          "image": "2027-01-01-soirees-1.jpg"
-        },
-        {
-          "image": "2027-01-01-soirees-2.jpg"
+          "image": "2027-01-01-offre.jpg"
         }
       ]
     }
