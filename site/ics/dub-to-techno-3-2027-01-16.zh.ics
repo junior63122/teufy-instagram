@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dub-to-techno-3-2027-01-16@teufy
+DTSTAMP:20270101T112306Z
+DTSTART:20270116T230000Z
+DTEND:20270117T043000Z
+SUMMARY:Dub to Techno #3
+LOCATION:Le Rex\, 15 avenue Honoré Serres\, 31000 Toulouse
+DESCRIPTION:详情 : https://www.bypass-app.com/evenements/dub-to-techno-sa
+ m-16-janvier-2027-le-rex-toulouse-2027-01-16/\nVia Teufy @teufy_official
+URL:https://www.bypass-app.com/evenements/dub-to-techno-sam-16-janvier-2027
+ -le-rex-toulouse-2027-01-16/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Dub to Techno #3
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Dub to Techno #3
+END:VALARM
+END:VEVENT
+END:VCALENDAR
