@@ -2179,7 +2179,81 @@
    "options": [
     "Garder le retrait des 278 pages France et Occitanie (archives seulement de la Côte)",
     "Remettre les archives des rubriques France et Occitanie (retirer la règle « rubrique » de preuveArchiveHorsZone)"
-   ]
+   ],
+   "reponse": {
+    "choix": "Garder le retrait des 278 pages France et Occitanie (archives seulement de la Côte)",
+    "motif": "En tant que Direction marketing, je privilégie la prudence et la cohérence de marque. Les données récentes montrent une portée nettement supérieure et un meilleur engagement pour le contenu local (jusqu'à 1180 portées vs <500 pour le hors-zone). Garder des archives hors zone diluerait notre audience cible (17-30 ans Côte d'Azur) et risquerait de faire paraître le site incohérent ou 'triste' (violation DA). Le retrait renforce notre positionnement local et évite le risque de confusion géographique (comme l'erreur de Paris/Nice du 31/12). C'est la décision la plus sûre pour notre image de marque et notre pertinence locale.",
+    "conditions": [
+     "Vérifier que les 47 pages de l'agenda de la Côte avec ville hors zone restent bien retirées (statut 404).",
+     "Confirmer que la configuration 'france.actif' reste à false pour Teufy France.",
+     "S'assurer que le plan du site et l'indexation ne référencent plus ces rubriques pour éviter les erreurs 404 visibles par l'utilisateur.",
+     "Valider que le flux reste 100% focalisé sur la Côte d'Azur pour passer le test des 15 000 personnes."
+    ],
+    "votes": {
+     "Garder le retrait des 278 pages France et Occitanie (archives seulement de la Côte)": 8,
+     "Remettre les archives des rubriques France et Occitanie (retirer la règle « rubrique » de preuveArchiveHorsZone)": 0
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Garder le retrait des 278 pages France et Occitanie (archives seulement de la Côte)",
+      "argument": "Les performances récentes montrent une forte portée sans dépendre d'archives hors zone ; maintenir le retrait renforce la cohérence éditoriale centrée sur la Côte d'Azur et évite la dilution du contenu."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Garder le retrait des 278 pages France et Occitanie (archives seulement de la Côte)",
+      "argument": "Les performances récentes montrent une portée modeste et ciblée sur la Côte d'Azur ; conserver les archives locales maximise la pertinence SEO et évite de diluer l'audience avec des contenus hors zone."
+     },
+     {
+      "id": "elias-keita",
+      "nom": "Elias Keita",
+      "poste": "Expert algorithmes",
+      "choix": "Garder le retrait des 278 pages France et Occitanie (archives seulement de la Côte)",
+      "argument": "Les données montrent que les archives hors Côte n’ont jamais généré d’engagement significatif, et leur retrait évite la dilution du focus local tout en respectant la stratégie de contenu ciblé de Teufy."
+     },
+     {
+      "id": "assia-lambert",
+      "nom": "Assia Lambert",
+      "poste": "Expert contenus courts",
+      "choix": "Garder le retrait des 278 pages France et Occitanie (archives seulement de la Côte)",
+      "argument": "Les données montrent que les archives hors Côte n’atteignent pas la portée cible de 25‑30 ans (portée moyenne < 500), donc les conserver hors ligne évite de diluer l’audience locale et respecte la stratégie de ciblage."
+     },
+     {
+      "id": "ayoub-blanc",
+      "nom": "Ayoub Blanc",
+      "poste": "Brand manager",
+      "choix": "Garder le retrait des 278 pages France et Occitanie (archives seulement de la Côte)",
+      "argument": "Les données montrent que les archives hors Côte ne génèrent pas d’engagement significatif, et garder le retrait évite de diluer la pertinence locale tout en respectant la stratégie de contenu ciblé."
+     },
+     {
+      "id": "samy-camara",
+      "nom": "Samy Camara",
+      "poste": "Ancien physio de club",
+      "choix": "Garder le retrait des 278 pages France et Occitanie (archives seulement de la Côte)",
+      "argument": "Les données montrent que les soirées hors Côte n’attirent pas l’audience cible (portée faible), donc garder les archives hors zone évite de diluer la pertinence et conserve la cohérence géographique de la plateforme."
+     },
+     {
+      "id": "inaya-ricci",
+      "nom": "Inaya Ricci",
+      "poste": "Concepteur-rédacteur",
+      "choix": "Garder le retrait des 278 pages France et Occitanie (archives seulement de la Côte)",
+      "argument": "Garder le retrait évite le risque d'un site incohérent qui briserait la confiance des 15 000 jeunes cibles, car des pages orphelines hors zone nuisent à la crédibilité commerciale et professionnelle du projet. Cette décision prudente sécurise l'image de marque de Teufy en restant strictement focalisé sur la Côte d'Azur."
+     },
+     {
+      "id": "valentin-esposito",
+      "nom": "Valentin Esposito",
+      "poste": "Expert débats",
+      "choix": "Garder le retrait des 278 pages France et Occitanie (archives seulement de la Côte)",
+      "argument": "Les données montrent que le contenu hors zone génère une portée inférieure à la moyenne (260-321 vs 1180 pour le local) et zéro engagement, confirmant qu'il ne passe pas le test des 15 000 personnes de la Côte d'Azur. On garde le retrait pour préserver la pertinence géographique et la crédibilité du flux."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2027-01-01"
+   }
   },
   {
    "id": "jeudi-techno-07-01",
