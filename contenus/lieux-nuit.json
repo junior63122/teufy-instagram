@@ -2165,6 +2165,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -2172,6 +2177,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -3831,9 +3837,18 @@
    },
    "lat": 43.6567783,
    "lng": 7.1817218,
-   "soirees": [],
-   "stylesSoirees": [],
-   "prochaines": [],
+   "soirees": [
+    "afro-love-kizomba-2027-01-05"
+   ],
+   "stylesSoirees": [
+    "afro"
+   ],
+   "prochaines": [
+    {
+     "id": "afro-love-kizomba-2027-01-05",
+     "nom": "Afro Love Kizomba"
+    }
+   ],
    "soirs": [],
    "instagram_non_verifie": "monkeys_slv",
    "details": {
@@ -5009,6 +5024,11 @@
      "nom": "Morrison's Irish Pub & Morrison's Lounge",
      "ville": "Cannes",
      "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
+    },
+    {
+     "nom": "Morrison's Irish Pub & Morrison's Lounge",
+     "ville": "Cannes",
+     "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
     }
    ],
    "noms": [
@@ -5016,6 +5036,7 @@
     "Morrison's Irish Pub & Morrison's Lounge"
    ],
    "alias": [
+    "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
@@ -5303,6 +5324,11 @@
    "slug": "le-pam-pam-antibes",
    "score": 0,
    "fusion": [
+    {
+     "nom": "Le Pam Pam",
+     "ville": "Juan-les-Pins",
+     "slug": "le-pam-pam-juan-les-pins"
+    },
     {
      "nom": "Le Pam Pam",
      "ville": "Juan-les-Pins",
@@ -6475,6 +6501,11 @@
      "nom": "O'Sullivans By The Beach",
      "ville": "Mandelieu-la-Napoule",
      "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
+    },
+    {
+     "nom": "O'Sullivans By The Beach",
+     "ville": "Mandelieu-la-Napoule",
+     "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
     }
    ],
    "noms": [
@@ -6482,6 +6513,7 @@
     "O'Sullivans By The Beach"
    ],
    "alias": [
+    "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
@@ -7792,6 +7824,11 @@
      "nom": "Jimmy’z",
      "ville": "Monaco",
      "slug": "jimmy-z-monaco"
+    },
+    {
+     "nom": "Jimmy’z",
+     "ville": "Monaco",
+     "slug": "jimmy-z-monaco"
     }
    ],
    "noms": [
@@ -7799,6 +7836,7 @@
     "Jimmy’z"
    ],
    "alias": [
+    "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
@@ -9419,6 +9457,11 @@
      "nom": "Hôtel La Reine Jane – Rooftop",
      "ville": "Hyères",
      "slug": "hotel-la-reine-jane-rooftop-hyeres"
+    },
+    {
+     "nom": "Hôtel La Reine Jane – Rooftop",
+     "ville": "Hyères",
+     "slug": "hotel-la-reine-jane-rooftop-hyeres"
     }
    ],
    "noms": [
@@ -9426,6 +9469,7 @@
     "Hôtel La Reine Jane – Rooftop"
    ],
    "alias": [
+    "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
@@ -11270,26 +11314,21 @@
    }
   },
   "skyfallinkingdom": {
-   "le": "2026-12-29T09:22:36.567Z",
-   "abonnes": 9617,
-   "posts21": 1,
-   "likes": 19,
-   "commentaires": 2,
-   "photo": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.2885-15/302247076_131886899567055_6812026490905179485_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=KZqsIIumsYMQ7kNvwGODsUb&_nc_oc=Adplq8kpgrvIK2B6lQK1SW9kJ_i9lPVoy3-d0OQ3DBOUI6dvCp4sNk5i9KSC2Ox4jw0&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQYi1gfSQ_RJJUla0z0Z8PsQWRouECOSE_zrVXhFvzCRsQ&oe=6B39699A",
+   "le": "2027-01-01T10:19:34.285Z",
+   "abonnes": 9618,
+   "posts21": 0,
+   "likes": 0,
+   "commentaires": 0,
+   "photo": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.2885-15/302247076_131886899567055_6812026490905179485_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=5I5z_Qzv0CYQ7kNvwEStx_w&_nc_oc=Adq7MzMAES3mmwgEkhT1hEKDk5KyZyD4dvkSoA2NYJ5b7x-iacjasp0rlATo795aSRs&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQYyETnxx2Qy5s73FTy2PUlN0ZfU2SlcyjKxfQl-eQ2dqg&oe=6B3D5E1A",
    "posts": [
     {
-     "u": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/944889845_18653510503063907_1089644160736117296_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=H4mFc8MQRusQ7kNvwGwuQBi&_nc_oc=AdpKkMbPclOQCvyt7qU008N1Vi2ZiPA2WmvAS4uIsmwNk4p_qi8rFGRpVaMOs2F9xQE&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=pW9fthNbnhNColskdQZ_vQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYRPPI6LP5gh--mLNwQrB442mWNDCZ7qbPPja-0FQL8Wg&oe=6B39637B",
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/944889845_18653510503063907_1089644160736117296_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=pkz5mzbJnE4Q7kNvwEkFPkP&_nc_oc=AdqR9kA4Lajom5yc_E5cqTfKUqYotP6Inr1fB31iDm5sQwoWkxuWyLRgzJa4sI3Qrq8&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=LRiQBOS94DUeXmuY4MmCog&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQa1gvCTkDqHiZqxNC3aWZgOlJCuDon55vnln2J6s_IRZA&oe=6B3D57FB",
      "c": "👑 CASINO ROYAL – NEW YEAR’S EVE 2027 ♠️\n\nCette année, misez sur une nuit d’exception… ✨\n\nLe jeudi 31 décembre, le Skyfall Cannes vous plonge dans un univers où le glamour, le luxe et la fête se rencontrent pour célébrer le passage à 2027.\n\nSortez vos plus belles tenues et préparez-vous à vivre un réveillon inoubliable dans une ambiance digne des plus grands casinos. 🥂\n\n🎧 Hosted by ENICAY X KIKA",
      "t": "2026-12-10T15:23:29+0000"
-    },
-    {
-     "u": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/889841794_18643231684063907_4112158466068697845_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HVGl1qJp5BUQ7kNvwGbvMve&_nc_oc=AdoFfZDehjAvzFi95Jmuj-U5JU_cy9KNuuvpemhO4b8JZgG2lCXvLyj7S8sVEridX2I&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=pW9fthNbnhNColskdQZ_vQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQa-pHSBYnMfsX3H1MQNiCyLXzhf9Jwv3F_l7i0B-vBr2Q&oe=6B393E7A",
-     "c": "🎃🔥 HALLOWEEN ACT II – LE RETOUR DES ANGES & DÉMONS ! 😈👼\n\nVOUS PENSIEZ QU’HALLOWEEN ÉTAIT TERMINÉ ? DÉTROMPEZ-VOUS… 🩸\n\nVous n’avez pas pu fêter Halloween comme il se doit ? Vous avez manqué notre première soirée ? Ou vous avez tellement aimé que vous en voulez encore ? 😏\n\nON REMET ÇA CE SAMEDI 7 NOVEMBRE ! 🔥\n\nParce qu’une seule nuit ne suffisait pas, on vous offre une DEUXIÈME CHANCE DE VIVR",
-     "t": "2026-11-07T10:35:42+0000"
     }
    ],
    "couv": {
-    "u": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/656066119_18572029618063907_2181422119429041567_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1jwF5oL9TrMQ7kNvwHq2Diq&_nc_oc=AdqPsxJ2ggWEDTy9jbfpG2SO5Znep2VwjpHgCG1uc95fpvsbE2ejz6r1dRMHanHv7qg&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=pW9fthNbnhNColskdQZ_vQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbzAWJumF_yVzLziLDKY5Owe4aXXDBfXomMlltdgKJejg&oe=6B395D1B",
+    "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/656066119_18572029618063907_2181422119429041567_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_VKSvkW_6NoQ7kNvwEaHPx8&_nc_oc=AdoPMn4Cb7i5K2iKX8Vk8-1E86PZc7Ouoc2tq9cTDCVJqaiF894xGqIEUQ9HBRGlwu8&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=LRiQBOS94DUeXmuY4MmCog&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYu-oONOsOGVZKE6Kf2GNMVVfTuTS8AqZqU4Zdf88_o7Q&oe=6B3D519B",
     "lien": "https://www.instagram.com/p/DWSurMkjHW5/"
    }
   },
@@ -17023,106 +17062,111 @@
    ]
   },
   "newmoodsmontecarlo": {
-   "le": "2026-12-29T09:22:36.567Z",
-   "abonnes": 5440,
+   "le": "2027-01-01T10:19:34.285Z",
+   "abonnes": 5457,
    "posts21": 12,
-   "likes": 29,
-   "commentaires": 0.4,
-   "photo": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.2885-15/467172193_546296031361088_2432831228992458437_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=UByj7K0nL0QQ7kNvwHCduNF&_nc_oc=AdqGTk_P-RVjAe9oInpRGBRzDxrjdwIj-dB3f0MzXw7SLtfI8tb3_UQoY9-GL_gs3O4&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQbYixCEYYPyr5MOQ6kwBsGFKEH87bcBLLiE9UkieBkc8g&oe=6B395E1C",
+   "likes": 31,
+   "commentaires": 0.5,
+   "photo": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.2885-15/467172193_546296031361088_2432831228992458437_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=PB98q2tipFMQ7kNvwGefmU7&_nc_oc=AdpuWjEbO4-329tL_hu6PO123x2Zlh3QUW4U9Dv6GQPXcBgwvZZXZix2XTDiXV01I44&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQYuhkNNrwj1osNqt_l9koauHoiWAkpZent_qqVvPF1TVg&oe=6B3D529C",
    "posts": [
     {
-     "u": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/970769768_17964259881313989_7470007691914718793_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tgLuTNxUrEEQ7kNvwGjTafh&_nc_oc=Adqp_fZB54NhmyXyM9hcTNUrOiVOQiUUa1mmlp98LFDGpPG1uPGxVN6PvpwK33mxXLM&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZNKkKO9v9uLLi87ewKnz9Z7rBLKVZyv__nZIU2rxhKYQ&oe=6B39636E",
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/983043896_17965213230313989_8362900993856880109_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=WhHC1dShTWwQ7kNvwHcaLq1&_nc_oc=Ado4emmSdJ411tjO66qS_xOFJtb3fHb9v-s_QFKnKsXa4SOCc3_v91Js8oDjAld0Z7E&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb7geC4luksVyIC3IvkpGcqzjPKMBvll-BMS7wLPRYJWA&oe=6B3D635A",
+     "c": "A new year, a new season of live music! ❤️‍🔥🎤\nFrom January to March 2027, get ready for a new line-up of Tribute Dinner Shows at New Moods! From Jean-Jacques Goldman and Dalida to George Michael, Elvis Presley, U2 and the Rolling Stones and many more, discover iconic artists and legendary hits taking over our stage.\nThree months of live performances, great music and nights to enjoy in the heart ",
+     "t": "2026-12-30T22:58:15+0000"
+    },
+    {
+     "u": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/958125412_17965070247313989_5429342995123912883_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=z_rNUxYSXwkQ7kNvwHOFj33&_nc_oc=Adr-TCQr9eCUtjoTv0cCAwHINx8fYxE0cStbAhzSt9guqSRMz-lbB5XtSF0Hoz1Ci1I&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYssKRqPtr07Niomxu7NNmBwEFOwmFCWgL4bYrOEMq6vA&oe=6B3D4FF0",
+     "c": "Behind every great performance, there’s a talented team of musicians bringing the music to life. 🎶🎸\nAt New Moods, our tribute artists are accompanied by live musicians who recreate the sounds, melodies and iconic moments we all love. ❤️‍🔥\nCome experience the magic of live music at our Tribute Dinner Shows! 🎤✨\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosom #mymontecarlo #montecarl",
+     "t": "2026-12-29T21:14:41+0000"
+    },
+    {
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/970769768_17964259881313989_7470007691914718793_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=PXVfoi36kYEQ7kNvwHSSaKP&_nc_oc=AdohkkoqgHdi5ZitiuIIldZadVhk4b3FqIEonjN5Dxwsrx1Dg_htoamLs8-ec8tj4aU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZBDS4l5QAAkAljlM6ftrAnr9be24KsJ9_fjq5f-GNSOg&oe=6B3D57EE",
      "c": "Hands in the air, music turned up and smiles all around! ❤️‍🔥🎤\nAt New Moods, every performance brings the crowd together for a night full of singing, dancing and pure live music energy. 🎶\nReady to be part of it? Book your table for the next Tribute Dinner Show! ✨\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosom #mymontecarlo #montecarlo",
      "t": "2026-12-23T19:25:00+0000"
     },
     {
-     "u": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/972675591_17964200382313989_4784650750009942619_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=cY-ARQcEpwYQ7kNvwH3vmJ0&_nc_oc=AdrrM-yXEbi5pmMOPWlg-3ORFI5Db8ciLRyoqgnYiHDZMRnzg0Q_rJj0jgJY0yW1YcE&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZfiF5oaFoJEvJe2sBtBBESGv0pW8fPP2k7Dte5vL1nIw&oe=6B394C23",
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/972675591_17964200382313989_4784650750009942619_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=77A0DoElp3YQ7kNvwHAd95Y&_nc_oc=AdqOgL766VymTf6p1HjH9iHK4ywkbLiCSJwySEsiOdHOFuNjszY7HzUfmfNy7IiH2k0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQapYLROjIxH_I3xepxb87MS-NtJH47ZrDng4U5LJ1nXBQ&oe=6B3D40A3",
      "c": "January is calling. ❤️‍🔥\nFrom Eros Ramazzotti to Jean-Jacques Goldman, Whitney Houston, Sinatra and Dire Straits, get ready for a new month of iconic tributes and legendary hits at New Moods. 🎤\nFive great acts, plenty of live music and nights to share.\nJoin us for the next Tribute Dinner Show. Your night, your music, your mood. ✨\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosom #mymo",
      "t": "2026-12-23T10:01:56+0000"
     },
     {
-     "u": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/958125675_17964060738313989_697960863926015143_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=oJCWBGe7SGEQ7kNvwG6rGqb&_nc_oc=AdrmSCQMG9Mfq7-FZz2rasD_2jsdugM35B3_DgJRFEBPRch4C7shJHx5pqu6aqQOpHE&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaMqnOCQEDVL6vY3a1mYbRYixm1RPHbaqDtzkoxwOOTYw&oe=6B3944D8",
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958125675_17964060738313989_697960863926015143_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qFT1eDD7SzAQ7kNvwFeQPUi&_nc_oc=AdrvRAf7p5qehIKJNrmGTy5LbuiFFUuPKfDBWuSNBFdnM5fWdb_7dduC-ne9ItLJd0c&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQawzqbBwvSuI1Qfl3fcqrra1tQpMVOQUHBZWwq0jJAi-A&oe=6B3D3958",
      "c": "Eros Ramazzotti’s greatest hits are coming to the New Moods stage! ❤️‍🔥🎤\nFrom January 7th to 9th, get ready for three nights celebrating the iconic Italian singer and his timeless repertoire. Let Stile Libero take you on a musical journey through the songs that have touched generations. 🎶\nEnjoy the New Moods Tribute Dinner Show. Book your table and come live the experience! ✨\n.\n.\n.\n#newmoods #y",
      "t": "2026-12-22T09:44:48+0000"
     },
     {
-     "u": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/958291233_17963711928313989_9141542539613551449_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nmvzlt3aULAQ7kNvwFbTySo&_nc_oc=AdpdYaOVubBNAbv-AjfNqTjXpcdUB-7HKljF6mRcUF5HKrmg63zPqJh2G6A4DRXMEEw&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbJmdIPLmuJkLiZyHpBbyEOGQGODmNK7--RRZC5P-Jo6w&oe=6B3948B4",
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958291233_17963711928313989_9141542539613551449_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1kBXZlUIdNcQ7kNvwFr4tMw&_nc_oc=AdpAxtRZwsyPWNdPxITc5byatl7mnCaa8YueNZI-dCqMwhIWZxg1KabEKsKEXps9WOU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZfxpoJCW5owpkOEHgpbf-Us7-8-qnzfD6zWC4sgCwIug&oe=6B3D3D34",
      "c": "The energy is unreal and the dance floor says it all! 🔥🪩 \nDancing, singing, live performances and an electric atmosphere from start to finish. That’s how we do nights at New Moods! ❤️‍🔥\nReady for your next night out? Book your table for our Tribute Dinner Show! 🎤✨\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosom #mymontecarlo #montecarlo",
      "t": "2026-12-19T17:21:26+0000"
     },
     {
-     "u": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958749513_17963433528313989_3801587285382672288_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZQMM-zgmq7kQ7kNvwGveq2p&_nc_oc=AdrNL_Yu5tCVrEetdxUH6lFf89jOel48KzLPq5NiT1IFVbWRq7DuHHQh2dWEW8d22as&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQaBrMb2-8hLiJNyN8fJ5xqqqw7fPRPDEMO1TR-VMAoBow&oe=6B396265",
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958749513_17963433528313989_3801587285382672288_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=rkFt2i33MrkQ7kNvwEgm271&_nc_oc=Adqngw8HNJcs_Bc9ymMT83CdVcbYoRlNZXqj8V73PGvMvL-9y704lkUIu3ZO5BflZHk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQacJ59W01dR3zGJ-PQFaHJ2Zpa2t9x2gUJnAb4j3_IG_w&oe=6B3D56E5",
      "c": "When the music starts, the stage becomes a dance floor! ❤️‍🔥💃\nLive musicians, energetic dancers and captivating performances bring every New Moods evening to life. 🎶\nJoin us for the Tribute Dinner Show and book your table now! ✨\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosom #mymontecarlo #montecarlo",
      "t": "2026-12-17T20:51:48+0000"
     },
     {
-     "u": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/958838335_17963114856313989_4940626623581616319_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6QLZHRKPxXQQ7kNvwHONZYn&_nc_oc=AdqU76vQAVp4x2ThJaiHeEgOr-4c2CfPbjfC9V8CQTj-2T4mHxtMgF2Jn_ulas6iiPE&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYb_kat2LKEvSaNCzdzkAMci28m4uKaB9Lz23ksaR4H2w&oe=6B394552",
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958838335_17963114856313989_4940626623581616319_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tY85Yv51ru8Q7kNvwHvuO59&_nc_oc=AdrAngwtT_lsST5O1ud2WLVn2PoMwOEjmxticKSCoC1GBLsuFXVlbQOifMetiyvO8m4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZs8x8jMzb6rrvmp3xG9dqhfARXhV-c8dbRoy8l6UQovg&oe=6B3D39D2",
      "c": "Christmas Dream is coming to New Moods! 🎄✨\nOn Sunday, December 20th, children aged 3 to 6 are invited to enjoy a magical afternoon filled with creative workshops, a magical Christmas show, a delicious snack and a special meeting with Santa Claus. 🎅\nTwo sessions available: 2pm-4pm or 5pm-7pm, by reservation. Book now, link in bio!\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosom #mymo",
      "t": "2026-12-15T21:56:35+0000"
     },
     {
-     "u": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/957162121_17962630932313989_104773378028003840_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FwQT6f2tju8Q7kNvwEypJxE&_nc_oc=AdpC9tXSiBUw02pqiuWMx-IBXxaLOH2KZE1zOUJhnZ9OVTqJikfjugNQEbhUaazS4Lo&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZHwYuyaNwjFqm55ytJUru6mpAyXTaGbSOYlVJZSkpbRw&oe=6B394556",
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/957162121_17962630932313989_104773378028003840_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ShoFkaHybpUQ7kNvwFt7jHS&_nc_oc=AdrqM0pGShkmJ901VeYANz1JWOCjIgyT7-uXmRZ5twn_IRe4JUfq4vpono_Z9uN-Fng&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYms6Nn5ZobhCidOIGRAGt3zdK02QLrc7Ev-HdWmKbBgA&oe=6B3D39D6",
      "c": "Still dancing to the ABBA hits! 🪩✨\nA look back at the moments that lit up the New Moods stage, with iconic songs, feel-good vibes and plenty of reasons to sing along. 🎶\nBook your table for the next Tribute Dinner Show! ❤️‍🔥\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosom #mymontecarlo #montecarlo",
      "t": "2026-12-12T19:33:39+0000"
     },
     {
-     "u": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/954543228_17962226646313989_2635270952017086983_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sJVAS2J_CkQQ7kNvwGIzHde&_nc_oc=Adob6AbpzwNZJ3wDrInW55GXhgxIKIbCK1fWcSq4jE2QN42YRf_bJp67ekurkC0mCnE&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbgEihmSig3n2osLdnynUtL8R42WRwH1K-UI3w6msVMzg&oe=6B3954E4",
+     "u": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/954543228_17962226646313989_2635270952017086983_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=o0pSSAfX_TAQ7kNvwGSK7B5&_nc_oc=AdqumSIhZxZQ7lGMh9szt-d9VNHYvFvpvaVZRitK3KrV0NBniOL38PGDW3kfZPiKWs4&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYt3BqNo4Ij6CIHYGNj88MQcubUt39FNdaTwe9F9w-HBg&oe=6B3D4964",
      "c": "Three nights, countless iconic songs and a stage filled with rock energy. 🔥\nMerci Johnny brought some of Johnny Hallyday’s greatest hits to life at New Moods, giving the audience a chance to sing along and relive the magic of his legendary performances.\nBook your table for the upcoming tributes and get ready for more live music at New Moods! 🎵✨\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#mont",
      "t": "2026-12-10T17:21:55+0000"
     },
     {
-     "u": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/945278320_17961480378313989_1326550754890152363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fhKqFIblOgAQ7kNvwH6dxhe&_nc_oc=AdqNYM2I6Hz9jmQ_VRnzvK32VrCGgMGbiLI91A5xFlM8seWwK2vq9d4uhnbPhLpFQz0&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQb6kfYLy-DEyYuM2wvQ0Wjf7TB3N5cfG1OCnkRlKuzUIQ&oe=6B3959C2",
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/945278320_17961480378313989_1326550754890152363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=88c2ibxO4lcQ7kNvwEQeNO8&_nc_oc=AdpuD8zbbxDDrOc_0fg5f97kRNOVhgv92A10AcZu8zjB_ycUU8gfxM0CHlw6wRRPai0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbnUVpDHJKV7L5ROKW8XxVSXYVWhT7h-mbgCSqtzUKQBw&oe=6B3D4E42",
      "c": "From ABBA to Amy Winehouse, Céline Dion and Lady Gaga… the New Moods stage has already seen some iconic moments! ❤️‍🔥🎤\nAnd the season is just getting started! More legendary voices, live performances and nights to share are waiting for you.\nJoin us for the next Tribute Dinner Show. Your night, your music, your mood. ✨\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosom #mymontecarlo #mo",
      "t": "2026-12-05T21:22:48+0000"
     },
     {
-     "u": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-15/945398172_17961327060313989_1285708347072291014_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Quzq3BlMvyMQ7kNvwEMKxWg&_nc_oc=AdpgPsptxgOFX97C1H_TE-LlkdjjUta8ezkgFMxWyCJSQG6f_6TLmCBP7oPBXzpvT_A&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYhwgPOCizuL82QH17NgQgk2o58WsTom_-JO9d_WiTCRw&oe=6B39662C",
+     "u": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/945398172_17961327060313989_1285708347072291014_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=24ue_A9n2L8Q7kNvwFcTNl4&_nc_oc=AdpOIG4EUigWvoQRdpmwyh8jtlN9WAGgNHvCB-rqZPC0o6lWD5knrQ1khN_oFHFdD_U&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQa5ywuGPpVduyDma7mLTU7sxdtryFifdgFUgnspaFX2-g&oe=6B3D5AAC",
      "c": "When the sax takes the spotlight, the whole room feels the rhythm. 🎷🔥\nSmooth melodies, powerful vocals and live performances that bring the New Moods stage to life. A night made for music lovers! 🎶\nCome experience the New Moods Tribute Dinner Show. ❤️‍🔥\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosom #mymontecarlo #montecarlo",
      "t": "2026-12-04T18:37:56+0000"
     },
     {
-     "u": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/940391148_17960893236313989_3886736714498405541_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=szyZ1h6RL-sQ7kNvwGVIYWE&_nc_oc=AdrL_Z6euUnFY_QOzy1U55aV8vT4jTVfL9PLSKD-Xw7Sv2F0td_5f_17Z6PppyjMsXQ&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbqw6Z8L1d3gv5a9Xadwk0PhECbYgw2ZX4boGfFO8ZBww&oe=6B39529B",
+     "u": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/940391148_17960893236313989_3886736714498405541_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JixyVYSW460Q7kNvwGwLcfl&_nc_oc=Ado-Oh685ODh6kuEQGURW3XRGUhzAguvk3hmTZNCjxwRLMtZHZkdAR-fy1BjWGHTDgY&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYW6kQyM6CyJx-7mNQwl-Yda1A7p8vXPvg5J7yAuTq8YA&oe=6B3D471B",
      "c": "A drink in hand, the music in the air and the stage lighting up the night. 🍸🎵\nAt New Moods, every evening brings people together for live performances, good food and moments worth sharing.\nMake it your next night out with our Tribute Dinner Show. ✨\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosom #mymontecarlo #montecarlo",
      "t": "2026-12-01T17:50:39+0000"
     },
     {
-     "u": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/938271193_17960463282313989_3023996756048306137_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ztoJN2echK8Q7kNvwHlaai9&_nc_oc=AdpFpHSgi21GvF2tKcCBCH07zZp7UFM1VJFU8mp8UlpoVpSsX37oV1oXQXn4pnwURZk&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZf5JUbnx4FTFoz0dnYy8MixT1sc1_GErfqmwQDDEZakw&oe=6B393D08",
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/938271193_17960463282313989_3023996756048306137_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=WzZh3WiXuckQ7kNvwE_0IOK&_nc_oc=AdoFMRmJvHbG9tvSwp9VrnCJRLIey7wvbI8HEN7YIUeZY9KQEOCRhLdzlHfYZMfdQEk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbrTnqZFgfsWx1t92XMcqvyuCew7n1j84A47pSFLnoyrA&oe=6B3D69C8",
      "c": "A night of music, smiles and moments shared on stage. ❤️‍🔥🎤\nThank you for bringing your energy and making the evening so special! 🎶\nCome enjoy the New Moods Tribute Dinner Show, where every night has its own story. ✨\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosom #mymontecarlo #montecarlo",
      "t": "2026-11-28T19:48:26+0000"
     },
     {
-     "u": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/931063597_17960237511313989_2613216961054444775_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=93h9NUkLeDgQ7kNvwGARu7X&_nc_oc=Adq25_xRjHTtlLj9jgeSEzSwug2K6sqO2r51LsvMoYncPkQmd7xSttFZLACtBWNsByg&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYZTODHxx-v03FTUoMW0yyT_5GDf4MRhEhc5SZyaVSzbg&oe=6B396570",
+     "u": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/931063597_17960237511313989_2613216961054444775_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Q84zI8XBSDEQ7kNvwGnUYCR&_nc_oc=AdoDTVXbS5L_OyKk8eBFIMgYk0vYBlwS8CvwZEjqqG2f7eakJ8Rr2_6U1bL8Socc55E&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYW7z7v1pWl8I51g_KOvxUBQ-wr_ve5fTygNHeimS1DjA&oe=6B3D59F0",
      "c": "A front-row seat to an evening of live entertainment and musical moments. 🎷✨\nFrom the live band to the crowd enjoying every moment, last night was all about sharing the rhythm and soaking up the New Moods atmosphere. 🎶\nDiscover the New Moods experience with our Tribute Dinner Show, where dinner meets live performance. 🍸\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods #montecarlosbm #mymontecarlo ",
      "t": "2026-11-27T10:36:27+0000"
     },
     {
-     "u": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/927199812_17959895391313989_869988726325458973_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=79Vt-bgwIpUQ7kNvwEoXmdH&_nc_oc=Adqlhsla4Pcln7JImvdbqnojHBSOVLoAushD8bqIFCFoD7SrUiC5flSJPUGE8aw9fDo&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZ0p_dVNTe6fhM0Q-yIHZBsv4gH_EXvu5adk4KrOu6sWg&oe=6B39362D",
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/927199812_17959895391313989_869988726325458973_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1zNs1Lalp-0Q7kNvwE6jNWO&_nc_oc=Adqq5I_Vp9cxfJv9n4LQeYMzl3V9PYKRZgGaLL6oMZsYOltZMSHSZ2DUZ80Dxl0J8NI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYd56rcw6KJrt1bJgRm8zkDBpdS5n9IJk4dZENgSmL_Og&oe=6B3D62ED",
      "c": "The New Moods atmosphere, where every moment comes with its own rhythm. ❤️‍🔥🎵\nLive performances, guests singing along and great service all come together for nights to enjoy and share. 🍸\nExperience the music, the energy and the New Moods Tribute Dinner Show. ✨\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosom #mymontecarlo #montecarlo",
      "t": "2026-11-24T21:37:49+0000"
     },
     {
-     "u": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/917969369_17959460793313989_526924737081524942_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=MaTxuIYrKpMQ7kNvwHnWX_l&_nc_oc=AdrRMbOQQ__NYbnv5FSOlQCk3vmmD5drhYj1jbHG9Hx_k8xdd01JhGSfbOojUniVGHA&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbt9lJXQaD4u2-X6RFBre--vPTecBn5kK8QDS8jDKx7lw&oe=6B3955B4",
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/917969369_17959460793313989_526924737081524942_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=cTTpJvvlWhoQ7kNvwHN9Gwh&_nc_oc=AdocZHSizfw0egTNE_Oj0ZUk5MuHivyIe8x9mcHIb4aUzWpWwRVHqo7nuCAsZ2JbpO0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQaqsTNKesmsHAILMeCWvo5J_KaAkqgny9eQyRAu0VyH9g&oe=6B3D4A34",
      "c": "Saturday night calls for live music and a stage full of energy. ❤️‍🔥🎤\nMake tonight one to remember with great performances, delicious food and the vibrant atmosphere of New Moods. 🎶\nJoin us for the Tribute Dinner Show and let the music set the mood. ✨\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosom #mymontecarlo #montecarlo",
      "t": "2026-11-21T18:54:31+0000"
     },
     {
-     "u": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/915239753_17959334028313989_6354955099000679713_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gF3qFDdaCeEQ7kNvwHYi0Tw&_nc_oc=AdqJ3xEACJ_HrhUD-qwSoKGee8fwbrY22WrsqehuCgI5BiAy-p9q0u8UcltjfQAz_xs&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQazxqqyPULe9n26q2eQmSaKSf9C1A8Hdt2mc5gS9vDbJA&oe=6B3955B6",
+     "u": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/915239753_17959334028313989_6354955099000679713_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=c6GWb1LSXoYQ7kNvwFOtdW1&_nc_oc=AdptAfEZWpwnUu_QJV1qlIqHQ_UiDGHb-JFGgUzNs8dXOW-qu7qxpEFDm4jksP3ymn8&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQaMz5CgHbk5pXRAKov7Auf9LInX25oHWy68XTBgMq91Pw&oe=6B3D4A36",
      "c": "A setting made for evenings that go beyond the ordinary. 🍸✨\nNew Moods brings together great drinks, live music and an atmosphere that sets the tone for the night.🔥\nTake your seat and enjoy every Tribute Dinner Show. 🎶\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosom #mymontecarlo #montecarlo",
      "t": "2026-11-20T19:01:00+0000"
     },
     {
-     "u": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/910570022_17959214541313989_3788614288890117879_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GG6kED4wEQEQ7kNvwGUnDNN&_nc_oc=Adp5Mj0DztXUoo0OJnCAMtdly4RUMs3fx9bNfoAOZkgAJSlBWq1OmCMzYr9Xr_AhiP4&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZHTNS5PIOoVic5TS0oyepaW5XZZoRR7Uupg18r2Ncn6w&oe=6B393D3E",
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/910570022_17959214541313989_3788614288890117879_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nTjEujKBfFEQ7kNvwFx456z&_nc_oc=Adrdl5fB32EVFhtjPd6UBVv0I-UENv5dnUFQPRztcYWJBMCHKUpx4HnHmtR1ja97iSA&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQavGlgztnTpQztQiTblEl8ijcnE7IEmCt4UdoooC2AiQg&oe=6B3D69FE",
      "c": "Still feeling the energy of the Lady Gaga Tribute! ❤️‍🔥🎤\nFrom powerful vocals to iconic hits, last weekend brought three nights of pure pop celebration to the New Moods stage. A fantastic tribute to an artist who knows how to put on a show! 🎶\nThank you for joining us and experiencing our Tribute Dinner Show. Here’s to more nights of live music and great memories! ✨\n.\n.\n.\n#newmoods #yournightsyo",
      "t": "2026-11-19T20:01:21+0000"
-    },
-    {
-     "u": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/907515314_17958409482313989_8356182102703515430_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vGpBzHtYl8UQ7kNvwGoDVj1&_nc_oc=AdpbRIQIYJEypL6eudlp30kTSAnTho7IknVwBoQUz78au2FClUdhuypUaM9WG8q5wDc&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYETMq0FiLvjcj__6gGINOJaEmSq2UmRkX68czK1ju95w&oe=6B393A88",
-     "c": "Good food, live music and a night to enjoy together.\nJoin us tonight for the last night of Gaga Tribute Ball. Make it a night to savour with our Tribute Dinner Show. 🎤✨\n.\n.\n.\n#newmoods #yournightsyourvibesyourmoods\n#montecarlosbm #mymontecarlo #montecarlo",
-     "t": "2026-11-14T17:49:56+0000"
     }
    ],
    "couv": {
-    "u": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/910570022_17959214541313989_3788614288890117879_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GG6kED4wEQEQ7kNvwGUnDNN&_nc_oc=Adp5Mj0DztXUoo0OJnCAMtdly4RUMs3fx9bNfoAOZkgAJSlBWq1OmCMzYr9Xr_AhiP4&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sAF0hpeRwjmH1wJyxP2ntA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZHTNS5PIOoVic5TS0oyepaW5XZZoRR7Uupg18r2Ncn6w&oe=6B393D3E",
+    "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/910570022_17959214541313989_3788614288890117879_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nTjEujKBfFEQ7kNvwFx456z&_nc_oc=Adrdl5fB32EVFhtjPd6UBVv0I-UENv5dnUFQPRztcYWJBMCHKUpx4HnHmtR1ja97iSA&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kRrHKqR7_o-E_qteACT5ug&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQavGlgztnTpQztQiTblEl8ijcnE7IEmCt4UdoooC2AiQg&oe=6B3D69FE",
     "lien": "https://www.instagram.com/p/Df75BSyjtZe/"
    }
   },
