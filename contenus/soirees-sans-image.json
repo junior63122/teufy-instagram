@@ -1,6 +1,6 @@
 {
- "le": "2027-01-01T09:14:21.088Z",
- "total": 84,
+ "le": "2027-01-01T10:19:34.285Z",
+ "total": 96,
  "sans_image": [
   {
    "id": "day-one-maison-albar-le-victoria-2027-01-01",
@@ -10,6 +10,33 @@
    "ville": "Nice",
    "instagram": "",
    "url": "https://shotgun.live/fr/events/day-one-maison-albar"
+  },
+  {
+   "id": "soiree-latino-avec-fito-et-latin-xperience-2027-01-01",
+   "nom": "Soirée Latino avec Fito & Latin Xperience",
+   "jour": "2027-01-01",
+   "lieu": "Corsic'Havana",
+   "ville": "Villeneuve-Loubet",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/1881880539615785/"
+  },
+  {
+   "id": "afro-love-kizomba-2027-01-05",
+   "nom": "Afro Love Kizomba",
+   "jour": "2027-01-05",
+   "lieu": "Monkeys",
+   "ville": "Saint-Laurent-du-Var",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/1092831062943178/"
+  },
+  {
+   "id": "soiree-salsa-box-avec-leonel-2027-01-06",
+   "nom": "Soirée Salsa Box avec Leonel",
+   "jour": "2027-01-06",
+   "lieu": "Corsic'Havana",
+   "ville": "Villeneuve-Loubet",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/1678837507202458/"
   },
   {
    "id": "rfm-party-80-les-20-ans-2027-01-07",
@@ -46,6 +73,24 @@
    "ville": "Nice",
    "instagram": "highclubnice",
    "url": ""
+  },
+  {
+   "id": "nalo-palia-dj-set-2027-01-09",
+   "nom": "NALO PALIA – DJ SET",
+   "jour": "2027-01-09",
+   "lieu": "Le Barathym",
+   "ville": "Toulon",
+   "instagram": "lebarathymtoulon",
+   "url": "https://www.instagram.com/p/DhpXX2Gu0GB/"
+  },
+  {
+   "id": "after-techno-berlinoise-avec-dj-k-net-2027-01-10",
+   "nom": "After techno berlinoise avec DJ K-NET",
+   "jour": "2027-01-10",
+   "lieu": "22 bis rue Benoît Bunico",
+   "ville": "Nice",
+   "instagram": "lantretechno",
+   "url": "https://beehiveevents.app/fr/evenements/nice"
   },
   {
    "id": "la-palestre-goldmen-concert-100-goldman-2027-01-10",
@@ -99,7 +144,7 @@
    "lieu": "Le Barathym",
    "ville": "Toulon",
    "instagram": "lebarathymtoulon",
-   "url": ""
+   "url": "https://www.instagram.com/p/DhpXX2Gu0GB/"
   },
   {
    "id": "etienne-daho-joue-pop-satori-et-eden-symphonique-2027-01-19",
@@ -120,6 +165,15 @@
    "url": "https://www.highclub.fr/events/whats-up-nice/"
   },
   {
+   "id": "dj-k-net-house-techno-after-2027-01-23",
+   "nom": "DJ K-NET - House/Techno After",
+   "jour": "2027-01-23",
+   "lieu": "L'Antre",
+   "ville": "Nice",
+   "instagram": "lantretechno",
+   "url": "https://shotgun.live/events/dj-k-net-house-techno"
+  },
+  {
    "id": "electric-pyramid-2027-01-23",
    "nom": "Electric Pyramid",
    "jour": "2027-01-23",
@@ -127,6 +181,15 @@
    "ville": "Toulon",
    "instagram": "",
    "url": "https://www.ticketmaster.fr/fr/manifestation/electric-pyramid-billet/idmanif/673550"
+  },
+  {
+   "id": "soiree-100-salsa-guest-jacopo-et-linda-2027-01-23",
+   "nom": "Soirée 100% Salsa - guest Jacopo & Linda",
+   "jour": "2027-01-23",
+   "lieu": "Salsa Nice",
+   "ville": "Nice",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/4744085652535800/"
   },
   {
    "id": "good-times-2027-01-23",
