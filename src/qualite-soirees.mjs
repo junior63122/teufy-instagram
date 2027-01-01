@@ -12,6 +12,7 @@ import { fileURLToPath } from 'node:url';
 import { filtrerAgenda, horsSoiree, prixConnus, champSansSource, prixBilletterieDabord } from './filtre-agenda.mjs';
 import { organisateurPublic } from './organisateur-texte.mjs';
 import { communeDeLAdresse, communeDuQuartier } from './lieux-verite.mjs';
+import { pagesCommunes, pageCommune } from './affiches-sources.mjs';
 // Soirées signalées par le contrôle des données du site après une construction (outils/controle-donnees.mjs →
 // contenus/corrections-auto.json) : écartées à la construction suivante (24/11/2026, directeur : « le contrôle doit contrôler et corriger »).
 const FICHIER_CORRECTIONS = fileURLToPath(new URL('../contenus/corrections-auto.json', import.meta.url));
@@ -391,6 +392,16 @@ export function verifierFiche(e0) {
 /** Rubriques France et Occitanie (tour 5 : 7 fiches d'un même club d'Aix tirées de sa page lieu Shotgun, textes inventés
  *  « DJ Ritual 2 », « collectif Dayvin ») : une soirée de la recherche web sans aucun lien précis (page de la soirée, post,
  *  billetterie) n'est pas vérifiable hors de notre zone, elle n'est pas montrée. */
+/** 01/01/2027 (Klofama et Dub to Techno du 16/01 : la recherche web, à partir de la seule page de liste bypass-app.com/soirees/techno,
+ *  avait mis Klofama « au Rex, 16 € » au lieu d'Interférence à Balma, 15 à 30 €, et Dub to Techno à 19 h au lieu de 23 h 59) : une
+ *  soirée de la recherche web dont le seul lien est une page de liste citée par d'autres soirées de noms différents n'a aucune source
+ *  propre ; ses lieu, prix et heure ont pu être pris à une autre fiche de la liste. Rend la liste sans ces soirées (une billetterie ou un
+ *  lien vérifié propre à la soirée la garde). Les fiches saisies par l'équipe et les billetteries lues directement ne sont pas touchées. */
+export function sansSourceDeListe(evs = []) {
+  const communes = pagesCommunes(evs.filter((e) => e && e.source === 'web' && !e.manuel));
+  const propre = (e) => [e.lien_verifie, ...(e.offres || []).map((o) => o?.url)].some((u) => /^https?:\/\//.test(u || '') && u !== e.url && !pageCommune(communes, u));
+  return evs.filter((e) => !(e && e.source === 'web' && !e.manuel && pageCommune(communes, e.url) && !propre(e)));
+}
 export const sourceVerifiable = (e) => e.manuel || e.source !== 'web' || /^https?:\/\//.test(e.url || '') || (e.offres || []).some((o) => /^https?:\/\//.test(o.url || ''));
 
 // --- Liste entière (tour 5) ----------------------------------------------------------------------------------------------

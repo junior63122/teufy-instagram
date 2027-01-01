@@ -56,3 +56,31 @@ test('construireSite applique la règle aux rubriques France et Occitanie et sau
   assert.match(src, /uneAfficheParSoiree\(soireesFrance, verifs\)/);
   assert.match(src, /!pageCommune\(PAGES_COMMUNES, e\.url\)/);
 });
+
+// Même jour : les deux fiches elles-mêmes étaient fausses (Klofama « au Rex, 16 € », Dub to Techno à 19 h), mélangées par la recherche
+// web à partir de la page de liste. Fiches web tirées d'une page de liste commune : écartées des rubriques France et Occitanie ; les
+// vraies fiches, relues sur la page Bypass de chaque soirée, sont saisies dans evenements-manuels.json et montrées en Occitanie.
+test('rubriques régionales : jamais une fiche web tirée d’une page de liste commune ; fiches saisies montrées', async () => {
+  const { sansSourceDeListe, pourJeunes } = await import('../src/qualite-soirees.mjs');
+  const { rubriqueDe } = await import('../src/sources.mjs');
+  const { PAS_SOIREE } = await import('../src/recherche.mjs');
+  const web = (x) => ({ source: 'web', ...x });
+  const l = sansSourceDeListe([web({ ...KLOFAMA, venue: 'Le Rex' }), web({ ...DUB, venue: 'Le Rex' }),
+    web({ name: 'Autre', url: LISTE, offres: [{ url: 'https://shotgun.live/events/autre' }] }), web({ name: 'Seule', url: 'https://x.fr/e/seule' }), { name: 'Billetterie', source: 'billetterie', url: LISTE }]);
+  assert.deepEqual(l.map((e) => e.name), ['Autre', 'Seule', 'Billetterie'], 'une billetterie propre garde la fiche ; les fiches sans source propre sont écartées');
+  const occ = JSON.parse(readFileSync(new URL('../evenements-occitanie.json', import.meta.url), 'utf8')).evenements || [];
+  assert.ok(!sansSourceDeListe(occ).some((e) => /klofama|dub to techno/i.test(e.name) && e.source === 'web' && /soirees\/techno/.test(e.url || '')));
+  const manuels = JSON.parse(readFileSync(new URL('../evenements-manuels.json', import.meta.url), 'utf8'));
+  const k = manuels.find((e) => /klofama/i.test(e.name)), d = manuels.find((e) => /dub to techno/i.test(e.name));
+  assert.equal(k.venue, 'Interférence'); assert.equal(k.city, 'Balma'); assert.equal(k.price, 15);
+  assert.equal(new Date(k.start).toISOString(), '2027-01-16T22:59:00.000Z', '23 h 59, heure de Paris');
+  assert.equal(new Date(d.start).toISOString(), '2027-01-16T22:59:00.000Z'); assert.equal(d.venue, 'Le Rex');
+  assert.ok(!/marathon de 5|5 h/.test(`${k.description} ${k.accroche}`), 'aucune durée inventée');
+  for (const e of [k, d]) {
+    assert.match(e.url, /^https:\/\/www\.bypass-app\.com\/evenements\//, 'reliée à sa propre page (relecture future)');
+    assert.equal(rubriqueDe(e), 'occitanie'); assert.ok(pourJeunes(e)); assert.ok(!PAS_SOIREE.test(`${e.name} ${e.description}`));
+  }
+  const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
+  assert.match(run, /manuels\.filter\(\(e\) => rubriqueDe\(e\) !== 'cote'\)/, 'fiches saisies hors Côte ajoutées aux rubriques');
+  assert.match(run, /filtrerAgenda\(sansSourceDeListe\(r\.evenements/, 'filtre appliqué aux rubriques France et Occitanie');
+});

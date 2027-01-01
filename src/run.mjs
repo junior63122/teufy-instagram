@@ -461,7 +461,10 @@ if (cible === 'site') {
     const { rubriqueDe } = await import('./sources.mjs'); const { PAS_SOIREE } = await import('./recherche.mjs');
     const { pourJeunes } = await import('./qualite-soirees.mjs'); // orgue, classique, thé dansant… : pas pour les jeunes (24/11/2026)
     const lireEv = (f) => { try { return JSON.parse(readFileSync(path.join(ROOT, 'contenus', f), 'utf8')).evenements || []; } catch { return []; } };
-    const api = [...lireEv('api-billetteries.json'), ...lireEv('agendas.json')]; // + agendas ouverts (DATAtourisme, OpenAgenda)
+    // 01/01/2027 : + les fiches saisies par l'équipe hors de la Côte (evenements-manuels.json, source officielle relue : Klofama à
+    // Interférence, Dub to Techno au Rex), sinon elles n'apparaissaient dans aucune rubrique.
+    const manuels = (() => { try { return JSON.parse(readFileSync(path.join(ROOT, 'evenements-manuels.json'), 'utf8')).filter((e) => e?.name && e.start && !isNaN(Date.parse(e.start))).map((e) => ({ source: 'teufy', ...e, start: new Date(Date.parse(e.start)).toISOString(), ...(e.end ? { end: new Date(Date.parse(e.end)).toISOString() } : {}), manuel: true })); } catch { return []; } })();
+    const api = [...lireEv('api-billetteries.json'), ...lireEv('agendas.json'), ...manuels.filter((e) => rubriqueDe(e) !== 'cote')]; // + agendas ouverts (DATAtourisme, OpenAgenda)
     const ajouter = (cible, rub) => { const vus = new Set((cible.evenements ||= []).map((e) => e.url || `${e.name}|${String(e.start).slice(0, 10)}`));
       for (const e of api) if (rubriqueDe(e) === rub && Date.parse(e.start) > Date.now() - 6 * 3600e3 && !vus.has(e.url) && !PAS_SOIREE.test(`${e.name} ${e.description || ''}`) && pourJeunes(e)) cible.evenements.push(e); };
     ajouter(france, 'france'); ajouter(occitanie, 'occitanie');
@@ -475,7 +478,7 @@ if (cible === 'site') {
   // 08/12/2026 (panel tour 4) : textes qui contredisent la fiche (Urban Nation 6 € / « 10 € », « porte à minuit »), superlatifs et emoji.
   // 08/12/2026 (panel tour 5) : hors de notre zone, une soirée de la recherche web sans aucun lien précis (seulement la page lieu
   // d'un club d'Aix, textes inventés) n'est pas vérifiable : pas montrée ; affiches de programme mises de côté.
-  { const { pourJeunes, verifierFiche, sourceVerifiable, affichesNonSpecifiques } = await import('./qualite-soirees.mjs'); const { filtrerAgenda } = await import('./filtre-agenda.mjs'); for (const r of [france, occitanie]) r.evenements = affichesNonSpecifiques(filtrerAgenda((r.evenements || []).filter(pourJeunes)).soirees.map(verifierFiche).filter(sourceVerifiable)); }
+  { const { pourJeunes, verifierFiche, sourceVerifiable, affichesNonSpecifiques, sansSourceDeListe } = await import('./qualite-soirees.mjs'); const { filtrerAgenda } = await import('./filtre-agenda.mjs'); for (const r of [france, occitanie]) r.evenements = affichesNonSpecifiques(filtrerAgenda(sansSourceDeListe(r.evenements || []).filter(pourJeunes)).soirees.map(verifierFiche).filter(sourceVerifiable)); } // 01/01/2027 : jamais une fiche tirée d'une page de liste commune (sansSourceDeListe)
   // Contrôle terrain du 26/12/2026 (« Soirées Nouvel An à Nîmes », source sans rapport, démentie) : les soirées démenties
   // (contenus/soirees-retirees.json) sont aussi retirées des rubriques France et Occitanie, pas seulement de la Côte.
   { const { estRetiree } = await import('./coherence.mjs'); for (const r of [france, occitanie]) r.evenements = (r.evenements || []).filter((e) => !estRetiree(e)); }

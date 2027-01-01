@@ -225,5 +225,76 @@
         "prix": 149
       }
     ]
+  },
+  {
+    "name": "23:59 : Klofama All Night Long",
+    "start": "2027-01-16T23:59:00+01:00",
+    "end": "2027-01-17T06:00:00+01:00",
+    "venue": "Interférence",
+    "city": "Balma",
+    "address": "56 route de Lavaur, 31130 Balma",
+    "url": "https://www.bypass-app.com/evenements/23-59-klofama-all-night-long-2027-01-16/",
+    "image": "https://www.bypass-app.com/media/shotgun_617979_img.jpg",
+    "price": 15,
+    "instagram": [],
+    "artistes": [
+      "KLOFAMA"
+    ],
+    "tags": [
+      "Techno"
+    ],
+    "accroche": "KLOFAMA en all night long à Interférence, à Balma : 6 h de hard techno.",
+    "description": "23:59 reçoit à Interférence (Balma) le DJ et producteur néerlandais KLOFAMA, figure de la hard techno et de la hard indus, pour un all night long de 6 h, avec le visual show d’Abnot. De 23 h 59 à 6 h. Billets de 15 à 30 € sur Shotgun.",
+    "confiance": 1,
+    "sources_officielles": [
+      "https://www.bypass-app.com/evenements/23-59-klofama-all-night-long-2027-01-16/",
+      "https://shotgun.live/events/23-59-klofama-all-night-long"
+    ],
+    "offres": [
+      {
+        "plateforme": "shotgun",
+        "url": "https://shotgun.live/events/23-59-klofama-all-night-long",
+        "prix": 15
+      }
+    ],
+    "_note": "Ajoutée le 01/01/2027 : la recherche web avait tiré cette soirée de la page de liste bypass-app.com/soirees/techno et l’avait placée au Rex, à 16 €, avec un « marathon de 5 h ». Lieu (Interférence, 56 route de Lavaur, Balma), date, heures (23 h 59 à 6 h), prix (15 à 30 €), style (techno), artiste et texte relus sur la fiche Bypass de la soirée (données schema.org) ; affiche officielle (Shotgun, reprise par Bypass) vérifiée à l’œil : « 16 JAN. 2027, 23:59, KLOFAMA ALL NIGHT LONG, INTERFERENCE »."
+  },
+  {
+    "name": "Dub to Techno #3",
+    "start": "2027-01-16T23:59:00+01:00",
+    "end": "2027-01-17T05:30:00+01:00",
+    "venue": "Le Rex",
+    "city": "Toulouse",
+    "address": "15 avenue Honoré Serres, 31000 Toulouse",
+    "url": "https://www.bypass-app.com/evenements/dub-to-techno-sam-16-janvier-2027-le-rex-toulouse-2027-01-16/",
+    "image": "https://www.bypass-app.com/media/shotgun_626560_img.jpg",
+    "price": 16,
+    "instagram": [],
+    "organisateur": "Le Chant des Chênes",
+    "artistes": [
+      "Bakû",
+      "Swanga",
+      "Pao Low",
+      "Wide Frequency"
+    ],
+    "tags": [
+      "Dub",
+      "Techno"
+    ],
+    "accroche": "Troisième Dub to Techno au Rex : de l’électro dub qui dérive vers la techno, en live.",
+    "description": "Le Chant des Chênes présente au Rex la 3e édition de Dub to Techno : des artistes de la scène électro dub qui dérivent vers la techno, en live, certains avec des instruments. Line-up : Bakû, Swanga, Pao Low et Wide Frequency. De 23 h 59 à 5 h 30. Prévente dès 16 € sur Shotgun, 20 € sur place.",
+    "confiance": 1,
+    "sources_officielles": [
+      "https://www.bypass-app.com/evenements/dub-to-techno-sam-16-janvier-2027-le-rex-toulouse-2027-01-16/",
+      "https://shotgun.live/events/dub-to-techno-sam-16-janvier-2027-le-rex-toulouse"
+    ],
+    "offres": [
+      {
+        "plateforme": "shotgun",
+        "url": "https://shotgun.live/events/dub-to-techno-sam-16-janvier-2027-le-rex-toulouse",
+        "prix": 16
+      }
+    ],
+    "_note": "Ajoutée le 01/01/2027 : la recherche web l’avait tirée de la page de liste bypass-app.com/soirees/techno et l’annonçait à 19 h. Date, heures (23 h 59 à 5 h 30, l’organisateur écrit 23 h 55), lieu et adresse, prix (16 à 20 €, 20 € sur place), styles (dub, techno), line-up et texte de l’organisateur relus sur la fiche Bypass de la soirée ; affiche officielle (Shotgun, reprise par Bypass) vérifiée à l’œil : « DUB TO TECHNO 3, LE REX TOULOUSE, SAM 16 JANVIER 2027 ». Nom court « Dub to Techno #3 » : le titre de la billetterie répète la date et le lieu."
   }
 ]
