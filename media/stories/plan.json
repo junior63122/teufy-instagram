@@ -2,13 +2,13 @@
   "jour": "2027-01-01",
   "plan": [
     {
-      "type": "offre",
+      "type": "question",
       "cles": [
-        "code-TEUFYxPANDA20"
+        "q-faim-antibes"
       ],
       "frames": [
         {
-          "image": "2027-01-01-offre.jpg"
+          "image": "2027-01-01-question.jpg"
         }
       ]
     }
