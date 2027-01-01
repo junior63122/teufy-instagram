@@ -4,7 +4,7 @@
 // (contenus/lieux-nuit.json → insta) ; la photo est copiée sur le site (les liens Instagram expirent) ; pour chaque soirée
 // à venir chez ce lieu sans affiche, la publication qui annonce sa date est copiée comme affiche
 // (contenus/affiches-instagram.json). La construction du site s'en sert ensuite (src/site.mjs → imagesManquantes).
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, copyFileSync, renameSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
@@ -13,7 +13,7 @@ import { igConfig, businessDiscovery } from '../src/instagram.mjs';
 import { annonceLaDate } from '../src/site.mjs';
 import { codePost, codesPostsSoiree, pageEvenement, imageDePartage, nomSurLaPage, imageEvenementJsonLd, aChercher } from '../src/affiches-sources.mjs';
 import { fetchHtml } from '../src/sources.mjs';
-import { photoLieuRefusee } from '../src/photos-lieux.mjs';
+import { photoLieuRefusee, photoLieuValidee, photoValideeAGarder, emplacementPhotoGardee } from '../src/photos-lieux.mjs';
 import { datesDansTexte, datesLuesContredisent, citeLaSoiree } from '../src/affiches-dates.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -84,18 +84,38 @@ for (const l of ordre) {
   // photo racoleuse, plat de raviolis), reconnue par son adresse d'origine avant le téléchargement, par son empreinte après.
   const photosLieu = [...medias].filter((m) => !ANNONCE.test(m.caption || '') && !photoLieuRefusee('', { source: m.media_url }) && !photoLieuRefusee('', { source: m.permalink })).sort((a, b) => (b.like_count || 0) - (a.like_count || 0));
   const f = path.join(ROOT, 'site', 'lieux', `${l.instagram.replace(/[^a-z0-9._-]/g, '')}-couv.jpg`);
+  const emplacement = (n) => (n ? f.replace(/-couv\.jpg$/, `-couv${n + 1}.jpg`) : f);
+  // Variantes d'un emplacement : la -1200.webp (faite par la construction du site, jamais refaite si elle existe) est retirée à chaque
+  // nouvelle image, sinon l'ancienne photo, peut-être refusée, restait dans les tailles proposées au navigateur (01/01/2027).
+  const variantes = (g) => [g.replace(/\.jpg$/, '-480.webp'), g.replace(/\.jpg$/, '-800.webp'), g.replace(/\.jpg$/, '-1200.webp')];
+  // 01/01/2027 (Magnolia Café) : la photo validée actuelle du compte est mise de côté avant le relevé ; remise si aucune nouvelle photo
+  // validée ne la remplace (src/photos-lieux.mjs, emplacementPhotoGardee). Jamais une photo refusée (photoLieuValidee l'exclut).
+  const validee = photoValideeAGarder(l.instagram);
+  const sauvee = validee ? path.join(ROOT, 'site', 'lieux', `${l.instagram.replace(/[^a-z0-9._-]/g, '')}-validee.tmp.jpg`) : '';
+  const infoValidee = validee ? (LN.insta[l.instagram]?.couvs || []).find((x) => x?.fichier === validee) || {} : {};
+  if (sauvee) copyFileSync(path.join(ROOT, validee), sauvee);
   // Jusqu'à 3 vraies photos du lieu (couv, couv2, couv3), pour ne pas montrer la même image sur toutes ses soirées.
   const gardees = []; let echecs = 0;
   for (const m of photosLieu) {
     if (gardees.length >= 3) break;
-    const g = gardees.length ? f.replace(/-couv\.jpg$/, `-couv${gardees.length + 1}.jpg`) : f;
+    const g = emplacement(gardees.length);
     if (!(await telecharger(m.media_url, g))) { echecs++; continue; }
+    spawnSync('rm', ['-f', ...variantes(g)]);
     if (photoLieuRefusee(g)) { spawnSync('rm', ['-f', g]); continue; }
     webp(g, 480); webp(g, 800); gardees.push({ fichier: path.relative(ROOT, g), u: m.media_url, lien: m.permalink || '' });
   }
+  if (sauvee) {
+    const i = emplacementPhotoGardee(gardees, { valide: (x) => photoLieuValidee(x) });
+    if (i >= 0 && photoLieuValidee(sauvee)) {
+      const g = emplacement(i); renameSync(sauvee, g); spawnSync('rm', ['-f', ...variantes(g)]); webp(g, 480); webp(g, 800);
+      gardees.splice(i, gardees.length - i, { fichier: path.relative(ROOT, g), u: infoValidee.u || '', lien: infoValidee.lien || '', gardee: true });
+      console.log(`@${l.instagram} : photo validée gardée (aucune nouvelle photo validée).`);
+    }
+    spawnSync('rm', ['-f', sauvee]);
+  }
   // Fichiers d'un relevé précédent qui n'ont plus de photo correspondante : retirés (sinon l'ancienne image, peut-être
   // refusée, resterait) ; pas après un téléchargement raté (on garde alors les anciennes, relues par le site).
-  if (!echecs) for (let n = gardees.length; n < 3; n++) { const g = n ? f.replace(/-couv\.jpg$/, `-couv${n + 1}.jpg`) : f; spawnSync('rm', ['-f', g, g.replace(/\.jpg$/, '-480.webp'), g.replace(/\.jpg$/, '-800.webp')]); }
+  if (!echecs) for (let n = gardees.length; n < 3; n++) { const g = emplacement(n); spawnSync('rm', ['-f', g, ...variantes(g)]); }
   if (gardees.length) nPhotos++;
   const couv = gardees[0];
   LN.insta[l.instagram] = { ...(LN.insta[l.instagram] || {}), le: new Date().toISOString(), absent: false, abonnes: bd?.followers_count ?? null, photo: bd?.profile_picture_url || LN.insta[l.instagram]?.photo || '', posts, couv: couv ? { u: couv.u, lien: couv.lien } : null, couvs: gardees };

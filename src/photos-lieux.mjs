@@ -139,6 +139,18 @@ export function photoValideeDuCompte(compte, { verifie = () => true, valide = (f
   }
   return '';
 }
+// 01/01/2027 (Magnolia Café sans photo sur /restaurants/ : sa photo validée, les pâtes aux palourdes, n'était plus parmi les dernières
+// publications relevées, et le robot Lieux remplaçait les fichiers -couv, -couv2, -couv3 par les nouvelles, toutes refusées) : la
+// dernière photo validée d'un compte est gardée tant qu'aucune nouvelle photo validée ne la remplace. Elle reste soumise aux refus
+// (photoLieuValidee rend '' pour une photo refusée) : une photo refusée après coup n'est jamais gardée.
+/** Fichier (relatif à la racine) de la photo validée actuelle du compte, parmi ses emplacements -couv, -couv2, -couv3, sinon ''. */
+export const photoValideeAGarder = (compte, opts = {}) => photoValideeDuCompte(compte, opts);
+/** Emplacement (0, 1 ou 2) où remettre l'ancienne photo validée après un relevé (`gardees` : [{ fichier }] du relevé), ou -1 si une
+ *  nouvelle photo du relevé est validée (elle la remplace) : après les nouvelles photos, à la dernière place au plus. */
+export function emplacementPhotoGardee(gardees = [], { valide = (f) => photoLieuValidee(f), max = 3 } = {}) {
+  if (gardees.some((g) => g?.fichier && valide(g.fichier))) return -1;
+  return Math.min(gardees.length, max - 1);
+}
 /** Adresses (restaurants partenaires, manger tard) dont le compte Instagram est confirmé : { nom, ville, instagram } à relever. */
 export function adressesAPhotographier({ partenaires = {}, tardifs = [], verifie = () => false } = {}) {
   const out = new Map();

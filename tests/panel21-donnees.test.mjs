@@ -109,7 +109,7 @@ test('6. /restaurants/ et /manger-tard/ : photo validée du compte vérifié de 
   const PATES = new URL('./fixtures-reelles/magnoliacafenice-pates-palourdes.jpg', import.meta.url).pathname;
   assert.ok(photoLieuValidee(PATES) && !photoLieuRefusee(PATES), 'la photo validée du compte est reconnue par son empreinte');
   assert.equal(photoLieuPourSoiree(PATES), false, 'plat seulement : jamais comme visuel d\'une soirée');
-  const choisie = photoValideeDuCompte('magnoliacafenice', { existe: () => true, valide: (f) => photoLieuValidee(f.endsWith('-couv2.jpg') ? PATES : f) });
+  const choisie = photoValideeDuCompte('magnoliacafenice', { existe: () => true, valide: (f) => (f.endsWith('-couv2.jpg') ? photoLieuValidee(PATES) : '') }); // 01/01/2027 : les autres emplacements simulent des photos non validées (la vraie -couv.jpg est de nouveau la photo validée)
   assert.equal(choisie, 'site/lieux/magnoliacafenice-couv2.jpg', 'la photo validée est choisie, les photos refusées du jour sont sautées');
   const montree = photoValideeDuCompte('magnoliacafenice');
   if (montree) assert.ok(photoLieuValidee(montree) && !photoLieuRefusee(montree));
