@@ -513,6 +513,20 @@ export function marquerConvocationTenue(id, now = new Date()) {
   const l = lire(F_CONVOCATIONS, []); const c = l.find((x) => x.id === id); if (!c) return;
   c.tenue_le = now.toISOString(); writeFileSync(F_CONVOCATIONS, JSON.stringify(l, null, 1) + '\n');
 }
+// Veille du 01/01/2027 : les réunions du 24/12 (amélioration), du 28/12 (lundi) et du 31/12 (amélioration) ont été « tenues » sans
+// aucun avis (IA indisponible : salle de rédaction vide, revue du planning « absent ») ; le compte rendu marquait pourtant la
+// réunion faite et elle n'était jamais reprise. Une réunion sans salle de rédaction ni revue du planning n'est pas tenue.
+export function reunionNonTenue(rapport = '') {
+  const t = String(rapport || '');
+  return /Décision : \*\*absent\*\*/.test(t) && !/^- \*\*(?:Retenue|Refusée)\*\* · /m.test(t);
+}
+// Réunion non tenue : reprise au passage suivant (une heure plus tard), au plus une fois tous les 3 jours (règles de convoquer).
+export function reprendreReunion(rapport, convocation = null, now = new Date()) {
+  if (!reunionNonTenue(rapport)) return null;
+  return convoquer({ convoque_par: 'Reprise automatique (réunion non tenue faute d\'IA)', le: new Date(now.getTime() + 3600e3).toISOString(), now,
+    motif: `${convocation ? `réunion « ${convocation.motif} »` : 'réunion du lundi'} du ${now.toISOString().slice(0, 10)} non tenue (aucun avis : IA indisponible), reprise`,
+    ordre_du_jour: convocation?.ordre_du_jour?.length ? convocation.ordre_du_jour : ORDRE_DU_JOUR_AMELIORATION });
+}
 // Le comité se convoque lui-même : une réunion de suivi le lendemain quand un point de priorité haute est retenu (au plus une
 // convocation ouverte, et une tous les 3 jours).
 export function convoquer({ motif, ordre_du_jour = [], convoque_par = 'Direction marketing (comité)', le, now = new Date() }) {

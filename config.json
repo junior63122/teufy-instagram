@@ -304,9 +304,10 @@
     "_budget_par_ia": "Budgets séparés : budget_jour_eur / budget_mois_eur = Claude ; budget_gemini_* = Gemini. Une IA ne peut plus bloquer l'autre.",
     "budget_mois_eur": 75,
     "_budget": "Plafond de dépense IA (estimation) : au-delà, plus aucun appel payant jusqu'au lendemain (ou au mois suivant) ; le site garde ses dernières données. Coûts estimés par appel dans cout_eur.",
+    "_cout_eur": "01/01/2027 (veille) : fin du prix de lancement de gemini-3.8-flash (tarif officiel Google : 0,75 → 1,50 $ le million de jetons en entrée, 3,75 → 7,50 $ en sortie) : gemini_appel doublé (0,004 → 0,008 €) ; gemini_recherche inchangé (surtout la recherche Google, 14 $ les 1 000, prix inchangé).",
     "cout_eur": {
       "gemini_recherche": 0.04,
-      "gemini_appel": 0.004,
+      "gemini_appel": 0.008,
       "anthropic_recherche": 0.6,
       "anthropic_appel": 0.12
     },

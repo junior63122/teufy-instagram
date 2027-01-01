@@ -334,8 +334,10 @@ if (cible === 'equipe') {
   const agenda = web.filter((e) => e.name && Date.parse(e.start) > NOW.getTime() && Date.parse(e.start) < NOW.getTime() + 21 * 864e5)
     .map((e) => ({ nom: e.name, debut: e.start, lieu: [e.venue, e.city].filter(Boolean).join(', '), prix: e.price ?? null, styles_sur_la_fiche: stylesSurFiche(e) ? (e.tags || []).slice(0, 4) : [], source: e.url }));
   const { reunionHebdo } = await import('./equipe-robot.mjs');
-  console.log(await reunionHebdo({ config, now: NOW, agenda, convocation }));
+  const compteRendu = await reunionHebdo({ config, now: NOW, agenda, convocation });
+  console.log(compteRendu);
   if (convocation) marquerConvocationTenue(convocation.id, NOW);
+  { const { reprendreReunion } = await import('./equipe-robot.mjs'); const r = reprendreReunion(compteRendu, convocation, NOW); if (r) console.log(`Réunion non tenue (aucun avis) : reprise convoquée pour ${r.le}.`); }
   process.exit(0);
 }
 if (cible === 'planning') { const p = await ecrirePlanningInstagram(); for (const j of p) console.log(j.date, j.publications.map((x) => `${x.heure} ${x.id}`).join(' | ')); process.exit(0); }
