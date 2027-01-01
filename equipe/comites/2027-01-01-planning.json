@@ -1,0 +1,100 @@
+[
+ {
+  "post": {
+   "id": "planning",
+   "titre": "Planning de la semaine"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2027-01-01T09:26:08.286Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (groq : Groq indisponible (1 essais, détail ci-dessus) ; gemini : budget gardé)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (groq : Groq indisponible (1 essais, détail ci-dessus) ; gemini : budget gardé)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (groq : Groq indisponible (1 essais, détail ci-dessus) ; gemini : budget gardé)"
+  },
+  "avis": [
+   {
+    "id": "tom-arnaud",
+    "nom": "Tom Arnaud",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "erreur": "Aucune IA disponible (groq : Groq indisponible (2 essais, détail ci-dessus) ; gemini : budget gardé)"
+   },
+   {
+    "id": "florian-pereira",
+    "nom": "Florian Pereira",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "erreur": "Aucune IA disponible (groq : Groq indisponible (1 essais, détail ci-dessus) ; gemini : budget gardé)"
+   },
+   {
+    "id": "amira-ricci",
+    "nom": "Amira Ricci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "erreur": "Aucune IA disponible (groq : Groq indisponible (1 essais, détail ci-dessus) ; gemini : budget gardé)"
+   },
+   {
+    "id": "justine-bertrand",
+    "nom": "Justine Bertrand",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "erreur": "Aucune IA disponible (groq : Groq indisponible (1 essais, détail ci-dessus) ; gemini : budget gardé)"
+   },
+   {
+    "id": "manon-barbier",
+    "nom": "Manon Barbier",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "erreur": "Aucune IA disponible (groq : Groq indisponible (1 essais, détail ci-dessus) ; gemini : budget gardé)"
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "erreur": "Aucune IA disponible (groq : Groq indisponible (1 essais, détail ci-dessus) ; gemini : budget gardé)"
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "erreur": "Aucune IA disponible (groq : Groq indisponible (1 essais, détail ci-dessus) ; gemini : budget gardé)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (groq : Groq indisponible (1 essais, détail ci-dessus) ; gemini : budget gardé)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "tom-arnaud",
+    "florian-pereira",
+    "amira-ricci",
+    "justine-bertrand",
+    "manon-barbier",
+    "jade-fontaine"
+   ]
+  }
+ }
+]

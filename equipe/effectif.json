@@ -189,8 +189,8 @@
     "verification"
    ],
    "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
-   "dernier_comite": "2026-12-31T14:08:26.300Z",
-   "comites": 402
+   "dernier_comite": "2027-01-01T09:26:08.286Z",
+   "comites": 403
   },
   {
    "id": "margaux-mendy",
@@ -243,8 +243,8 @@
     "da"
    ],
    "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
-   "dernier_comite": "2026-12-31T14:08:26.300Z",
-   "comites": 402
+   "dernier_comite": "2027-01-01T09:26:08.286Z",
+   "comites": 403
   },
   {
    "id": "florian-benali",
@@ -829,7 +829,7 @@
     "Later"
    ],
    "statut": "actif",
-   "score": 55,
+   "score": 60,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -855,12 +855,18 @@
      "type": "proposition-refusee",
      "texte": "NYE : Le clash des ambiances sur la Côte d'Azur : Florian, le 'clash' House vs Reggaeton est tentant, mais le reggaeton n'est pas le cœur de notre identité (on pousse la techno/tekno). De plus, mélanger Cannes et Toulon dans un même post dilue la cible locale. Et 'votez' peut être vu comme une fausse interaction si on ne gère pas les commentaires. Trop risqué pour un nouveau.",
      "points": 0
+    },
+    {
+     "le": "2027-01-01",
+     "type": "proposition-retenue",
+     "texte": "Nouvelle vague de soirées à 10 € max : Bonne idée de reel, mais la liste de soirées est trop longue et inclut des événements hors Côte d’Azur. Limitez à 3-4 soirées locales et assurez-vous d’avoir l’affiche officielle.",
+     "points": 5
     }
    ],
-   "propositions": 4,
-   "retenues": 1,
-   "dernier_comite": "2026-12-30T11:45:27.716Z",
-   "comites": 23,
+   "propositions": 5,
+   "retenues": 2,
+   "dernier_comite": "2027-01-01T09:26:08.286Z",
+   "comites": 24,
    "semaines_80": 0
   },
   {
@@ -888,7 +894,7 @@
     "Later"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -896,10 +902,16 @@
      "type": "proposition-refusee",
      "texte": "La techno en décembre : top 3 à ne pas rater : Victor, ton accroche est trop longue et trop 'vente'. 'Potentiel de crowd 15 000 jeunes' ? C'est interne, ça ne parle pas au public. Le public veut savoir où aller et combien ça coûte, pas ta stratégie de croissance. Simplifie. De plus, tu ne donnes pas les dates dans la liste des soirées, ce qui est un problème majeur de lisibilité.",
      "points": 0
+    },
+    {
+     "le": "2027-01-01",
+     "type": "proposition-retenue",
+     "texte": "Top 3 soirées à 10€ max à la Côte d'Azur : Excellent. Le format image, le focus sur 10 € max, et la localisation claire respectent les règles. Il faut cependant ajouter la photo officielle de l’affiche pour valider la source.",
+     "points": 5
     }
    ],
-   "propositions": 1,
-   "retenues": 0,
+   "propositions": 2,
+   "retenues": 1,
    "dernier_comite": "2026-12-30T11:45:27.716Z",
    "comites": 22,
    "semaines_80": 0
@@ -1420,7 +1432,7 @@
     "Meta for Creators"
    ],
    "statut": "actif",
-   "score": 55,
+   "score": 60,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -1434,12 +1446,18 @@
      "type": "proposition-refusee",
      "texte": "Décembre en folie : 5 soirées incontournables : Les soirées listées ne proviennent pas de fiches officielles, ce qui viole la règle d’information. Revérifiez les sources et assurez la conformité avant de soumettre.",
      "points": 0
+    },
+    {
+     "le": "2027-01-01",
+     "type": "proposition-retenue",
+     "texte": "Nouveau départ, nouvelles vibes : Le carrousel est pertinent, mais les soirées listées ne sont pas toutes à prix réduit ou gratuites. Vérifiez chaque entrée et incluez l’affiche officielle.",
+     "points": 5
     }
    ],
-   "propositions": 2,
-   "retenues": 1,
-   "dernier_comite": "2026-12-30T11:45:27.716Z",
-   "comites": 23,
+   "propositions": 3,
+   "retenues": 2,
+   "dernier_comite": "2027-01-01T09:26:08.286Z",
+   "comites": 24,
    "semaines_80": 0
   },
   {
@@ -2335,12 +2353,18 @@
      "type": "proposition-refusee",
      "texte": "Techno & Vibes : les immanquables de fin d'année : Bonne sélection, mais plusieurs soirées sont gratuites alors qu’il faut préciser le prix même si gratuit. Vérifier que les affiches sont bien officielles et que la source est valide. Le titre est trop générique.",
      "points": 0
+    },
+    {
+     "le": "2027-01-01",
+     "type": "proposition-refusee",
+     "texte": "MÊME PAS CAP ! – CALYPSO Fréjus : Le reel est dynamique, mais l’accroche ne mentionne pas le prix ni la date précise. Ajoutez ces éléments et assurez-vous d’avoir l’affiche officielle.",
+     "points": 0
     }
    ],
-   "dernier_comite": "2026-12-30T11:45:27.716Z",
-   "comites": 22,
+   "dernier_comite": "2027-01-01T09:26:08.286Z",
+   "comites": 23,
    "semaines_80": 0,
-   "propositions": 1,
+   "propositions": 2,
    "retenues": 0
   },
   {
@@ -2727,10 +2751,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2027-01-01",
+     "type": "proposition-refusee",
+     "texte": "MÊME PAS CAP ! – Fréjus : Le format bonplan est valide, mais la description ne précise pas le prix ni la localisation exacte. Ajoutez ces détails et l’affiche officielle pour être accepté.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-30T11:45:27.716Z",
    "comites": 22,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "karim-santos",
@@ -3030,12 +3063,18 @@
     {
      "le": "2026-12-19",
      "quoi": "revue du fonctionnement : point refuse"
+    },
+    {
+     "le": "2027-01-01",
+     "type": "proposition-refusee",
+     "texte": "MÊME PAS CAP ! – Fréjus, 1 janvier : Bonne accroche, mais le format image doit absolument montrer l’affiche officielle. Sans elle, le post ne respecte pas la règle de la source.",
+     "points": 0
     }
    ],
-   "propositions": 1,
+   "propositions": 2,
    "retenues": 0,
-   "dernier_comite": "2026-12-30T11:51:06.852Z",
-   "comites": 31,
+   "dernier_comite": "2027-01-01T09:26:08.286Z",
+   "comites": 32,
    "derniere_revue_fonctionnement": "2026-12-19",
    "semaines_80": 0
   },
@@ -4778,8 +4817,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-31T10:18:03.428Z",
-   "comites": 43,
+   "dernier_comite": "2027-01-01T09:26:08.286Z",
+   "comites": 44,
    "semaines_80": 0
   },
   {
@@ -4815,12 +4854,18 @@
      "type": "proposition-refusee",
      "texte": "Roller Disco @ Frigo 16 : la soirée qui fait vibrer la Côte : Le reel est pertinent, mais l’accroche manque de preuve de la valeur ajoutée. Ajoutez un visuel officiel et un appel à l’action clair.",
      "points": 0
+    },
+    {
+     "le": "2027-01-01",
+     "type": "proposition-refusee",
+     "texte": "WELCOME 2027 – Le retour du Honey Club : Très visuel, mais l’accroche mentionne 15 000 jeunes sans preuve. Remplacez par une phrase factuelle et ajoutez l’affiche officielle.",
+     "points": 0
     }
    ],
    "dernier_comite": "2026-12-31T10:18:03.428Z",
    "comites": 44,
    "semaines_80": 0,
-   "propositions": 1,
+   "propositions": 2,
    "retenues": 0
   },
   {
@@ -5218,10 +5263,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2027-01-01",
+     "type": "proposition-refusee",
+     "texte": "MOJITO – DJ SET : Le contenu est correct, mais le texte mentionne un DJ set sans préciser le prix. Ajoutez clairement que l’entrée est gratuite ou 10 € max.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-30T11:45:27.716Z",
    "comites": 22,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "melissa-mercier",
@@ -5524,8 +5578,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-30T11:45:27.716Z",
-   "comites": 22,
+   "dernier_comite": "2027-01-01T09:26:08.286Z",
+   "comites": 23,
    "semaines_80": 0
   },
   {
@@ -6177,8 +6231,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-31T10:18:03.428Z",
-   "comites": 51,
+   "dernier_comite": "2027-01-01T09:26:08.286Z",
+   "comites": 52,
    "semaines_80": 0
   },
   {
@@ -6531,8 +6585,8 @@
      "points": 3
     }
    ],
-   "dernier_comite": "2026-12-31T10:26:26.002Z",
-   "comites": 67,
+   "dernier_comite": "2027-01-01T09:26:08.286Z",
+   "comites": 68,
    "semaines_80": 0
   },
   {
@@ -7266,7 +7320,7 @@
     "pages agenda des clubs"
    ],
    "statut": "actif",
-   "score": 80,
+   "score": 83,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -7336,6 +7390,12 @@
      "type": "prime-source",
      "texte": "source https://www.le-mensuel.com/agenda/nice/ : 1 soirée(s) publiée(s) sur le site",
      "points": 3
+    },
+    {
+     "le": "2027-01-01",
+     "type": "prime-source",
+     "texte": "source https://beehiveevents.app/fr/evenements/cannes : 12 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
@@ -7346,7 +7406,8 @@
     "https://lupop.fr/sortir/nice/techno": "2026-12-31",
     "https://www.le-mensuel.com/agenda/cagnes-sur-mer/": "2026-12-31",
     "https://www.le-mensuel.com/agenda/frejus/": "2026-12-31",
-    "https://www.le-mensuel.com/agenda/nice/": "2026-12-31"
+    "https://www.le-mensuel.com/agenda/nice/": "2026-12-31",
+    "https://beehiveevents.app/fr/evenements/cannes": "2027-01-01"
    },
    "derniere_revue_fonctionnement": "2026-12-26"
   },
@@ -7413,7 +7474,7 @@
     "agendas en ligne des villes"
    ],
    "statut": "actif",
-   "score": 83,
+   "score": 89,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -7489,17 +7550,30 @@
      "type": "prime-source",
      "texte": "source https://lupop.fr/sortir/nice : 1 soirée(s) publiée(s) sur le site",
      "points": 3
+    },
+    {
+     "le": "2027-01-01",
+     "type": "prime-source",
+     "texte": "source https://nouvelle-vague.com/ : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
+    },
+    {
+     "le": "2027-01-01",
+     "type": "prime-source",
+     "texte": "source https://beehiveevents.app/fr/evenements/saint-tropez : 10 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
    "primes_sources": {
-    "https://nouvelle-vague.com/": "2026-12-26",
+    "https://nouvelle-vague.com/": "2027-01-01",
     "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse": "2026-12-14",
     "https://beehiveevents.app/fr/evenements/nice/decembre-2026": "2026-12-31",
     "https://www.le-mensuel.com/agenda/cannes/": "2026-12-31",
     "https://www.le-mensuel.com/agenda/grasse/": "2026-12-31",
     "https://www.le-mensuel.com/agenda/sainte-maxime/": "2026-12-31",
-    "https://lupop.fr/sortir/nice": "2026-12-31"
+    "https://lupop.fr/sortir/nice": "2026-12-31",
+    "https://beehiveevents.app/fr/evenements/saint-tropez": "2027-01-01"
    },
    "derniere_revue_fonctionnement": "2026-12-22"
   },
@@ -7557,8 +7631,8 @@
     }
    ],
    "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)",
-   "dernier_comite": "2026-12-31T14:08:26.300Z",
-   "comites": 397
+   "dernier_comite": "2027-01-01T09:26:08.286Z",
+   "comites": 398
   }
  ]
 }
