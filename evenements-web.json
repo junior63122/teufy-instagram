@@ -1827,56 +1827,6 @@
     },
     {
       "source": "web",
-      "source_site": "Shotgun",
-      "name": "New Year's Day — After — Skeno / K-Net Trakkass",
-      "start": "2027-01-01T04:00:00.000Z",
-      "venue": "L'Antre",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/new-year-s-day-after-skeno-k-net-trakkass",
-      "image": "https://assets.shotgun.live/image/upload/production/artworks/IMG_2477_fsal4p.png",
-      "price": 11,
-      "tags": [
-        "Techno",
-        "Tribe",
-        "Mental Techno",
-        "Mental",
-        "techno tribe",
-        "mental techno"
-      ],
-      "description": "Pour ceux qui refusent d'aller dormir après le réveillon, L'Antre dans le Vieux-Nice rouvre ses portes le 1er janvier 2027 de 05h00 à 09h00 pour son after New Year's Day. Aux platines vinyles, retrouve Skeno de Teknical Punch Crew et DJ K-NET du collectif Trakkass pour une session techno tribe et mental techno sans concession. Entrée à 11 euros incluant le vestiaire et un shooter offert.",
-      "public_cible": 0.95,
-      "confiance": 0.96,
-      "buzz": 0.85,
-      "buzz_raison": "Le rendez-vous after incontournable du Jour de l'An à Nice.",
-      "accroche": "L'after officiel du Nouvel An dès 5h du matin avec techno tribe 100% vinyle.",
-      "instagram": [
-        "skeno_tpc",
-        "lantretechno",
-        "teknicalpunchcrew"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/new-year-s-day-after-skeno-k-net-trakkass",
-          "prix": 11
-        }
-      ],
-      "sources_sites": [
-        "Shotgun",
-        "shotgun.live"
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/IMG_2477_fsal4p.png"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/events/new-year-s-day-after-skeno-k-net-trakkass",
-      "lien_verifie": "https://shotgun.live/fr/events/new-year-s-day-after-skeno-k-net-trakkass"
-    },
-    {
-      "source": "web",
       "source_site": "ticketmaster.fr",
       "name": "One Night of Queen - The Wembley Show",
       "start": "2027-01-08T19:30:00.000Z",
@@ -5290,5 +5240,5 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2027-01-01T09:14:50.742Z"
+  "maj_instagram": "2027-01-01T10:15:16.364Z"
 }

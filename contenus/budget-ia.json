@@ -3,26 +3,26 @@
  "jour": "2027-01-01",
  "total": {
   "tavily": 30,
-  "groq": 84,
-  "anthropic": 2
+  "groq": 91,
+  "anthropic": 20
  },
  "aujourdhui": {
   "tavily": 30,
-  "groq": 84,
-  "anthropic": 2
+  "groq": 91,
+  "anthropic": 20
  },
- "euros_jour": 0.13,
- "euros_mois": 0.13,
+ "euros_jour": 0.31,
+ "euros_mois": 0.31,
  "requetes_jour": {
-  "groq": 125
+  "groq": 131
  },
  "jetons_jour": {
-  "groq": 227830
+  "groq": 238828
  },
  "euros_ia": {
   "anthropic": {
-   "jour": 0.13,
-   "mois": 0.13
+   "jour": 0.31,
+   "mois": 0.31
   },
   "tavily": {
    "jour": 0,
