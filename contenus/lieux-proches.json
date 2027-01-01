@@ -15218,5 +15218,63 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.63428,1.4931": {
+  "le": "2027-01-01T13:11:18.960Z",
+  "parkings": [],
+  "transports": [],
+  "velo": null,
+  "taxi": null
+ },
+ "43.61196,1.43833": {
+  "le": "2027-01-01T13:11:20.786Z",
+  "parkings": [
+   {
+    "nom": "Compans Caffarelli",
+    "type": "underground",
+    "payant": true,
+    "m": 353
+   },
+   {
+    "nom": "Place de l'Europe",
+    "type": "underground",
+    "payant": true,
+    "m": 597
+   },
+   {
+    "nom": "Place Jeanne d'Arc",
+    "type": "underground",
+    "payant": true,
+    "m": 714
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Arnaud Bernard",
+    "type": "bus",
+    "m": 68,
+    "lignes": ""
+   },
+   {
+    "nom": "Compans-Caffarelli",
+    "type": "bus",
+    "m": 266,
+    "lignes": ""
+   },
+   {
+    "nom": "Compans-Caffarelli",
+    "type": "train",
+    "m": 275,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Serres - Arnaud Bernard",
+   "m": 74
+  },
+  "taxi": {
+   "nom": "",
+   "m": 324
+  }
  }
 }

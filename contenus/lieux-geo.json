@@ -1286,7 +1286,7 @@
  "inky bar|menton": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-18T09:14:17.867Z",
+  "le": "2027-01-01T13:11:05.556Z",
   "adr": true
  },
  "k27|six-fours-les-plages": {
@@ -1327,12 +1327,12 @@
  "le spot (hotel plein large)|bandol": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-18T09:14:22.143Z"
+  "le": "2027-01-01T13:11:10.405Z"
  },
  "les bains deli bo|villefranche-sur-mer": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-18T09:14:28.066Z"
+  "le": "2027-01-01T13:11:15.865Z"
  },
  "madame amore|hyeres": {
   "lat": 43.08276,
@@ -1357,7 +1357,7 @@
  "rhumerie ferdinand|menton": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-18T09:14:30.693Z"
+  "le": "2027-01-01T13:11:18.154Z"
  },
  "slammers|monaco": {
   "lat": 43.73413,
@@ -3776,5 +3776,20 @@
   "lat": 43.73709,
   "lng": 7.42115,
   "le": "2027-01-01T07:56:01.522Z"
+ },
+ "interference|balma": {
+  "lat": 43.63428,
+  "lng": 1.4931,
+  "le": "2027-01-01T13:10:55.397Z"
+ },
+ "le rex|toulouse": {
+  "lat": 43.61196,
+  "lng": 1.43833,
+  "le": "2027-01-01T13:10:55.667Z"
+ },
+ "le barathym – toulon|toulon": {
+  "introuvable": true,
+  "v": 2,
+  "le": "2027-01-01T13:10:59.818Z"
  }
 }
