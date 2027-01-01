@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T10:20:14.028Z",
+ "maj": "2027-01-01T22:41:10.488Z",
  "evenements": [
   {
    "source": "source-auto",
@@ -260,6 +260,261 @@
    "source_auto": "https://beehiveevents.app/fr/evenements/cannes",
    "confiance": 0.85,
    "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
+  },
+  {
+   "source": "source-auto",
+   "name": "Club Francis Key",
+   "start": "2027-01-02T22:59:00.000Z",
+   "venue": "10 avenue Princesse Grace",
+   "city": "Monaco",
+   "address": "10 avenue Princesse Grace, 98000 Monaco",
+   "url": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCazzZUkeDQMUsPd4r1gu83XjC5fOtTqZHlJbRw",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "confiance": 0.85,
+   "_lieu_source": "10 avenue Princesse Grace, 98000 Monaco"
+  },
+  {
+   "source": "source-auto",
+   "name": "Saturday Night Fever avec DJ Kenzo",
+   "start": "2027-01-02T22:59:00.000Z",
+   "venue": "16 Rue de l'Abbaye",
+   "city": "Nice",
+   "address": "16 Rue de l'Abbaye, Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCawl6YgJBbyOXMlN0v2gBpWP5JmGUxLkS8terF",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "confiance": 0.85,
+   "_lieu_source": "16 Rue de l'Abbaye, Nice",
+   "artistes": [
+    "DJ Kenzo"
+   ],
+   "_artistes_du_titre": true
+  },
+  {
+   "source": "source-auto",
+   "name": "Dernière soirée avant fermeture",
+   "start": "2027-01-02T23:00:00.000Z",
+   "end": null,
+   "venue": "16 rue Benoit Bunico",
+   "city": "Vieux Nice",
+   "address": "16 rue Benoit Bunico, Vieux Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaO41mQVzLpwIMdo6jfcvqGuAy8xFT3QKismNH",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "confiance": 0.85,
+   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice",
+   "autres_dates": [
+    "2027-01-03T22:59:00.000Z"
+   ]
+  },
+  {
+   "source": "source-auto",
+   "name": "Ladies Night",
+   "start": "2027-01-05T22:59:00.000Z",
+   "venue": "16 Rue de l'Abbaye 06300 Nice",
+   "city": "Nice",
+   "address": "",
+   "url": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCa9RDoPmpLNk4YjsvtcOMZB0p6yx7Fg1oQfq2X",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "Throwback Wednesdays - Live set DJ Kenzo",
+   "start": "2027-01-06T22:59:00.000Z",
+   "venue": "16 Rue de l'Abbaye 06300 Nice",
+   "city": "Nice",
+   "address": "",
+   "url": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCazOrfgUDQMUsPd4r1gu83XjC5fOtTqZHlJbRw",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "DJ K-NET (résident) - Techno Hypnotique - AFTER",
+   "start": "2027-01-09T22:59:00.000Z",
+   "venue": "22 bis rue Benoît Bunico",
+   "city": "Vieux-Nice",
+   "address": "22 bis rue Benoît Bunico, 06300 Vieux-Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaTQcZCjhwNZJozbhx5i3Gy2rQTCwg7aBEPHuq",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "confiance": 0.85,
+   "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
+  },
+  {
+   "source": "source-auto",
+   "name": "After techno berlinoise avec DJ K-NET",
+   "start": "2027-01-10T22:59:00.000Z",
+   "venue": "22 bis rue Benoît Bunico",
+   "city": "Vieux-Nice",
+   "address": "22 bis rue Benoît Bunico, 06300 Vieux-Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaSDV37wX06QFcPGJDTU9BIuZEsVloHea48L57",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "confiance": 0.85,
+   "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
+  },
+  {
+   "source": "source-auto",
+   "name": "ARKITEK – Anniversaire hybrid DJ set (after)",
+   "start": "2027-01-17T22:59:00.000Z",
+   "venue": "22 bis rue Benoît Bunico",
+   "city": "Vieux-Nice",
+   "address": "22 bis rue Benoît Bunico, 06300 Vieux-Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaqVmfLDIIv4hYMUeF1bXtlowZWadQPK7AiSVT",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "confiance": 0.85,
+   "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
+  },
+  {
+   "source": "source-auto",
+   "name": "After DJ K-NET (résident) – House / Techno",
+   "start": "2027-01-23T22:59:00.000Z",
+   "venue": "22 bis rue Benoît Bunico",
+   "city": "Vieux-Nice",
+   "address": "22 bis rue Benoît Bunico, 06300 Vieux-Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaqjtsGeIIv4hYMUeF1bXtlowZWadQPK7AiSVT",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "confiance": 0.85,
+   "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
+  },
+  {
+   "source": "source-auto",
+   "name": "Soirée Les copains d'abord",
+   "start": "2027-02-11T22:59:00.000Z",
+   "venue": "45 Promenade des Anglais 06200 Nice",
+   "city": "Nice",
+   "address": "",
+   "url": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaP18kOYqQs3FrWKcYInmz56jqXULgJ874EwOe",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "Concert : Los Liiiicos",
+   "start": "2027-01-02T22:59:00.000Z",
+   "venue": "Port Hercule – quai Albert Ier",
+   "city": "Monaco",
+   "address": "98000 Monaco",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaNlot9bgJbWxevE2ZO7TIgdu1CNlhcwafD8Ui",
+   "price": null,
+   "tags": [
+    "concert"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "confiance": 0.85,
+   "_lieu_source": "Port Hercule, quai Albert Ier, 98000 Monaco"
+  },
+  {
+   "source": "source-auto",
+   "name": "Showcase de LE CRIME au High",
+   "start": "2027-01-02T22:59:00.000Z",
+   "venue": "45 Promenade des Anglais 06200 Nice",
+   "city": "Nice",
+   "address": "",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCapwYD28uXiArgxGlVLQ6BCvNIyqPnE2sMdzoW",
+   "price": null,
+   "tags": [
+    "concert"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/soiree",
+   "confiance": 0.85
   },
   {
    "source": "source-auto",
@@ -700,389 +955,172 @@
   },
   {
    "source": "source-auto",
-   "name": "Club Francis Key",
-   "start": "2027-01-02T22:59:00.000Z",
-   "venue": "10 avenue Princesse Grace",
-   "city": "Monaco",
-   "address": "10 avenue Princesse Grace, 98000 Monaco",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCazzZUkeDQMUsPd4r1gu83XjC5fOtTqZHlJbRw",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "10 avenue Princesse Grace, 98000 Monaco"
-  },
-  {
-   "source": "source-auto",
-   "name": "Concert : Los Liiiicos",
-   "start": "2027-01-02T22:59:00.000Z",
-   "venue": "Port Hercule – quai Albert Ier",
-   "city": "Monaco",
-   "address": "98000 Monaco",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaNlot9bgJbWxevE2ZO7TIgdu1CNlhcwafD8Ui",
-   "price": null,
-   "tags": [
-    "concert"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "Port Hercule, quai Albert Ier, 98000 Monaco"
-  },
-  {
-   "source": "source-auto",
-   "name": "Saturday Night Fever avec DJ Kenzo",
-   "start": "2027-01-02T22:59:00.000Z",
-   "venue": "16 Rue de l'Abbaye",
-   "city": "Nice",
-   "address": "16 Rue de l'Abbaye, Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCawl6YgJBbyOXMlN0v2gBpWP5JmGUxLkS8terF",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "16 Rue de l'Abbaye, Nice",
-   "artistes": [
-    "DJ Kenzo"
-   ],
-   "_artistes_du_titre": true
-  },
-  {
-   "source": "source-auto",
-   "name": "Showcase de LE CRIME au High",
-   "start": "2027-01-02T22:59:00.000Z",
-   "venue": "45 Promenade des Anglais 06200 Nice",
+   "name": "MAAT CLUB NEW YEAR'S EVE AFTER CELEBRATION",
+   "start": "2027-01-01T22:59:00.000Z",
+   "venue": "Maat Club",
    "city": "Nice",
    "address": "",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCapwYD28uXiArgxGlVLQ6BCvNIyqPnE2sMdzoW",
+   "url": "https://lupop.fr/sortir/nice/evenement/maat-club-new-years-eve-after-celebration",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/D9975A66-1C02-487D-9973-AFD6CDE0DD9A_nhxowh.png",
    "price": null,
-   "tags": [
-    "concert"
-   ],
+   "tags": [],
    "description": "",
    "popularite": null,
    "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
    "confiance": 0.85
   },
   {
    "source": "source-auto",
-   "name": "Dernière soirée avant fermeture",
-   "start": "2027-01-02T23:00:00.000Z",
+   "name": "MOUSSAYON BALTAZART - Indie Dance / Pumping Tek / Tekno",
+   "start": "2027-01-02T20:00:00.000Z",
    "end": null,
-   "venue": "16 rue Benoit Bunico",
-   "city": "Vieux Nice",
-   "address": "16 rue Benoit Bunico, Vieux Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaO41mQVzLpwIMdo6jfcvqGuAy8xFT3QKismNH",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice",
-   "autres_dates": [
-    "2027-01-03T22:59:00.000Z"
-   ]
-  },
-  {
-   "source": "source-auto",
-   "name": "Ladies Night",
-   "start": "2027-01-05T22:59:00.000Z",
-   "venue": "16 Rue de l'Abbaye 06300 Nice",
+   "venue": "L'Antre",
    "city": "Nice",
    "address": "",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCa9RDoPmpLNk4YjsvtcOMZB0p6yx7Fg1oQfq2X",
+   "url": "https://lupop.fr/sortir/nice/evenement/moussayon-baltazart-indie-dance-pumping-tek-tekno",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/moussayon_shotgun_horizontal_f4xbmm.png",
    "price": null,
-   "tags": [
-    "soiree"
-   ],
+   "tags": [],
    "description": "",
    "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "Throwback Wednesdays - Live set DJ Kenzo",
-   "start": "2027-01-06T22:59:00.000Z",
-   "venue": "16 Rue de l'Abbaye 06300 Nice",
-   "city": "Nice",
-   "address": "",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCazOrfgUDQMUsPd4r1gu83XjC5fOtTqZHlJbRw",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "DJ K-NET (résident) - Techno Hypnotique - AFTER",
-   "start": "2027-01-09T22:59:00.000Z",
-   "venue": "22 bis rue Benoît Bunico",
-   "city": "Vieux-Nice",
-   "address": "22 bis rue Benoît Bunico, 06300 Vieux-Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaTQcZCjhwNZJozbhx5i3Gy2rQTCwg7aBEPHuq",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
    "confiance": 0.85,
-   "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
+   "_lieu_source": "L’Antre"
   },
   {
    "source": "source-auto",
-   "name": "After techno berlinoise avec DJ K-NET",
-   "start": "2027-01-10T22:59:00.000Z",
-   "venue": "22 bis rue Benoît Bunico",
-   "city": "Vieux-Nice",
-   "address": "22 bis rue Benoît Bunico, 06300 Vieux-Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaSDV37wX06QFcPGJDTU9BIuZEsVloHea48L57",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
-  },
-  {
-   "source": "source-auto",
-   "name": "Club Francis Key",
-   "start": "2027-01-02T22:59:00.000Z",
-   "venue": "10 avenue Princesse Grace",
-   "city": "Monaco",
-   "address": "10 avenue Princesse Grace, 98000 Monaco",
-   "url": "https://beehiveevents.app/fr/evenements/nice",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCazzZUkeDQMUsPd4r1gu83XjC5fOtTqZHlJbRw",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
-   "confiance": 0.85,
-   "_lieu_source": "10 avenue Princesse Grace, 98000 Monaco"
-  },
-  {
-   "source": "source-auto",
-   "name": "Concert : Los Liiiicos",
-   "start": "2027-01-02T22:59:00.000Z",
-   "venue": "Port Hercule – quai Albert Ier",
-   "city": "Monaco",
-   "address": "98000 Monaco",
-   "url": "https://beehiveevents.app/fr/evenements/nice",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaNlot9bgJbWxevE2ZO7TIgdu1CNlhcwafD8Ui",
-   "price": null,
-   "tags": [
-    "concert"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
-   "confiance": 0.85,
-   "_lieu_source": "Port Hercule, quai Albert Ier, 98000 Monaco"
-  },
-  {
-   "source": "source-auto",
-   "name": "Saturday Night Fever avec DJ Kenzo",
-   "start": "2027-01-02T22:59:00.000Z",
-   "venue": "16 Rue de l'Abbaye",
-   "city": "Nice",
-   "address": "16 Rue de l'Abbaye, Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCawl6YgJBbyOXMlN0v2gBpWP5JmGUxLkS8terF",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
-   "confiance": 0.85,
-   "_lieu_source": "16 Rue de l'Abbaye, Nice",
-   "artistes": [
-    "DJ Kenzo"
-   ],
-   "_artistes_du_titre": true
-  },
-  {
-   "source": "source-auto",
-   "name": "Showcase de LE CRIME au High",
-   "start": "2027-01-02T22:59:00.000Z",
-   "venue": "45 Promenade des Anglais 06200 Nice",
-   "city": "Nice",
-   "address": "",
-   "url": "https://beehiveevents.app/fr/evenements/nice",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCapwYD28uXiArgxGlVLQ6BCvNIyqPnE2sMdzoW",
-   "price": null,
-   "tags": [
-    "concert"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "Dernière soirée avant fermeture",
-   "start": "2027-01-02T23:00:00.000Z",
+   "name": "LYLLIAN - Electro Dirty / Techno / Tribe",
+   "start": "2027-01-03T04:00:00.000Z",
    "end": null,
-   "venue": "16 rue Benoit Bunico",
-   "city": "Vieux Nice",
-   "address": "16 rue Benoit Bunico, Vieux Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaO41mQVzLpwIMdo6jfcvqGuAy8xFT3QKismNH",
+   "venue": "L'Antre",
+   "city": "Nice",
+   "address": "",
+   "url": "https://lupop.fr/sortir/nice/evenement/lyllian-electro-dirty-techno-tribe",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/lyllian_shotgun_horizontal_vzttqa.png",
    "price": null,
-   "tags": [
-    "soiree"
-   ],
+   "tags": [],
    "description": "",
    "popularite": null,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
    "confiance": 0.85,
-   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice",
-   "autres_dates": [
-    "2027-01-03T22:59:00.000Z"
-   ]
+   "_lieu_source": "L’Antre"
   },
   {
    "source": "source-auto",
-   "name": "Ladies Night",
-   "start": "2027-01-05T22:59:00.000Z",
-   "venue": "16 Rue de l'Abbaye 06300 Nice",
+   "name": "DJ K-NET - Techno Hypnotique",
+   "start": "2027-01-09T04:00:00.000Z",
+   "end": null,
+   "venue": "L'Antre",
    "city": "Nice",
    "address": "",
-   "url": "https://beehiveevents.app/fr/evenements/nice",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCa9RDoPmpLNk4YjsvtcOMZB0p6yx7Fg1oQfq2X",
+   "url": "https://lupop.fr/sortir/nice/evenement/dj-k-net-techno-hypnotique",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/knet_hypnotique_9jan_horizontal_fjhxnu.png",
    "price": null,
-   "tags": [
-    "soiree"
-   ],
+   "tags": [],
    "description": "",
    "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+   "confiance": 0.85,
+   "_lieu_source": "L’Antre"
+  },
+  {
+   "source": "source-auto",
+   "name": "DJ K-NET - Techno Berlinoise",
+   "start": "2027-01-10T04:00:00.000Z",
+   "end": null,
+   "venue": "L'Antre",
+   "city": "Nice",
+   "address": "",
+   "url": "https://lupop.fr/sortir/nice/evenement/dj-k-net-techno-berlinoise",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/knet_berlinoise_10jan_horizontal_nlcdda.png",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+   "confiance": 0.85,
+   "_lieu_source": "L’Antre"
+  },
+  {
+   "source": "source-auto",
+   "name": "DJ K-NET - Techno",
+   "start": "2027-01-16T04:00:00.000Z",
+   "end": null,
+   "venue": "L'Antre",
+   "city": "Nice",
+   "address": "",
+   "url": "https://lupop.fr/sortir/nice/evenement/dj-k-net-techno",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/knet_16jan_horizontal_gwpiz0.png",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+   "confiance": 0.85,
+   "_lieu_source": "L’Antre"
+  },
+  {
+   "source": "source-auto",
+   "name": "LE DIX HUIT X CLUB VIVY X LA TREILLE",
+   "start": "2027-01-16T16:00:00.000Z",
+   "end": null,
+   "venue": "Club Vivy",
+   "city": "Nice",
+   "address": "",
+   "url": "https://lupop.fr/sortir/nice/evenement/le-dix-huit-x-club-vivy-x-la-treille",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/1C578CD6-C684-48D7-893D-C5DB5CA29900_aiiwlh.png",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
    "confiance": 0.85
   },
   {
    "source": "source-auto",
-   "name": "Throwback Wednesdays - Live set DJ Kenzo",
-   "start": "2027-01-06T22:59:00.000Z",
-   "venue": "16 Rue de l'Abbaye 06300 Nice",
+   "name": "DJ K-NET - House/Techno",
+   "start": "2027-01-23T04:00:00.000Z",
+   "end": null,
+   "venue": "L'Antre",
    "city": "Nice",
    "address": "",
-   "url": "https://beehiveevents.app/fr/evenements/nice",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCazOrfgUDQMUsPd4r1gu83XjC5fOtTqZHlJbRw",
+   "url": "https://lupop.fr/sortir/nice/evenement/dj-k-net-housetechno",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/knet_23jan_horizontal_fevmsf.png",
    "price": null,
-   "tags": [
-    "soiree"
-   ],
+   "tags": [],
    "description": "",
    "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
-   "confiance": 0.85
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+   "confiance": 0.85,
+   "_lieu_source": "L’Antre"
   },
   {
    "source": "source-auto",
-   "name": "DJ K-NET (résident) - Techno Hypnotique - AFTER",
-   "start": "2027-01-09T22:59:00.000Z",
-   "venue": "22 bis rue Benoît Bunico",
-   "city": "Vieux-Nice",
-   "address": "22 bis rue Benoît Bunico, 06300 Vieux-Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaTQcZCjhwNZJozbhx5i3Gy2rQTCwg7aBEPHuq",
+   "name": "CROSSOVER CLUB - FAKEAR · FRIGO 16",
+   "start": "2027-01-29T19:00:00.000Z",
+   "end": null,
+   "venue": "Crossover Festival",
+   "city": "Nice",
+   "address": "",
+   "url": "https://lupop.fr/sortir/nice/evenement/crossover-club-fakear-frigo-16",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/COCLUB27_Billetterie_Fakear_1920x1080_-_stg_esouh0.jpg",
    "price": null,
-   "tags": [
-    "soiree"
-   ],
+   "tags": [],
    "description": "",
    "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
    "confiance": 0.85,
-   "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
-  },
-  {
-   "source": "source-auto",
-   "name": "After techno berlinoise avec DJ K-NET",
-   "start": "2027-01-10T22:59:00.000Z",
-   "venue": "22 bis rue Benoît Bunico",
-   "city": "Vieux-Nice",
-   "address": "22 bis rue Benoît Bunico, 06300 Vieux-Nice",
-   "url": "https://beehiveevents.app/fr/evenements/nice",
-   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaSDV37wX06QFcPGJDTU9BIuZEsVloHea48L57",
-   "price": null,
-   "tags": [
-    "soiree"
-   ],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "beehiveevents.app",
-   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
-   "confiance": 0.85,
-   "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
+   "_titre_source": "CROSSOVER CLUB - FAKEAR @ FRIGO 16"
   },
   {
    "source": "source-auto",
@@ -1252,6 +1290,392 @@
    "source_auto": "https://lupop.fr/sortir/nice/techno",
    "confiance": 0.85,
    "_titre_source": "CROSSOVER CLUB - FAKEAR @ FRIGO 16"
+  },
+  {
+   "source": "source-auto",
+   "name": "Club Francis Key",
+   "start": "2027-01-02T22:59:00.000Z",
+   "venue": "10 avenue Princesse Grace",
+   "city": "Monaco",
+   "address": "10 avenue Princesse Grace, 98000 Monaco",
+   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCazzZUkeDQMUsPd4r1gu83XjC5fOtTqZHlJbRw",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "10 avenue Princesse Grace, 98000 Monaco"
+  },
+  {
+   "source": "source-auto",
+   "name": "Concert : Los Liiiicos",
+   "start": "2027-01-02T22:59:00.000Z",
+   "venue": "Port Hercule – quai Albert Ier",
+   "city": "Monaco",
+   "address": "98000 Monaco",
+   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaNlot9bgJbWxevE2ZO7TIgdu1CNlhcwafD8Ui",
+   "price": null,
+   "tags": [
+    "concert"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "Port Hercule, quai Albert Ier, 98000 Monaco"
+  },
+  {
+   "source": "source-auto",
+   "name": "Saturday Night Fever avec DJ Kenzo",
+   "start": "2027-01-02T22:59:00.000Z",
+   "venue": "16 Rue de l'Abbaye",
+   "city": "Nice",
+   "address": "16 Rue de l'Abbaye, Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCawl6YgJBbyOXMlN0v2gBpWP5JmGUxLkS8terF",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "16 Rue de l'Abbaye, Nice",
+   "artistes": [
+    "DJ Kenzo"
+   ],
+   "_artistes_du_titre": true
+  },
+  {
+   "source": "source-auto",
+   "name": "Showcase de LE CRIME au High",
+   "start": "2027-01-02T22:59:00.000Z",
+   "venue": "45 Promenade des Anglais 06200 Nice",
+   "city": "Nice",
+   "address": "",
+   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCapwYD28uXiArgxGlVLQ6BCvNIyqPnE2sMdzoW",
+   "price": null,
+   "tags": [
+    "concert"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "Dernière soirée avant fermeture",
+   "start": "2027-01-02T23:00:00.000Z",
+   "end": null,
+   "venue": "16 rue Benoit Bunico",
+   "city": "Vieux Nice",
+   "address": "16 rue Benoit Bunico, Vieux Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaO41mQVzLpwIMdo6jfcvqGuAy8xFT3QKismNH",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice",
+   "autres_dates": [
+    "2027-01-03T22:59:00.000Z"
+   ]
+  },
+  {
+   "source": "source-auto",
+   "name": "Ladies Night",
+   "start": "2027-01-05T22:59:00.000Z",
+   "venue": "16 Rue de l'Abbaye 06300 Nice",
+   "city": "Nice",
+   "address": "",
+   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCa9RDoPmpLNk4YjsvtcOMZB0p6yx7Fg1oQfq2X",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "Throwback Wednesdays - Live set DJ Kenzo",
+   "start": "2027-01-06T22:59:00.000Z",
+   "venue": "16 Rue de l'Abbaye 06300 Nice",
+   "city": "Nice",
+   "address": "",
+   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCazOrfgUDQMUsPd4r1gu83XjC5fOtTqZHlJbRw",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "DJ K-NET (résident) - Techno Hypnotique - AFTER",
+   "start": "2027-01-09T22:59:00.000Z",
+   "venue": "22 bis rue Benoît Bunico",
+   "city": "Vieux-Nice",
+   "address": "22 bis rue Benoît Bunico, 06300 Vieux-Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaTQcZCjhwNZJozbhx5i3Gy2rQTCwg7aBEPHuq",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
+  },
+  {
+   "source": "source-auto",
+   "name": "After techno berlinoise avec DJ K-NET",
+   "start": "2027-01-10T22:59:00.000Z",
+   "venue": "22 bis rue Benoît Bunico",
+   "city": "Vieux-Nice",
+   "address": "22 bis rue Benoît Bunico, 06300 Vieux-Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaSDV37wX06QFcPGJDTU9BIuZEsVloHea48L57",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "confiance": 0.85,
+   "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
+  },
+  {
+   "source": "source-auto",
+   "name": "Club Francis Key",
+   "start": "2027-01-02T22:59:00.000Z",
+   "venue": "10 avenue Princesse Grace",
+   "city": "Monaco",
+   "address": "10 avenue Princesse Grace, 98000 Monaco",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCazzZUkeDQMUsPd4r1gu83XjC5fOtTqZHlJbRw",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
+   "confiance": 0.85,
+   "_lieu_source": "10 avenue Princesse Grace, 98000 Monaco"
+  },
+  {
+   "source": "source-auto",
+   "name": "Concert : Los Liiiicos",
+   "start": "2027-01-02T22:59:00.000Z",
+   "venue": "Port Hercule – quai Albert Ier",
+   "city": "Monaco",
+   "address": "98000 Monaco",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaNlot9bgJbWxevE2ZO7TIgdu1CNlhcwafD8Ui",
+   "price": null,
+   "tags": [
+    "concert"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
+   "confiance": 0.85,
+   "_lieu_source": "Port Hercule, quai Albert Ier, 98000 Monaco"
+  },
+  {
+   "source": "source-auto",
+   "name": "Saturday Night Fever avec DJ Kenzo",
+   "start": "2027-01-02T22:59:00.000Z",
+   "venue": "16 Rue de l'Abbaye",
+   "city": "Nice",
+   "address": "16 Rue de l'Abbaye, Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCawl6YgJBbyOXMlN0v2gBpWP5JmGUxLkS8terF",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
+   "confiance": 0.85,
+   "_lieu_source": "16 Rue de l'Abbaye, Nice",
+   "artistes": [
+    "DJ Kenzo"
+   ],
+   "_artistes_du_titre": true
+  },
+  {
+   "source": "source-auto",
+   "name": "Showcase de LE CRIME au High",
+   "start": "2027-01-02T22:59:00.000Z",
+   "venue": "45 Promenade des Anglais 06200 Nice",
+   "city": "Nice",
+   "address": "",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCapwYD28uXiArgxGlVLQ6BCvNIyqPnE2sMdzoW",
+   "price": null,
+   "tags": [
+    "concert"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "Dernière soirée avant fermeture",
+   "start": "2027-01-02T23:00:00.000Z",
+   "end": null,
+   "venue": "16 rue Benoit Bunico",
+   "city": "Vieux Nice",
+   "address": "16 rue Benoit Bunico, Vieux Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaO41mQVzLpwIMdo6jfcvqGuAy8xFT3QKismNH",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
+   "confiance": 0.85,
+   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice",
+   "autres_dates": [
+    "2027-01-03T22:59:00.000Z"
+   ]
+  },
+  {
+   "source": "source-auto",
+   "name": "Ladies Night",
+   "start": "2027-01-05T22:59:00.000Z",
+   "venue": "16 Rue de l'Abbaye 06300 Nice",
+   "city": "Nice",
+   "address": "",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCa9RDoPmpLNk4YjsvtcOMZB0p6yx7Fg1oQfq2X",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "Throwback Wednesdays - Live set DJ Kenzo",
+   "start": "2027-01-06T22:59:00.000Z",
+   "venue": "16 Rue de l'Abbaye 06300 Nice",
+   "city": "Nice",
+   "address": "",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCazOrfgUDQMUsPd4r1gu83XjC5fOtTqZHlJbRw",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "DJ K-NET (résident) - Techno Hypnotique - AFTER",
+   "start": "2027-01-09T22:59:00.000Z",
+   "venue": "22 bis rue Benoît Bunico",
+   "city": "Vieux-Nice",
+   "address": "22 bis rue Benoît Bunico, 06300 Vieux-Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaTQcZCjhwNZJozbhx5i3Gy2rQTCwg7aBEPHuq",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
+   "confiance": 0.85,
+   "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
+  },
+  {
+   "source": "source-auto",
+   "name": "After techno berlinoise avec DJ K-NET",
+   "start": "2027-01-10T22:59:00.000Z",
+   "venue": "22 bis rue Benoît Bunico",
+   "city": "Vieux-Nice",
+   "address": "22 bis rue Benoît Bunico, 06300 Vieux-Nice",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "image": "https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCaSDV37wX06QFcPGJDTU9BIuZEsVloHea48L57",
+   "price": null,
+   "tags": [
+    "soiree"
+   ],
+   "description": "",
+   "popularite": null,
+   "heure_inconnue": true,
+   "source_site": "beehiveevents.app",
+   "source_auto": "https://beehiveevents.app/fr/evenements/nice",
+   "confiance": 0.85,
+   "_lieu_source": "22 bis rue Benoît Bunico, 06300 Vieux-Nice"
   },
   {
    "source": "source-auto",
@@ -3150,179 +3574,13 @@
    "source_site": "salsa06.com",
    "source_auto": "https://www.salsa06.com",
    "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "MAAT CLUB NEW YEAR'S EVE AFTER CELEBRATION",
-   "start": "2027-01-01T22:59:00.000Z",
-   "venue": "Maat Club",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/maat-club-new-years-eve-after-celebration",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/D9975A66-1C02-487D-9973-AFD6CDE0DD9A_nhxowh.png",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "heure_inconnue": true,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "MOUSSAYON BALTAZART - Indie Dance / Pumping Tek / Tekno",
-   "start": "2027-01-02T20:00:00.000Z",
-   "end": null,
-   "venue": "L'Antre",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/moussayon-baltazart-indie-dance-pumping-tek-tekno",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/moussayon_shotgun_horizontal_f4xbmm.png",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "confiance": 0.85,
-   "_lieu_source": "L’Antre"
-  },
-  {
-   "source": "source-auto",
-   "name": "LYLLIAN - Electro Dirty / Techno / Tribe",
-   "start": "2027-01-03T04:00:00.000Z",
-   "end": null,
-   "venue": "L'Antre",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/lyllian-electro-dirty-techno-tribe",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/lyllian_shotgun_horizontal_vzttqa.png",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "confiance": 0.85,
-   "_lieu_source": "L’Antre"
-  },
-  {
-   "source": "source-auto",
-   "name": "DJ K-NET - Techno Hypnotique",
-   "start": "2027-01-09T04:00:00.000Z",
-   "end": null,
-   "venue": "L'Antre",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/dj-k-net-techno-hypnotique",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/knet_hypnotique_9jan_horizontal_fjhxnu.png",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "confiance": 0.85,
-   "_lieu_source": "L’Antre"
-  },
-  {
-   "source": "source-auto",
-   "name": "DJ K-NET - Techno Berlinoise",
-   "start": "2027-01-10T04:00:00.000Z",
-   "end": null,
-   "venue": "L'Antre",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/dj-k-net-techno-berlinoise",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/knet_berlinoise_10jan_horizontal_nlcdda.png",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "confiance": 0.85,
-   "_lieu_source": "L’Antre"
-  },
-  {
-   "source": "source-auto",
-   "name": "DJ K-NET - Techno",
-   "start": "2027-01-16T04:00:00.000Z",
-   "end": null,
-   "venue": "L'Antre",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/dj-k-net-techno",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/knet_16jan_horizontal_gwpiz0.png",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "confiance": 0.85,
-   "_lieu_source": "L’Antre"
-  },
-  {
-   "source": "source-auto",
-   "name": "LE DIX HUIT X CLUB VIVY X LA TREILLE",
-   "start": "2027-01-16T16:00:00.000Z",
-   "end": null,
-   "venue": "Club Vivy",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/le-dix-huit-x-club-vivy-x-la-treille",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/1C578CD6-C684-48D7-893D-C5DB5CA29900_aiiwlh.png",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "DJ K-NET - House/Techno",
-   "start": "2027-01-23T04:00:00.000Z",
-   "end": null,
-   "venue": "L'Antre",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/dj-k-net-housetechno",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/knet_23jan_horizontal_fevmsf.png",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "confiance": 0.85,
-   "_lieu_source": "L’Antre"
-  },
-  {
-   "source": "source-auto",
-   "name": "CROSSOVER CLUB - FAKEAR · FRIGO 16",
-   "start": "2027-01-29T19:00:00.000Z",
-   "end": null,
-   "venue": "Crossover Festival",
-   "city": "Nice",
-   "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/crossover-club-fakear-frigo-16",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/COCLUB27_Billetterie_Fakear_1920x1080_-_stg_esouh0.jpg",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "lupop.fr",
-   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
-   "confiance": 0.85,
-   "_titre_source": "CROSSOVER CLUB - FAKEAR @ FRIGO 16"
   }
  ],
  "sources": {
   "https://beehiveevents.app/fr/evenements/cannes": {
+   "soirees": 12
+  },
+  "https://beehiveevents.app/fr/evenements/nice/soiree": {
    "soirees": 12
   },
   "https://beehiveevents.app/fr/evenements/nice/musique-concerts": {
@@ -3331,13 +3589,16 @@
   "https://beehiveevents.app/fr/evenements/saint-tropez": {
    "soirees": 10
   },
+  "https://lupop.fr/sortir/departement/alpes-maritimes/techno": {
+   "soirees": 9
+  },
+  "https://lupop.fr/sortir/nice/techno": {
+   "soirees": 9
+  },
   "https://beehiveevents.app/fr/evenements/nice/decembre-2026": {
    "soirees": 9
   },
   "https://beehiveevents.app/fr/evenements/nice": {
-   "soirees": 9
-  },
-  "https://lupop.fr/sortir/nice/techno": {
    "soirees": 9
   },
   "https://www.le-mensuel.com/agenda/le-cannet/": {
@@ -3378,9 +3639,6 @@
   },
   "https://www.salsa06.com": {
    "soirees": 4
-  },
-  "https://lupop.fr/sortir/departement/alpes-maritimes/techno": {
-   "soirees": 9
   },
   "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing": {
    "soirees": 0
