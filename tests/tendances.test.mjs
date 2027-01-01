@@ -1,11 +1,16 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, unlinkSync, readFileSync, writeFileSync } from 'node:fs';
-import { analyserComptes, scoreHashtag, rapportTendances } from '../src/tendances.mjs';
-import { hashtags, rng } from '../src/captions.mjs';
-import { chooser } from '../src/learn.mjs';
+import { existsSync, unlinkSync, readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
 
-const AUTO = new URL('../tendances-auto.json', import.meta.url);
+// 01/01/2027 : le relevé écrit par ces tests va dans un dossier temporaire, jamais dans le vrai tendances-auto.json (effacé puis
+// remis à chaque passage : perdu si le test s'arrêtait entre les deux, et lu tel quel par un autre test lancé en même temps).
+const AUTO = path.join(mkdtempSync(path.join(tmpdir(), 'teufy-tendances-')), 'tendances-auto.json');
+process.env.TEUFY_TENDANCES_AUTO = AUTO;
+const { analyserComptes, scoreHashtag, rapportTendances } = await import('../src/tendances.mjs');
+const { hashtags, rng } = await import('../src/captions.mjs');
+const { chooser } = await import('../src/learn.mjs');
 
 test('veille : hashtags et formats des comptes suivis', async () => {
   const avant = existsSync(AUTO) ? readFileSync(AUTO) : null; // le vrai fichier est remis après le test

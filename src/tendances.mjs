@@ -12,7 +12,9 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const TENDANCES = JSON.parse(readFileSync(path.join(ROOT, 'contenus', 'tendances.json'), 'utf8'));
-const AUTO = path.join(ROOT, 'tendances-auto.json');
+// 01/01/2027 : chemin du relevé réglable pour les tests seulement (TEUFY_TENDANCES_AUTO) : tests/tendances.test.mjs effaçait puis
+// réécrivait le vrai relevé, et tout autre test lancé en même temps dans le même dossier (refus-2812) lisait un relevé de test.
+const AUTO = process.env.TEUFY_TENDANCES_AUTO || path.join(ROOT, 'tendances-auto.json');
 
 // Comptes suivis : la liste de contenus/tendances.json (concurrents, médias nightlife) + les organisateurs, clubs et
 // lieux repérés par la recherche de soirées (contenus/organisateurs.json). Au plus 40 comptes par jour.

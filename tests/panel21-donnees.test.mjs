@@ -6,7 +6,7 @@ import { alcoolSujet, horsSoiree, stylesVerifies } from '../src/filtre-agenda.mj
 import { reporterTexteComplet, cacheEventbriteAGarder } from '../src/sources.mjs';
 import { lieuEnTeteDuTitre, organisateurDeLaSoiree, organisateurNonPrecise } from '../src/organisateur-texte.mjs';
 import { billetterieCitee } from '../src/qualite-soirees.mjs';
-import { photoValideeDuCompte, adressesAPhotographier, photoLieuValidee, photoLieuRefusee } from '../src/photos-lieux.mjs';
+import { photoValideeDuCompte, adressesAPhotographier, photoLieuValidee, photoLieuRefusee, photoLieuPourSoiree } from '../src/photos-lieux.mjs';
 import { creditSoiree, bandeauPhotoAdresse } from '../src/site.mjs';
 
 const site = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
@@ -102,16 +102,27 @@ test('6. /restaurants/ et /manger-tard/ : photo validée du compte vérifié de 
   // la photo affichée est validée.
   const fichiers = ['', '2', '3'].map((i) => `site/lieux/magnoliacafenice-couv${i}.jpg`);
   assert.ok(fichiers.every((f) => !(photoLieuValidee(f) && photoLieuRefusee(f))));
+  // 01/01/2027 : le compte a publié de nouvelles images (clients et verres de vin, lumières floues, carte « Joyeux Noël »), relues à
+  // l'œil et refusées ; la photo validée (pâtes aux palourdes, 23/12) n'est plus parmi les 3 dernières publications. Le chemin
+  // « photo validée montrée » est donc vérifié sur cette photo, figée dans tests/fixtures-reelles/ (même image, même empreinte),
+  // et le jour où aucune photo du compte n'est validée, l'adresse reste sans photo (jamais une photo non relue).
+  const PATES = new URL('./fixtures-reelles/magnoliacafenice-pates-palourdes.jpg', import.meta.url).pathname;
+  assert.ok(photoLieuValidee(PATES) && !photoLieuRefusee(PATES), 'la photo validée du compte est reconnue par son empreinte');
+  assert.equal(photoLieuPourSoiree(PATES), false, 'plat seulement : jamais comme visuel d\'une soirée');
+  const choisie = photoValideeDuCompte('magnoliacafenice', { existe: () => true, valide: (f) => photoLieuValidee(f.endsWith('-couv2.jpg') ? PATES : f) });
+  assert.equal(choisie, 'site/lieux/magnoliacafenice-couv2.jpg', 'la photo validée est choisie, les photos refusées du jour sont sautées');
   const montree = photoValideeDuCompte('magnoliacafenice');
-  assert.ok(montree && photoLieuValidee(montree) && !photoLieuRefusee(montree));
+  if (montree) assert.ok(photoLieuValidee(montree) && !photoLieuRefusee(montree));
   // Les photos d'alcool relevées (cocktails, verre de vin) restent refusées par leur empreinte, quel que soit le nom du fichier du jour.
   const refus = JSON.parse(readFileSync(new URL('../contenus/photos-lieux-refusees.json', import.meta.url), 'utf8')).refusees.filter((r) => r.compte === 'magnoliacafenice');
-  assert.ok(refus.length >= 3 && refus.every((r) => /alcool/.test(r.raison)));
+  // 01/01/2027 : d'autres refus du compte ont une autre raison (lumières floues, carte de vœux) ; les trois photos d'alcool relevées au
+  // panel (cocktails, verre de vin) restent refusées pour l'alcool, et chaque refus garde sa raison.
+  assert.ok(['6705073e3f382c93', '6e6e6c6d652317ce', 'a576575677446feb'].every((e) => refus.some((r) => r.empreinte === e && /alcool/.test(r.raison))));
+  assert.ok(refus.length >= 3 && refus.every((r) => String(r.raison || '').trim().length > 10));
   assert.equal(photoValideeDuCompte('magnoliacafenice', { verifie: () => false }), '');
   assert.equal(photoValideeDuCompte('compte-inconnu'), '');
   const b = bandeauPhotoAdresse({ nom: 'Magnolia Café', instagram: 'magnoliacafenice' }, '../');
-  assert.match(b, /banniere-photo/);
-  assert.ok(b.includes(montree.replace(/\.jpg$/, '')));
+  if (montree) { assert.match(b, /banniere-photo/); assert.ok(b.includes(montree.replace(/\.jpg$/, ''))); } else assert.equal(b, '', 'aucune photo validée : pas de bandeau photo');
   assert.equal(bandeauPhotoAdresse({ nom: 'Kebab', instagram: '' }, '../'), '');
   // Le relevé des photos (outils/images-lieux.mjs) inclut les restaurants partenaires et les adresses de nuit au compte confirmé.
   const l = adressesAPhotographier({ partenaires: { 'ig:gioianice': { fiche: { categorie: 'restaurant', nom: 'Gioia', ville: 'Nice', instagram: 'gioianice' } }, 'ig:club': { fiche: { categorie: 'club', instagram: 'club' } } },

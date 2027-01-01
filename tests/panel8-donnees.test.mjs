@@ -10,7 +10,7 @@ import { ageDuTexte, ageEnNombre, finEtAgeDuTexte } from '../src/qualite-soirees
 import { lieuxNormalises, fusionnerSansHeure, billetterieOrganisateur } from '../src/filtre-agenda.mjs';
 import { photoLieuRefusee, photosRefusees, empreintePhoto, ecartEmpreintes, sourceStable, unePhotoParSoiree } from '../src/photos-lieux.mjs';
 import { ageMinSoiree } from '../src/site.mjs';
-import { avecWebFige } from './soirees-figees.mjs';
+import { avecWebFige, avecBilletteriesFigees } from './soirees-figees.mjs';
 
 const lire = (f) => JSON.parse(readFileSync(new URL(`../${f}`, import.meta.url), 'utf8'));
 const racine = (f) => new URL(`../${f}`, import.meta.url).pathname;
@@ -98,7 +98,8 @@ test('panel8 3 : une photo de lieu = une soirée ; une photo refusée n\'illustr
 });
 
 test('panel8 4 : réveillon du High Club : la fiche sans heure rejoint sa billetterie Xceed (même lieu, même nuit)', () => {
-  const xceed = lire('contenus/billetteries.json').evenements.find((e) => e.source === 'xceed' && /HIGH CLUB/.test(e.name) && e.start.startsWith('2026-12-31'));
+  // 01/01/2027 : la billetterie Xceed du réveillon (31/12) est passée ; vérification sur la copie figée, données du jour d'abord.
+  const xceed = avecBilletteriesFigees(lire('contenus/billetteries.json').evenements).find((e) => e.source === 'xceed' && /HIGH CLUB/.test(e.name) && e.start.startsWith('2026-12-31'));
   const post = web().find((e) => e.name === 'Nouvel An 2027' && /High Club/.test(e.venue));
   assert.ok(xceed && post);
   const out = fusionnerSansHeure(lieuxNormalises([{ ...xceed }, { ...post }]));

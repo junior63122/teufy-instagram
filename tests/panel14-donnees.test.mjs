@@ -8,6 +8,7 @@ import { spectacleSansStyle, genresList } from '../src/genres.mjs';
 import { casseVille } from '../src/horaires-osm.mjs';
 import { debutLd } from '../src/site.mjs';
 import { estRetiree } from '../src/coherence.mjs';
+import { avecWebFige } from './soirees-figees.mjs';
 
 const PROG = 'https://scontent.cdninstagram.com/v/t51/938665658_programme_n.jpg?oe=1';
 const S = (name, start, extra = {}) => ({ name, start, venue: "L'Antre", city: 'Nice', image: PROG, affiche_programme: true, ...extra });
@@ -38,7 +39,8 @@ test("affiche-programme : une seule soirée par nuit, jamais 3 cartes en 2 jours
 });
 
 test('Frenchy, La Compil, RFM Party 80 : source officielle et billetterie ; Zelli\'s sans source retiré', () => {
-  const ev = JSON.parse(readFileSync(new URL('../evenements-web.json', import.meta.url), 'utf8')).evenements;
+  // 01/01/2027 : les réveillons du 31/12 sont passés ; vérifications sur la copie figée (tests/soirees-figees.json), données du jour d'abord.
+  const ev = avecWebFige(JSON.parse(readFileSync(new URL('../evenements-web.json', import.meta.url), 'utf8')).evenements);
   const de = (re) => ev.find((e) => re.test(e.name));
   for (const [re, url] of [[/^Le nouvel an des Frenchy/, /^https:\/\/my\.weezevent\.com\/le-nouvel-an-des-frenchy/], [/La compil/, /^https:\/\/my\.weezevent\.com\/new-years-eve-la-compil/]]) {
     const e = de(re); assert.match(e.url, url); assert.equal(e.organisateur, 'Frenchy Prod'); assert.ok(e.sources_sites.some((u) => /explorenicecotedazur\.com\/evenement\//.test(u)));

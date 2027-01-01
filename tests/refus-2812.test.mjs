@@ -7,12 +7,19 @@
 // Aucun appel réseau, aucune IA.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { captionIncontournables, rng } from '../src/captions.mjs';
-import { chooser } from '../src/learn.mjs';
-import { periodeDe } from '../src/periode.mjs';
-import { periodeTitre, controlePost } from '../src/coherence.mjs';
-import { verifierLegende, prixFiche, heureFiche, sansFait } from '../src/legende-sourcee.mjs';
-import { dossierPost } from '../src/equipe.mjs';
+
+// 01/01/2027 (échec isolé dans la suite complète, jamais seul) : les hashtags tirés dépendaient du relevé vivant tendances-auto.json,
+// réécrit chaque matin par le robot et, jusqu'au 01/01, effacé puis remis par tests/tendances.test.mjs. Le relevé est figé ici
+// (copie du 01/01/2027) : mêmes tirages à chaque passage, quel que soit le jour ou ce qui tourne à côté.
+import { existsSync } from 'node:fs';
+process.env.TEUFY_TENDANCES_AUTO = new URL('./fixtures-reelles/tendances-auto-2812.json', import.meta.url).pathname;
+assert.ok(existsSync(process.env.TEUFY_TENDANCES_AUTO), 'relevé figé présent (sinon les hashtags seraient tirés sans relevé)');
+const { captionIncontournables, rng } = await import('../src/captions.mjs');
+const { chooser } = await import('../src/learn.mjs');
+const { periodeDe } = await import('../src/periode.mjs');
+const { periodeTitre, controlePost } = await import('../src/coherence.mjs');
+const { verifierLegende, prixFiche, heureFiche, sansFait } = await import('../src/legende-sourcee.mjs');
+const { dossierPost } = await import('../src/equipe.mjs');
 
 const NOW = new Date('2026-12-28T20:31:00Z'); // lundi 28 décembre
 const W = { styles_web: true };

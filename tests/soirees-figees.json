@@ -1,5 +1,5 @@
 {
- "_note": "Copie figée (commit 1c4564250d0, 11/12/2026) des soirées vérifiées par les tests de données : une soirée passée sort de evenements-web.json et billetteries.json, le test garde ses vérifications sur cette copie (14/12/2026). 20/12/2026 : ajout (commit 0ffa13daaba) de Zona De Perreo • Frigo 16 Nice et Wado X L'Antre 2 (passées le 19/12) et du post « Nouvel An 2027 » du High Club, fusionné le 20/12 par la collecte avec sa billetterie Xceed. 27/12/2026 : ajout (commit 232c731cca0) de Mansory Muzik (L'Antre, passée le 27/12), vérifiée par panel8 1. Ajout aussi (commit 526b6ff2e0d) de « NEW YEAR'S EVE - La compil' Hits 90s 2000s » (Palais de la Méditerranée, 31/12), qui sortira des données le 01/01.",
+ "_note": "Copie figée (commit 1c4564250d0, 11/12/2026) des soirées vérifiées par les tests de données : une soirée passée sort de evenements-web.json et billetteries.json, le test garde ses vérifications sur cette copie (14/12/2026). 20/12/2026 : ajout (commit 0ffa13daaba) de Zona De Perreo • Frigo 16 Nice et Wado X L'Antre 2 (passées le 19/12) et du post « Nouvel An 2027 » du High Club, fusionné le 20/12 par la collecte avec sa billetterie Xceed. 27/12/2026 : ajout (commit 232c731cca0) de Mansory Muzik (L'Antre, passée le 27/12), vérifiée par panel8 1. Ajout aussi (commit 526b6ff2e0d) de « NEW YEAR'S EVE - La compil' Hits 90s 2000s » (Palais de la Méditerranée, 31/12), qui sortira des données le 01/01. 01/01/2027 : ajout (evenements-web.json du commit bcc59f69390, billetteries.json du commit 253ec097cd4, 31/12/2026) du Nouvel An des Frenchy (vérifié par panel13 et panel14) et du Nouvel An de Je Dis Techno au Kosma (panel8 4), passés le 31/12, et de la billetterie Xceed « NEW YEAR HIGH CLUB » (panel8 4).",
  "web": [
   {
    "source": "web",
@@ -655,6 +655,137 @@
     "https://weezevent-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2573581.jpg"
    ],
    "age_min": 18
+  },
+  {
+   "source": "web",
+   "source_site": "Weezevent",
+   "name": "Le nouvel an des Frenchy @ Salons VIP Stade Allianz Riviera",
+   "start": "2026-12-31T18:30:00.000Z",
+   "venue": "Salons VIP Est – Stade Allianz Riviera",
+   "city": "Nice",
+   "address": "",
+   "url": "https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice",
+   "image": "https://wzeweb-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2587835.jpg",
+   "price": null,
+   "tags": [
+    "chanson française",
+    "pop",
+    "hits francophones",
+    "Chanson festive",
+    "Pop française",
+    "Hits généralistes",
+    "Open format",
+    "chanson francaise",
+    "variete",
+    "club hits"
+   ],
+   "description": "L'apéro des Frenchy s'installe dans les espaces lounge du stade Allianz Riviera pour le Nouvel An. Au programme: DJ set festif dédié aux classiques français et tubes populaires, karaoké en live, photobox et compte à rebours de minuit sous les strass et paillettes. Rendez-vous de 19h30 à 01h30 pour fêter le passage à 2027 dans un cadre atypique.",
+   "public_cible": 0.8,
+   "confiance": 0.85,
+   "buzz": 0.75,
+   "buzz_raison": "Soirée du Nouvel An dans les salons VIP du grand stade Allianz Riviera.",
+   "accroche": "Célèbre le réveillon du 31 décembre dans les salons VIP de l'Allianz Riviera.",
+   "instagram": [
+    "frenchy_prod",
+    "aperodesfrenchy",
+    "allianzriviera"
+   ],
+   "offres": [
+    {
+     "plateforme": "my.weezevent.com",
+     "url": "https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice",
+     "prix": null
+    }
+   ],
+   "billetterie_cherchee": true,
+   "offres_cherchees": true,
+   "lien_verifie": "https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice",
+   "styles_web": true,
+   "organisateur": "Frenchy Prod",
+   "sources_sites": [
+    "https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice",
+    "https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/",
+    "AllEvents"
+   ],
+   "_note": "Panel tour 14 (09/12/2026) : page Weezevent de la soirée relevée sur la fiche de l'Office de Tourisme Nice Côte d'Azur (https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/), qui cite l'organisateur Frenchy Prod (@frenchy_prod) ; page Weezevent lue le 09/12 : 31/12 de 19h30 à 1h30, salons VIP Est de l'Allianz Riviera. Prix non repris (paliers early bird / plein / dernière minute, palier en cours non vérifié).",
+   "images_autres": [
+    "https://wzeweb-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2587835.jpg",
+    "https://cdn-az.allevents.in/events1/banners/36a4ab40edea8f3e8b6139ba44661629b3d5100989cc21cf3b28ea11f9d3b516-rimg-w1200-h676-dc480808-gmir?v=1795484780",
+    "https://weezevent-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2587835.jpg"
+   ]
+  },
+  {
+   "source": "web",
+   "source_site": "Shotgun",
+   "name": "Nouvel An : Je Dis Techno + After",
+   "start": "2026-12-31T22:00:00.000Z",
+   "venue": "Kosma Live Club",
+   "city": "Nice",
+   "address": "",
+   "url": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1920,fl_lossy,f_webp,q_auto:good/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+   "price": 12.99,
+   "tags": [
+    "Techno",
+    "Hard Techno",
+    "Hard Bounce",
+    "Acid Techno",
+    "Neorave",
+    "techno",
+    "hard techno",
+    "hard bounce",
+    "acid",
+    "acid techno",
+    "neorave",
+    "nouvel an",
+    "House",
+    "Electro"
+   ],
+   "description": "Le Kosma Club te donne rendez‑vous le 31 décembre 2026 à 23 h pour fêter le Nouvel An avec 12 heures de techno non‑stop jusqu’à 11 h du matin. Le sound system XXL promet des basses percutantes et une ambiance ultra‑hard. La line‑up familiale réunit Prost, Blakeys, Zep, Furious, Guizzblanc, Insolente et Joshy, tous prêts à faire vibrer la piste. L’entrée est limitée, alors prends vite ta place et prépare‑toi à danser jusqu’au petit matin, after inclus. Dress code libre, soirée réservée aux 17‑30 ans.",
+   "public_cible": 0.98,
+   "confiance": 0.96,
+   "buzz": 0.9,
+   "buzz_raison": "Le rendez-vous techno de référence pour les jeunes noctambules niçois.",
+   "accroche": "9 heures de rave non-stop et after inclus pour fêter 2027 à Nice.",
+   "instagram": [
+    "prostcrastination",
+    "je_dis_techno_nice",
+    "kosma_club"
+   ],
+   "offres": [
+    {
+     "plateforme": "shotgun.live",
+     "url": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
+     "prix": 12.99
+    }
+   ],
+   "sources_sites": [
+    "Shotgun.live",
+    "Shotgun",
+    "Instagram",
+    "instagram.com",
+    "shotgun.live"
+   ],
+   "images_autres": [
+    "https://assets.shotgun.live/image/upload/v1795197080/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+    "https://assets.shotgun.live/image/upload/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+    "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_auto:good/production/artworks/16.02_3_fo2znq.png",
+    "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+    "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/933408633_18078460817766120_2684546156133153018_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=52mtYo4j04gQ7kNvwE4ooLM&_nc_oc=AdqXK4BqhMXTCCS-pcoDZuwOYwfDKg8iDQ6_nyoFfJ_3NMSoQWFd4Hs6NO1iyT_y0X8&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=u6dBr5JOO_fYXPvSimQTuQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUkG49RBH999dgVdMbYhzhrufntAuu95LWYmDpmtWGKLA&oe=6B12E43A",
+    "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958155145_18081473660766120_8921549526124224169_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=u3FwtXOGIuoQ7kNvwEqc_jw&_nc_oc=Adrt7Y7-LhIPCqNoyjWGU1saoWwJnCd8wGNX58S8O2k_FqUdQcjpDBnvTJ3BJO9TMU4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=8iZ_IApTfXwTklGgNhR85A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQW7YadA5NA8IgjWqoFCgwpJcUNfPcA1vq9Gzjd0q_-qtw&oe=6B3445D4",
+    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958155145_18081473660766120_8921549526124224169_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=u3FwtXOGIuoQ7kNvwGKXUvi&_nc_oc=AdobpBZQ18SagW-5eit_DaEBgWLQVgw79uoingDVaEuvD_a7RK4uWHG9B0B3YO-VQmE&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=bA1KikNY_LpmzRoLd5iwkg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVcFsCBX3DiEvVFFj-XX96jOpy9KKqNGgsU-85XX4MXwQ&oe=6B3445D4",
+    "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958155145_18081473660766120_8921549526124224169_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0XGltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=u3FwtXOGIuoQ7kNvwGbGAhz&_nc_oc=Adrl871tXhJ67OFzU5u1kNz1ZlufWy3zT2rbNEuDsj6GvqwIl1zGt0YPZEd5UMWJWAg&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com"
+   ],
+   "billetterie_cherchee": true,
+   "offres_cherchees": true,
+   "lien_verifie": "https://shotgun.live/fr/cities/cote-d-azur",
+   "styles_web": true,
+   "url_verifiee": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
+   "offres_verifiees": [
+    "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after"
+   ],
+   "via_veille": true,
+   "age_min": 18
   }
  ],
  "billetteries": [
@@ -824,6 +955,24 @@
    "description": "Une soirée 100 % reggae, entre rythmes jamaïcains, vibrations positives et culture sound system !",
    "popularite": null,
    "texte_complet": "Reggae Lovers 06 vous donne rendez-vous au Quartier du Poulpe pour une soirée dédiée à la culture reggae, avec Marcus Davidson et Wax Digga.\nPlongez dans l’univers du roots reggae, laissez-vous emporter par les basses profondes, les rythmes chaleureux et toute l’énergie d’une musique qui rassemble.\nAu programme : du groove, de la danse, des vibrations authentiques et un esprit de partage, dans l’ambiance conviviale et intimiste du Quartier du Poulpe.\nQue vous soyez passionnés de reggae ou simplement amateurs de bonnes vibrations, venez partager un moment festif aux couleurs de la Jamaïque.\nINFORMATIONS PRATIQUES\n📅 Samedi 12 décembre 2026\n🕗 À partir de 20h\n🎶 Marcus Davidson & Wax Digga\n📍 Le Quartier du Poulpe – Bar culturel\n34 boulevard Auguste Raynaud, 06100 Nice\n🎟️ Entrée : 10 € sur place entièrement au profit de l'association\nUne soirée présentée par Reggae Lovers 06.\nONE LOVE, ONE PEOPLE, GOOD VIBES !"
+  },
+  {
+   "source": "xceed",
+   "name": "NEW YEAR HIGH CLUB",
+   "start": "2026-12-31T22:00:00.000Z",
+   "end": "2027-01-01T05:00:00.000Z",
+   "venue": "High Club",
+   "city": "Nice",
+   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
+   "url": "https://xceed.me/fr/nice/event/new-year-high-club/252036",
+   "image": "https://images.xceed.me/events/banners/new-year-fast-pass-high-club-nice-xceed-square-5be0.png?w=1920&ar=16%3A9&fm=auto",
+   "price": 40,
+   "tags": [],
+   "description": "La plus grande soirée pour accueillir 2027 !!! The biggest Party to Welcome 2027 !!! Ouverture à 23h / Opening at 11pm ❌ => Tickets 40€ en ligne ❌ => Tickets 40€ online",
+   "popularite": null,
+   "disponibilite": "complet",
+   "vente_debut": "2026-11-11T15:49:00+01:00",
+   "organisateur": "High Club"
   }
  ]
 }

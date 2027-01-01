@@ -1,0 +1,32 @@
+{
+ "_note": "Copie figée du relevé des hashtags (tendances-auto.json du 01/01/2027, commit 5f0f77ae3f1) pour tests/refus-2812.test.mjs : le vrai relevé change chaque matin.",
+ "maj": "2027-01-01T09:12:51.072Z",
+ "hashtags": {
+  "#toulon": 1,
+  "#shatta": 0.912,
+  "#var": 0.909,
+  "#halloween": 0.901,
+  "#dancehall": 0.759,
+  "#discotheque": 0.758,
+  "#music": 0.557,
+  "#vieuxnice": 0.469,
+  "#cocktails": 0.451,
+  "#djset": 0.432,
+  "#nice06": 0.413,
+  "#housemusic": 0.392,
+  "#18": 0.385,
+  "#nice": 0.376,
+  "#techno": 0.361,
+  "#frenchriviera": 0.351,
+  "#nightlife": 0.349,
+  "#nightclub": 0.333,
+  "#christmas": 0.287,
+  "#newyear": 0.28,
+  "#cotedazur": 0.277,
+  "#nicefrance": 0.209,
+  "#technomusic": 0.197
+ },
+ "formats": {},
+ "heures": {},
+ "accroches": []
+}
