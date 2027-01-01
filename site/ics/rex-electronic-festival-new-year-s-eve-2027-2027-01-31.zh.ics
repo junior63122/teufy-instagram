@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:rex-electronic-festival-new-year-s-eve-2027-2027-01-31@teufy
+DTSTAMP:20270101T075649Z
+DTSTART:20270131T210000Z
+DTEND:20270201T020000Z
+SUMMARY:Rex Electronic Festival – New Year’s Eve 2027
+LOCATION:Le Rex\, Toulouse
+DESCRIPTION:详情 : https://ladepeche.fr/2026/01/31/3-nuits-de-techno-non-
+ stop-le-rex-electronic-festival-lance-la-saison-des-festivals-electro-a-to
+ ulouse-13188077.php\nVia Teufy @teufy_official
+URL:https://ladepeche.fr/2026/01/31/3-nuits-de-techno-non-stop-le-rex-elect
+ ronic-festival-lance-la-saison-des-festivals-electro-a-toulouse-13188077.p
+ hp
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Rex Electronic Festival – New Year’s Eve 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Rex Electronic Festival – New Year’s Eve 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

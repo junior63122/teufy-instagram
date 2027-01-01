@@ -9,24 +9,10 @@
    "instagram": "",
    "site": "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo",
    "description": "Club ouvert depuis 50 ans, DJ internationaux et soirées à thème, ambiance luxueuse et sélecte avec vue sur la mer.",
-   "soirees": [
-    "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31"
-   ],
+   "soirees": [],
    "stylesSoirees": [],
-   "prochaines": [
-    {
-     "id": "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31",
-     "nom": "Cerrone X Jimmy'Z MC - New Year's Eve"
-    }
-   ],
-   "soirs": [
-    [
-     "2026-12-31",
-     "22:00",
-     "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31",
-     "Cerrone X Jimmy'Z MC - New Year's Eve"
-    ]
-   ],
+   "prochaines": [],
+   "soirs": [],
    "instagram_non_verifie": "jimmyz_monaco",
    "details": {
     "le": "2026-12-09T01:18:53.039Z",
@@ -184,24 +170,10 @@
    "instagram": "montecarlosbm",
    "site": "",
    "description": "",
-   "soirees": [
-    "new-year-s-eve-party-au-buddha-bar-monte-carlo-2026-12-31"
-   ],
+   "soirees": [],
    "stylesSoirees": [],
-   "prochaines": [
-    {
-     "id": "new-year-s-eve-party-au-buddha-bar-monte-carlo-2026-12-31",
-     "nom": "New Year's Eve Party au Buddha-Bar Monte-Carlo"
-    }
-   ],
-   "soirs": [
-    [
-     "2026-12-31",
-     "20:00",
-     "new-year-s-eve-party-au-buddha-bar-monte-carlo-2026-12-31",
-     "New Year's Eve Party au Buddha-Bar Monte-Carlo"
-    ]
-   ],
+   "prochaines": [],
+   "soirs": [],
    "instagram_non_verifie": "buddhabar_monaco",
    "insta": {
     "abonnes": 244176
@@ -454,6 +426,11 @@
    },
    "typeOsm": "bar",
    "fusion": [
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
+    },
     {
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
@@ -2529,6 +2506,7 @@
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol"
    ]
   },
@@ -3476,7 +3454,6 @@
    "lat": 43.6939661,
    "lng": 7.2559313,
    "soirees": [
-    "new-year-high-club-2026-12-31",
     "le-crime-tickets-high-club-2027-01-02",
     "care-yourself-2027-01-08",
     "french-rap-2027-01-09",
@@ -3491,25 +3468,19 @@
    ],
    "prochaines": [
     {
-     "id": "new-year-high-club-2026-12-31",
-     "nom": "NEW YEAR HIGH CLUB"
-    },
-    {
      "id": "le-crime-tickets-high-club-2027-01-02",
      "nom": "LE CRIME TICKETS HIGH CLUB"
     },
     {
      "id": "care-yourself-2027-01-08",
      "nom": "Care Yourself"
+    },
+    {
+     "id": "french-rap-2027-01-09",
+     "nom": "French Rap"
     }
    ],
    "soirs": [
-    [
-     "2026-12-31",
-     "23:00",
-     "new-year-high-club-2026-12-31",
-     "NEW YEAR HIGH CLUB"
-    ],
     [
      "2027-01-02",
      "00:00",
@@ -5016,6 +4987,11 @@
      "nom": "Morrison's Irish Pub & Morrison's Lounge",
      "ville": "Cannes",
      "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
+    },
+    {
+     "nom": "Morrison's Irish Pub & Morrison's Lounge",
+     "ville": "Cannes",
+     "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
     }
    ],
    "noms": [
@@ -5023,6 +4999,7 @@
     "Morrison's Irish Pub & Morrison's Lounge"
    ],
    "alias": [
+    "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
@@ -5307,6 +5284,11 @@
    "slug": "le-pam-pam-antibes",
    "score": 0,
    "fusion": [
+    {
+     "nom": "Le Pam Pam",
+     "ville": "Juan-les-Pins",
+     "slug": "le-pam-pam-juan-les-pins"
+    },
     {
      "nom": "Le Pam Pam",
      "ville": "Juan-les-Pins",
@@ -6449,6 +6431,11 @@
      "nom": "O'Sullivans By The Beach",
      "ville": "Mandelieu-la-Napoule",
      "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
+    },
+    {
+     "nom": "O'Sullivans By The Beach",
+     "ville": "Mandelieu-la-Napoule",
+     "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
     }
    ],
    "noms": [
@@ -6456,6 +6443,7 @@
     "O'Sullivans By The Beach"
    ],
    "alias": [
+    "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
@@ -6762,24 +6750,10 @@
    "lat": 43.7325614,
    "lng": 7.423194,
    "typeEquipe": true,
-   "soirees": [
-    "new-year-s-eve-at-la-rascasse-2026-12-31"
-   ],
+   "soirees": [],
    "stylesSoirees": [],
-   "prochaines": [
-    {
-     "id": "new-year-s-eve-at-la-rascasse-2026-12-31",
-     "nom": "New Year's Eve at La Rascasse"
-    }
-   ],
-   "soirs": [
-    [
-     "2026-12-31",
-     "22:00",
-     "new-year-s-eve-at-la-rascasse-2026-12-31",
-     "New Year's Eve at La Rascasse"
-    ]
-   ],
+   "prochaines": [],
+   "soirs": [],
    "photo": "site/lieux/larascassemc-176.webp",
    "details": {
     "le": "2026-12-22T01:20:58.378Z",
@@ -6803,7 +6777,7 @@
     "posts21": 9
    },
    "slug": "la-rascasse-monaco",
-   "score": 0.05
+   "score": 0
   },
   {
    "nom": "Brasserie de Monaco",
@@ -6864,24 +6838,10 @@
     "a": "09-30"
    },
    "typeEquipe": true,
-   "soirees": [
-    "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31"
-   ],
+   "soirees": [],
    "stylesSoirees": [],
-   "prochaines": [
-    {
-     "id": "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31",
-     "nom": "Cerrone X Jimmy'Z MC - New Year's Eve"
-    }
-   ],
-   "soirs": [
-    [
-     "2026-12-31",
-     "22:00",
-     "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31",
-     "Cerrone X Jimmy'Z MC - New Year's Eve"
-    ]
-   ],
+   "prochaines": [],
+   "soirs": [],
    "photo": "site/lieux/jimmyzmc-176.webp",
    "details": {
     "le": "2026-12-20T00:55:03.136Z",
@@ -6905,8 +6865,13 @@
     "posts21": 2
    },
    "slug": "jimmy-z-monte-carlo-monaco",
-   "score": 0.5954545454545455,
+   "score": 0.5454545454545454,
    "fusion": [
+    {
+     "nom": "Jimmy’z",
+     "ville": "Monaco",
+     "slug": "jimmy-z-monaco"
+    },
     {
      "nom": "Jimmy’z",
      "ville": "Monaco",
@@ -7956,6 +7921,7 @@
     "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
+    "jimmy-z-monaco",
     "jimmy-z-monaco"
    ]
   },
@@ -7967,24 +7933,10 @@
    "instagram": "twigamontecarlo",
    "site": "",
    "description": "Restaurant puis club au 2e étage du Grimaldi Forum, avec dîner en soirée et club jusqu'à 4-5 h selon les soirs.",
-   "soirees": [
-    "new-year-s-eve-2026-at-twiga-monte-carlo-2026-12-31"
-   ],
+   "soirees": [],
    "stylesSoirees": [],
-   "prochaines": [
-    {
-     "id": "new-year-s-eve-2026-at-twiga-monte-carlo-2026-12-31",
-     "nom": "NEW YEAR'S EVE 2026 AT TWIGA MONTE CARLO"
-    }
-   ],
-   "soirs": [
-    [
-     "2026-12-31",
-     "23:00",
-     "new-year-s-eve-2026-at-twiga-monte-carlo-2026-12-31",
-     "NEW YEAR'S EVE 2026 AT TWIGA MONTE CARLO"
-    ]
-   ],
+   "prochaines": [],
+   "soirs": [],
    "photo": "site/lieux/twigamontecarlo-176.webp",
    "details": {
     "le": "2026-12-22T01:20:58.378Z",
@@ -8016,24 +7968,10 @@
    "site": "https://amazonicorestaurant.com/monaco/",
    "description": "Restaurant-bar festif au thème amazonien installé sur le toit du Café de Paris, place du Casino, avec DJ résident ou invité aux sonorités électro-tropicales (électro et rythmes latino-américains).",
    "saison": true,
-   "soirees": [
-    "tropicalia-amazonico-reveillon-du-nouvel-an-2027-2026-12-31"
-   ],
+   "soirees": [],
    "stylesSoirees": [],
-   "prochaines": [
-    {
-     "id": "tropicalia-amazonico-reveillon-du-nouvel-an-2027-2026-12-31",
-     "nom": "Tropicalia Amazónico – Réveillon du Nouvel An 2027"
-    }
-   ],
-   "soirs": [
-    [
-     "2026-12-31",
-     "20:00",
-     "tropicalia-amazonico-reveillon-du-nouvel-an-2027-2026-12-31",
-     "Tropicalia Amazónico – Réveillon du Nouvel An 2027"
-    ]
-   ],
+   "prochaines": [],
+   "soirs": [],
    "instagram_non_verifie": "amazonicomontecarlo",
    "details": {
     "le": "2026-12-22T01:20:58.378Z",
@@ -8108,24 +8046,10 @@
    "adresse": "8 quai Gordon Bennett (esplanade des Sablettes), 06500 Menton",
    "site": "https://lesincompris.com",
    "description": "Restaurant et bar lounge de l'esplanade des Sablettes, musique lounge en journée puis DJ sets et soirées à thème le soir.",
-   "soirees": [
-    "happy-new-year-2026-12-31"
-   ],
+   "soirees": [],
    "stylesSoirees": [],
-   "prochaines": [
-    {
-     "id": "happy-new-year-2026-12-31",
-     "nom": "Happy New Year"
-    }
-   ],
-   "soirs": [
-    [
-     "2026-12-31",
-     "22:00",
-     "happy-new-year-2026-12-31",
-     "Happy New Year"
-    ]
-   ],
+   "prochaines": [],
+   "soirs": [],
    "photo": "site/lieux/lesincompris_menton-176.webp",
    "details": {
     "le": "2026-11-13T17:38:33.455Z",
@@ -9427,6 +9351,11 @@
      "nom": "Hôtel La Reine Jane – Rooftop",
      "ville": "Hyères",
      "slug": "hotel-la-reine-jane-rooftop-hyeres"
+    },
+    {
+     "nom": "Hôtel La Reine Jane – Rooftop",
+     "ville": "Hyères",
+     "slug": "hotel-la-reine-jane-rooftop-hyeres"
     }
    ],
    "noms": [
@@ -9434,6 +9363,7 @@
     "Hôtel La Reine Jane – Rooftop"
    ],
    "alias": [
+    "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",

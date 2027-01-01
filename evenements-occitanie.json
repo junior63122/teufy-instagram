@@ -1,54 +1,223 @@
 {
-  "maj": "2026-12-29T07:23:50.078Z",
+  "maj": "2027-01-01T07:42:24.976Z",
   "evenements": [
     {
       "source": "web",
-      "source_site": "[7]",
-      "name": "Nouvel An 2027 @ Antirouille",
-      "start": "2026-12-31T21:30:00.000Z",
-      "venue": "Antirouille – 12 Rue Anatole France",
-      "city": "Montpellier",
+      "source_site": "Shotgun",
+      "name": "ROLAND CRISTAL + DIMENSION BONUS all night long !",
+      "start": "2027-01-15T22:55:00.000Z",
+      "venue": "Le Bikini",
+      "city": "Toulouse",
       "address": "",
-      "url": "https://shotgun.live/en/events/nouvel-an-2027-antirouille-31-12-26",
+      "url": "https://shotgun.live/en/cities/toulouse?page=17",
       "image": "",
-      "price": 25.99,
+      "price": 21,
       "tags": [
-        "Funk",
-        "Disco",
+        "Techno",
         "House",
-        "Électro",
-        "Techno"
+        "Electro"
       ],
-      "description": "Le 31 décembre, l’Antirouille t’accueille pour le Nouvel An 2027. Le concept : groove et énergie, du funk au techno en passant par la house et la disco. SEBKA clôture la soirée, et un verre est offert à minuit pour trinquer. Lieu intimiste, ambiance chaleureuse, danse jusqu’à 5 h du matin. Entrée 25,99 € en prévente, dress‑code libre, réservé aux 18 +. Réserve vite, les places partent vite !",
+      "description": "Le Bikini te propose une soirée techno‑house de 4 h avec deux DJs résidents, Roland Cristal et Dimension Bonus. Son & lumière haut de gamme, décor immersif et ambiance électrisante. Entrée pré‑vente à 21 €, réservée aux 18‑30 ans. Prépare‑toi à danser jusqu’au petit matin dans l’un des clubs les plus hype de Toulouse.",
       "public_cible": 0.9,
-      "confiance": 0.95,
+      "confiance": 0.9,
       "verifie": true,
-      "buzz": 0.7,
-      "accroche": "Funk, disco et techno jusqu’au petit matin, avec un verre offert à minuit !",
+      "buzz": 0.6,
+      "accroche": "Techno‑house non‑stop 4 h avec Roland Cristal et Dimension Bonus dans un décor immersif.",
       "instagram": [],
       "styles_web": true
     },
     {
       "source": "web",
-      "source_site": "[1]",
-      "name": "Soirée Zoukkonpa Avec Konvoi Exceptionnel Et Garry Mizik",
-      "start": "2026-12-12T19:00:00.000Z",
-      "venue": "Le Salon des Indépendants",
-      "city": "Montpellier",
+      "source_site": "Shotgun",
+      "name": "ANETHA w/ Ring Noord, Alexa Røse",
+      "start": "2027-01-15T21:00:00.000Z",
+      "venue": "Le Bikini",
+      "city": "Toulouse",
       "address": "",
-      "url": "https://www.bizouk.com/sorties/montpellier/soirees",
+      "url": "https://shotgun.live/en/cities/toulouse?page=17",
       "image": "",
-      "price": 7.5,
+      "price": 0,
       "tags": [
-        "Zouk",
-        "Kompa"
+        "Techno",
+        "House",
+        "Deep‑Tech"
       ],
-      "description": "Le 12 décembre, le Salon des Indépendants de Montpellier propose une soirée Zoukkonpa. Au programme : le solo de Garry Mizik et le collectif Konvoi, pour faire vibrer les amateurs de zouk et de kompa. Ambiance chaleureuse, danse et convivialité garantis. Entrée 7,50 € en prévente, dress‑code libre, soirée ouverte aux 18‑30 ans. Pas de billet limité indiqué, alors profite‑en !",
+      "description": "Le Bikini accueille Anetha, la star techno, avec Ring Noord (house) et Alexa Røse (deep‑tech). Entrée libre mais réservation conseillée, ambiance underground et son de qualité. Parfait pour les fans de techno qui veulent découvrir de nouveaux talents sans se ruiner.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.7,
+      "accroche": "Anetha en tête d’affiche, accompagnée de Ring Noord et Alexa Røse, pour une nuit underground.",
+      "instagram": [],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Tioneb by Frankielanuit #4",
+      "start": "2027-01-15T21:00:00.000Z",
+      "venue": "Petit London",
+      "city": "Toulouse",
+      "address": "",
+      "url": "https://shotgun.live/en/cities/toulouse?page=17",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "House",
+        "Techno"
+      ],
+      "description": "Le Petit London propose une soirée house/techno avec Tioneb, connu pour ses sons groovy et percutants. Entrée libre, ambiance intime et idéale pour découvrir un DJ en pleine ascension. Prépare‑toi à bouger sur des rythmes entraînants jusqu’au bout de la nuit.",
       "public_cible": 0.8,
-      "confiance": 0.85,
+      "confiance": 0.9,
       "verifie": true,
       "buzz": 0.5,
-      "accroche": "Zouk‑Kompa en live avec Garry Mizik et le Konvoi exceptionnel !",
+      "accroche": "Tioneb en live, set house/techno groovy et percutant au Petit London.",
+      "instagram": [],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Bypass‑App",
+      "name": "23:59 : KLOFAMA ALL NIGHT LONG",
+      "start": "2027-01-16T22:59:00.000Z",
+      "venue": "Le Rex",
+      "city": "Toulouse",
+      "address": "",
+      "url": "https://bypass-app.com/soirees/techno",
+      "image": "",
+      "price": 16,
+      "tags": [
+        "Techno",
+        "Hard‑Techno"
+      ],
+      "description": "Le Rex organise un marathon techno de 5 h avec Klofama aux platines. Ambiance dark‑tech, éclairage laser, son puissant. Entrée pré‑vente à 16 €, réservée aux 18‑30 ans qui aiment les longues sessions de techno pure. Une nuit à ne pas manquer pour les mordus de techno hardcore.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.6,
+      "accroche": "Marathon techno de 5 h avec Klofama, ambiance dark‑tech et lasers.",
+      "instagram": [],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Bypass‑App",
+      "name": "Dub to Techno • Sam. 16 janvier 2027",
+      "start": "2027-01-16T18:00:00.000Z",
+      "venue": "Le Rex",
+      "city": "Toulouse",
+      "address": "",
+      "url": "https://bypass-app.com/soirees/techno",
+      "image": "",
+      "price": 16,
+      "tags": [
+        "Dub",
+        "Techno"
+      ],
+      "description": "Au Rex, soirée à deux temps : une première partie dub pour poser une ambiance chaleureuse, suivie d’une seconde partie techno plus percutante. Entrée pré‑vente à 16 €, idéale pour les curieux qui aiment les transitions de styles dans une même nuit.",
+      "public_cible": 0.8,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.5,
+      "accroche": "Première partie dub, deuxième partie techno, progression sonore au Rex.",
+      "instagram": [],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "La Dépêche",
+      "name": "Rex Electronic Festival – New Year’s Eve 2027",
+      "start": "2027-01-31T21:00:00.000Z",
+      "venue": "Le Rex",
+      "city": "Toulouse",
+      "address": "",
+      "url": "https://ladepeche.fr/2026/01/31/3-nuits-de-techno-non-stop-le-rex-electronic-festival-lance-la-saison-des-festivals-electro-a-toulouse-13188077.php",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "Techno",
+        "Trance",
+        "Hard‑Techno",
+        "UK‑Garage"
+      ],
+      "description": "Le Rex lance son plus grand festival d’hiver avec trois soirées consécutives. Line‑up international : Reinier Zonneveld, Milio Ruando et d’autres. Entrée gratuite pour les 100 premiers, sinon billetterie. Une occasion rare de voir des artistes de renom dans un même lieu, ambiance festive du Nouvel An.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.8,
+      "accroche": "Festival électro de 3 nuits non‑stop avec des têtes d’affiche internationales au Rex.",
+      "instagram": [],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Showcase Saif",
+      "start": "2027-02-08T22:00:00.000Z",
+      "venue": "Le Bikini",
+      "city": "Toulouse",
+      "address": "",
+      "url": "https://shotgun.live/en/cities/toulouse?page=17",
+      "image": "",
+      "price": 12,
+      "tags": [
+        "House",
+        "Techno"
+      ],
+      "description": "Le Bikini accueille le producteur Saif pour un showcase mêlant house et techno dans une ambiance intimiste. Entrée pré‑vente à 12 €, réservée aux jeunes de 18‑30 ans qui veulent découvrir un talent émergent dans un cadre cosy.",
+      "public_cible": 0.85,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.5,
+      "accroche": "Saif en showcase, house & techno intimiste au Bikini.",
+      "instagram": [],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "New Year 2027 – Friends / Interference",
+      "start": "2027-02-12T22:59:00.000Z",
+      "venue": "Plein Phare",
+      "city": "Toulouse",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/plein-phare",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "Techno",
+        "Trance",
+        "Hard‑Techno"
+      ],
+      "description": "Le Plein Phare propose une after‑party du Nouvel An avec une programmation éclectique : techno, trance et hard‑techno. Entrée gratuite pour les 100 premiers, ambiance festive et énergie élevée pour bien commencer 2027.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.7,
+      "accroche": "After‑party du Nouvel An avec sets variés techno, trance et hard‑techno au Plein Phare.",
+      "instagram": [],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Techno Bunker – All Night Long",
+      "start": "2027-02-13T22:00:00.000Z",
+      "venue": "Plein Phare",
+      "city": "Toulouse",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/plein-phare",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "Techno"
+      ],
+      "description": "Le Plein Phare organise une nuit techno underground réservée aux 100 premiers participants. Son pur, décor minimaliste, entrée gratuite pour les premiers arrivés. Idéal pour les puristes de la techno qui cherchent une ambiance intime.",
+      "public_cible": 0.8,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.5,
+      "accroche": "Soirée underground réservée aux 100 premiers, son pur et décor minimal au Plein Phare.",
       "instagram": [],
       "styles_web": true
     },
@@ -122,113 +291,6 @@
       "sources_sites": [
         "Bizouk",
         "[3]"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Bizouk – “Afro nights in Toulouse next week”",
-      "name": "Nye 2027",
-      "start": "2026-12-31T22:00:00.000Z",
-      "venue": "L'Urban Lab",
-      "city": "Toulouse",
-      "address": "",
-      "url": "https://www.bizouk.com/en/whats-on/toulouse/afro/next-week",
-      "image": "",
-      "price": 15.99,
-      "tags": [
-        "Afro",
-        "Kompa",
-        "Dancehall"
-      ],
-      "description": "Le 31 décembre, L'Urban Lab te propose une soirée New Year Eve aux rythmes afro‑caribéens, Kompa et Dancehall. L’entrée coûte 15,99 €, l’ambiance est festive et idéale pour danser jusqu’au petit matin. Pas de line‑up précis, mais la promesse d’une nuit chaude et dansante. Ouvert aux 18‑30 ans, prépare ton meilleur sourire et viens célébrer le Nouvel An en mode tropical.",
-      "public_cible": 0.7,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.6,
-      "accroche": "Fête le passage à 2027 avec des sons afro‑caribéens et dancehall au cœur de Toulouse.",
-      "instagram": [],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "bizouk.com",
-          "url": "https://www.bizouk.com/en/whats-on/toulouse/afro/next-week",
-          "prix": 15.99
-        }
-      ],
-      "sources_sites": [
-        "Bizouk – “Afro nights in Toulouse next week”",
-        "https://www.bizouk.com/en/whats-on/toulouse"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Bizouk",
-      "name": "Happy New Year 2027",
-      "start": "2026-12-31T22:00:00.000Z",
-      "venue": "La Rivière Club (Le Bentleys)",
-      "city": "Toulouse",
-      "address": "",
-      "url": "https://www.bizouk.com/en/whats-on/toulouse/afro/next-week",
-      "image": "",
-      "price": 12.99,
-      "tags": [
-        "Zouk",
-        "Kompa"
-      ],
-      "description": "Le 31 décembre à 23 h, le Bentleys (La Rivière Club) accueille une soirée Nouvel An axée sur le Zouk et le Kompa. L’entrée est à 12,99 €, ambiance chaleureuse et dansante, parfaite pour les jeunes de 18‑30 ans qui veulent fêter le passage à 2027 avec des sons afro‑caribéens. Aucun artiste nommé, mais la soirée promet une vibe festive et conviviale.",
-      "public_cible": 0.7,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.55,
-      "accroche": "Commence 2027 en dansant le Zouk et le Kompa au Bentleys.",
-      "instagram": [],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "bizouk.com",
-          "url": "https://www.bizouk.com/en/whats-on/toulouse/afro/next-week",
-          "prix": 12.99
-        }
-      ],
-      "sources_sites": [
-        "Bizouk",
-        "https://www.bizouk.com/en/whats-on/toulouse"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Bizouk",
-      "name": "Nye New Year Escape",
-      "start": "2026-12-31T16:00:00.000Z",
-      "venue": "Ibis Styles Toulouse Labège",
-      "city": "Labège",
-      "address": "",
-      "url": "https://www.bizouk.com/en/whats-on/toulouse/afro/next-week",
-      "image": "",
-      "price": 31.05,
-      "tags": [
-        "Afro",
-        "Zouk",
-        "Kompa"
-      ],
-      "description": "Le 31 décembre à 17 h, l’Ibis Styles Toulouse Labège organise le festival Nye New Year Escape avec plusieurs scènes, DJ sets et performances live. Le line‑up mentionne Shark, Neo et Achil. L’entrée coûte 31,05 €, style afro‑caribéen, Zouk et Kompa, ambiance de festival. Idéal pour les 18‑30 ans qui veulent une soirée riche en découvertes musicales.",
-      "public_cible": 0.8,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.6,
-      "accroche": "Festival afro‑caribéen multi‑scènes pour accueillir 2027 à Labège.",
-      "instagram": [],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "bizouk.com",
-          "url": "https://www.bizouk.com/en/whats-on/toulouse/afro/next-week",
-          "prix": 31.05
-        }
-      ],
-      "sources_sites": [
-        "Bizouk",
-        "https://www.bizouk.com/en/whats-on/toulouse"
       ]
     },
     {
@@ -334,77 +396,6 @@
     },
     {
       "source": "web",
-      "source_site": "Libertin.io – Agenda des soirées libertines en France (2026‑2027)",
-      "name": "Grande soirée Réveillon SM / BDSM",
-      "start": "2026-12-31T21:00:00.000Z",
-      "venue": "Le Clair Obscur",
-      "city": "Cap d’Agde",
-      "address": "",
-      "url": "https://libertin.io",
-      "image": "",
-      "price": null,
-      "tags": [
-        "electro-dark",
-        "techno minimale"
-      ],
-      "description": "Le 31 décembre, le club Le Clair Obscur à Cap d’Agde ouvre ses portes pour une soirée Réveillon SM/BDSM. L’ambiance sera sombre et sensuelle, avec des décors fétichistes, des espaces dédiés et une musique électro‑dark/techno minimale qui soutient le thème. Aucun DJ n’est annoncé, l’accent est mis sur l’atmosphère et le jeu de rôle. L’entrée commence à 22 h et se prolonge jusqu’au petit‑matin, idéal pour fêter le Nouvel An dans un cadre sécurisé et underground. Le prix d’entrée n’est pas précisé, il faut consulter le site du club pour les billets.",
-      "public_cible": 0.9,
-      "confiance": 0.8,
-      "verifie": false,
-      "buzz": 0.5,
-      "accroche": "Une nuit de Réveillon où le dark electro rencontre l’univers BDSM dans un club underground.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "madeinperpignan.com",
-      "name": "Soirée du 31 Décembre & Grand Feu d'Artifice",
-      "start": "2026-12-31T19:30:00.000Z",
-      "venue": "Espace Méditerranée / Chalets gourmands",
-      "city": "Canet-en-Roussillon",
-      "address": "",
-      "url": "https://madeinperpignan.com/nouvel-an-festivites-feu-d-artifice-pyrenees-orientales",
-      "image": "",
-      "price": null,
-      "tags": [
-        "Cabaret",
-        "Electro"
-      ],
-      "description": "Le 31 décembre, la scène des Chalets gourmands s’anime à 20h30 avec un cabaret festif, suivi à 22h30 du set de DJ Lucky Fox à l’Espace Méditerranée. La soirée se prolonge jusqu’à 2 h du matin, avec une navette gratuite « Canet'on » et un feu d’artifice à 23h45 visible depuis le lieu. Ambiance mêlant spectacles et électro, idéal pour les 18‑30 ans qui veulent finir l’année en beauté. Entrée gratuite, le spectacle est ouvert à tous les jeunes adultes.",
-      "public_cible": 0.85,
-      "confiance": 0.8,
-      "verifie": false,
-      "buzz": 0.6,
-      "accroche": "Cabaret au bord de la mer puis DJ Lucky Fox pour fêter le Nouvel An sous les feux d’artifice.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "madeinperpignan.com",
-      "name": "Grande soirée électro Nouvel An",
-      "start": "2026-12-31T20:00:00.000Z",
-      "venue": "Esplanade Charles Trenet",
-      "city": "Argelès-sur-Mer",
-      "address": "",
-      "url": "https://madeinperpignan.com/nouvel-an-festivites-feu-d-artifice-pyrenees-orientales",
-      "image": "",
-      "price": null,
-      "tags": [
-        "Electro"
-      ],
-      "description": "Le 31 décembre, l’Esplanade Charles Trenet accueille une soirée électro municipale dès 21 h, avec DJ Morgan Nagoya, Guillaume Aubert, Otta et Thoj aux platines. Le feu d’artifice à minuit éclaire la plage, créant une ambiance festive pour les jeunes. L’événement se poursuit jusqu’à 2 h du matin, gratuit ou à prix libre selon les informations communiquées. Idéal pour danser sous les étoiles et profiter du cadre maritime.",
-      "public_cible": 0.8,
-      "confiance": 0.75,
-      "verifie": false,
-      "buzz": 0.55,
-      "accroche": "DJ Morgan Nagoya et compagnie font vibrer la plage d’Argelès jusqu’au petit matin.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
       "source_site": "jds.fr",
       "name": "Concert du Nouvel An",
       "start": "2027-01-09T19:00:00.000Z",
@@ -424,44 +415,6 @@
       "buzz": 0.5,
       "accroche": "Orchestre Perpignan Catalogne pour un concert symphonique du Nouvel An.",
       "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Ville de Béziers",
-      "name": "Réveillon de la Saint‑Silvestre 2026",
-      "start": "2026-12-31T19:30:00.000Z",
-      "venue": "Théâtre du Minotaure",
-      "city": "Béziers",
-      "address": "",
-      "url": "https://www.ville-beziers.fr/a-la-une/une/reveillon-de-la-saint-sylvestre-2026-a-beziers",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "cabaret",
-        "orchestral",
-        "80s",
-        "electro",
-        "christmas"
-      ],
-      "description": "Le théâtre du Minotaure se transforme en salle de gala pour le réveillon de la Saint‑Silvestre 2026. Au programme : le Grand Orchestre Goldstar, le Cabaret Prestige et un show années 80 qui promet une ambiance festive et rétro. Le spectacle débute à 20 h 30 et se prolonge jusqu’à minuit, idéal pour danser et profiter d’un menu de prestige. L’entrée est à partir de 10 €, accessible à tous les jeunes de 18‑30 ans. Pas d’affiche disponible, mais la soirée est annoncée sur le site officiel de la ville.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.6,
-      "accroche": "Une soirée gala avec orchestre, cabaret et hits des années 80 pour fêter le réveillon en grand.",
-      "instagram": [],
-      "offres": [
-        {
-          "plateforme": "ville-beziers.fr",
-          "url": "https://www.ville-beziers.fr/a-la-une/une/reveillon-de-la-saint-sylvestre-2026-a-beziers",
-          "prix": 10
-        }
-      ],
-      "sources_sites": [
-        "Ville de Béziers",
-        "Office de Tourisme Béziers Méditerranée"
-      ],
       "styles_web": true
     },
     {
@@ -486,31 +439,6 @@
       "verifie": true,
       "buzz": 0.6,
       "accroche": "Une soirée latine jusqu’à l’aube avec cocktails tropicaux et DJ sets enflammés.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun – \"Kaleido Bar Upcoming Events\"",
-      "name": "New Year Latino Vibes",
-      "start": "2026-12-31T20:00:00.000Z",
-      "venue": "Kaleido Bar",
-      "city": "Montpellier",
-      "address": "",
-      "url": "https://shotgun.live/en/venues/kaleido-bar",
-      "image": "",
-      "price": 8,
-      "tags": [
-        "Reggaeton",
-        "Baile Funk",
-        "Latin"
-      ],
-      "description": "Le Kaleido Bar propose le réveillon New Year Latino Vibes le 31 décembre. Deux formules sont proposées : Réveillon à 35 € incluant buffet et coupe de champagne, ou Party à 8 € pour l’accès aux DJ‑sets latinos. L’ambiance sera centrée sur les rythmes reggaeton, baile funk et autres sons latins, avec décor tropical et cocktails. Une soirée idéale pour danser jusqu’au petit matin et commencer 2027 en mode fiesta.",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.85,
-      "accroche": "Réveille 2027 avec des rythmes latinos, buffet et champagne au Kaleido Bar.",
       "instagram": [],
       "styles_web": true
     },
@@ -697,56 +625,6 @@
       "verifie": true,
       "buzz": 0.5,
       "accroche": "Soirée gratuite de hits rétro hip‑hop et rap.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "30 AgendaCulturel",
-      "name": "Soirées Nouvel An à Nîmes",
-      "start": "2026-12-31T18:00:00.000Z",
-      "venue": "Hôtel de Ville",
-      "city": "Nîmes",
-      "address": "",
-      "url": "https://30.agendaculturel.fr/festival/fete-de-la-musique-ales.html",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "variété",
-        "jazz",
-        "musique live"
-      ],
-      "description": "Le 31 décembre, l’Hôtel de Ville de Nîmes s’anime pour le Nouvel An avec une programmation mêlant variété, jazz et musiques live. Le spectacle débute à 19 h et se prolonge jusqu’à minuit, ponctué de feux d’artifice. L’entrée est gratuite, sauf pour les dîners‑spectacles optionnels. Une ambiance conviviale pour fêter la nouvelle année en plein centre historique, idéale pour les 18‑30 ans qui veulent danser et profiter d’un cadre élégant.",
-      "public_cible": 0.8,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.6,
-      "accroche": "Un réveillon festif au cœur de Nîmes avec concerts, cabaret et feux d’artifice.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "30 AgendaCulturel",
-      "name": "Soirées Nouvel An à Alès",
-      "start": "2026-12-31T18:00:00.000Z",
-      "venue": "Centre Social Pierre‑Garcia",
-      "city": "Alès",
-      "address": "",
-      "url": "https://30.agendaculturel.fr/festival/fete-de-la-musique-ales.html",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "variété",
-        "jazz",
-        "musique live"
-      ],
-      "description": "Le 31 décembre, le Centre Social Pierre‑Garcia d’Alès accueille une soirée de Nouvel An avec concerts variés, cabaret et un feu d’artifice. Le programme démarre à 19 h et se poursuit jusqu’à minuit, offrant une ambiance festive et chaleureuse. L’accès est gratuit, à l’exception des dîners‑spectacles payants. Parfait pour les jeunes adultes qui souhaitent commencer l’année dans une atmosphère conviviale et musicale.",
-      "public_cible": 0.8,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.55,
-      "accroche": "Fête le réveillon à Alès avec concerts, cabaret et feu d’artifice gratuit.",
       "instagram": [],
       "styles_web": true
     },

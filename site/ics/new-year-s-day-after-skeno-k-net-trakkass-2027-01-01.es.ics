@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-year-s-day-after-skeno-k-net-trakkass-2027-01-01@teufy
+DTSTAMP:20270101T075648Z
+DTSTART:20270101T040000Z
+DTEND:20270101T080000Z
+SUMMARY:New Year's Day — After — Skeno / K-Net Trakkass
+LOCATION:L'Antre\, Nice
+DESCRIPTION:Entradas : https://shotgun.live/fr/events/new-year-s-day-after-
+ skeno-k-net-trakkass\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/new-year-s-day-after-skeno-k-net-trakkas
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : New Year's Day — After — Skeno / K-Net Trakkass
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : New Year's Day — After — Skeno / K-Net Trakkas
+ s
+END:VALARM
+END:VEVENT
+END:VCALENDAR
