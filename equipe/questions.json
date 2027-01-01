@@ -2265,7 +2265,82 @@
     "Garder la liste techno du jeudi 07/01 (secours automatique si moins de 3 affiches)",
     "Jeudi 07/01 en édition Tekno (autre vivier de soirées)",
     "Post libre le jeudi 07/01, liste techno le jeudi 14/01 (plus de 10 jours après le 02/01)"
-   ]
+   ],
+   "reponse": {
+    "choix": "Post libre le jeudi 07/01, liste techno le jeudi 14/01 (plus de 10 jours après le 02/01)",
+    "motif": "En tant que nouveau directeur prudent, je ne prends pas le risque de violer la règle des 10 jours non négociable imposée par le directeur. Publier une liste techno le 07/01, soit 5 jours après le 02/01, créerait une redondance immédiate et une fatigue visuelle pour l'audience, surtout que les performances récentes des listes (508 comptes, 1 partage) montrent qu'il faut soigner la fraîcheur du contenu. Le choix de l'édition Tekno est risqué car je dois d'abord prouver ma capacité à gérer le vivier techno existant sans erreur. Le post libre le 07/01 permet de diversifier le format (vidéo appli ou meme de soirée, mes formats préférés) pour maintenir l'engagement sans contrainte de date, et la liste techno du 14/01 garantit un cycle complet de 12 jours, respectant la règle et permettant de repartir sur des bases saines avec de nouvelles soirées.",
+    "conditions": [
+     "Respecter strictement la règle des 10 jours : aucune soirée présente dans la liste du 02/01 ne doit apparaître avant le 12/01, rendant la liste techno du 07/01 impossible.",
+     "Le post libre du 07/01 doit être validé selon le test des 15 000 personnes (pertinence, propreté, envie) et respecter la DA (couleurs crème/corail, vraies affiches).",
+     "La liste techno du 14/01 doit s'assurer que les 3 affiches minimum sont présentes et que les soirées ne sont pas celles du 02/01.",
+     "Vérifier que les comptes tagués sont bien ceux de la liste 'comptes_instagram_verifies' et ne jamais demander leur retrait."
+    ],
+    "votes": {
+     "Garder la liste techno du jeudi 07/01 (secours automatique si moins de 3 affiches)": 1,
+     "Jeudi 07/01 en édition Tekno (autre vivier de soirées)": 2,
+     "Post libre le jeudi 07/01, liste techno le jeudi 14/01 (plus de 10 jours après le 02/01)": 5
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Post libre le jeudi 07/01, liste techno le jeudi 14/01 (plus de 10 jours après le 02/01)",
+      "argument": "Respecter la règle des 10 jours évite la redondance et garantit une portée optimale, surtout après les performances modestes des listes précédentes."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Garder la liste techno du jeudi 07/01 (secours automatique si moins de 3 affiches)",
+      "argument": "La liste du 02/01 ne comporte que deux affiches locales, donc le secours s'active automatiquement ; publier la liste techno le 07/01 maintient la cadence et capitalise sur l'engagement récent (508 comptes pour la précédente liste techno)."
+     },
+     {
+      "id": "lea-laurent",
+      "nom": "Léa Laurent",
+      "poste": "Expert algorithmes",
+      "choix": "Post libre le jeudi 07/01, liste techno le jeudi 14/01 (plus de 10 jours après le 02/01)",
+      "argument": "La règle des 10 jours interdit de republier la liste du 02/01 avant le 12/01 ; publier une liste techno le 14/01 respecte cette contrainte tout en conservant la cadence de contenu."
+     },
+     {
+      "id": "elias-keita",
+      "nom": "Elias Keita",
+      "poste": "Expert algorithmes",
+      "choix": "Jeudi 07/01 en édition Tekno (autre vivier de soirées)",
+      "argument": "La liste techno du 02/01 ne peut pas réapparaître avant le 12/01, donc publier une édition Tekno unique respecte la règle des 10 jours tout en capitalisant sur l’engagement élevé des listes précédentes."
+     },
+     {
+      "id": "laura-santos",
+      "nom": "Laura Santos",
+      "poste": "Expert offre et prix",
+      "choix": "Post libre le jeudi 07/01, liste techno le jeudi 14/01 (plus de 10 jours après le 02/01)",
+      "argument": "La règle des 10 jours interdit de republier la liste du 02/01 avant le 12/01 ; publier librement le 07/01 évite toute violation tout en conservant l’engagement des étudiants, et la liste techno peut revenir le 14/01 sans contrainte."
+     },
+     {
+      "id": "samy-camara",
+      "nom": "Samy Camara",
+      "poste": "Ancien physio de club",
+      "choix": "Post libre le jeudi 07/01, liste techno le jeudi 14/01 (plus de 10 jours après le 02/01)",
+      "argument": "La règle des 10 jours interdit de republier la liste du 02/01 avant le 12/01, donc le 07/01 doit rester libre et la prochaine liste techno pourra revenir le 14/01, respectant ainsi la contrainte et maximisant l’engagement."
+     },
+     {
+      "id": "nassim-brun",
+      "nom": "Nassim Brun",
+      "poste": "Expert ton de marque",
+      "choix": "Jeudi 07/01 en édition Tekno (autre vivier de soirées)",
+      "argument": "Publier une liste techno le 07/01 cinq jours après le 02/01 viole la règle des 10 jours et sature un format qui a déjà fait 508 portées le 20/12. On bascule en édition Tekno pour diversifier le vivier et respecter le rythme de publication."
+     },
+     {
+      "id": "valentin-esposito",
+      "nom": "Valentin Esposito",
+      "poste": "Expert débats",
+      "choix": "Post libre le jeudi 07/01, liste techno le jeudi 14/01 (plus de 10 jours après le 02/01)",
+      "argument": "La liste du 02/01 a généré 508 comptes et 1 partage, un signal faible mais supérieur aux listes commerciales récentes (238-349 comptes, 0 partages), ce qui valide la pertinence du format liste pour l'audience. En décalant la prochaine liste techno au 14/01, on respecte strictement la règle des 10 jours tout en évitant la saturation de contenu identique sur une semaine, permettant au post libre du 07/01 de diversifier l'offre sans risque de pénalité algorithmique liée à la répétition."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2027-01-01"
+   }
   }
  ]
 }
