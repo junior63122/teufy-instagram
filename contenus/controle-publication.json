@@ -720,7 +720,8 @@
    "facebook": [
     "Facebook libre|2026-12-31 : relais désactivé (désactivé (config facebook.actif))",
     "Facebook pret-2027-01-01-reel-nouvel-an|2027-01-01 : relais désactivé (désactivé (config facebook.actif))"
-   ]
+   ],
+   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
   }
  ]
 }
