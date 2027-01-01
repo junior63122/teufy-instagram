@@ -11249,7 +11249,7 @@
  "v2|c6a8d9c16afb": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-29T18:22:20.737Z",
+  "le": "2027-01-01T08:20:19.183Z",
   "nom": "Soirées DJ du Village de Noël de Bandol",
   "lu": {
    "titre": "",
@@ -11459,7 +11459,7 @@
  "v2|25a233b3b392": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-30T08:23:11.175Z",
+  "le": "2027-01-01T08:25:21.106Z",
   "nom": "Gildaa (Solo) + Blandine",
   "lu": {
    "titre": "",
@@ -12368,7 +12368,7 @@
  "v2|f20cc29aff7d": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-30T08:23:30.968Z",
+  "le": "2027-01-01T08:26:01.190Z",
   "nom": "Malted Milk",
   "lu": {
    "titre": "",
@@ -15499,7 +15499,7 @@
  "v2|477e14761379": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-29T08:23:06.538Z",
+  "le": "2027-01-01T08:22:43.149Z",
   "nom": "Thursday Live Sessions : The Spitfires",
   "lu": {
    "titre": "",
@@ -15610,7 +15610,7 @@
  "v2|b6a2d19559ac": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-29T08:23:26.563Z",
+  "le": "2027-01-01T08:25:01.012Z",
   "nom": "Étienne Daho joue Pop Satori et Eden Symphonique",
   "lu": {
    "titre": "",
@@ -16739,5 +16739,236 @@
  "og-le|https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCauUGQEtMj2P1Kp6ktWYodTbVQZqezyLg4Ujnr": "2026-12-31T21:19:11.957Z",
  "og|https://beehiveevents.app/fr/evenements/nice/musique-concerts": "https://beehiveevents.app/fr/opengraph-image",
  "og|https://bypass-app.com/soirees/techno": "https://www.bypass-app.com/og-default.png",
- "og|https://ladepeche.fr/2026/01/31/3-nuits-de-techno-non-stop-le-rex-electronic-festival-lance-la-saison-des-festivals-electro-a-toulouse-13188077.php": "https://images.ladepeche.fr/api/v1/images/view/6977865a4deafe994c00eddd/hd/image.jpg?v=8"
+ "og|https://ladepeche.fr/2026/01/31/3-nuits-de-techno-non-stop-le-rex-electronic-festival-lance-la-saison-des-festivals-electro-a-toulouse-13188077.php": "https://images.ladepeche.fr/api/v1/images/view/6977865a4deafe994c00eddd/hd/image.jpg?v=8",
+ "v2|9d1b66957353": {
+  "ok": true,
+  "le": "2027-01-01T08:20:18.527Z",
+  "nom": "Club Francis Key",
+  "lu": {
+   "titre": "Soirée",
+   "dates": [
+    "2026-01-01"
+   ],
+   "artistes": [
+    "FRANCIS KEY"
+   ],
+   "lieu": "TWIGA"
+  },
+  "commun": [
+   "francis"
+  ]
+ },
+ "v2|f36802f722de": {
+  "ok": true,
+  "le": "2027-01-01T08:20:38.817Z",
+  "nom": "MOUSSAYON BALTAZART - Indie Dance / Pumping Tek / Tekno",
+  "lu": {
+   "titre": "prog",
+   "dates": [
+    "2027-01-02"
+   ],
+   "artistes": [
+    "MOUSSAYON",
+    "BALTAZ'ART"
+   ],
+   "lieu": "L'ANCRE TECHNO"
+  },
+  "commun": [
+   "moussayon"
+  ]
+ },
+ "v2|9627d5a0ddf7": {
+  "ok": false,
+  "le": "2027-01-01T08:20:59.037Z",
+  "nom": "Marc Mastro Trio en live",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [
+    "Social Band"
+   ],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "og|https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCabHam56QqzygCAUr1IbHcTP6xpnKsmX3kDoVQ": "",
+ "og-le|https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCabHam56QqzygCAUr1IbHcTP6xpnKsmX3kDoVQ": "2027-01-01T08:20:59.037Z",
+ "v2|35e29dd82d93": {
+  "ok": true,
+  "le": "2027-01-01T08:21:20.870Z",
+  "nom": "Open Music Night",
+  "lu": {
+   "titre": "OPEN MUSIC NIGHT",
+   "dates": [],
+   "artistes": [],
+   "lieu": "MORRISON'S CANNES"
+  },
+  "commun": [
+   "open"
+  ]
+ },
+ "v2|70847b5ebae3": {
+  "ok": true,
+  "le": "2027-01-01T08:21:43.587Z",
+  "nom": "Ladies Night",
+  "lu": {
+   "titre": "LADIES NIGHT",
+   "dates": [],
+   "artistes": [
+    "DJ KENZO",
+    "LONG ISLAND EN HAPPY HOUR"
+   ],
+   "lieu": "BULLDOG POMPEI"
+  },
+  "commun": [
+   "ladies"
+  ]
+ },
+ "v2|9133917938a5": {
+  "ok": true,
+  "le": "2027-01-01T08:22:03.695Z",
+  "nom": "Throwback Wednesdays - Live set DJ Kenzo",
+  "lu": {
+   "titre": "THROWBACK WEDNESDAYS",
+   "dates": [],
+   "artistes": [
+    "DJ KENZO"
+   ],
+   "lieu": "BULLDOG POMPEI"
+  },
+  "commun": [
+   "throwback",
+   "wednesdays",
+   "kenzo"
+  ]
+ },
+ "v2|b194225bc7f8": {
+  "ok": false,
+  "vide": true,
+  "le": "2027-01-01T08:22:23.537Z",
+  "nom": "Luz Casal \"Me voy a permitir\"",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|1c130d8e1488": {
+  "ok": false,
+  "le": "2027-01-01T08:23:03.059Z",
+  "nom": "DJ K-NET - Techno After",
+  "lu": {
+   "titre": "JANVIER",
+   "dates": [
+    "2027-01-16"
+   ],
+   "artistes": [
+    "DJ K-NET"
+   ],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|208f22c2a1f9": {
+  "ok": false,
+  "le": "2027-01-01T08:23:22.583Z",
+  "nom": "DJ K-NET - Techno After",
+  "lu": {
+   "titre": "LES ÉVÉNEMENTS PRÈS DE CHEZ TOI",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|80cdea325ce1": {
+  "ok": false,
+  "le": "2027-01-01T08:23:42.278Z",
+  "nom": "DJ K-NET - Techno After",
+  "lu": {
+   "titre": "LALU TRIBE PARTY",
+   "dates": [
+    "2027-01-16"
+   ],
+   "artistes": [
+    "IXI NDAMIX",
+    "DJ CRYS'TACK"
+   ],
+   "lieu": "22 bis rue Benoit Bunico"
+  },
+  "commun": []
+ },
+ "v2|6438d92842e3": {
+  "ok": false,
+  "vide": true,
+  "le": "2027-01-01T08:24:01.634Z",
+  "nom": "★ TDG : Bertrand Belin \"Watt\"",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|57e289ed420a": {
+  "ok": false,
+  "vide": true,
+  "le": "2027-01-01T08:24:21.397Z",
+  "nom": "★ Le Carré : André Manoukian \"La Sultane\"",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|7527a0feecd9": {
+  "ok": false,
+  "vide": true,
+  "le": "2027-01-01T08:24:41.210Z",
+  "nom": "Soirée Karaoké",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|4fa727bae8cb": {
+  "ok": true,
+  "le": "2027-01-01T08:25:41.424Z",
+  "nom": "Crossover Club - Fakear",
+  "lu": {
+   "titre": "CROSSOVER CLUB",
+   "dates": [
+    "2027-01-29"
+   ],
+   "artistes": [
+    "FAKEAR"
+   ],
+   "lieu": "Frigo 16 - Le 109"
+  },
+  "commun": [
+   "crossover",
+   "fakear"
+  ]
+ },
+ "v2|a7ac80174fc4": {
+  "ok": false,
+  "vide": true,
+  "le": "2027-01-01T08:26:21.286Z",
+  "nom": "Un petit pas de trop",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ }
 }

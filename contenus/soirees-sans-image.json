@@ -1,6 +1,6 @@
 {
- "le": "2027-01-01T07:42:24.976Z",
- "total": 85,
+ "le": "2027-01-01T08:19:53.530Z",
+ "total": 84,
  "sans_image": [
   {
    "id": "day-one-maison-albar-le-victoria-2027-01-01",
@@ -10,6 +10,15 @@
    "ville": "Nice",
    "instagram": "",
    "url": "https://shotgun.live/fr/events/day-one-maison-albar"
+  },
+  {
+   "id": "marc-mastro-trio-en-live-2027-01-02",
+   "nom": "Marc Mastro Trio en live",
+   "jour": "2027-01-02",
+   "lieu": "10 Rue Teisseire",
+   "ville": "Cannes",
+   "instagram": "",
+   "url": "https://beehiveevents.app/fr/evenements/cannes"
   },
   {
    "id": "rfm-party-80-les-20-ans-2027-01-07",
@@ -30,6 +39,15 @@
    "url": "https://www.highclub.fr/events/care-yourself/"
   },
   {
+   "id": "dj-k-net-after-techno-hypnotique-2027-01-09",
+   "nom": "DJ K‑NET – After techno hypnotique",
+   "jour": "2027-01-09",
+   "lieu": "L'Antre",
+   "ville": "Nice",
+   "instagram": "lantretechno",
+   "url": "https://shotgun.live/events/dj-k-net-techno-hypnotique"
+  },
+  {
    "id": "sugar-mama-2027-01-09",
    "nom": "SUGAR MAMA",
    "jour": "2027-01-09",
@@ -46,6 +64,15 @@
    "ville": "Nice",
    "instagram": "highclubnice",
    "url": ""
+  },
+  {
+   "id": "dj-k-net-after-techno-berlinoise-2027-01-10",
+   "nom": "DJ K‑NET – After techno berlinoise",
+   "jour": "2027-01-10",
+   "lieu": "L'Antre",
+   "ville": "Nice",
+   "instagram": "lantretechno",
+   "url": "https://shotgun.live/events/dj-k-net-techno-berlinoise"
   },
   {
    "id": "la-palestre-goldmen-concert-100-goldman-2027-01-10",
@@ -172,6 +199,24 @@
    "ville": "Nice",
    "instagram": "",
    "url": "https://www.ticketmaster.fr/fr/manifestation/so-floyd-the-pink-floyd-show-billet/idmanif/661858"
+  },
+  {
+   "id": "kemmler-finalement-l-amour-tour-2027-02-05",
+   "nom": "Kemmler - Finalement l'amour Tour",
+   "jour": "2027-02-05",
+   "lieu": "Théâtre Lino Ventura",
+   "ville": "Nice",
+   "instagram": "pandaevents06",
+   "url": "https://shotgun.live/fr/events/kemmler-theatre-lino-ventura"
+  },
+  {
+   "id": "le-piume-di-morris-concert-live-au-quartier-du-poulpe-2027-02-12",
+   "nom": "Le Piume di Morris – Concert live au Quartier du Poulpe",
+   "jour": "2027-02-12",
+   "lieu": "Le Quartier du Poulpe",
+   "ville": "Nice",
+   "instagram": "",
+   "url": "https://www.eventbrite.com/e/le-piume-di-morris-concert-live-au-quartier-du-poulpe-tickets-2005529462610"
   },
   {
    "id": "acidpach-2027-02-13",

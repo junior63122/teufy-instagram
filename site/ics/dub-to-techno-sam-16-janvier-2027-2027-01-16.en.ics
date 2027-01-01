@@ -4,13 +4,14 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:dub-to-techno-sam-16-janvier-2027-2027-01-16@teufy
-DTSTAMP:20270101T075649Z
+DTSTAMP:20270101T082751Z
 DTSTART:20270116T180000Z
 DTEND:20270116T230000Z
 SUMMARY:Dub to Techno • Sam. 16 janvier 2027
 LOCATION:Le Rex\, Toulouse
-DESCRIPTION:Info : https://bypass-app.com/soirees/techno\nVia Teufy @teufy_
- official
+DESCRIPTION:First part dub\, second part techno\, sonic progression at the 
+ Rex.\nInfo : https://bypass-app.com/soirees/techno\nVia Teufy @teufy_offic
+ ial
 URL:https://bypass-app.com/soirees/techno
 BEGIN:VALARM
 ACTION:DISPLAY
