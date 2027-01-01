@@ -1,0 +1,908 @@
+[
+ {
+  "post": {
+   "id": "pret-2027-01-01-reel-nouvel-an",
+   "titre": "Ton Nouvel An, c'était comme ça ?",
+   "type": "pret",
+   "variante": "2027-01-01-reel-nouvel-an",
+   "legende": "Ton Nouvel An, c'était comme ça ? Ou t'as fini devant le décompte à la télé ?\n\nLe premier week-end de 2027 commence demain. Toutes les soirées du week-end, avec les horaires, les prix et les billets : teufyparty.com (lien en bio)\nEnvoie ce réel à ton groupe du 31, et enregistre-le pour la prochaine soirée.\n\n#TeufyParty #NouvelAn #AfterMovie #Soirée #Clubbing"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Légende : « Le premier week-end de 2027 commence demain » est faux. Le 1er janvier 2027 est un vendredi, donc le week-end commence le soir même, et la publication du 01/01 ne peut pas le présenter comme démarrant le lendemain. Aucune fiche ne sourcé cette date. ; Légende : « Toutes les soirées du week-end, avec les horaires, les prix et les billets » est une promesse non sourcée. Le dossier ne contient aucune fiche de soirée ni d'actus_sources pour ce week-end, donc rien ne permet de garantir l'exhaustivité, les horaires, les prix ni les billets annoncés.",
+  "le": "2027-01-01T10:16:59.473Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 15,
+   "refuser": 3
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Légende : « Le premier week-end de 2027 commence demain » est faux. Le 1er janvier 2027 est un vendredi, donc le week-end commence le soir même, et la publication du 01/01 ne peut pas le présenter comme démarrant le lendemain. Aucune fiche ne sourcé cette date.",
+    "Légende : « Toutes les soirées du week-end, avec les horaires, les prix et les billets » est une promesse non sourcée. Le dossier ne contient aucune fiche de soirée ni d'actus_sources pour ce week-end, donc rien ne permet de garantir l'exhaustivité, les horaires, les prix ni les billets annoncés."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit des faits absents de toute fiche de soirée (le champ soirees est vide et aucune actus_sources n'est jointe). « Le premier week-end de 2027 commence demain » est faux : le 1er janvier 2027 est un vendredi, donc le week-end commence le soir même de la publication. « Toutes les soirées du week-end, avec les horaires, les prix et les billets » est une promesse non sourcée que le post ne peut pas tenir. Le CTA « Envoie ce réel à ton groupe du 31 » est incohérent le 1er janvier. Le post ne montre aucun lieu, aucune date et aucun artiste vérifiables, et ne tient pas la promesse de son titre.",
+   "corrections": [
+    "Supprimer « Le premier week-end de 2027 commence demain » ou remplacer la phrase par une date exacte sourcée sur une fiche de soirée (le week-end commence le vendredi 01/01/2027 si on le mentionne).",
+    "Supprimer la promesse « Toutes les soirées du week-end, avec les horaires, les prix et les billets » tant qu'aucune fiche ne la couvre.",
+    "Réécrire le CTA « Envoie ce réel à ton groupe du 31 » en une formulation cohérente avec une publication du 1er janvier.",
+    "Ne publier que des informations reprises de fiches de soirées rattachées au post (date, heure, lieu, prix, artistes, style), ou ne mentionner aucun fait d'agenda.",
+    "Ne présenter les clips comme une soirée précise que si le lieu et la date de tournage sont connus et sourcés ; sinon les présenter comme une ambiance générale sans lien implicite avec un week-end à venir.",
+    "Vérifier les droits du son d'origine avant mise en ligne et joindre le visuel final pour validation de la DA."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant : la rédaction en chef refuse, et la légende contient des faits faux ou absents de toute fiche. « Le premier week-end de 2027 commence demain » est faux, le 1er janvier 2027 étant un vendredi. « Toutes les soirées du week-end, avec les horaires, les prix et les billets » est une promesse non sourcée, le champ soirees étant vide. Le CTA « Envoie ce réel à ton groupe du 31 » est incohérent le 1er janvier, et aucun lieu, date ni artiste vérifiable n'est montré.",
+   "corrections": [
+    "Supprimer « Le premier week-end de 2027 commence demain » ou la remplacer par une date exacte sourcée sur une fiche de soirée.",
+    "Supprimer la promesse « Toutes les soirées du week-end, avec les horaires, les prix et les billets » tant qu'aucune fiche ne la couvre.",
+    "Réécrire le CTA « Envoie ce réel à ton groupe du 31 » dans une formulation cohérente avec une publication du 1er janvier.",
+    "Ne publier que des informations reprises de fiches de soirées rattachées au post (date, heure, lieu, prix, artistes, style), ou ne mentionner aucun fait d'agenda.",
+    "Ne présenter les clips comme une soirée précise que si le lieu et la date de tournage sont connus et sourcés ; sinon les présenter comme une ambiance générale.",
+    "Vérifier les droits du son d'origine avant mise en ligne et joindre le visuel final pour validation de la DA."
+   ]
+  },
+  "avis": [
+   {
+    "id": "victor-meziane",
+    "nom": "Victor Meziane",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La légende ne respecte pas la règle d’inclusion d’une soirée précise : aucune date, lieu, artiste ni prix mentionnés, ce qui viole la règle de non‑invention d’information.",
+     "Le post ne présente pas d’affiche officielle ou de photo de soirée, donc il ne montre pas le sujet en vrai, contre la règle 3.",
+     "Il s’agit d’un after‑movie sans lien direct avec une soirée Teufy, ce qui ne correspond pas à l’objectif de vitalité de la marque et risque de diluer l’identité de Teufy."
+    ],
+    "risque": "Perte de crédibilité et dilution de la marque, risque de non‑conformité aux règles internes, perte d’engagement.",
+    "amelioration": "Créer un reel dédié à la soirée du Nouvel An avec l’affiche officielle, le lieu, la date, les artistes et les prix, en respectant la DA du flux et en taguant les comptes vérifiés."
+   },
+   {
+    "id": "mia-leroy",
+    "nom": "Mia Leroy",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne respecte pas la règle 1 : aucune information inventée, il manque date, lieu, artistes, prix ; la vidéo ne correspond à aucune fiche soirée, donc non conforme.",
+     "La légende ne mentionne aucun élément vérifiable (affiche, photo officielle), ce qui viole la règle 3 et compromet la crédibilité de Teufy.",
+     "Le contenu ne répond pas à la promesse du titre – il n’est pas un after movie d’une soirée précise, mais un questionnement vague, ce qui ne crée pas d’engagement ciblé pour la Côte d'Azur."
+    ],
+    "risque": "Perte de confiance des abonnés et dilution de la marque, risque de sanction interne pour non-conformité aux règles de publication.",
+    "amelioration": "Créer un reel en utilisant une affiche officielle d’une soirée du Nouvel An 2027, inclure le lieu, la date, les artistes et le prix, et taguer les comptes vérifiés autorisés. Le texte doit confirmer qu’il s’agit d’un after movie officiel, avec un lien vers le site pour les billets."
+   },
+   {
+    "id": "nassim-lopez",
+    "nom": "Nassim Lopez",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 4,
+    "verdict": "refuser",
+    "arguments": [
+     "La vidéo ne respecte pas la règle 1 : aucune information inventée, pas de fiche soirée, pas de lieu, artiste, prix, donc on ne peut pas la publier.",
+     "Le contenu ne correspond pas à un agenda vérifiable, ce qui viole la règle de transparence et de DA du flux. La légende pose une question sans lien avec une soirée spécifique. ",
+     "Le post ne respecte pas la règle 2 : pas de mention d’une soirée, d’un artiste ou d’un lieu, donc il ne peut pas être considéré comme un after movie officiel."
+    ],
+    "risque": "Perte de crédibilité et risque de sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Réorganiser la vidéo en incluant une affiche officielle, le nom du lieu, la date, un artiste confirmé et le prix, puis publier en tant que reel officiel avec ces éléments."
+   },
+   {
+    "id": "thomas-laurent",
+    "nom": "Thomas Laurent",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "1️⃣ Le post ne respecte pas la règle 1 : aucune information inventée. La vidéo contient des clips sans lieu, date ou artiste identifiables, ce qui viole la contrainte de transparence.",
+     "2️⃣ Il manque un lien vers une fiche de soirée vérifiable, donc la légende ne fournit pas les horaires, prix ou billets, ce qui est interdit par les règles de Teufy.",
+     "3️⃣ Le format « after movie » n’est pas autorisé sans mention explicite d’une soirée précise, et la légende pose une question plutôt qu’une promesse de contenu réel."
+    ],
+    "risque": "Publication d’un contenu non vérifiable pouvant entraîner un signalement et une perte de confiance auprès de la communauté.",
+    "amelioration": "Réorganiser le reel en incluant une affiche officielle d’une soirée du Nouvel An (date, lieu, artistes, prix) et préciser dans la légende que c’est le after‑movie officiel de cette soirée. Ajouter le lien vers la fiche de soirée sur teufyparty.com et retirer toute phrase ambiguë."
+   },
+   {
+    "id": "laura-nguyen",
+    "nom": "Laura Nguyen",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende promet « Toutes les soirées du week-end, avec les horaires, les prix et les billets » alors qu'aucune fiche de soirée n'est rattachée (soirees vide) : on promet un contenu d'agenda que le post ne tient pas, et ça va contre notre règle de tenir la promesse du post.",
+     "La vidéo montre des clips de soirées dont le lieu et la date de tournage sont inconnus : on ne peut pas montrer un sujet « en vrai » ni garantir qu'il s'agit de soirées de la Côte d'Azur. Au test des 15 000, ça ressemble à une vidéo d'ambiance générique, sans lien visible avec Teufy.",
+     "Le son d'origine du directeur est gardé tel quel sans que ses droits soient établis, et « le premier week-end de 2027 commence demain » est approximatif (le 1er janvier 2027 est un vendredi, le week-end a déjà commencé). Ça réduit la crédibilité du compte au moment où on veut de la portée."
+    ],
+    "risque": "Publier une légende qui promet un agenda complet sans fiche de soirée, sur des images dont on ignore le lieu et la date, expose Teufy à une information fausse ou invérifiable, à un problème de droits musicaux et à une perte de confiance des abonnés. Le cas inverse est moins grave : le post peut simplement rater sa portée.",
+    "amelioration": "Garder la vidéo mais réécrire la légende en question ou ambiance sans promesse d'agenda (retirer « toutes les soirées », horaires et billets), corriger la date, et renvoyer vers teufyparty.com seulement pour ce qui est listé. Ajouter une fiche réelle pour la soirée filmée si elle existe, sinon ne pas la présenter comme telle. Faire valider les droits du son avant publication ou le remplacer par un morceau libre de droits."
+   },
+   {
+    "id": "lucas-mansouri",
+    "nom": "Lucas Mansouri",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "amelioration": "Ajouter un tag @teufy_official et vérifier que le lien en bio pointe bien vers la page d'accueil ou une playlist dédiée, car le CTA actuel est trop générique pour un reel sans contexte visuel précis.",
+    "arguments": [
+     "Le format vidéo est le seul qui a performé récemment (686 vs ~300 en moyenne), ce qui valide l'instinct de miser sur le reel.",
+     "L'absence de données factuelles (lieu, artiste) évite les erreurs de source mais crée un vide éditorial : on vend de l'émotion sans preuve visuelle de la qualité de l'événement.",
+     "Le CTA 'enregistre-le' est faible car le contenu n'est pas réutilisable pour une future soirée précise, contrairement à une fiche agenda."
+    ],
+    "note": 6,
+    "risque": "Le public peut percevoir un contenu générique et non localisé, ce qui réduit la crédibilité de Teufy comme expert de la Côte d'Azur et diminue le taux de conversion vers le site.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "amelioration": "Ajouter un sticker 'Lien' ou un CTA texte très visible en bas de l'écran pendant les 3 premières secondes pointant vers teufyparty.com, car le son du directeur est générique et le lien en bio est invisible pour les non-abonnés qui scrollent.",
+    "arguments": [
+     "Le format 'after movie' sans nom de lieu ni d'artiste viole la règle de montrer le sujet en vrai ; c'est du remplissage visuel qui ne crée aucune valeur ajoutée par rapport aux stories des clubs.",
+     "La CTA 'Envoie ce réel à ton groupe du 31' est chronologiquement absurde le 1er janvier, ce qui trahit un copy-paste paresseux et nuit à la crédibilité de la marque.",
+     "La portée moyenne récente est faible (300-700) ; publier du contenu générique sans ancrage territorial ou événementiel précis ne fera pas décoller les métriques."
+    ],
+    "note": 4,
+    "risque": "Désengagement immédiat et perte de confiance du public cible 25-30 ans qui perçoit le contenu comme du spam générique et non pertinent pour la Côte d'Azur.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "rayan-dupuis",
+    "nom": "Rayan Dupuis",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "amelioration": "Ajouter une ligne en bas de la vidéo ou dans la légende : 'Images d'archives Teufy 2026' pour rester transparent sur la source des visuels, et remplacer le hashtag #AfterMovie par #Teufy2027 pour cibler la recherche future.",
+    "arguments": [
+     "Le format 'pret' avec une question ouverte est le seul qui a généré de la portée récente (686 sur le 26/12), alors que les formats 'incontournables' plafonnent à 350-1200 sans engagement fort, donc on surfe sur une mécanique qui marche déjà.",
+     "Le test des 15 000 personnes passe : c'est du brut, c'est l'émotion du Nouvel An, et le CTA 'envoie à ton groupe' est le levier de viralité le plus puissant pour ce type de contenu, contrairement aux grilles statiques qui n'ont eu aucun partage.",
+     "Le risque de confusion sur la date est géré par le contexte 'après-movie' et l'absence de mention de lieu précis, ce qui évite le piège de l'information inventée ou fausse, tout en gardant l'énergie du moment."
+    ],
+    "note": 8.5,
+    "risque": "Le manque de contexte sur l'origine des images (lieu/date inconnus) pourrait être perçu comme du recyclage de contenu générique si un abonné reconnaît une soirée précise et se sent trompé sur la fraîcheur des images.",
+    "verdict": "publier"
+   },
+   {
+    "id": "assia-mercier",
+    "nom": "Assia Mercier",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende promet toutes les soirées du week-end avec horaires, prix et billets, mais le champ soirees est vide et aucune fiche n'est jointe : la promesse du post ne peut pas être tenue ni vérifiée, et la règle du champ source n'est pas respectée pour des images de soirée.",
+     "Le post parle du week-end qui commence demain alors qu'il est publié le 01/01/2027, qui est un vendredi : la date est floue et peut induire en erreur sur la période couverte.",
+     "Le format pret a fait 686 de portée le 26/12 sans aucun partage ni enregistrement, alors que le post commercial des incontournables a fait 1180 de portée le 30/12 avec 6 partages : ce type de vidéo sans ancrage concret ne porte pas la vitalité de Teufy."
+    ],
+    "risque": "Publier des clips dont on ignore le lieu et la date de tournage sous un compte Teufy, en laissant entendre qu'il s'agit de l'offre du week-end : on associe la marque à une soirée non identifiée, avec un son d'origine dont les droits ne sont pas établis, et on n'est pas au niveau du test des 15 000 (pas de fait pro, pas de sujet montré en vrai).",
+    "amelioration": "Ne publier que si chaque clip est rattaché à une fiche de soirée avec lieu, date, source et son libre de droits, ou à défaut retirer les images d'une soirée précise et faire un after movie explicitement présenté comme archive Teufy. Corriger la légende avec les dates réelles du week-end, retirer la promesse horaires/prix/billets non soutenue par le post, et garder le lien teufyparty.com en bio."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "amelioration": "Ajouter un sticker 'Lien' ou un texte à l'écran 'Toutes les infos sur teufyparty.com' et taguer les comptes vérifiés des clubs présents dans les clips si identifiables, sinon supprimer la mention 'Envoie ce réel' qui est un CTA faible pour un after movie sans contexte.",
+    "arguments": [
+     "Le CTA 'Envoie ce réel' est inefficace : les gens n'envoient pas des vidéos d'ambiance à leurs amis, ils partagent des infos utiles ou du contenu mémorable. Le post précédent (30/12) a déjà fait 1180 de portée avec des infos concrètes, ce post risque de stagner sous les 300.",
+     "Risque de violation de la règle 'Montrer le sujet en vrai' : si les clips montrent des scènes génériques sans identité de lieu ou d'artiste, cela ne fait pas pro. Il faut s'assurer que les visuels sont de qualité et identifiables, sinon c'est du remplissage.",
+     "Le timing est bon (jour de l'an), mais le format 'after movie' sans nom de soirée précise peut sembler vague. Il faut que la vidéo soit visuellement forte pour compenser l'absence de détails factuels."
+    ],
+    "note": 6.5,
+    "risque": "Faible engagement et perception de contenu générique/low effort, ce qui nuit à la crédibilité de l'agenda.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende promet « toutes les soirées du week-end, avec les horaires, les prix et les billets » alors que le champ soirees est vide et qu'aucune fiche n'est fournie : la promesse ne peut pas être vérifiée, ce qui viole la règle de tenir la promesse du post.",
+     "Le montage montre des clips de soirée dont le lieu et la date de tournage sont inconnus. Sans fiche ni affiche officielle, c'est une ambiance anonyme qui ne montre pas un sujet réel de Teufy, et le test des 15 000 ne tranche pas : ça donne envie au mieux, ça ne fait pas pro à la Shotgun ou Dice.",
+     "Le son d'origine du directeur est gardé tel quel sans vérification de droits ni de style musical, et aucun style n'est validé par une fiche. Le risque juridique et de contenu hors fiche est réel.",
+     "Côté performance, le seul reel de la période (26/12, 686 de portée) n'a généré aucun partage ni enregistrement, alors que le post commercial « Les soirées du Nouvel An » a fait 1180 de portée et 6 partages. Le format after movie n'a aucune preuve de traction."
+    ],
+    "risque": "Publier un montage anonyme qui sous-entend des soirées Teufy précises, avec une promesse d'horaires, de prix et de billets non vérifiés, et un son protégé : fausse information, plainte de droits et image de Teufy qui ne fait pas pro.",
+    "amelioration": "Retirer de la légende la phrase sur toutes les soirées, horaires, prix et billets, et la remplacer par une invitation générique vers teufyparty.com (lien en bio) sans chiffre ni détail. Ne pas présenter les clips comme une soirée précise. Remplacer ou couper le son d'origine par une piste dont les droits sont confirmés, ou utiliser une affiche officielle vérifiée de la semaine en ouverture. Ne publier qu'une fois les fiches des soirées du week-end reçues, pour tenir la promesse du titre."
+   },
+   {
+    "id": "kenza-hamdi",
+    "nom": "Kenza Hamdi",
+    "pole": "site",
+    "poste": "Expert SEO",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Aucune fiche de soirée ni lieu ou date de tournage connus : impossible de vérifier que les clips correspondent à une soirée Teufy, et un montage anonyme sans sujet identifiable ne passe pas le test des 15 000 (ni envie, ni pertinence, ni effet pro).",
+     "La légende est fausse : le 01/01/2027 est un vendredi, donc le premier week-end commence le jour même et non « demain ». Elle promet aussi « toutes les soirées du week-end, avec les horaires, les prix et les billets » alors que le champ soirees est vide et que rien ne les liste.",
+     "Le son d'origine est gardé sans droits connus, ce qui expose le reel à un retrait et au compte à un blocage en plein pic du Nouvel An. À l'inverse, les posts à soirées vérifiées (« Les soirées du Nouvel An », 1180 de portée) sont ceux qui ont le mieux marché."
+    ],
+    "risque": "Publier un reel qui annonce un week-end de soirées dont on n'a ni les fiches ni les horaires, avec une date fausse et une musique sans droits : fausse information sur l'agenda, images non rattachables à une soirée, et risque de retrait du reel ou de restriction du compte au moment le plus fort de l'année.",
+    "amelioration": "Corriger avant publication : remplacer « commence demain » par « commence ce vendredi 1er janvier » ; retirer « avec les horaires, les prix et les billets » sauf si le post liste les soirées des fiches ; présenter les clips comme ambiance, sans lieu ni date, ou les remplacer par de vraies affiches officielles des soirées vérifiées taguées ; remplacer le son d'origine par une piste dont la licence est connue ; ajouter le lien teufyparty.com pour renvoyer vers l'agenda vérifié."
+   },
+   {
+    "id": "agathe-romano",
+    "nom": "Agathe Romano",
+    "pole": "app",
+    "poste": "Expert notifications",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende dit « Le premier week-end de 2027 commence demain », publiée le 01/01/2027 qui est un vendredi : c'est une date fausse ou au moins non sourcée, et la règle de zéro information inventée ne laisse pas passer ça.",
+     "Le réel promet « toutes les soirées du week-end, avec les horaires, les prix et les billets » alors que la liste des soirées est vide et que la vidéo ne montre aucune soirée Teufy identifiée. Le titre et la légende ne tiennent pas la promesse, et le test des 15 000 jeunes de la Côte d'Azur verra un after movie anonyme, pas un agenda.",
+     "Les clips ont un lieu et une date de tournage inconnus, et le son d'origine du directeur n'est pas vérifié. Sans ça, on ne peut pas garantir que les images ne sont pas d'une autre soirée ou d'une autre ville, ni que la musique est libre de droits. En revanche, la question d'accroche et le format after movie donnent de l'énergie et sont bien dans notre ton."
+    ],
+    "risque": "Publier tel quel, c'est poser une date fausse et promettre un contenu absent (horaires, prix, billets) sur un compte officiel, avec des images dont on ignore la provenance et un son potentiellement non cleared. Un spectateur qui clique sur le lien en bio tombe sur l'agenda, mais la promesse du réel n'est pas tenue, et la crédibilité de Teufy face à Shotgun ou Dice en pâtit.",
+    "amelioration": "Retirer la phrase sur le week-end qui « commence demain » et la remplacer par une formule sans date (« Le week-end qui commence, c'est sur teufyparty.com (lien en bio) »). Enlever « avec les horaires, les prix et les billets » sauf si le lien mène réellement à la liste vérifiée. Avant publication, demander au directeur la provenance des clips (lieu, date) et la licence du son, et ne poster que si les images ne se rattachent à aucune soirée précise. Sinon, garder l'idée mais en faire une ambiance de Nouvel An générique, sans vidéo ni son non cleared."
+   },
+   {
+    "id": "antoine-ndiaye",
+    "nom": "Antoine Ndiaye",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le format reel fonctionne : le pret du 26/12 a fait 686 de portee, et le reel est le format que je veux voir grandir sur @teufy_official pour toucher les etudiants.",
+     "La legende promet toutes les soirees du week-end avec horaires, prix et billets, alors que le post ne contient aucune soiree ni aucun fait verifiable. Ce qu'on promet doit etre tenu par teufyparty.com, et je ne l'ai pas verifie.",
+     "Le montage n'a ni lieu ni date connus et aucune fiche de soiree ne le couvre. Sans source, il ne passe pas le test des 15 000 : les jeunes de la Cote d'Azur risquent de le prendre pour une soiree Teufy, et ce n'en est pas une."
+    ],
+    "risque": "Le public croit que ces images sont une soiree Teufy precise, alors que le lieu et la date de tournage sont inconnus, et le son d'origine non verifie peut entrainer un signalement ou un retrait de la video par Instagram.",
+    "amelioration": "Ajouter a l'ecran une mention claire du type 'Ambiance Nouvel An, soirees a venir sur teufyparty.com' sans nommer de lieu ni de date, remplacer ou verifier le son d'origine avant publication, ne garder la promesse de la legende que si teufyparty.com affiche bien les soirees du week-end avec horaires et prix, et si possible montrer une vraie affiche ou une vraie soiree Teufy avec sa fiche."
+   },
+   {
+    "id": "quentin-moreau",
+    "nom": "Quentin Moreau",
+    "pole": "redaction",
+    "poste": "Secrétaire de rédaction",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le reel montre des clips de soirée dont on ne connaît ni le lieu ni la date de tournage. Sans fiche de soirée ni source, on ne peut pas dire ce qu'on montre, et la règle qui impose de montrer le sujet en vrai n'est pas respectée.",
+     "La légende promet « toutes les soirées du week-end, avec les horaires, les prix et les billets », alors qu'aucune fiche n'est rattachée au post et que le reel ne contient aucune information. Le titre et la légende ne tiennent pas leur promesse, et le test des 15 000 jeunes tombe sur un post flou qui ne fait ni pro ni utile.",
+     "Nos chiffres disent que les gens veulent du concret : « Les soirées du Nouvel An » a fait 1180 de portée et 6 partages, alors qu'une ambiance sans information a peu de chances de convertir en réservations. Le directeur a demandé l'after movie par écrit, donc je ne le refuse pas, mais je le renvoie en correction."
+    ],
+    "risque": "Publier des clips de provenance inconnue avec le son d'origine non vérifié expose Teufy à un problème de droits musicaux et d'image, et la légende promet un agenda complet que le post ne fournit pas, ce qui peut décevoir ou induire en erreur les abonnés.",
+    "amelioration": "Demander au directeur la source de chaque clip (lieu, date, organisateur) ou retirer les clips non identifiés ; remplacer le son d'origine par une piste dont les droits sont vérifiés ; réécrire la légende pour retirer la promesse « toutes les soirées, horaires, prix et billets » ou la rattacher aux vraies fiches du week-end ; ne publier qu'une fois les fiches du week-end 2 et 3 janvier 2027 validées, avec les affiches officielles en visuel."
+   },
+   {
+    "id": "camille-lemoine",
+    "nom": "Camille Lemoine",
+    "pole": "data",
+    "poste": "Chef de pôle analyse des résultats",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende promet « toutes les soirées du week-end, avec les horaires, les prix et les billets » alors que le champ soirees est vide et que la vidéo ne montre aucune soirée identifiée : la promesse n'est pas tenue, et le post ne peut donc pas passer le test des 15 000 jeunes sans créer de déception.",
+     "Le lieu et la date de tournage des clips sont inconnus : présenter ces images comme l'ambiance du week-end à venir risque de faire passer des extraits non vérifiés pour une soirée Teufy. Les images doivent rester une ambiance générale, sans lien implicite avec une soirée précise.",
+     "« Le premier week-end de 2027 commence demain » est approximatif : le 01/01/2027 est un vendredi, donc le week-end démarre ce soir et non demain. Le post sort le 01/01, la phrase est fausse au moment de la publication. Le « son d'origine » doit aussi être vérifié sur ses droits avant mise en ligne."
+    ],
+    "risque": "Un utilisateur qui clique sur le lien attend les soirées du week-end avec horaires et prix, ne les trouve pas dans le reel, et le post nourrit une image de promesse non tenue et de fausse information, au moment même où Teufy doit paraître fiable.",
+    "amelioration": "Garder le montage tel quel, mais réécrire la légende sans liste promise ni date fausse : « Ton Nouvel An, c'était comme ça ? Ou t'as fini devant le décompte à la télé ? Les soirées du week-end sont sur teufyparty.com (lien en bio). Envoie ce réel à ton groupe et enregistre-le pour la prochaine soirée. » Retirer « demain », vérifier les droits du son d'origine, et ne tagger que des comptes vérifiés si une soirée est citée."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post n'a aucune fiche de soirée ni source : les clips ont un lieu et une date de tournage inconnus, et Teufy les publierait pourtant comme une after movie de sa marque. Sans source, on ne peut pas vérifier qu'il s'agit bien de soirées listées sur l'agenda, et la règle de vérification des faits ne peut pas être respectée.",
+     "La légende promet « toutes les soirées du week-end, avec les horaires, les prix et les billets » alors que le post ne contient aucune soirée. Elle annonce aussi « le premier week-end de 2027 commence demain » sans fait d'agenda à l'appui. Le post ne tient pas la promesse de ses propres mots, et c'est ce que je reproche le plus à ce texte.",
+     "Les résultats récents ne plaident pas pour ce format en l'état : le reel du 26/12 a fait 686 de portée avec 0 partage et 0 enregistrement. Le post du 30/12 a fait 1180 de portée, mais il s'agit d'un format incontournables avec une vraie liste, ce qui n'est pas le cas ici. Je ne peux pas juger les visuels : aucun visuel n'est joint à ce post, donc je ne peux ni confirmer la lisibilité ni la DA, ni dire si la couverture donne envie."
+    ],
+    "risque": "Publier sous la marque Teufy des images de soirées non identifiées, avec une légende qui promet une liste complète du week-end : cela crée une information non vérifiable, peut attribuer à Teufy des soirées qu'elle n'a pas, et expose à une contestation de lieu ou de droits (son d'origine gardé tel quel, droits de l'image non documentés). Le risque d'image est plus grand que le gain de portée.",
+    "amelioration": "Avant publication, demander au directeur la fiche ou la source de chaque clip (lieu, date, organisateur) et ne garder que les soirées présentes dans l'agenda, en les taguant avec les comptes vérifiés. Réécrire la légende pour retirer « toutes les soirées du week-end, avec les horaires, les prix et les billets » tant qu'aucune liste n'est jointe, et vérifier la date de « demain ». Joindre une vraie affiche ou une vraie photo en couverture, sans emoji ni alcool mis en avant, puis revenir avec les visuels pour valider la DA."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende promet « toutes les soirées du week-end, avec les horaires, les prix et les billets », mais un montage de clips sans lieu ni date ne tient pas cette promesse, et la règle sur la promesse du titre et de la légende n'est pas respectée.",
+     "« Le premier week-end de 2027 commence demain » est faux pour une publication le 01/01/2027, qui est un vendredi : le week-end commence ce jour-là. Une date erronée dans la légende est exactement le genre d'information inventée que le directeur interdit.",
+     "Aucune fiche de soirée ni source ne couvre ces images : on ne sait ni où ni quand elles ont été tournées, et on ne peut pas affirmer qu'elles montrent une soirée Teufy. Les visuels joints ne sont pas disponibles dans ce dossier, donc je ne peux pas juger la couverture de la grille ; je ne valide pas un rendu que je n'ai pas vu."
+    ],
+    "risque": "Publier sous le nom de Teufy un after movie de lieu et date inconnus, avec une légende qui promet des horaires et des prix et une date fausse, expose la marque à une fausse information d'agenda et à un problème de droits sur le son d'origine gardé tel quel. Le test des 15 000 personnes échoue aussi : la vidéo peut donner envie, mais elle ne dit pas ce qu'on peut faire ce week-end.",
+    "amelioration": "Remplacer la légende par une version qui ne promet que ce qui est vérifié : retirer « commence demain » et la promesse d'horaires et de prix, renvoyer vers teufyparty.com pour les soirées réelles, et ne publier les clips qu'en les reliant à une soirée de la fiche (affiche officielle, lieu, date, tags des comptes vérifiés). Si le son n'est pas libre de droits, le remplacer. Pour la couverture, utiliser une vraie affiche en couleurs (crème, corail), pas une image sombre."
+   }
+  ],
+  "debat": [
+   {
+    "id": "victor-meziane",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan, ton argument repose sur le format, pas sur Teufy. Un after movie sans fiche ni lien avec une soirée du catalogue dilue l'identité de la marque, et le test des 15 000 ne tranche pas en notre faveur. Je ne change pas de vote.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mia-leroy",
+    "repond_a": "rayan-dupuis",
+    "argument": "Le reel du 26/12 a fait 686 de portée avec 0 partage et 0 enregistrement. Ce n'est pas la preuve d'une mécanique qui marche, c'est une portée qui n'a pas converti. Sans fiche de soirée ni affiche, je reste sur refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-lopez",
+    "repond_a": "lucas-mansouri",
+    "argument": "Lucas, un format qui a fait 686 sans aucun partage ni enregistrement ne valide pas l'instinct, il le fragilise. Et sans fiche, on ne peut pas vérifier la moindre ligne de la légende. Je maintiens le refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "thomas-laurent",
+    "repond_a": "laura-nguyen",
+    "argument": "Laura, tu as raison sur la promesse : « toutes les soirées du week-end, avec horaires, prix et billets » alors que la liste est vide. Je demande donc une correction qui supprime cette promesse ou qui rattache de vraies fiches avant publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-nguyen",
+    "repond_a": "agathe-romano",
+    "argument": "Agathe a raison sur la date. Le 01/01/2027 est un vendredi, donc le week-end a déjà commencé ce soir-là. Corrigeons la légende et sourçons les clips et le son avant de publier.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lucas-mansouri",
+    "repond_a": "nina-amrani",
+    "argument": "Nina, je te suis sur le CTA : « envoie à ton groupe » ne fait pas partager une ambiance anonyme. Le levier utile serait une vraie soirée identifiée à enregistrer pour le week-end. Je passe en correction pour garder le format et ancrer le contenu.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan, « envoie ce réel à ton groupe du 31 » publié le 1er janvier est chronologiquement absurde. Ça ne peut pas être le levier de viralité que tu annonces. Il faut réécrire le CTA avant toute publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "rayan-dupuis",
+    "repond_a": "camille-lemoine",
+    "argument": "Camille, ton argument sur la date et la promesse m'a convaincu, et le 26/12 sans partage ni enregistrement a mis mon hypothèse de viralité en défaut. Je ne défends plus la publication en l'état : je demande une correction.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "assia-mercier",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan, tu as raison que le format peut porter de l'émotion, mais le 26/12 n'a rien généré de concret. Sans fiche ni lieu connu, ce n'est pas la vitalité de Teufy que tu fais monter, c'est une ambiance floue. Correction demandée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "lucas-mansouri",
+    "argument": "Lucas, tu dis que le format marche, mais il faut qu'il soit visuellement fort et identifiable. Sans lieu ni artiste, on remplit l'écran sans rien prouver. Je demande une correction avec des visuels vérifiés.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mia-hamdi",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan, le 26/12 n'a généré ni partage ni enregistrement. Le post du 30/12, lui, a des partages parce qu'il contient une liste. Le format after movie n'a pas de preuve de traction, donc correction demandée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "kenza-hamdi",
+    "repond_a": "laura-nguyen",
+    "argument": "Laura, le son d'origine gardé sans droits connus peut faire retirer le reel et bloquer le compte en plein pic du Nouvel An. Ce point doit être réglé avant publication, pas après. Je maintiens la correction.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "agathe-romano",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan, la question d'accroche et le ton after movie sont bons. Mais publier des images dont on ignore la provenance sur un compte officiel reste un risque. Je ne valide pas sans sourçage et sans date corrigée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "repond_a": "lucas-mansouri",
+    "argument": "Lucas, le reel fonctionne, je le vois aussi pour toucher les étudiants. Mais si la légende promet des horaires et des billets que personne n'a vérifiés, on perd la confiance au premier clic. Je demande une correction.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "quentin-moreau",
+    "repond_a": "victor-meziane",
+    "argument": "Victor, je ne refuse pas l'after movie : le directeur l'a demandé par écrit, et il peut exister avec une correction. Le refus total n'est pas la bonne réponse. Je demande de retravailler la légende et de sourcer les clips.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-lemoine",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan, le reel peut rester une ambiance générale, à condition de ne pas la présenter comme le week-end à venir. Ajoute la mention de lieu et de date quand tu la connais, et corrige la phrase du week-end qui commence ce soir.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan, je ne peux pas valider un visuel que je n'ai pas vu. Il n'y a aucun visuel joint à ce post, donc je ne peux pas confirmer la lisibilité ni la DA du flux. Correction demandée avec le visuel final.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "kenza-hamdi",
+    "argument": "Kenza, je te rejoins sur la date : le week-end commence le vendredi 01/01/2027, pas demain. Une date erronée dans la légende est le genre d'information inventée que le directeur interdit. Je demande la correction avant publication.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "louis-saidi",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "victor-meziane",
+    "mia-leroy",
+    "nassim-lopez",
+    "thomas-laurent",
+    "laura-nguyen",
+    "lucas-mansouri",
+    "enzo-conti",
+    "rayan-dupuis",
+    "assia-mercier",
+    "nina-amrani",
+    "mia-hamdi",
+    "kenza-hamdi",
+    "agathe-romano",
+    "antoine-ndiaye",
+    "quentin-moreau",
+    "camille-lemoine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "pret-2027-01-01-reel-nouvel-an",
+   "titre": "Ton Nouvel An, c'était comme ça ?",
+   "type": "pret",
+   "variante": "2027-01-01-reel-nouvel-an",
+   "legende": "Ton Nouvel An, c'était comme ça ? Ou t'as fini devant le décompte à la télé ? Envoie ce réel à ceux avec qui tu as fêté le 31, et raconte-nous ta soirée en commentaire. Le lien en bio te mène à l'agenda Teufy.\n\n#TeufyParty #NouvelAn #AfterMovie #Soirée #Clubbing"
+  },
+  "decision": "valide",
+  "motif": "La légende actuelle n'écrit aucun fait d'agenda : ni date de soirée, ni heure, ni lieu, ni prix, ni artiste, ni style. Les promesses problématiques (« le premier week-end commence demain », « toutes les soirées avec horaires, prix et billets ») ont été retirées, et le CTA est reformulé pour une publication du 1er janvier. Aucun emoji, aucune mention d'alcool, aucune fausse rareté, aucune demande de collaboration, et le lien en bio renvoie à l'agenda sans affirmer de contenu précis. Les points restants (droits du son d'origine, visuel final non joint, lieu et date de tournage inconnus) ne sont pas des faits écrits dans la légende : ils ne justifient pas un refus, mais doivent être réglés avant mise en ligne.",
+  "le": "2027-01-01T10:16:59.473Z",
+  "important": true,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 15,
+   "refuser": 3
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne écrit aucun fait d'agenda : pas de date de soirée, d'heure, de lieu, de prix, d'artiste ni de style. Les anciennes promesses (« premier week-end qui commence demain », « toutes les soirées avec horaires, prix et billets ») ont été retirées, et le CTA est reformulé pour une publication du 1er janvier. Le lien en bio renvoie à l'agenda sans affirmer de contenu précis. Aucun emoji, aucune mention d'alcool, aucune fausse rareté ni demande de collaboration. Les points restant ouverts (droits du son d'origine, visuel final non joint, lieu et date de tournage des clips inconnus) ne sont pas des faits écrits dans la légende, donc ils ne justifient pas un refus, mais ils doivent être réglés avant mise en ligne.",
+   "corrections": [
+    "Vérifier les droits du son d'origine du directeur avant mise en ligne.",
+    "Joindre le visuel final de la vidéo pour validation de la DA du flux.",
+    "Ne pas présenter les clips comme une soirée précise tant que le lieu et la date de tournage ne sont pas connus et sourcés."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La légende actuelle n'écrit aucun fait d'agenda : ni date de soirée, ni heure, ni lieu, ni prix, ni artiste, ni style. Les promesses problématiques (« le premier week-end commence demain », « toutes les soirées avec horaires, prix et billets ») ont été retirées, et le CTA est reformulé pour une publication du 1er janvier. Aucun emoji, aucune mention d'alcool, aucune fausse rareté, aucune demande de collaboration, et le lien en bio renvoie à l'agenda sans affirmer de contenu précis. Les points restants (droits du son d'origine, visuel final non joint, lieu et date de tournage inconnus) ne sont pas des faits écrits dans la légende : ils ne justifient pas un refus, mais doivent être réglés avant mise en ligne.",
+   "corrections": [
+    "Vérifier les droits du son d'origine du directeur avant mise en ligne.",
+    "Joindre le visuel final de la vidéo pour validation de la DA du flux.",
+    "Ne pas présenter les clips comme une soirée précise tant que le lieu et la date de tournage ne sont pas connus et sourcés."
+   ]
+  },
+  "avis": [
+   {
+    "id": "victor-meziane",
+    "nom": "Victor Meziane",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La légende ne respecte pas la règle d’inclusion d’une soirée précise : aucune date, lieu, artiste ni prix mentionnés, ce qui viole la règle de non‑invention d’information.",
+     "Le post ne présente pas d’affiche officielle ou de photo de soirée, donc il ne montre pas le sujet en vrai, contre la règle 3.",
+     "Il s’agit d’un after‑movie sans lien direct avec une soirée Teufy, ce qui ne correspond pas à l’objectif de vitalité de la marque et risque de diluer l’identité de Teufy."
+    ],
+    "risque": "Perte de crédibilité et dilution de la marque, risque de non‑conformité aux règles internes, perte d’engagement.",
+    "amelioration": "Créer un reel dédié à la soirée du Nouvel An avec l’affiche officielle, le lieu, la date, les artistes et les prix, en respectant la DA du flux et en taguant les comptes vérifiés."
+   },
+   {
+    "id": "mia-leroy",
+    "nom": "Mia Leroy",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne respecte pas la règle 1 : aucune information inventée, il manque date, lieu, artistes, prix ; la vidéo ne correspond à aucune fiche soirée, donc non conforme.",
+     "La légende ne mentionne aucun élément vérifiable (affiche, photo officielle), ce qui viole la règle 3 et compromet la crédibilité de Teufy.",
+     "Le contenu ne répond pas à la promesse du titre – il n’est pas un after movie d’une soirée précise, mais un questionnement vague, ce qui ne crée pas d’engagement ciblé pour la Côte d'Azur."
+    ],
+    "risque": "Perte de confiance des abonnés et dilution de la marque, risque de sanction interne pour non-conformité aux règles de publication.",
+    "amelioration": "Créer un reel en utilisant une affiche officielle d’une soirée du Nouvel An 2027, inclure le lieu, la date, les artistes et le prix, et taguer les comptes vérifiés autorisés. Le texte doit confirmer qu’il s’agit d’un after movie officiel, avec un lien vers le site pour les billets."
+   },
+   {
+    "id": "nassim-lopez",
+    "nom": "Nassim Lopez",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 4,
+    "verdict": "refuser",
+    "arguments": [
+     "La vidéo ne respecte pas la règle 1 : aucune information inventée, pas de fiche soirée, pas de lieu, artiste, prix, donc on ne peut pas la publier.",
+     "Le contenu ne correspond pas à un agenda vérifiable, ce qui viole la règle de transparence et de DA du flux. La légende pose une question sans lien avec une soirée spécifique. ",
+     "Le post ne respecte pas la règle 2 : pas de mention d’une soirée, d’un artiste ou d’un lieu, donc il ne peut pas être considéré comme un after movie officiel."
+    ],
+    "risque": "Perte de crédibilité et risque de sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Réorganiser la vidéo en incluant une affiche officielle, le nom du lieu, la date, un artiste confirmé et le prix, puis publier en tant que reel officiel avec ces éléments."
+   },
+   {
+    "id": "thomas-laurent",
+    "nom": "Thomas Laurent",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "1️⃣ Le post ne respecte pas la règle 1 : aucune information inventée. La vidéo contient des clips sans lieu, date ou artiste identifiables, ce qui viole la contrainte de transparence.",
+     "2️⃣ Il manque un lien vers une fiche de soirée vérifiable, donc la légende ne fournit pas les horaires, prix ou billets, ce qui est interdit par les règles de Teufy.",
+     "3️⃣ Le format « after movie » n’est pas autorisé sans mention explicite d’une soirée précise, et la légende pose une question plutôt qu’une promesse de contenu réel."
+    ],
+    "risque": "Publication d’un contenu non vérifiable pouvant entraîner un signalement et une perte de confiance auprès de la communauté.",
+    "amelioration": "Réorganiser le reel en incluant une affiche officielle d’une soirée du Nouvel An (date, lieu, artistes, prix) et préciser dans la légende que c’est le after‑movie officiel de cette soirée. Ajouter le lien vers la fiche de soirée sur teufyparty.com et retirer toute phrase ambiguë."
+   },
+   {
+    "id": "laura-nguyen",
+    "nom": "Laura Nguyen",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende promet « Toutes les soirées du week-end, avec les horaires, les prix et les billets » alors qu'aucune fiche de soirée n'est rattachée (soirees vide) : on promet un contenu d'agenda que le post ne tient pas, et ça va contre notre règle de tenir la promesse du post.",
+     "La vidéo montre des clips de soirées dont le lieu et la date de tournage sont inconnus : on ne peut pas montrer un sujet « en vrai » ni garantir qu'il s'agit de soirées de la Côte d'Azur. Au test des 15 000, ça ressemble à une vidéo d'ambiance générique, sans lien visible avec Teufy.",
+     "Le son d'origine du directeur est gardé tel quel sans que ses droits soient établis, et « le premier week-end de 2027 commence demain » est approximatif (le 1er janvier 2027 est un vendredi, le week-end a déjà commencé). Ça réduit la crédibilité du compte au moment où on veut de la portée."
+    ],
+    "risque": "Publier une légende qui promet un agenda complet sans fiche de soirée, sur des images dont on ignore le lieu et la date, expose Teufy à une information fausse ou invérifiable, à un problème de droits musicaux et à une perte de confiance des abonnés. Le cas inverse est moins grave : le post peut simplement rater sa portée.",
+    "amelioration": "Garder la vidéo mais réécrire la légende en question ou ambiance sans promesse d'agenda (retirer « toutes les soirées », horaires et billets), corriger la date, et renvoyer vers teufyparty.com seulement pour ce qui est listé. Ajouter une fiche réelle pour la soirée filmée si elle existe, sinon ne pas la présenter comme telle. Faire valider les droits du son avant publication ou le remplacer par un morceau libre de droits."
+   },
+   {
+    "id": "lucas-mansouri",
+    "nom": "Lucas Mansouri",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "amelioration": "Ajouter un tag @teufy_official et vérifier que le lien en bio pointe bien vers la page d'accueil ou une playlist dédiée, car le CTA actuel est trop générique pour un reel sans contexte visuel précis.",
+    "arguments": [
+     "Le format vidéo est le seul qui a performé récemment (686 vs ~300 en moyenne), ce qui valide l'instinct de miser sur le reel.",
+     "L'absence de données factuelles (lieu, artiste) évite les erreurs de source mais crée un vide éditorial : on vend de l'émotion sans preuve visuelle de la qualité de l'événement.",
+     "Le CTA 'enregistre-le' est faible car le contenu n'est pas réutilisable pour une future soirée précise, contrairement à une fiche agenda."
+    ],
+    "note": 6,
+    "risque": "Le public peut percevoir un contenu générique et non localisé, ce qui réduit la crédibilité de Teufy comme expert de la Côte d'Azur et diminue le taux de conversion vers le site.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "amelioration": "Ajouter un sticker 'Lien' ou un CTA texte très visible en bas de l'écran pendant les 3 premières secondes pointant vers teufyparty.com, car le son du directeur est générique et le lien en bio est invisible pour les non-abonnés qui scrollent.",
+    "arguments": [
+     "Le format 'after movie' sans nom de lieu ni d'artiste viole la règle de montrer le sujet en vrai ; c'est du remplissage visuel qui ne crée aucune valeur ajoutée par rapport aux stories des clubs.",
+     "La CTA 'Envoie ce réel à ton groupe du 31' est chronologiquement absurde le 1er janvier, ce qui trahit un copy-paste paresseux et nuit à la crédibilité de la marque.",
+     "La portée moyenne récente est faible (300-700) ; publier du contenu générique sans ancrage territorial ou événementiel précis ne fera pas décoller les métriques."
+    ],
+    "note": 4,
+    "risque": "Désengagement immédiat et perte de confiance du public cible 25-30 ans qui perçoit le contenu comme du spam générique et non pertinent pour la Côte d'Azur.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "rayan-dupuis",
+    "nom": "Rayan Dupuis",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "amelioration": "Ajouter une ligne en bas de la vidéo ou dans la légende : 'Images d'archives Teufy 2026' pour rester transparent sur la source des visuels, et remplacer le hashtag #AfterMovie par #Teufy2027 pour cibler la recherche future.",
+    "arguments": [
+     "Le format 'pret' avec une question ouverte est le seul qui a généré de la portée récente (686 sur le 26/12), alors que les formats 'incontournables' plafonnent à 350-1200 sans engagement fort, donc on surfe sur une mécanique qui marche déjà.",
+     "Le test des 15 000 personnes passe : c'est du brut, c'est l'émotion du Nouvel An, et le CTA 'envoie à ton groupe' est le levier de viralité le plus puissant pour ce type de contenu, contrairement aux grilles statiques qui n'ont eu aucun partage.",
+     "Le risque de confusion sur la date est géré par le contexte 'après-movie' et l'absence de mention de lieu précis, ce qui évite le piège de l'information inventée ou fausse, tout en gardant l'énergie du moment."
+    ],
+    "note": 8.5,
+    "risque": "Le manque de contexte sur l'origine des images (lieu/date inconnus) pourrait être perçu comme du recyclage de contenu générique si un abonné reconnaît une soirée précise et se sent trompé sur la fraîcheur des images.",
+    "verdict": "publier"
+   },
+   {
+    "id": "assia-mercier",
+    "nom": "Assia Mercier",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende promet toutes les soirées du week-end avec horaires, prix et billets, mais le champ soirees est vide et aucune fiche n'est jointe : la promesse du post ne peut pas être tenue ni vérifiée, et la règle du champ source n'est pas respectée pour des images de soirée.",
+     "Le post parle du week-end qui commence demain alors qu'il est publié le 01/01/2027, qui est un vendredi : la date est floue et peut induire en erreur sur la période couverte.",
+     "Le format pret a fait 686 de portée le 26/12 sans aucun partage ni enregistrement, alors que le post commercial des incontournables a fait 1180 de portée le 30/12 avec 6 partages : ce type de vidéo sans ancrage concret ne porte pas la vitalité de Teufy."
+    ],
+    "risque": "Publier des clips dont on ignore le lieu et la date de tournage sous un compte Teufy, en laissant entendre qu'il s'agit de l'offre du week-end : on associe la marque à une soirée non identifiée, avec un son d'origine dont les droits ne sont pas établis, et on n'est pas au niveau du test des 15 000 (pas de fait pro, pas de sujet montré en vrai).",
+    "amelioration": "Ne publier que si chaque clip est rattaché à une fiche de soirée avec lieu, date, source et son libre de droits, ou à défaut retirer les images d'une soirée précise et faire un after movie explicitement présenté comme archive Teufy. Corriger la légende avec les dates réelles du week-end, retirer la promesse horaires/prix/billets non soutenue par le post, et garder le lien teufyparty.com en bio."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "amelioration": "Ajouter un sticker 'Lien' ou un texte à l'écran 'Toutes les infos sur teufyparty.com' et taguer les comptes vérifiés des clubs présents dans les clips si identifiables, sinon supprimer la mention 'Envoie ce réel' qui est un CTA faible pour un after movie sans contexte.",
+    "arguments": [
+     "Le CTA 'Envoie ce réel' est inefficace : les gens n'envoient pas des vidéos d'ambiance à leurs amis, ils partagent des infos utiles ou du contenu mémorable. Le post précédent (30/12) a déjà fait 1180 de portée avec des infos concrètes, ce post risque de stagner sous les 300.",
+     "Risque de violation de la règle 'Montrer le sujet en vrai' : si les clips montrent des scènes génériques sans identité de lieu ou d'artiste, cela ne fait pas pro. Il faut s'assurer que les visuels sont de qualité et identifiables, sinon c'est du remplissage.",
+     "Le timing est bon (jour de l'an), mais le format 'after movie' sans nom de soirée précise peut sembler vague. Il faut que la vidéo soit visuellement forte pour compenser l'absence de détails factuels."
+    ],
+    "note": 6.5,
+    "risque": "Faible engagement et perception de contenu générique/low effort, ce qui nuit à la crédibilité de l'agenda.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende promet « toutes les soirées du week-end, avec les horaires, les prix et les billets » alors que le champ soirees est vide et qu'aucune fiche n'est fournie : la promesse ne peut pas être vérifiée, ce qui viole la règle de tenir la promesse du post.",
+     "Le montage montre des clips de soirée dont le lieu et la date de tournage sont inconnus. Sans fiche ni affiche officielle, c'est une ambiance anonyme qui ne montre pas un sujet réel de Teufy, et le test des 15 000 ne tranche pas : ça donne envie au mieux, ça ne fait pas pro à la Shotgun ou Dice.",
+     "Le son d'origine du directeur est gardé tel quel sans vérification de droits ni de style musical, et aucun style n'est validé par une fiche. Le risque juridique et de contenu hors fiche est réel.",
+     "Côté performance, le seul reel de la période (26/12, 686 de portée) n'a généré aucun partage ni enregistrement, alors que le post commercial « Les soirées du Nouvel An » a fait 1180 de portée et 6 partages. Le format after movie n'a aucune preuve de traction."
+    ],
+    "risque": "Publier un montage anonyme qui sous-entend des soirées Teufy précises, avec une promesse d'horaires, de prix et de billets non vérifiés, et un son protégé : fausse information, plainte de droits et image de Teufy qui ne fait pas pro.",
+    "amelioration": "Retirer de la légende la phrase sur toutes les soirées, horaires, prix et billets, et la remplacer par une invitation générique vers teufyparty.com (lien en bio) sans chiffre ni détail. Ne pas présenter les clips comme une soirée précise. Remplacer ou couper le son d'origine par une piste dont les droits sont confirmés, ou utiliser une affiche officielle vérifiée de la semaine en ouverture. Ne publier qu'une fois les fiches des soirées du week-end reçues, pour tenir la promesse du titre."
+   },
+   {
+    "id": "kenza-hamdi",
+    "nom": "Kenza Hamdi",
+    "pole": "site",
+    "poste": "Expert SEO",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Aucune fiche de soirée ni lieu ou date de tournage connus : impossible de vérifier que les clips correspondent à une soirée Teufy, et un montage anonyme sans sujet identifiable ne passe pas le test des 15 000 (ni envie, ni pertinence, ni effet pro).",
+     "La légende est fausse : le 01/01/2027 est un vendredi, donc le premier week-end commence le jour même et non « demain ». Elle promet aussi « toutes les soirées du week-end, avec les horaires, les prix et les billets » alors que le champ soirees est vide et que rien ne les liste.",
+     "Le son d'origine est gardé sans droits connus, ce qui expose le reel à un retrait et au compte à un blocage en plein pic du Nouvel An. À l'inverse, les posts à soirées vérifiées (« Les soirées du Nouvel An », 1180 de portée) sont ceux qui ont le mieux marché."
+    ],
+    "risque": "Publier un reel qui annonce un week-end de soirées dont on n'a ni les fiches ni les horaires, avec une date fausse et une musique sans droits : fausse information sur l'agenda, images non rattachables à une soirée, et risque de retrait du reel ou de restriction du compte au moment le plus fort de l'année.",
+    "amelioration": "Corriger avant publication : remplacer « commence demain » par « commence ce vendredi 1er janvier » ; retirer « avec les horaires, les prix et les billets » sauf si le post liste les soirées des fiches ; présenter les clips comme ambiance, sans lieu ni date, ou les remplacer par de vraies affiches officielles des soirées vérifiées taguées ; remplacer le son d'origine par une piste dont la licence est connue ; ajouter le lien teufyparty.com pour renvoyer vers l'agenda vérifié."
+   },
+   {
+    "id": "agathe-romano",
+    "nom": "Agathe Romano",
+    "pole": "app",
+    "poste": "Expert notifications",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende dit « Le premier week-end de 2027 commence demain », publiée le 01/01/2027 qui est un vendredi : c'est une date fausse ou au moins non sourcée, et la règle de zéro information inventée ne laisse pas passer ça.",
+     "Le réel promet « toutes les soirées du week-end, avec les horaires, les prix et les billets » alors que la liste des soirées est vide et que la vidéo ne montre aucune soirée Teufy identifiée. Le titre et la légende ne tiennent pas la promesse, et le test des 15 000 jeunes de la Côte d'Azur verra un after movie anonyme, pas un agenda.",
+     "Les clips ont un lieu et une date de tournage inconnus, et le son d'origine du directeur n'est pas vérifié. Sans ça, on ne peut pas garantir que les images ne sont pas d'une autre soirée ou d'une autre ville, ni que la musique est libre de droits. En revanche, la question d'accroche et le format after movie donnent de l'énergie et sont bien dans notre ton."
+    ],
+    "risque": "Publier tel quel, c'est poser une date fausse et promettre un contenu absent (horaires, prix, billets) sur un compte officiel, avec des images dont on ignore la provenance et un son potentiellement non cleared. Un spectateur qui clique sur le lien en bio tombe sur l'agenda, mais la promesse du réel n'est pas tenue, et la crédibilité de Teufy face à Shotgun ou Dice en pâtit.",
+    "amelioration": "Retirer la phrase sur le week-end qui « commence demain » et la remplacer par une formule sans date (« Le week-end qui commence, c'est sur teufyparty.com (lien en bio) »). Enlever « avec les horaires, les prix et les billets » sauf si le lien mène réellement à la liste vérifiée. Avant publication, demander au directeur la provenance des clips (lieu, date) et la licence du son, et ne poster que si les images ne se rattachent à aucune soirée précise. Sinon, garder l'idée mais en faire une ambiance de Nouvel An générique, sans vidéo ni son non cleared."
+   },
+   {
+    "id": "antoine-ndiaye",
+    "nom": "Antoine Ndiaye",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le format reel fonctionne : le pret du 26/12 a fait 686 de portee, et le reel est le format que je veux voir grandir sur @teufy_official pour toucher les etudiants.",
+     "La legende promet toutes les soirees du week-end avec horaires, prix et billets, alors que le post ne contient aucune soiree ni aucun fait verifiable. Ce qu'on promet doit etre tenu par teufyparty.com, et je ne l'ai pas verifie.",
+     "Le montage n'a ni lieu ni date connus et aucune fiche de soiree ne le couvre. Sans source, il ne passe pas le test des 15 000 : les jeunes de la Cote d'Azur risquent de le prendre pour une soiree Teufy, et ce n'en est pas une."
+    ],
+    "risque": "Le public croit que ces images sont une soiree Teufy precise, alors que le lieu et la date de tournage sont inconnus, et le son d'origine non verifie peut entrainer un signalement ou un retrait de la video par Instagram.",
+    "amelioration": "Ajouter a l'ecran une mention claire du type 'Ambiance Nouvel An, soirees a venir sur teufyparty.com' sans nommer de lieu ni de date, remplacer ou verifier le son d'origine avant publication, ne garder la promesse de la legende que si teufyparty.com affiche bien les soirees du week-end avec horaires et prix, et si possible montrer une vraie affiche ou une vraie soiree Teufy avec sa fiche."
+   },
+   {
+    "id": "quentin-moreau",
+    "nom": "Quentin Moreau",
+    "pole": "redaction",
+    "poste": "Secrétaire de rédaction",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le reel montre des clips de soirée dont on ne connaît ni le lieu ni la date de tournage. Sans fiche de soirée ni source, on ne peut pas dire ce qu'on montre, et la règle qui impose de montrer le sujet en vrai n'est pas respectée.",
+     "La légende promet « toutes les soirées du week-end, avec les horaires, les prix et les billets », alors qu'aucune fiche n'est rattachée au post et que le reel ne contient aucune information. Le titre et la légende ne tiennent pas leur promesse, et le test des 15 000 jeunes tombe sur un post flou qui ne fait ni pro ni utile.",
+     "Nos chiffres disent que les gens veulent du concret : « Les soirées du Nouvel An » a fait 1180 de portée et 6 partages, alors qu'une ambiance sans information a peu de chances de convertir en réservations. Le directeur a demandé l'after movie par écrit, donc je ne le refuse pas, mais je le renvoie en correction."
+    ],
+    "risque": "Publier des clips de provenance inconnue avec le son d'origine non vérifié expose Teufy à un problème de droits musicaux et d'image, et la légende promet un agenda complet que le post ne fournit pas, ce qui peut décevoir ou induire en erreur les abonnés.",
+    "amelioration": "Demander au directeur la source de chaque clip (lieu, date, organisateur) ou retirer les clips non identifiés ; remplacer le son d'origine par une piste dont les droits sont vérifiés ; réécrire la légende pour retirer la promesse « toutes les soirées, horaires, prix et billets » ou la rattacher aux vraies fiches du week-end ; ne publier qu'une fois les fiches du week-end 2 et 3 janvier 2027 validées, avec les affiches officielles en visuel."
+   },
+   {
+    "id": "camille-lemoine",
+    "nom": "Camille Lemoine",
+    "pole": "data",
+    "poste": "Chef de pôle analyse des résultats",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende promet « toutes les soirées du week-end, avec les horaires, les prix et les billets » alors que le champ soirees est vide et que la vidéo ne montre aucune soirée identifiée : la promesse n'est pas tenue, et le post ne peut donc pas passer le test des 15 000 jeunes sans créer de déception.",
+     "Le lieu et la date de tournage des clips sont inconnus : présenter ces images comme l'ambiance du week-end à venir risque de faire passer des extraits non vérifiés pour une soirée Teufy. Les images doivent rester une ambiance générale, sans lien implicite avec une soirée précise.",
+     "« Le premier week-end de 2027 commence demain » est approximatif : le 01/01/2027 est un vendredi, donc le week-end démarre ce soir et non demain. Le post sort le 01/01, la phrase est fausse au moment de la publication. Le « son d'origine » doit aussi être vérifié sur ses droits avant mise en ligne."
+    ],
+    "risque": "Un utilisateur qui clique sur le lien attend les soirées du week-end avec horaires et prix, ne les trouve pas dans le reel, et le post nourrit une image de promesse non tenue et de fausse information, au moment même où Teufy doit paraître fiable.",
+    "amelioration": "Garder le montage tel quel, mais réécrire la légende sans liste promise ni date fausse : « Ton Nouvel An, c'était comme ça ? Ou t'as fini devant le décompte à la télé ? Les soirées du week-end sont sur teufyparty.com (lien en bio). Envoie ce réel à ton groupe et enregistre-le pour la prochaine soirée. » Retirer « demain », vérifier les droits du son d'origine, et ne tagger que des comptes vérifiés si une soirée est citée."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post n'a aucune fiche de soirée ni source : les clips ont un lieu et une date de tournage inconnus, et Teufy les publierait pourtant comme une after movie de sa marque. Sans source, on ne peut pas vérifier qu'il s'agit bien de soirées listées sur l'agenda, et la règle de vérification des faits ne peut pas être respectée.",
+     "La légende promet « toutes les soirées du week-end, avec les horaires, les prix et les billets » alors que le post ne contient aucune soirée. Elle annonce aussi « le premier week-end de 2027 commence demain » sans fait d'agenda à l'appui. Le post ne tient pas la promesse de ses propres mots, et c'est ce que je reproche le plus à ce texte.",
+     "Les résultats récents ne plaident pas pour ce format en l'état : le reel du 26/12 a fait 686 de portée avec 0 partage et 0 enregistrement. Le post du 30/12 a fait 1180 de portée, mais il s'agit d'un format incontournables avec une vraie liste, ce qui n'est pas le cas ici. Je ne peux pas juger les visuels : aucun visuel n'est joint à ce post, donc je ne peux ni confirmer la lisibilité ni la DA, ni dire si la couverture donne envie."
+    ],
+    "risque": "Publier sous la marque Teufy des images de soirées non identifiées, avec une légende qui promet une liste complète du week-end : cela crée une information non vérifiable, peut attribuer à Teufy des soirées qu'elle n'a pas, et expose à une contestation de lieu ou de droits (son d'origine gardé tel quel, droits de l'image non documentés). Le risque d'image est plus grand que le gain de portée.",
+    "amelioration": "Avant publication, demander au directeur la fiche ou la source de chaque clip (lieu, date, organisateur) et ne garder que les soirées présentes dans l'agenda, en les taguant avec les comptes vérifiés. Réécrire la légende pour retirer « toutes les soirées du week-end, avec les horaires, les prix et les billets » tant qu'aucune liste n'est jointe, et vérifier la date de « demain ». Joindre une vraie affiche ou une vraie photo en couverture, sans emoji ni alcool mis en avant, puis revenir avec les visuels pour valider la DA."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende promet « toutes les soirées du week-end, avec les horaires, les prix et les billets », mais un montage de clips sans lieu ni date ne tient pas cette promesse, et la règle sur la promesse du titre et de la légende n'est pas respectée.",
+     "« Le premier week-end de 2027 commence demain » est faux pour une publication le 01/01/2027, qui est un vendredi : le week-end commence ce jour-là. Une date erronée dans la légende est exactement le genre d'information inventée que le directeur interdit.",
+     "Aucune fiche de soirée ni source ne couvre ces images : on ne sait ni où ni quand elles ont été tournées, et on ne peut pas affirmer qu'elles montrent une soirée Teufy. Les visuels joints ne sont pas disponibles dans ce dossier, donc je ne peux pas juger la couverture de la grille ; je ne valide pas un rendu que je n'ai pas vu."
+    ],
+    "risque": "Publier sous le nom de Teufy un after movie de lieu et date inconnus, avec une légende qui promet des horaires et des prix et une date fausse, expose la marque à une fausse information d'agenda et à un problème de droits sur le son d'origine gardé tel quel. Le test des 15 000 personnes échoue aussi : la vidéo peut donner envie, mais elle ne dit pas ce qu'on peut faire ce week-end.",
+    "amelioration": "Remplacer la légende par une version qui ne promet que ce qui est vérifié : retirer « commence demain » et la promesse d'horaires et de prix, renvoyer vers teufyparty.com pour les soirées réelles, et ne publier les clips qu'en les reliant à une soirée de la fiche (affiche officielle, lieu, date, tags des comptes vérifiés). Si le son n'est pas libre de droits, le remplacer. Pour la couverture, utiliser une vraie affiche en couleurs (crème, corail), pas une image sombre."
+   }
+  ],
+  "debat": [
+   {
+    "id": "victor-meziane",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan, ton argument repose sur le format, pas sur Teufy. Un after movie sans fiche ni lien avec une soirée du catalogue dilue l'identité de la marque, et le test des 15 000 ne tranche pas en notre faveur. Je ne change pas de vote.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mia-leroy",
+    "repond_a": "rayan-dupuis",
+    "argument": "Le reel du 26/12 a fait 686 de portée avec 0 partage et 0 enregistrement. Ce n'est pas la preuve d'une mécanique qui marche, c'est une portée qui n'a pas converti. Sans fiche de soirée ni affiche, je reste sur refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-lopez",
+    "repond_a": "lucas-mansouri",
+    "argument": "Lucas, un format qui a fait 686 sans aucun partage ni enregistrement ne valide pas l'instinct, il le fragilise. Et sans fiche, on ne peut pas vérifier la moindre ligne de la légende. Je maintiens le refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "thomas-laurent",
+    "repond_a": "laura-nguyen",
+    "argument": "Laura, tu as raison sur la promesse : « toutes les soirées du week-end, avec horaires, prix et billets » alors que la liste est vide. Je demande donc une correction qui supprime cette promesse ou qui rattache de vraies fiches avant publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-nguyen",
+    "repond_a": "agathe-romano",
+    "argument": "Agathe a raison sur la date. Le 01/01/2027 est un vendredi, donc le week-end a déjà commencé ce soir-là. Corrigeons la légende et sourçons les clips et le son avant de publier.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lucas-mansouri",
+    "repond_a": "nina-amrani",
+    "argument": "Nina, je te suis sur le CTA : « envoie à ton groupe » ne fait pas partager une ambiance anonyme. Le levier utile serait une vraie soirée identifiée à enregistrer pour le week-end. Je passe en correction pour garder le format et ancrer le contenu.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan, « envoie ce réel à ton groupe du 31 » publié le 1er janvier est chronologiquement absurde. Ça ne peut pas être le levier de viralité que tu annonces. Il faut réécrire le CTA avant toute publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "rayan-dupuis",
+    "repond_a": "camille-lemoine",
+    "argument": "Camille, ton argument sur la date et la promesse m'a convaincu, et le 26/12 sans partage ni enregistrement a mis mon hypothèse de viralité en défaut. Je ne défends plus la publication en l'état : je demande une correction.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "assia-mercier",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan, tu as raison que le format peut porter de l'émotion, mais le 26/12 n'a rien généré de concret. Sans fiche ni lieu connu, ce n'est pas la vitalité de Teufy que tu fais monter, c'est une ambiance floue. Correction demandée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "lucas-mansouri",
+    "argument": "Lucas, tu dis que le format marche, mais il faut qu'il soit visuellement fort et identifiable. Sans lieu ni artiste, on remplit l'écran sans rien prouver. Je demande une correction avec des visuels vérifiés.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mia-hamdi",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan, le 26/12 n'a généré ni partage ni enregistrement. Le post du 30/12, lui, a des partages parce qu'il contient une liste. Le format after movie n'a pas de preuve de traction, donc correction demandée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "kenza-hamdi",
+    "repond_a": "laura-nguyen",
+    "argument": "Laura, le son d'origine gardé sans droits connus peut faire retirer le reel et bloquer le compte en plein pic du Nouvel An. Ce point doit être réglé avant publication, pas après. Je maintiens la correction.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "agathe-romano",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan, la question d'accroche et le ton after movie sont bons. Mais publier des images dont on ignore la provenance sur un compte officiel reste un risque. Je ne valide pas sans sourçage et sans date corrigée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "repond_a": "lucas-mansouri",
+    "argument": "Lucas, le reel fonctionne, je le vois aussi pour toucher les étudiants. Mais si la légende promet des horaires et des billets que personne n'a vérifiés, on perd la confiance au premier clic. Je demande une correction.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "quentin-moreau",
+    "repond_a": "victor-meziane",
+    "argument": "Victor, je ne refuse pas l'after movie : le directeur l'a demandé par écrit, et il peut exister avec une correction. Le refus total n'est pas la bonne réponse. Je demande de retravailler la légende et de sourcer les clips.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-lemoine",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan, le reel peut rester une ambiance générale, à condition de ne pas la présenter comme le week-end à venir. Ajoute la mention de lieu et de date quand tu la connais, et corrige la phrase du week-end qui commence ce soir.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan, je ne peux pas valider un visuel que je n'ai pas vu. Il n'y a aucun visuel joint à ce post, donc je ne peux pas confirmer la lisibilité ni la DA du flux. Correction demandée avec le visuel final.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "kenza-hamdi",
+    "argument": "Kenza, je te rejoins sur la date : le week-end commence le vendredi 01/01/2027, pas demain. Une date erronée dans la légende est le genre d'information inventée que le directeur interdit. Je demande la correction avant publication.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "dylan-guerin",
+    "enzo-caron",
+    "elias-camara",
+    "inaya-esposito",
+    "malik-benali",
+    "arthur-dupuis",
+    "amine-santos",
+    "mathis-romano",
+    "karim-torres",
+    "dylan-lemoine",
+    "zoe-fontaine",
+    "kevin-laurent",
+    "paul-leroy",
+    "assia-chevalier",
+    "kevin-romano",
+    "lilou-hamdi"
+   ]
+  }
+ }
+]
