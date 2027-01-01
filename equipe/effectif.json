@@ -132,7 +132,7 @@
     "Le Bonbon"
    ],
    "statut": "avertissement",
-   "score": 23,
+   "score": 26,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -181,6 +181,18 @@
      "le": "2026-12-29",
      "type": "decision",
      "texte": "revue du 29/12 (Claude) : pas de licenciement malgré le score sous 25 : les 27 et 28/12 sans post viennent d’une panne du robot (affiches lues « ok » sans IA, comité impossible à réunir 36 fois le 27/12) et de refus justifiés ; avertissement maintenu, nouvel examen à la revue du 01/01/2027 (un jour sans post de son fait = licenciement)",
+     "points": 0
+    },
+    {
+     "le": "2027-01-01",
+     "type": "avis-juste",
+     "texte": "revue du 01/01 (Claude) : refus de la rédaction du 30/12 fondés (style « Techno » de Platurne et « club » de Honey Club absents des fiches) ; la liste corrigée « Les soirées du Nouvel An » a touché 1 180 comptes (6 partages), notre meilleure liste depuis le 04/12",
+     "points": 3
+    },
+    {
+     "le": "2027-01-01",
+     "type": "decision",
+     "texte": "revue du 01/01 (Claude) : nouvel examen annoncé le 29/12 : un post dans le fil les 29, 30 et 31/12, aucun jour vide de son fait ; pas de licenciement. Avertissement maintenu (score sous 40), nouvel examen à la revue du mardi 05/01",
      "points": 0
     }
    ],
@@ -7602,7 +7614,7 @@
     "Stratégies"
    ],
    "statut": "avertissement",
-   "score": 40,
+   "score": 43,
    "embauche": "2026-12-15",
    "remplace": "adam-renard",
    "historique": [
@@ -7627,6 +7639,18 @@
      "le": "2026-12-29",
      "type": "note",
      "texte": "revue du 29/12 (Claude) : direction du 28/12 : validation avec corrections justes (retirer la soirée sans source) ; avertissement de la vigie maintenu",
+     "points": 0
+    },
+    {
+     "le": "2027-01-01",
+     "type": "avis-juste",
+     "texte": "revue du 01/01 (Claude) : validations du 29/12 (« 8 sorties qu'on valide » : 9 partages, 4 commentaires) et du 30/12 (« Les soirées du Nouvel An » : 1 180 comptes) confirmées par les chiffres",
+     "points": 3
+    },
+    {
+     "le": "2027-01-01",
+     "type": "decision",
+     "texte": "revue du 01/01 (Claude) : avertissement de la vigie maintenu jusqu'à la revue du 05/01 (trois jours de post de suite depuis la panne des 27-28/12) ; levé si aucun jour vide d'ici là",
      "points": 0
     }
    ],

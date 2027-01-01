@@ -1638,12 +1638,9 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, alter
       const P = periodeDe(avecImage.map((e) => e.start), now); chosen.periode = P;
       if (edition) {
         const nb = avecImage.length, sem = Math.floor(now / (7 * 864e5));
-        const T = edition === 'tekno' ? ['Édition [Tekno]', 'Spécial [underground]', 'Ça tape [fort]']
-          : P.cle === 'semaine' ? ['Où sortir [cette semaine]', 'Ta semaine est [réglée]', `${nb} soirées à ne pas [rater]`]
-          : P.cle === 'weekend' ? ['Ton week-end est [réglé]', 'Où sortir [ce week-end]', `${nb} soirées à ne pas [rater]`]
-          : P.cle === 'mois' ? [`Où sortir en [${P.mois}]`, `${nb} dates à ne pas rater en [${P.mois}]`]
-          : [`${nb} soirées à ne pas [rater]`, `${nb} sorties qu'on [valide]`];
-        if (edition === 'techno') T.splice(0, T.length, ...(P.cle === 'mois' ? [`La techno en [${P.mois}]`, `Les dates techno de [${P.mois}]`, `${nb} soirées techno en [${P.mois}]`] : [`${nb} dates techno à ne pas [rater]`, `Les dates techno à [bloquer]`, `Ça tape [fort] ${P.label}`]));
+        // 01/01/2027 (revue de croissance) : titres par période dans titresListe (src/titres.mjs).
+        const { titresListe } = await import('./titres.mjs');
+        const T = titresListe(edition, P, nb);
         // 29/12/2026 (revue de croissance) : l'an dernier, « Les premières soirées techno de l'année » (02/01/2026) a touché 3 821
         // comptes avec 80 partages, et nos titres génériques de fin décembre (« Ton week-end est réglé », « Où sortir ce week-end »)
         // 206 à 227. Toutes les soirées gardées dans les 15 premiers jours de janvier : titre « premières … de l'année » d'abord

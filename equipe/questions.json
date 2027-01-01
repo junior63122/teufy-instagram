@@ -2180,6 +2180,18 @@
     "Garder le retrait des 278 pages France et Occitanie (archives seulement de la Côte)",
     "Remettre les archives des rubriques France et Occitanie (retirer la règle « rubrique » de preuveArchiveHorsZone)"
    ]
+  },
+  {
+   "id": "jeudi-techno-07-01",
+   "posee_le": "2027-01-01",
+   "par": "Claude (revue de croissance du 01/01)",
+   "question": "Que publier le jeudi 07/01, jour de la liste techno, cinq jours après la liste « premières dates techno de 2027 » du samedi 02/01 ?",
+   "contexte": "Règle des 10 jours : aucune soirée montrée le 02/01 ne peut revenir avant le 12/01. Le relevé web du 01/01 (evenements-web.json, une source parmi d'autres) compte 13 soirées aux mots techno du 02 au 17/01, dont 1 à Paris (hors zone) et 7 avec affiche hors Paris ; la liste du 02/01 en prend jusqu'à 8. Chiffres : listes techno datées « La techno en décembre » 04/12 : 1 402 comptes, 34 partages ; « Ça tape fort du 31 décembre au 16 janvier » 20/12 : 508 comptes, 1 partage ; « 5 dates techno à ne pas rater » 26/11 : 255 comptes. Quand une liste n'a pas 3 affiches, le secours prend la liste commerciale, et la liste commerciale revient le vendredi 08/01 (décision du 29/12).",
+   "options": [
+    "Garder la liste techno du jeudi 07/01 (secours automatique si moins de 3 affiches)",
+    "Jeudi 07/01 en édition Tekno (autre vivier de soirées)",
+    "Post libre le jeudi 07/01, liste techno le jeudi 14/01 (plus de 10 jours après le 02/01)"
+   ]
   }
  ]
 }

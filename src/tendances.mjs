@@ -57,8 +57,10 @@ export async function analyserComptes({ ig, api, now = new Date(), force = false
     }
   }
   for (const h of Object.keys(detail)) if (!comptesSuivis().includes(h) || now - Date.parse(detail[h].maj) > 10 * 864e5) delete detail[h];
-  const posts = Object.entries(detail).flatMap(([handle, d]) => d.posts.map((m) => ({ handle, timestamp: m.ts, media_product_type: m.format === 'reel' ? 'REELS' : '', media_type: m.format === 'carrousel' ? 'CAROUSEL_ALBUM' : 'IMAGE',
-    like_count: m.likes, comments_count: m.comm, caption: m.caption, permalink: m.lien, eng: (m.likes + 3 * m.comm) / Math.max(d.abonnes, 100) })));
+  // 01/01/2027 (revue de croissance) : 21 comptes retirés de la liste le 10/12 restaient dans « comptes » (17 en erreur « Invalid
+  // user id »), ce qui faisait croire à 17 comptes illisibles alors que les 40 comptes suivis sont tous lus. Seuls les suivis restent.
+  for (const h of Object.keys(comptes)) if (!comptesSuivis().includes(h)) delete comptes[h];
+  const posts = postsComparables(detail);
   if (!posts.length) {
     const out = { ...prev, maj: now.toISOString(), comptes, detail };
     await writeFile(AUTO, JSON.stringify(out, null, 2));
@@ -68,10 +70,7 @@ export async function analyserComptes({ ig, api, now = new Date(), force = false
   // Engagement relatif au compte (pour comparer petits et gros comptes).
   const byHandle = {};
   for (const p of posts) (byHandle[p.handle] ||= []).push(p);
-  for (const list of Object.values(byHandle)) {
-    const med = [...list].sort((a, b) => a.eng - b.eng)[Math.floor(list.length / 2)].eng || 1e-6;
-    for (const p of list) p.rel = p.eng / med;
-  }
+  for (const list of Object.values(byHandle)) engagementRelatif(list);
 
   // Hashtags : moyenne de l'engagement relatif, présents chez au moins 2 comptes.
   const tags = {};
@@ -106,6 +105,25 @@ export async function analyserComptes({ ig, api, now = new Date(), force = false
   };
   await writeFile(AUTO, JSON.stringify(out, null, 2));
   return out;
+}
+
+// 01/01/2027 (revue de croissance) : le relevé donnait l'image unique à 139 de score moyen contre 22 au carrousel et 17 au reel
+// (et 1 802 à 3 h du matin), repris tel quel dans l'analyse de la semaine (« image unique façon mème »). Cause : @partiful et
+// @jokerplay17 masquent leurs likes ; la médiane de leur engagement valait 0, remplacée par 1e-6, et chacun de leurs posts qui
+// montrait quelques likes pesait des dizaines de milliers de fois la médiane. Les comptes aux likes masqués (au moins la moitié
+// des posts à 0 like, même règle que reperes) sont écartés des moyennes, et un post compte au plus 10 fois la médiane de son
+// compte (un seul post viral ne fait plus la moyenne d'un format ou d'une heure).
+export const REL_MAX = 10;
+export const likesMasques = (posts = []) => posts.length > 0 && posts.filter((p) => !(p.likes > 0)).length * 2 >= posts.length;
+export function postsComparables(detail = {}) {
+  return Object.entries(detail).filter(([, d]) => !likesMasques(d.posts || [])).flatMap(([handle, d]) => (d.posts || []).map((m) => ({ handle, timestamp: m.ts, media_product_type: m.format === 'reel' ? 'REELS' : '', media_type: m.format === 'carrousel' ? 'CAROUSEL_ALBUM' : 'IMAGE',
+    like_count: m.likes, comments_count: m.comm, caption: m.caption, permalink: m.lien, eng: (m.likes + 3 * m.comm) / Math.max(d.abonnes, 100) })));
+}
+export function engagementRelatif(list = []) {
+  if (!list.length) return list;
+  const med = [...list].sort((a, b) => a.eng - b.eng)[Math.floor(list.length / 2)].eng;
+  for (const p of list) p.rel = med > 0 ? Math.min(REL_MAX, p.eng / med) : (p.eng > 0 ? REL_MAX : 1);
+  return list;
 }
 
 // Section du rapport : ce qui marche chez les autres comptes.

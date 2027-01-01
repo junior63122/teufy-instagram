@@ -1,5 +1,109 @@
 # Journal des revues de croissance
 
+## Revue du 01/01/2027 (vendredi, tâche programmée)
+Sources : apprentissage.json (mesures du 01/01 à 9 h 13), RAPPORT.md, equipe/ (comités des 29 au 31/12, réunion du 01/01,
+propositions, questions, site, fonctionnement, effectif), tendances-auto.json (relevé du 01/01 à 9 h 12, 40 comptes suivis, tous
+lus), evenements-web.json. Avis de l'équipe : personnages simulés, pas de vraies personnes.
+
+**En bref** : un post chaque jour du 29 au 31/12, sans panne. La liste du Nouvel An du 30/12 touche 1 180 comptes, notre meilleure
+liste depuis « La techno en décembre » (04/12, 1 402). « 8 sorties qu'on valide » (29/12) touche peu de monde (349) mais fait le
+meilleur taux d'interaction du mois (9 partages, 4 commentaires). Les abonnés baissent encore : 14 348 (29/12) → 14 339 (01/01).
+
+| Post (date) | Comptes touchés | J'aime | Comm. | Partages | Enreg. | Abonnés gagnés | Note /100 |
+|---|---|---|---|---|---|---|---|
+| « 8 sorties qu'on valide » 29/12 | 349 | 3 | 4 | 9 | 0 | 0 | 100 |
+| « Les soirées du Nouvel An » 30/12 | **1 180** | 11 | 0 | 6 | 2 | 1 | 52 |
+| « Les premières soirées de 2027 » 31/12 | pas encore mesuré | | | | | | |
+
+Relevés mis à jour des posts précédents (mesure du 01/01) : 24/12 « Ton week-end est réglé » 260 comptes (227 au 29/12) ; 25/12
+« Où sortir ce week-end » 238 (206) ; réel du 26/12 686 (612).
+
+| Repère | 24-26/12 (3 posts) | 29-30/12 (2 posts mesurés) | Évolution |
+|---|---|---|---|
+| Comptes touchés par post (moyenne) | 395 | 765 | en hausse |
+| Partages | 0 | 15 | en hausse |
+| Interactions / comptes touchés (j'aime + comm. + partages) | 0,6 % | 2,2 % | en hausse |
+| Abonnés gagnés (posts mesurés) | 0 | 1 | stable |
+| Abonnés en fin de période | 14 348 (29/12) | 14 339 (01/01) | −9 |
+
+- **Points ouverts de la revue du 29/12** :
+  1. Un post chaque jour du 29 au 31/12 : oui (29/12 à 18 h 11 UTC après 3 tours de comité ; 30/12 à 17 h 12 après 11 tours en
+     32 min, refus fondés sur des styles absents des fiches ; 31/12 à 16 h 13). La liste du Nouvel An refait plus de 600 comptes :
+     oui, 1 180.
+  2. Abonnés : la baisse continue (−9 en 3 jours, dont −9 le 30/12 ; −60 sur 30 jours). Aucun post ne gagne plus d'un abonné.
+  3. Réponse du comité sur le 1er janvier : tranchée le 29/12 (post libre), remplacée par l'after movie demandé par le directeur
+     (`2027-01-01-reel-nouvel-an`, 16 h UTC, validé). Titre de la liste techno du 02/01 : pas encore préparée à 10 h UTC (la
+     fenêtre du comité s'ouvre 6 h avant) ; le titre attendu est « Les premières dates techno de 2027 » (`titresDebutAnnee`).
+  4. Tableau des concurrents : les likes masqués sont bien repérés (@partiful, @jokerplay17), mais ces deux comptes faussaient
+     encore les moyennes par format (voir plus bas) ; écart Teufy / clubs locaux inchangé (Teufy : 4 j'aime et 0 commentaire en
+     médiane sur ses 20 derniers posts, 0,03 % de ses abonnés ; clubs et collectifs locaux : 0,5 à 4,5 %).
+- **Post du 31/12** (« Les premières soirées de 2027 », DhnoQwLl1BS) : il contenait une soirée de Paris classée à Nice (Girls
+  Night Bringue, corrigé dans la collecte le 31/12, ff228aaa164). La décision sur ce post est au directeur ; il n'est pas encore
+  mesuré et aucune conclusion d'engagement n'en sera tirée sans le signaler.
+- **Titres** : sur nos listes mesurées depuis le 20/11, les titres génériques de période font 158 à 340 comptes (« Où sortir ce
+  week-end » 208 et 238, « Ton week-end est réglé » 260, « N soirées à ne pas rater » 158 à 340) ; les titres de moment ou de
+  thème font 337 à 1 402 (« La techno en décembre » 337 le 02/12 puis 1 402 le 04/12, « Les soirées du Nouvel An » 1 180, « Les
+  soirées du Nouvel An sur la Côte » 801, « Ton 31 décembre sur la Côte » 778). « N sorties qu'on valide » : 179 comptes le 29/11, 349 le 29/12 avec 9
+  partages. Hypothèse : le moment précis compte plus que la formule ; les semaines de fête (24-25/12) pèsent aussi sur les titres
+  génériques, on ne peut pas séparer les deux causes.
+- **Réunion du 01/01** (reprise de celle du 31/12) : tenue en partie (salle de rédaction seulement) ; revue du planning, du site
+  et du fonctionnement absentes (Groq indisponible, Gemini « budget gardé »). La revue du planning est faite ici.
+
+**Concurrents** (relevé du 01/01, 40 comptes suivis, tous lus par l'API) : l'erreur de la revue du 29/12 (« aucun illisible »)
+et celle du relevé (« 17 illisibles ») avaient la même cause : 21 comptes retirés de la liste le 10/12 restaient dans le fichier,
+dont 17 en « Invalid user id ». Aucun compte suivi n'est illisible : rien à remplacer. Autre défaut trouvé : le relevé donnait
+l'image unique à 139 de score contre 22 au carrousel et 17 au reel (et 1 802 à 3 h du matin), chiffres repris par l'analyse de la
+semaine (« image unique façon mème ») et par trois propositions de la salle de rédaction. Ils venaient de @partiful et
+@jokerplay17 (likes masqués) : sans eux, les trois formats font jeu égal (carrousel 1,66, reel 1,65, image 1,70). Meilleurs
+posts de la période chez les comptes comparables : les annonces de grosse date avec line-up et affiche (@sowetolesprit
+« Caribbean Royal 2027, la line-up se dévoile », 84 j'aime ; @je_dis_techno_nice « After Hard New Year 2027 », 88 j'aime et 5
+commentaires ; @prizmeconcept, reel « One more trip into the underground before 2027 », 380 j'aime et 37 commentaires). Rien de
+neuf à copier sans inventer : c'est ce que font déjà nos listes datées avec les vraies affiches. Compétences
+`marketing:competitive-brief` et `marketing:performance-report` non lancées (relevé automatique suffisant, aucune nouvelle
+source).
+
+**Mesures prises** :
+1. **Relevé des concurrents** (`src/tendances.mjs`) : les comptes aux likes masqués sont écartés des moyennes par format, heure,
+   hashtag et des meilleures accroches, et un post compte au plus 10 fois la médiane de son compte (`postsComparables`,
+   `engagementRelatif`, `REL_MAX`) ; les comptes retirés de la liste sont effacés du relevé. Effet au prochain relevé (02/01).
+   Test `tests/revue-0101.test.mjs`.
+2. **Titres du week-end** : « Où sortir [ce week-end] » (208 et 238 comptes, aucun partage) est retiré et remplacé par
+   « N sorties qu'on [valide] » ; titres sortis de `src/run.mjs` dans `titresListe` (`src/titres.mjs`) pour être testés. Les
+   autres périodes ne changent pas ; « premières … de 2027 » reste prioritaire jusqu'au 15/01.
+3. **Question au comité** (`jeudi-techno-07-01`) : que publier le jeudi 07/01, cinq jours après la liste techno du 02/01 (règle des
+   10 jours : aucune soirée du 02/01 ne revient avant le 12/01) : garder la liste techno (secours automatique), édition Tekno, ou
+   post libre et liste techno le 14/01. Contexte chiffré joint.
+4. Planning gardé : 01/01 after movie (validé) ; 02/01 réel du samedi et liste techno « premières dates » (validés, non
+   intervertis) ; 03 au 05/01 posts libres ; 06/01 petits prix ; 07/01 selon le comité ; 08/01 liste commerciale (décision du
+   29/12). Relevé du 05/01 pour les deux réels de soirée (règle déjà notée : format du samedi changé si les deux sont sous 600
+   comptes ; pas tranché avant).
+5. Propositions retenues de la salle de rédaction du 01/01 : « Top 3 soirées à 10 € max » (Victor Meziane) et « Nouvelle vague de
+   soirées à 10 € max » (Florian Pereira) reprises dans le bon plan du mercredi 06/01 (carrousel de vraies affiches, pas d'image
+   unique ni de reel) ; « Nouveau départ, nouvelles vibes » (Tom Arnaud) non repris (le 01/01 est l'after movie). Leurs arguments
+   chiffrés venaient en partie du relevé faussé (« image 139 », « plus de 500 de portée » pour les bons plans, qui font 269 à
+   350) : noté dans `equipe/propositions.json`. Aucune question ni point du site ou du fonctionnement retenu en attente
+   (`menu-telephone-rubriques` appliqué le 31/12) ; `archives-france-occitanie` laissée au comité.
+6. Tests : 7 tests de données en échec avant comme après ces changements (panel8, panel13, panel14, panel16, panel17, panel21 :
+   fiches du jour), et un test à tirages (`refus-2812`) passé 10 fois sur 10 seul ; laissés au contrôle du soir.
+
+**Équipe marketing** (avis simulés, pas de vraies personnes) :
+- Diego Sow (rédaction en chef) +3 : refus du 30/12 fondés (styles absents des fiches), la liste corrigée a fait 1 180 comptes.
+  Examen annoncé le 29/12 : aucun jour vide de son fait, pas de licenciement ; avertissement maintenu (score 26), nouvel examen
+  le 05/01 ;
+- Rayan Gomez (direction) +3 : validations des 29 et 30/12 confirmées par les chiffres ; avertissement de la vigie maintenu
+  jusqu'au 05/01, levé s'il n'y a aucun jour vide (score 43) ;
+- pas de sanction pour le comité du 31/12 : la fiche de Girls Night Bringue disait Nice, l'erreur venait de la collecte ; les
+  corrections demandées ce jour-là, non appliquées au post, le sont maintenant par le robot (corrigé le 31/12) ;
+- les pronostics sur les posts des 29 et 30/12 seront notés par le bilan automatique de la réunion de lundi (`noterAvis`) ;
+- 187 fiches : 181 actifs, 3 sous avertissement, 2 suspendus jusqu'au 03/01 (Quentin Diallo, Emma Diallo), 1 licencié (remplacé).
+
+**Prochaine revue (mardi 05/01/2027)** :
+1. after movie du 01/01 et réel du 02/01 : relevé du 05/01, les deux au-dessus de 600 comptes ? sinon, changer le format du samedi ;
+2. liste techno du 02/01 : titre réel et portée (l'an dernier : 3 821 comptes) ; post du 31/12 mesuré, avec la réserve de l'erreur ;
+3. abonnés : la baisse (−9 en 3 jours) continue-t-elle ?
+4. relevé des concurrents du 02/01 : moyennes par format sans comptes aux likes masqués, salle de rédaction sans les faux chiffres ;
+5. réponse du comité sur le jeudi 07/01 (`jeudi-techno-07-01`) ; Diego Sow et Rayan Gomez : avertissements levés ou non.
+
 ## Revue du 29/12/2026 (mardi, tâche programmée)
 Sources : apprentissage.json (mesures du 29/12 à 2 h 55), RAPPORT.md, contenus/controle-publication.json, equipe/ (comités des
 26 au 28/12, réunions du 28/12, propositions, questions, site, fonctionnement, effectif), tendances-auto.json (relevé du 29/12,

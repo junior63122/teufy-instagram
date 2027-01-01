@@ -34,3 +34,17 @@ export function titreApresRetrait(titre, avant, apres) {
   if (!titre || avant === apres) return titre;
   return String(titre).replace(new RegExp(`(^|[^\\d,.])${avant}(\\s+(?:\\[)?(?:soirées|sorties|dates))`, 'u'), (m, a, b) => `${a}${apres}${b}`);
 }
+
+// Titres des listes selon la période réelle des soirées (sortis de src/run.mjs le 01/01/2027 pour être testés).
+// 01/01/2027 (revue de croissance) : « Où sortir ce week-end » est notre liste la plus faible (25/11 : 208 comptes, 25/12 : 238,
+// aucun partage) : remplacé dans les titres du week-end par « 8 sorties qu'on valide » (29/12 : 9 partages, 4 commentaires, la
+// meilleure interaction de nos listes du mois). La rotation hebdomadaire de run.mjs reste (T.slice(sem % T.length)).
+export function titresListe(edition, P = {}, nb = 0) {
+  const T = edition === 'tekno' ? ['Édition [Tekno]', 'Spécial [underground]', 'Ça tape [fort]']
+    : P.cle === 'semaine' ? ['Où sortir [cette semaine]', 'Ta semaine est [réglée]', `${nb} soirées à ne pas [rater]`]
+    : P.cle === 'weekend' ? [`${nb} sorties qu'on [valide]`, 'Ton week-end est [réglé]', `${nb} soirées à ne pas [rater]`]
+    : P.cle === 'mois' ? [`Où sortir en [${P.mois}]`, `${nb} dates à ne pas rater en [${P.mois}]`]
+    : [`${nb} soirées à ne pas [rater]`, `${nb} sorties qu'on [valide]`];
+  if (edition === 'techno') T.splice(0, T.length, ...(P.cle === 'mois' ? [`La techno en [${P.mois}]`, `Les dates techno de [${P.mois}]`, `${nb} soirées techno en [${P.mois}]`] : [`${nb} dates techno à ne pas [rater]`, `Les dates techno à [bloquer]`, `Ça tape [fort] ${P.label}`]));
+  return T;
+}
