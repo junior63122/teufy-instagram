@@ -6805,7 +6805,7 @@
  },
  "jimmyz_monaco": {
   "ok": false,
-  "le": "2026-12-25T18:09:17.455Z"
+  "le": "2027-01-01T20:08:40.037Z"
  },
  "nikki.beach.mc": {
   "ok": false,
@@ -6813,11 +6813,11 @@
  },
  "lamomme.mc": {
   "ok": false,
-  "le": "2026-12-25T18:09:17.571Z"
+  "le": "2027-01-01T20:08:40.141Z"
  },
  "gustave_hotelhermitage": {
   "ok": false,
-  "le": "2026-12-25T18:09:17.687Z"
+  "le": "2027-01-01T20:08:40.236Z"
  },
  "buddhabar_monaco": {
   "ok": false,
@@ -6825,19 +6825,23 @@
  },
  "baramericain.mc": {
   "ok": false,
-  "le": "2026-12-25T18:09:17.687Z"
+  "le": "2027-01-01T20:08:40.318Z"
  },
  "bar.des.amis": {
-  "ok": false,
-  "le": "2026-12-25T18:09:17.687Z"
+  "ok": true,
+  "nom": "Bar\"Des Amis\"",
+  "bio": "",
+  "site": "",
+  "abonnes": 118,
+  "le": "2027-01-01T20:08:40.756Z"
  },
  "sunset.beausoleil": {
   "ok": false,
-  "le": "2026-12-25T18:09:17.687Z"
+  "le": "2027-01-01T20:08:40.756Z"
  },
  "nikki.beach.menton": {
   "ok": false,
-  "le": "2026-12-25T18:09:17.687Z"
+  "le": "2027-01-01T20:08:40.756Z"
  },
  "aconfirmernice": {
   "ok": false,
@@ -7866,63 +7870,63 @@
  },
  "bringue": {
   "ok": false,
-  "le": "2026-12-25T18:09:12.550Z"
+  "le": "2027-01-01T20:08:37.952Z"
  },
  "bringue_officiel": {
   "ok": false,
-  "le": "2026-12-25T18:09:12.673Z"
+  "le": "2027-01-01T20:08:38.247Z"
  },
  "bringueofficiel": {
   "ok": false,
-  "le": "2026-12-25T18:09:12.784Z"
+  "le": "2027-01-01T20:08:38.345Z"
  },
  "bringue_official": {
   "ok": false,
-  "le": "2026-12-25T18:09:12.901Z"
+  "le": "2027-01-01T20:08:38.445Z"
  },
  "bringuenice": {
   "ok": false,
-  "le": "2026-12-25T18:09:13.015Z"
+  "le": "2027-01-01T20:08:38.541Z"
  },
  "bringue_nice": {
   "ok": false,
-  "le": "2026-12-25T18:09:13.132Z"
+  "le": "2027-01-01T20:08:38.653Z"
  },
  "bringue.nice": {
   "ok": false,
-  "le": "2026-12-25T18:09:13.248Z"
+  "le": "2027-01-01T20:08:38.760Z"
  },
  "bringuenice_officiel": {
   "ok": false,
-  "le": "2026-12-25T18:09:13.361Z"
+  "le": "2027-01-01T20:08:38.884Z"
  },
  "bringueniceofficiel": {
   "ok": false,
-  "le": "2026-12-25T18:09:13.468Z"
+  "le": "2027-01-01T20:08:38.980Z"
  },
  "bringue_nice_officiel": {
   "ok": false,
-  "le": "2026-12-25T18:09:13.586Z"
+  "le": "2027-01-01T20:08:39.076Z"
  },
  "bringuenice_official": {
   "ok": false,
-  "le": "2026-12-25T18:09:13.698Z"
+  "le": "2027-01-01T20:08:39.201Z"
  },
  "bringuenicenice": {
   "ok": false,
-  "le": "2026-12-25T18:09:13.813Z"
+  "le": "2027-01-01T20:08:39.305Z"
  },
  "bringuenice_nice": {
   "ok": false,
-  "le": "2026-12-25T18:09:13.930Z"
+  "le": "2027-01-01T20:08:39.410Z"
  },
  "bringue_nice_nice": {
   "ok": false,
-  "le": "2026-12-25T18:09:14.050Z"
+  "le": "2027-01-01T20:08:39.516Z"
  },
  "bringuenice.nice": {
   "ok": false,
-  "le": "2026-12-25T18:09:14.160Z"
+  "le": "2027-01-01T20:08:39.662Z"
  },
  "marcheforville": {
   "ok": false,
@@ -7970,7 +7974,7 @@
  },
  "popular": {
   "ok": false,
-  "le": "2026-12-25T18:09:17.687Z"
+  "le": "2027-01-01T20:08:40.756Z"
  },
  "playachicamandelieu": {
   "ok": false,
@@ -13103,5 +13107,13 @@
  "lerex.toulouse": {
   "ok": false,
   "le": "2027-01-01T13:10:22.934Z"
+ },
+ "widefrequency": {
+  "ok": true,
+  "nom": "Wide Frequency",
+  "bio": "We are a collection of artist/producers cultivating a creative and experimental environment in which we can all learn and grow from.",
+  "site": "",
+  "abonnes": 55,
+  "le": "2027-01-01T20:08:31.537Z"
  }
 }

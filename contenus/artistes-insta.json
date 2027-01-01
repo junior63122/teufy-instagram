@@ -385,10 +385,14 @@
   "nom": "KLOFAMA",
   "compte": "klofama",
   "bio": "bookings - @odysseys.nl \nmanagement - @artistsbylyra \nmy concept - @protocolbyklofama\nmy label - @chromeprintrecords",
-  "abonnes": 144431,
+  "abonnes": 144524,
   "soirees": [
    "23:59 : Klofama All Night Long|2027-01-16T22:59:00.000Z"
-  ]
+  ],
+  "site": "https://linktr.ee/klofama",
+  "avatar": "site/artistes/klofama-avatar.jpg",
+  "photo": "site/artistes/klofama.jpg",
+  "le": "2027-01-01T20:08:32.616Z"
  },
  "baku": {
   "nom": "Bakû",
@@ -397,7 +401,11 @@
   "abonnes": 409,
   "soirees": [
    "Dub to Techno #3|2027-01-16T22:59:00.000Z"
-  ]
+  ],
+  "site": "",
+  "avatar": "site/artistes/baku-avatar.jpg",
+  "photo": "site/artistes/baku.jpg",
+  "le": "2027-01-01T20:08:34.349Z"
  },
  "swanga": {
   "nom": "Swanga",
@@ -406,6 +414,23 @@
   "abonnes": 4216,
   "soirees": [
    "Dub to Techno #3|2027-01-16T22:59:00.000Z"
-  ]
+  ],
+  "site": "https://bfan.link/Swanga-Lacrymo",
+  "avatar": "site/artistes/swanga-avatar.jpg",
+  "photo": "site/artistes/swanga.jpg",
+  "le": "2027-01-01T20:08:35.716Z"
+ },
+ "wide-frequency": {
+  "nom": "Wide Frequency",
+  "compte": "widefrequency",
+  "bio": "We are a collection of artist/producers cultivating a creative and experimental environment in which we can all learn and grow from.",
+  "abonnes": 55,
+  "soirees": [
+   "Dub to Techno #3|2027-01-16T22:59:00.000Z"
+  ],
+  "site": "",
+  "avatar": "site/artistes/wide-frequency-avatar.jpg",
+  "photo": "site/artistes/wide-frequency.jpg",
+  "le": "2027-01-01T20:08:36.664Z"
  }
 }
