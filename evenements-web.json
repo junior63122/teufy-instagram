@@ -4462,11 +4462,14 @@
       "city": "Nice",
       "address": "",
       "url": "https://shotgun.live/events/sugar-mama",
-      "image": "",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/985232367_17946222651407529_5313893834557034043_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=k9-g9EQqysoQ7kNvwEZF_mY&_nc_oc=Adq2GdBn16AUvMbxw4NqGTkHfxhiK5LQxKCdveAlCjMp3SEq25P_UWherpvVOEp-xd0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=dA1zyEhribtbrpeKidFI_Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYdymI9O3JlJmNwW9pZ8ZyP-PnuRr6gL2hScXSnmd8AYQ&oe=6B3D4CE3",
       "price": null,
       "tags": [
         "Indie",
-        "Peak Time Techno"
+        "Peak Time Techno",
+        "techno",
+        "tribe",
+        "psytrance"
       ],
       "description": "",
       "public_cible": 0.6,
@@ -4477,7 +4480,20 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://shotgun.live/events/sugar-mama",
-      "lien_verifie": "https://shotgun.live/events/sugar-mama"
+      "lien_verifie": "https://shotgun.live/events/sugar-mama",
+      "texte_source": "✨ JANVIER À L’ANTRE ✨\n\nOn ouvre 2027 avec un mois dense, entre techno, tribe, psytrance et hardgroove.\nChaque jeudi, l’Afterwork Electro lance le week-end dès 19h30.\nLes Pump Up reviennent pour deux soirées, dont une avec Jack de Marseille.\nLe 9, SUGAR.MAMA arrive de Varsovie, où elle est résidente du Smolna.\nLe 16, Ixindamix, figure de Spiral Tribe, prend les platines avec Crys’tack en warm up.\n\nEt notre résident DJ K-NET fera vibrer 4 afters au son de vinyles.\n\n📍 L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux-Nice\n🕘 BEFORE : 21h → 2h30\n🕔 AFTER : 5h → 9h\n⚡ BEFORE & AFTER : deux formats, une même vibration.\nChaque nuit, une histoire.\nChaque artiste, une empreinte.\n\n#techno #nice #after ",
+      "ville_non_attestee": true,
+      "verifie": false,
+      "_zone_ambigue": [
+        "ville : Marseille"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/sugar-mama",
+          "prix": null
+        }
+      ]
     },
     {
       "source": "web",
@@ -4900,6 +4916,37 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/Dhk2IUBAJJX/",
       "lien_verifie": "https://www.instagram.com/p/Dhk2IUBAJJX/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Ixindamix + Crys’tack",
+      "start": "2027-01-16T20:00:00.000Z",
+      "venue": "L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dhnb1MwIsOL/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/985232367_17946222651407529_5313893834557034043_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=k9-g9EQqysoQ7kNvwEZF_mY&_nc_oc=Adq2GdBn16AUvMbxw4NqGTkHfxhiK5LQxKCdveAlCjMp3SEq25P_UWherpvVOEp-xd0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=dA1zyEhribtbrpeKidFI_Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYdymI9O3JlJmNwW9pZ8ZyP-PnuRr6gL2hScXSnmd8AYQ&oe=6B3D4CE3",
+      "price": null,
+      "tags": [
+        "techno",
+        "hardgroove"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Ixindamix (Spiral Tribe) avec Crys’tack en warm‑up le 16 janvier à L'Antre.",
+      "instagram": [
+        "lantretechno"
+      ],
+      "texte_source": "✨ JANVIER À L’ANTRE ✨\n\nOn ouvre 2027 avec un mois dense, entre techno, tribe, psytrance et hardgroove.\nChaque jeudi, l’Afterwork Electro lance le week-end dès 19h30.\nLes Pump Up reviennent pour deux soirées, dont une avec Jack de Marseille.\nLe 9, SUGAR.MAMA arrive de Varsovie, où elle est résidente du Smolna.\nLe 16, Ixindamix, figure de Spiral Tribe, prend les platines avec Crys’tack en warm up.\n\nEt notre résident DJ K-NET fera vibrer 4 afters au son de vinyles.\n\n📍 L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux-Nice\n🕘 BEFORE : 21h → 2h30\n🕔 AFTER : 5h → 9h\n⚡ BEFORE & AFTER : deux formats, une même vibration.\nChaque nuit, une histoire.\nChaque artiste, une empreinte.\n\n#techno #nice #after ",
+      "ville_non_attestee": true,
+      "verifie": false,
+      "_zone_ambigue": [
+        "ville : Marseille"
+      ],
+      "styles_web": true
     }
   ]
 }
