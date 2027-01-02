@@ -17563,5 +17563,59 @@
    "tour",
    "kemmler"
   ]
+ },
+ "v2|052ea738f0fb": {
+  "ok": false,
+  "le": "2027-01-02T17:19:28.239Z",
+  "nom": "RITUAL OF BASS — VOL. 5",
+  "lu": {
+   "titre": "LAUWEND",
+   "dates": [
+    "2026-12-19"
+   ],
+   "artistes": [
+    "LADY RAVER",
+    "B2B TAVO",
+    "SORRY"
+   ],
+   "lieu": "FRÉJUS"
+  },
+  "commun": []
+ },
+ "v2|e2314f57227d": {
+  "ok": true,
+  "le": "2027-01-02T17:19:28.944Z",
+  "nom": "RITUAL OF BASS — VOL. 5",
+  "lu": {
+   "titre": "RITUAL OF BASS VOL 5 SPECIAL EDITION: LIGHT BIRTHDAY",
+   "dates": [
+    "2026-08-01"
+   ],
+   "artistes": [
+    "LIGHT",
+    "LOUNJAR",
+    "MEADOWWFairy",
+    "MELIO",
+    "SAM"
+   ],
+   "lieu": "15KW NICE SECRETE PLACE"
+  },
+  "commun": [
+   "ritual",
+   "bass"
+  ]
+ },
+ "v2|4d46b72ce142": {
+  "ok": false,
+  "vide": true,
+  "le": "2027-01-02T17:19:37.775Z",
+  "nom": "Garou \"Solo\"",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
  }
 }
