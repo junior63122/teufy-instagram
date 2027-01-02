@@ -65,20 +65,20 @@ test('terrain 02/01 (restant du 30/12, Au P’tit Creux d’Azur) : fermé le so
   assert.notEqual(A.statutLieu({ plages: creux.plages, saison: { de: '04-01', a: '10-31' } }, { jour: 3, min: 1410, mmjj: '01-06' }).cls, 'bientot');
 });
 
-test("terrain 02/01 (T30-07, CLS 0,33 à 6 h) : la journée finie au-dessus du bloc « Ce soir » est cachée avant le premier affichage", async () => {
-  const { SCRIPT_CS } = await import('../src/site.mjs');
+test("terrain 02/01 (T30-07, CLS 0,33 à 6 h) : la 1re journée de la liste, finie, est cachée avant le premier affichage", async () => {
+  const { SCRIPT_JF } = await import('../src/site.mjs');
+  const site = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
+  // Le script suit la 1re journée seulement, et son empreinte est dans la CSP.
+  assert.match(site, /<\/div><\/section>\$\{i \? '' : `<script>\$\{SCRIPT_JF\}<\/script>`\}`\)\.join/);
+  assert.match(site, /'sha256-\$\{HASH_JF\}'/);
   const h = 3600e3, n = Date.now(), iso = (ms) => new Date(ms).toISOString();
-  const carte = (debut, fin = '') => ({ hidden: false, getAttribute: (k) => (k === 'data-fin' ? fin : debut) });
-  const jour = (cartes) => ({ hidden: false, querySelectorAll: () => cartes });
-  const finie = jour([carte(iso(n - 9 * h)), carte(iso(n - 3 * h), iso(n - 60e3))]);
-  const enCours = jour([carte(iso(n - 9 * h)), carte(iso(n - h), iso(n + h))]);
-  const vide = jour([]);
-  const section = { hidden: false, querySelector: () => null, querySelectorAll: (q) => (q === '.carte' ? [carte(iso(n + h))] : []) };
-  globalThis.document = { getElementById: (id) => (id === 'ce-soir' ? section : null), querySelectorAll: (q) => (q === '.liste .jour' ? [finie, enCours, vide] : []) };
-  try { new Function(SCRIPT_CS)(); } finally { delete globalThis.document; }
-  assert.equal(finie.hidden, true);
-  assert.equal(enCours.hidden, false);
-  assert.equal(vide.hidden, false);
+  const carte = (debut, fin = '') => ({ getAttribute: (k) => (k === 'data-fin' ? fin : debut) });
+  const jouer = (cartes) => { const j = { hidden: false, querySelectorAll: () => cartes };
+    globalThis.document = { currentScript: { previousElementSibling: j } }; try { new Function(SCRIPT_JF)(); } finally { delete globalThis.document; } return j.hidden; };
+  assert.equal(jouer([carte(iso(n - 9 * h)), carte(iso(n - 3 * h), iso(n - 60e3))]), true); // toutes finies (début + 6 h, fin publiée)
+  assert.equal(jouer([carte(iso(n - 9 * h)), carte(iso(n - h), iso(n + h))]), false); // une en cours
+  assert.equal(jouer([carte(iso(n - 2 * h))]), false); // commencée il y a 2 h, sans fin publiée : pas finie
+  assert.equal(jouer([]), false);
 });
 
 test("terrain 02/01 (AG-03, Arkitek) : « percussions live » ne range pas la soirée dans « live » sur les pages traduites non plus", async () => {
