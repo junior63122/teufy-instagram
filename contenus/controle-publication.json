@@ -722,7 +722,7 @@
   },
   {
    "jour": "2027-01-02",
-   "le": "2027-01-02T17:12:28.704Z",
+   "le": "2027-01-02T18:11:59.771Z",
    "passages": [
     "09:26",
     "10:36",
@@ -734,22 +734,24 @@
     "16:12",
     "16:24",
     "17:12",
+    "18:11",
     "23:30"
    ],
    "ok": [
     "incontournables-techno : en ligne et conforme (https://www.instagram.com/p/DhsxvmtDxvg/)",
-    "pret-2027-01-02-reel-samedi-suite : pas encore publié (repris au prochain passage)",
+    "pret-2027-01-02-reel-samedi-suite : en ligne et conforme (https://www.instagram.com/p/Dhs_abAjXTa/)",
     "story soirees : 3 image(s) en ligne",
     "story repost : 1 image(s) en ligne",
     "Facebook pret-2027-01-01-reel-nouvel-an|2027-01-01 : relais désactivé (désactivé (config facebook.actif))",
-    "Facebook incontournables-techno|2027-01-02 : relais désactivé (désactivé (config facebook.actif))"
+    "Facebook incontournables-techno|2027-01-02 : relais désactivé (désactivé (config facebook.actif))",
+    "Facebook pret-2027-01-02-reel-samedi-suite|2027-01-02 : relais désactivé (désactivé (config facebook.actif))"
    ],
    "problemes": [],
    "facebook": [
     "Facebook pret-2027-01-01-reel-nouvel-an|2027-01-01 : relais désactivé (désactivé (config facebook.actif))",
-    "Facebook incontournables-techno|2027-01-02 : relais désactivé (désactivé (config facebook.actif))"
-   ],
-   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+    "Facebook incontournables-techno|2027-01-02 : relais désactivé (désactivé (config facebook.actif))",
+    "Facebook pret-2027-01-02-reel-samedi-suite|2027-01-02 : relais désactivé (désactivé (config facebook.actif))"
+   ]
   }
  ]
 }
