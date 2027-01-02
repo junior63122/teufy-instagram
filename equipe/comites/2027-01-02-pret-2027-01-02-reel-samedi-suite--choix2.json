@@ -1,0 +1,715 @@
+[
+ {
+  "post": {
+   "id": "pret-2027-01-02-reel-samedi-suite--choix2",
+   "titre": "À noter dans ton agenda",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "À prévoir dès maintenant : les dates qu'on surveille pour les prochaines semaines.\n\n→ Sam 16 janv · Le Dix-Huit x Club Vivy x La Treille · Le Dix-Huit, Nice · 17h00 · 12,99 €\n@ledixhuit_nice\n→ Sam 16 janv · Edition - Esterel Arena · Esterel Arena, Saint-Raphaël · 17h00 · 15,99 €\n→ Ven 29 janv · Crossover Club - Fakear · Frigo 16, Nice · 20h00 · 14,49 €\n@pandaevents06 @frigo.16\n\nEnregistre le post pour t'en souvenir.\n\nBillets sur les pages des soirées (Shotgun, DICE, organisateurs). Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #nightlifecotedazur #teuf #nightlife"
+  },
+  "decision": "refuse",
+  "motif": "rédaction en chef : La légende cite DICE comme lieu de billetterie (« Billets sur les pages des soirées (Shotgun, DICE, organisateurs) »), alors qu'aucune fiche source ne mentionne DICE : les sources sont Shotgun, Resident Advisor, Panda Events et Fnac. C'est un fait écrit dans la légende qui n'est pas sur la fiche, ce qui suffit à refuser. S'y ajoutent une incohérence de contenu (le carrousel annonce 5 soirées, la légende n'en cite que 3, dont REF Session #19 et La Wave sont absentes du texte) et un titre « petits-prix » que les tarifs (12,49 € à 15,99 €, sauf La Wave à 7,99 €) ne tiennent pas.",
+  "le": "2027-01-02T16:17:36.911Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende cite DICE comme lieu de billetterie (« Billets sur les pages des soirées (Shotgun, DICE, organisateurs) »), alors qu'aucune fiche source ne mentionne DICE : les sources sont Shotgun, Resident Advisor, Panda Events et Fnac. C'est un fait écrit dans la légende qui n'est pas sur la fiche, ce qui suffit à refuser. S'y ajoutent une incohérence de contenu (le carrousel annonce 5 soirées, la légende n'en cite que 3, dont REF Session #19 et La Wave sont absentes du texte) et un titre « petits-prix » que les tarifs (12,49 € à 15,99 €, sauf La Wave à 7,99 €) ne tiennent pas.",
+   "corrections": [
+    "Retirer la mention de DICE de la légende et ne citer que les plateformes relevées dans les fiches sources (Shotgun, Resident Advisor, Panda Events, Fnac).",
+    "Faire figurer dans la légende les 5 soirées du carrousel, ou ramener le carrousel aux 3 soirées citées, pour que texte et visuels racontent la même sélection.",
+    "Ne pas présenter La Wave - Shatta Séduction #2 (Cannes, 7,99 €) sans fiche exploitable : compléter la fiche à la source (description, heure de fin, line-up) ou la retirer du post.",
+    "Ne pas reprendre dans la légende ni dans les visuels les styles musicaux absents de la fiche (house, techno, électro mélodique, trip-hop).",
+    "Revoir le label « petits-prix » et le titre « À noter dans ton agenda » pour qu'ils correspondent aux prix réels de la sélection, ou changer de variante.",
+    "Refaire la mise en page des cinq diapos (cartes qui se chevauchent, noms coupés) et remplacer la diapo Edition, presque noire, par un visuel dans la DA crème et corail.",
+    "Conserver les mentions des comptes vérifiés (@ledixhuit_nice, @pandaevents06, @frigo.16) sans les retirer."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La légende cite DICE comme lieu de billetterie (« Billets sur les pages des soirées (Shotgun, DICE, organisateurs) »), alors qu'aucune fiche source ne mentionne DICE : les sources sont Shotgun, Resident Advisor, Panda Events et Fnac. C'est un fait absent de la fiche, ce qui est un motif bloquant, et la rédaction en chef a refusé le post. S'y ajoutent une incohérence de contenu (le carrousel annonce 5 soirées, la légende n'en cite que 3, dont REF Session #19 et La Wave sont absentes du texte) et un titre « petits-prix » que les tarifs (12,49 € à 15,99 €, sauf La Wave à 7,99 €) ne tiennent pas.",
+   "corrections": [
+    "Retirer la mention de DICE de la légende et ne citer que les plateformes relevées dans les fiches sources (Shotgun, Resident Advisor, Panda Events, Fnac).",
+    "Faire figurer dans la légende les 5 soirées du carrousel, ou ramener le carrousel aux 3 soirées citées, pour que texte et visuels racontent la même sélection.",
+    "Ne pas présenter La Wave - Shatta Séduction #2 (Cannes, 7,99 €) sans fiche exploitable : compléter la fiche à la source (description, heure de fin, line-up) ou la retirer du post.",
+    "Ne pas reprendre dans la légende ni dans les visuels les styles musicaux absents de la fiche (house, techno, électro mélodique, trip-hop).",
+    "Revoir le label « petits-prix » et le titre « À noter dans ton agenda » pour qu'ils correspondent aux prix réels de la sélection, ou changer de variante.",
+    "Refaire la mise en page des cinq diapos (cartes qui se chevauchent, noms coupés) et remplacer la diapo Edition, presque noire, par un visuel dans la DA crème et corail.",
+    "Conserver les mentions des comptes vérifiés (@ledixhuit_nice, @pandaevents06, @frigo.16) sans les retirer."
+   ]
+  },
+  "avis": [
+   {
+    "id": "sabrina-giraud",
+    "nom": "Sabrina Giraud",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne reprend que 3 soirées (Dix-Huit, Edition, Crossover) alors que le carrousel en prévoit 5 : REF Session (ven 22, Frigo 16) et La Wave (sam 16, 23h30, Cannes) sont absentes du texte. Le lecteur ne retrouve pas ce qu'il voit sur les visuels, et la promesse du post n'est pas tenue.",
+     "La fiche de La Wave n'a ni description ni heure de fin ni line-up. Elle ne passe pas le test des 15 000 : on ne peut pas dire ce que c'est, à part un nom et un prix de 7,99 €. Elle doit soit être enrichie à la source, soit sortir du post.",
+     "Sur les résultats récents, la variante petits-prix fait 326 et 285 de portée avec 1 enregistrement et 4 et 1 partages, alors que le post du 30 décembre (incontournables) a fait 1207 de portée, 2 enregistrements et 6 partages. Le prix seul ne fait pas le post : il faut une promesse plus claire et des visuels qui donnent envie."
+    ],
+    "risque": "Publier en l'état, c'est publier un post dont la légende contredit les visuels (3 soirées écrites, 5 soirées montrées) et dont une soirée n'a pas de fiche exploitable. On risque une publication incohérente, des questions en commentaires et une perte de crédibilité auprès du public, sans compter que la fiche de REF Session est contradictoire (« #19 » mais « première édition »).",
+    "amelioration": "Aligner la légende et le carrousel : soit ajouter REF Session (ven 22 janvier, 20h00, Frigo 16, 12,49 €, avec @outcast_torino et @frigo.16 taggés) et La Wave (sam 16 janvier, 23h30, Skyfall Cannes x Kingdom, 7,99 €) dans le texte, soit réduire le carrousel aux 3 soirées écrites. Faire relire la fiche de La Wave et la contradiction « #19 / première édition » de REF Session avant publication, et ne garder que les styles confirmés par la fiche."
+   },
+   {
+    "id": "elias-keita",
+    "nom": "Elias Keita",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne présente que 3 soirées (Dix-Huit, Esterel Arena, Fakear) alors que le carrousel annonce 5 soirées : La Wave Shatta à Cannes (7,99 €, sam 16 à 23h30) et REF Session #19 (12,49 €, ven 22 à 20h) sont absentes du texte, donc le post ne tient pas sa promesse et perd la soirée la moins chère et la seule du vendredi 22.",
+     "La variante « petits-prix » n'est pas tenue : seule La Wave passe sous 10 €, les autres vont de 12,49 € à 15,99 €, et le titre « À noter dans ton agenda » ne dit rien du prix, ce qui rend le format incohérent avec la série 10 € max qui vient de tourner.",
+     "Les prix, horaires, lieux et artistes viennent bien des fiches Shotgun et les comptes vérifiés sont tagués sans demande de retrait, donc la base est saine : le problème est uniquement de cohérence entre visuels, légende et promesse du titre."
+    ],
+    "risque": "Publier en l'état, c'est envoyer un carrousel à 5 soirées dont la légende n'en cite que 3 : les gens qui cherchent la soirée de La Wave ou de REF Session ne la trouvent pas dans le texte, la promesse du titre est trahie, et le post risque de faire moins de partages qu'une vraie sélection petits prix.",
+    "amelioration": "Réécrire la légende avec les 5 soirées tirées des fiches (Sam 16 Le Dix-Huit x Club Vivy x La Treille 17h00 12,99 € avec @ledixhuit_nice ; Sam 16 Edition Esterel Arena 17h00 15,99 € ; Sam 16 La Wave Shatta Séduction #2 Skyfall Cannes 23h30 7,99 € ; Ven 22 REF Session #19 Frigo 16 20h00 12,49 € avec @pandaevents06 @frigo.16 ; Ven 29 Crossover Club Fakear Frigo 16 20h00 14,49 €), vérifier que la couverture et les 5 diapos montrent les mêmes soirées en vraies affiches, et soit remplacer le titre par une promesse de prix exacte (« Sorties à moins de 16 € »), soit ne garder le format petits-prix que si une soirée sous 10 € est mise en avant."
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne couvre que 3 soirées (Le Dix-Huit, Esterel Arena, Crossover Club) alors que le carrousel en annonce 5 : REF Session #19 (ven 22 janv, Frigo 16, 12,49 €) et La Wave - Shatta Séduction #2 (sam 16 janv 23h30, Skyfall Cannes x Kingdom, 7,99 €) disparaissent du texte, donc le post ne tient pas sa promesse et les images ne correspondent pas à la légende.",
+     "La variante « petits-prix » et l'idée d'un agenda à petit budget ne tiennent pas : seule La Wave passe sous 10 €, les autres sont entre 12,49 € et 15,99 €. Or nos posts « 10 € max » sont nos meilleurs résultats récents (326 et 285 de portée), donc on promet un angle qu'on ne livre pas.",
+     "Le test des 15 000 est passable mais le post reste une liste de dates sans accroche : aucune raison de l'enregistrer ou de l'envoyer à quelqu'un en dehors de la phrase « enregistre le post ». Il faut un fil (par exemple le premier week-end de janvier à Nice) pour que ça ressemble à une histoire et pas à un tableur."
+    ],
+    "risque": "Publier en l'état, c'est envoyer un carrousel à 5 soirées dont la légende n'en cite que 3 : les gens qui cherchent la REF Session ou La Wave ne les trouveront pas dans le texte, et ceux qui voient « petits-prix » avec des billets à 15,99 € décrochent et ne partagent pas.",
+    "amelioration": "Compléter la légende avec les 5 lignes (jour, heure, prix, lieu, tag vérifié : @frigo.16 pour REF Session, @ledixhuit_nice pour Le Dix-Huit, @pandaevents06 et @frigo.16 pour Crossover), puis changer la variante en « à prévoir » ou ne garder que les soirées à moins de 10 € si on veut le mot petits-prix ; et ouvrir la légende sur une phrase d'histoire (« Ton premier week-end de janvier est déjà plein à Nice ») avant la liste."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne présente que 3 soirées (Le Dix-Huit, Esterel Arena, Crossover Club) alors que la composition annonce 5 soirées en images : La Wave Shatta Séduction #2 (7,99 €, samedi 23h30) et REF Session #19 (12,49 €, vendredi 20h) sont absentes du texte, donc le carrousel et la légende ne racontent pas la même chose.",
+     "Le format est étiqueté petits-prix, mais le titre « À noter dans ton agenda » ne porte aucune promesse de prix, et la légende n'affiche que 12,99 à 15,99 € sur les trois soirées citées. Le post qui a le mieux tenu (« Les soirées à 10 € max ») vendait justement un prix clair, et ici le bénéfice prix n'est pas visible.",
+     "Les prix et dates des 5 soirées correspondent bien à leurs fiches (samedi 16, vendredi 22, vendredi 29 janvier 2027 : ce sont bien des samedis et vendredis). Les comptes tagués sont ceux de la liste vérifiée, et aucun style n'est inventé dans le texte. Les fiches restent non relues, ce qui ne bloque pas, mais je veux voir la source avant de valider les visuels."
+    ],
+    "risque": "Un carrousel de 5 soirées dont la légende n'en cite que 3 : les abonnés qui enregistrent le post ne retrouvent pas deux des soirées montrées, ce qui fait baisser la confiance et l'enregistrement, et la promesse du titre (petits prix) n'est pas tenue dans le texte.",
+    "amelioration": "Aligner la légende sur les 5 slides en ajoutant REF Session #19 (Ven 22, 20h00, 12,49 €, Frigo 16, @frigo.16 @pandaevents06) et La Wave Shatta Séduction #2 (Sam 16, 23h30, 7,99 €, Skyfall Cannes x Kingdom, sans tag car non vérifié). Puis remplacer le titre par une promesse exacte et vérifiable : « 5 soirées à moins de 16 € en janvier », vrai pour les cinq prix 7,99 / 12,49 / 12,99 / 14,49 / 15,99 €. Vérifier que chaque slide montre l'affiche officielle de sa soirée, et garder la mention des billets sur les pages Shotgun ou DICE."
+   },
+   {
+    "id": "theo-meziane",
+    "nom": "Théo Meziane",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende n'annonce que 3 soirées (Le Dix-Huit, Esterel Arena, Crossover/Fakear) alors que le carrousel en compte 5 : La Wave Shatta Séduction et REF Session #19 n'apparaissent nulle part dans le texte, et le lecteur qui swipe ne retrouve pas dans la légende ce qu'il a vu. C'est une promesse non tenue, et ça se voit immédiatement.",
+     "Le titre « petits-prix » ne tient pas la promesse : les tarifs vont de 12,49 € à 15,99 €, et seule La Wave (7,99 €) est vraiment petite. Nos posts à 10 € max ont fait 326 et 285 de portée avec 1 et 0 enregistrement, donc le petit prix ne suffit pas à faire la différence, mais un titre qui ment sur le prix fait perdre la confiance des gens qui cliquaient pour ça.",
+     "La légende cite DICE comme plateforme de billets alors qu'aucune fiche source ne le mentionne (Shotgun, Resident Advisor, Panda Events, Fnac). C'est une information non sourcée, à retirer ou à vérifier avant publication."
+    ],
+    "risque": "Publier tel quel expose Teufy à un post dont le titre, le carrousel et la légende ne racontent pas la même chose, avec une mention de billetterie non vérifiée : ça abîme la crédibilité du compte face au test des 15 000, et les relecteurs n'ont pas encore validé les fiches (statut pas encore relue).",
+    "amelioration": "Aligner tout le post sur les 5 soirées : ajouter La Wave (Sam 16 janv, 23h30, Skyfall Cannes x Kingdom, 7,99 €) et REF Session #19 (Ven 22 janv, 20h00, Frigo 16, 12,49 €) dans la légende avec leurs tags, retirer DICE, et renommer le titre en quelque chose de vrai comme « Sorties à moins de 16 € » ou « Les dates qu'on surveille » plutôt que « petits-prix ». Idée 2 : mettre le prix en gros sur la couverture pour que le titre se vérifie d'un coup d'œil. Idée 3 : faire une diapo de fin qui récapitule les 5 prix dans un tableau crème et corail, sans alcool ni fausse rareté. Idée 4 : pousser un POV du type « ton samedi à 7,99 € » pour La Wave, le format qui marche chez nous."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne couvre que 3 soirées (Dix-Huit, Esterel Arena, Crossover Club) alors que le carrousel en annonce 5 : la soirée n°3 (La Wave Shatta Séduction, Cannes, 7,99 €) et la soirée n°4 (REF Session #19, Frigo 16, 12,49 €) n'apparaissent nulle part dans le texte. Le post ne tient pas sa promesse et le lecteur ne retrouve pas les dates du carrousel.",
+     "La variante « petits-prix » ne tient pas : les billets vont de 12,49 € à 15,99 €, sans aucune soirée sous 10 €. Nos posts qui ont marché (326 de portée, 4 partages) promettaient un prix plafond réel ; celui-ci promet un tarif bas qu'il ne montre pas, et le titre « À noter dans ton agenda » n'apporte rien au test des 15 000 personnes.",
+     "Les styles sont vides sur toutes les fiches et non confirmés par la source, mais les descriptions parlent de house, techno, électro mélodique et trip-hop. Le texte ne doit reprendre aucun de ces styles tant que la fiche ne les porte pas, et la relecture est toujours en attente."
+    ],
+    "risque": "Publier en l'état expose Teufy à une promesse non tenue (5 soirées annoncées, 3 détaillées, prix bas non démontrés) et à un post qui part en commentaires sur Reddit r/france ou chez les étudiants en repérant l'écart, avec une portée qui retombe comme les posts petits-prix précédents.",
+    "amelioration": "Aligner la légende sur les 5 soirées du carrousel (jour, nom, lieu, heure, prix de chaque fiche, en tagant @ledixhuit_nice, @pandaevents06, @frigo.16), retirer tout style non présent dans le champ styles, et renommer la variante ou le titre en « Les soirées de janvier à Nice et Cannes » avec un prix plafond réel seulement si une soirée sous 10 € existe. Ajouter une vraie affiche officielle par soirée plutôt qu'un nom seul sur une photo d'ambiance."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "La couverture et la DA tiennent la route : crème, corail, vraies affiches et photo de foule chaude. Elle donne envie de sortir et ne fait ni triste ni terne. Le slide Dix-Huit, avec sa date et son prix, est propre et lisible. En revanche, le slide Edition, presque noir et chromé, casse la grille corail et crème.",
+     "La légende ne tient pas ses propres chiffres : elle annonce 3 soirées, le carrousel en montre 5 (dont REF Session du 22 janvier, absente de la légende), et la fiche de La Wave (16 janvier, Cannes, 7,99 €) est dans le JSON sans être présentée. Le carrousel et le texte doivent raconter la même sélection.",
+     "La variante « petits-prix » n'est pas honorée : les trois prix annoncés sont 12,99 €, 15,99 € et 14,49 €, aucun sous 10 €, alors que la version « 10 € max » a fait la meilleure portée de la semaine. Le titre et la catégorie promettent un prix qui n'est pas là."
+    ],
+    "risque": "Publier tel quel, c'est une promesse fausse (« petits-prix » alors que tout est au-dessus de 12 €) et une incohérence entre carrousel et légende : les abonnés qui swipent puis lisent verront un décalage, et le test des 15 000 perd en crédibilité. Les sept images annoncées ne sont pas toutes visibles dans le lot fourni, ce qui rend la vérification impossible.",
+    "amelioration": "Aligner tout sur une seule sélection : soit 3 soirées dans la légende et le carrousel (Dix-Huit, REF Session, Fakear), soit 5 avec REF Session ajoutée à la légende. Renommer la variante en « bons plans dès 12 € » ou retirer le mot petits-prix, garder le tag @ledixhuit_nice, @pandaevents06 et @frigo.16, et remplacer le slide Edition par une affiche plus claire, dans la palette crème et corail."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Incohérence forte : nb_soirees annonce 5 soirées et la composition prévoit 5 diapos, mais la légende n'en liste que 3. La soirée REF Session #19 du 22 janvier (12,49 €, Frigo 16) apparaît sur la couverture sans être citée dans la légende, et le compte @frigo.16 n'est pas relié à elle. Un abonné qui voit la couverture puis lit la légende se sent floué, et le test des 15 000 jeunes ne passe pas sur une promesse mal tenue.",
+     "Le titre de variante « petits-prix » et le label BON PLAN promettent du pas cher, alors que les trois prix annoncés vont de 12,99 € à 15,99 €. Nos posts qui ont marché (« Les soirées à 10 € max », « Sortir pour 10 € max ») tenaient la promesse de prix. Ici, le bandeau promet une chose que la légende ne tient pas. Les chiffres montrent d'ailleurs des portées faibles sur ce type de post (326 et 285, 1 enregistrement au total).",
+     "Visuels : la couverture est chaleureuse, crème et corail, avec de vraies affiches, donc la DA du flux est respectée et elle ne fait pas triste. En revanche les cartes se chevauchent et coupent les noms (« CHA », « Ve », « F »), ce qui nuit à la lisibilité dans la grille. La diapo Edition est très sombre, quasi noire, et contraste avec le reste du flux ; elle ne donne pas envie de sortir comme le fait la couverture. Le visuel Dix-Huit, lui, fait dessin animé et reste peu pro face à Shotgun ou Dice."
+    ],
+    "risque": "Publier tel quel expose à une promesse non tenue (5 soirées annoncées, 3 listées, prix « petits » non cohérents avec 12 à 16 €) et à une couverture qui ne correspond pas au contenu, ce qui fait chuter la confiance et les enregistrements. Les fiches sont aussi encore non relues et les styles ne sont pas confirmés : il faut éviter de reprendre dans la légende ce qui n'est que dans les descriptions (électro, house, trip-hop).",
+    "amelioration": "Aligner tout sur les soirées réellement postées : soit 5 soirées complètes dans la légende (ajouter REF Session #19 le ven 22 janv 20h 12,49 € Frigo 16 avec @frigo.16, et la soirée Shatta seulement si sa fiche passe la relecture), soit un post à 3 ou 4 soirées avec un nombre de diapos égal. Renommer la variante en « à noter » ou « prix libres » plutôt que « petits-prix ». Recadrer la couverture pour que les noms restent lisibles, garder au maximum 3 affiches, et remplacer ou éclaircir la diapo Edition par une image plus lumineuse. Ne rien ajouter de style musical absent de la fiche."
+   }
+  ],
+  "debat": [
+   {
+    "id": "sabrina-giraud",
+    "repond_a": "elias-keita",
+    "argument": "Elias, tu dis que la base est saine, mais la fiche de La Wave n'a ni description, ni heure de fin, ni line-up. On ne peut pas la présenter comme une soirée vérifiée tant qu'elle n'est pas enrichie à la source. Je maintiens le point : soit on la complète, soit elle sort du carrousel.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elias-keita",
+    "repond_a": "sabrina-giraud",
+    "argument": "Sabrina a raison sur La Wave : sans fiche exploitable, elle ne passe pas le test des 15 000. Je retire « base saine » pour cette soirée précisément. Pour REF Session, il faut aussi régler la contradiction « #19 » et « première édition » avant de la remettre dans la légende.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "raphael-amrani",
+    "repond_a": "theo-meziane",
+    "argument": "Théo a raison sur DICE : la mention de billetterie n'apparaît dans aucune des fiches source (Shotgun, Resident Advisor, Panda Events, Fnac). On la retire de la légende, et on ne cite que les plateformes relevées. Un angle « premier week-end de janvier à Nice » peut tenir, mais seulement si le texte raconte les mêmes soirées que le carrousel.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "raphael-amrani",
+    "argument": "Raphaël propose un fil, je suis d'accord sur le principe. Mais un fil ne sauve rien si la légende ne cite que trois soirées sur cinq. Avant de parler d'accroche, je veux voir la source de chaque visuel et la confirmation que les cinq soirées sont bien dans le texte.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "theo-meziane",
+    "repond_a": "zoe-fontaine",
+    "argument": "Zoé a raison : les descriptions parlent de house, techno, électro mélodique ou trip-hop alors que les fiches ont les styles vides et non confirmés. Ces styles ne doivent pas apparaître dans la légende, ni dans les visuels. Je veux une légende qui ne reprend que ce qui est sur la fiche, rien d'autre.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis pointe la diapo Edition presque noire : c'est un vrai problème de grille, et ça rejoint mon point sur le prix. Si la diapo ne donne pas envie et que la légende ne montre pas de prix sous 10 €, on promet un tarif bas sans le démontrer. Il faut recadrer le visuel et revoir l'angle petits prix.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur les cartes qui se chevauchent et coupent les noms : dans la grille, un nom tronqué se lit mal et ça fait amateur face à Shotgun ou Dice. Je valide l'idée de la couverture crème et corail, mais il faut refaire la mise en page des cinq slides avant publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "raphael-amrani",
+    "argument": "Raphaël a raison : nos posts à 10 € max ont les meilleurs résultats, et ce post promet du petit prix sans le tenir, avec des billets de 12,49 € à 15,99 €. Si on garde le format petits-prix, il faut une sélection qui tient la promesse. Sinon on change le label. La couverture reste valable, mais le bandeau doit dire la vérité.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "sabrina-giraud",
+    "elias-keita",
+    "raphael-amrani",
+    "nour-caron",
+    "theo-meziane",
+    "zoe-fontaine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "pret-2027-01-02-reel-samedi-suite--choix2",
+   "titre": "À noter dans ton agenda",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "À prévoir dès maintenant : les dates qu'on surveille pour les prochaines semaines.\n\n→ Sam 16 janv · Le Dix-Huit x Club Vivy x La Treille · Le Dix-Huit, Nice · 17h00 · 12,99 €\n@ledixhuit_nice\n→ Sam 16 janv · Edition - Esterel Arena · Esterel Arena, Saint-Raphaël · 17h00 · 15,99 €\n→ Ven 29 janv · Crossover Club - Fakear · Frigo 16, Nice · 20h00 · 14,49 €\n@pandaevents06 @frigo.16\n\nEnregistre le post pour t'en souvenir.\n\nBillets sur les pages des soirées (Shotgun, Resident Advisor, Panda Events, Fnac). Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #nightlifecotedazur #teuf #nightlife"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 3 (La Wave - Shatta Séduction #2 - Cannes) : présente dans le carrousel (diapo 3, 7,99 €, sam 16 janvier 23h30) mais absente de la légende, alors que la correction demandée était d'aligner texte et visuels. Le post n'est pas cohérent (nb_soirees 5 annoncé, 3 soirées dans la légende). ; Soirée 4 (REF Session #19 x Outcast Torino) : présente dans le carrousel (ven 22 janvier 20h00, 12,49 €) mais absente de la légende, même défaut d'alignement. Les comptes @outcast_torino et @frigo.16 vérifiés ne sont pas mentionnés pour cette soirée. ; Soirée 3 (La Wave) : la fiche source n'a ni description, ni heure de fin, ni line-up ; la correction demandée (compléter la fiche ou retirer la soirée) n'est pas faite. Le visuel présente donc une soirée sans fiche exploitable. ; Label « petits-prix » non tenu : les prix de la légende (12,99 €, 15,99 €, 14,49 €) ne correspondent pas à une sélection petits prix, et le titre « À noter dans ton agenda » ne formule aucune promesse de prix, de période ou de genre. La correction demandée sur ce point n'est pas appliquée.",
+  "le": "2027-01-02T16:17:36.911Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 3 (La Wave - Shatta Séduction #2 - Cannes) : présente dans le carrousel (diapo 3, 7,99 €, sam 16 janvier 23h30) mais absente de la légende, alors que la correction demandée était d'aligner texte et visuels. Le post n'est pas cohérent (nb_soirees 5 annoncé, 3 soirées dans la légende).",
+    "Soirée 4 (REF Session #19 x Outcast Torino) : présente dans le carrousel (ven 22 janvier 20h00, 12,49 €) mais absente de la légende, même défaut d'alignement. Les comptes @outcast_torino et @frigo.16 vérifiés ne sont pas mentionnés pour cette soirée.",
+    "Soirée 3 (La Wave) : la fiche source n'a ni description, ni heure de fin, ni line-up ; la correction demandée (compléter la fiche ou retirer la soirée) n'est pas faite. Le visuel présente donc une soirée sans fiche exploitable.",
+    "Label « petits-prix » non tenu : les prix de la légende (12,99 €, 15,99 €, 14,49 €) ne correspondent pas à une sélection petits prix, et le titre « À noter dans ton agenda » ne formule aucune promesse de prix, de période ou de genre. La correction demandée sur ce point n'est pas appliquée."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "Tous les faits écrits dans la légende correspondent aux fiches sources : dates, jours, heures, lieux, prix et comptes tagués pour les trois soirées citées (Le Dix-Huit 16 janv. 17h00 12,99 €, Edition Esterel Arena 16 janv. 17h00 15,99 €, Crossover Club Frigo 16 ven. 29 janv. 20h00 14,49 €). Aucun style musical n'est écrit, les plateformes citées figurent dans les fiches, DICE a bien été retiré et le site teufyparty.com est correct. Les défauts relevés (carrousel de 5 soirées contre 3 dans la légende, label petits-prix qui ne correspond pas aux prix, diapos à refaire, fiche de La Wave incomplète) ne sont pas des faits faux écrits dans la légende : ce sont des problèmes de cohérence et de mise en page, donc pas un motif de refus.",
+   "corrections": [
+    "Aligner la légende et le carrousel : ajouter REF Session #19 (ven 22 janv., 20h00, Frigo 16, 12,49 €, taguer @outcast_torino et @frigo.16) et La Wave (sam 16 janv., 23h30, Skyfall Cannes x Kingdom, 7,99 €), ou réduire le carrousel aux 3 soirées citées.",
+    "Compléter la fiche de La Wave - Shatta Séduction #2 à la source (description, heure de fin, line-up) avant de la présenter, ou la retirer du post.",
+    "Revoir le label « petits-prix » et le titre « À noter dans ton agenda » pour qu'ils correspondent aux prix réels de la sélection (12,49 € à 15,99 €), ou changer de variante.",
+    "Refaire la mise en page des cinq diapos (cartes qui se chevauchent, noms coupés) et remplacer la diapo Edition, presque noire, par un visuel dans la DA crème et corail.",
+    "Conserver les mentions des comptes vérifiés (@ledixhuit_nice, @pandaevents06, @frigo.16) sans les retirer.",
+    "Clarifier la source de REF Session #19, dont le titre « #19 » contredit la description « première édition », avant de la remettre dans la légende."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "Les faits écrits dans la légende correspondent aux fiches sources pour les trois soirées citées (dates, heures, lieux, prix, comptes vérifiés tagués), aucun style musical n'est écrit, DICE a été retiré et les plateformes citées figurent dans les fiches. Les défauts relevés (carrousel de 5 soirées contre 3 dans la légende, label petits-prix qui ne correspond pas aux prix, diapos à refaire, fiche de La Wave incomplète) sont des problèmes de cohérence et de mise en page, pas des faits faux écrits dans la légende ni une règle enfreinte : ils ne justifient pas un refus.",
+   "corrections": [
+    "Aligner la légende et le carrousel : ajouter REF Session #19 (ven 22 janv., 20h00, Frigo 16, 12,49 €, taguer @outcast_torino et @frigo.16) et La Wave (sam 16 janv., 23h30, Skyfall Cannes x Kingdom, 7,99 €), ou réduire le carrousel aux 3 soirées citées.",
+    "Compléter la fiche de La Wave - Shatta Séduction #2 à la source (description, heure de fin, line-up) avant de la présenter, ou la retirer du post.",
+    "Revoir le label « petits-prix » et le titre « À noter dans ton agenda » pour qu'ils correspondent aux prix réels de la sélection (12,49 € à 15,99 €), ou changer de variante.",
+    "Refaire la mise en page des cinq diapos (cartes qui se chevauchent, noms coupés) et remplacer la diapo Edition, presque noire, par un visuel dans la DA crème et corail.",
+    "Conserver les mentions des comptes vérifiés (@ledixhuit_nice, @pandaevents06, @frigo.16) sans les retirer.",
+    "Clarifier la source de REF Session #19, dont le titre « #19 » contredit la description « première édition », avant de la remettre dans la légende."
+   ]
+  },
+  "avis": [
+   {
+    "id": "sabrina-giraud",
+    "nom": "Sabrina Giraud",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne reprend que 3 soirées (Dix-Huit, Edition, Crossover) alors que le carrousel en prévoit 5 : REF Session (ven 22, Frigo 16) et La Wave (sam 16, 23h30, Cannes) sont absentes du texte. Le lecteur ne retrouve pas ce qu'il voit sur les visuels, et la promesse du post n'est pas tenue.",
+     "La fiche de La Wave n'a ni description ni heure de fin ni line-up. Elle ne passe pas le test des 15 000 : on ne peut pas dire ce que c'est, à part un nom et un prix de 7,99 €. Elle doit soit être enrichie à la source, soit sortir du post.",
+     "Sur les résultats récents, la variante petits-prix fait 326 et 285 de portée avec 1 enregistrement et 4 et 1 partages, alors que le post du 30 décembre (incontournables) a fait 1207 de portée, 2 enregistrements et 6 partages. Le prix seul ne fait pas le post : il faut une promesse plus claire et des visuels qui donnent envie."
+    ],
+    "risque": "Publier en l'état, c'est publier un post dont la légende contredit les visuels (3 soirées écrites, 5 soirées montrées) et dont une soirée n'a pas de fiche exploitable. On risque une publication incohérente, des questions en commentaires et une perte de crédibilité auprès du public, sans compter que la fiche de REF Session est contradictoire (« #19 » mais « première édition »).",
+    "amelioration": "Aligner la légende et le carrousel : soit ajouter REF Session (ven 22 janvier, 20h00, Frigo 16, 12,49 €, avec @outcast_torino et @frigo.16 taggés) et La Wave (sam 16 janvier, 23h30, Skyfall Cannes x Kingdom, 7,99 €) dans le texte, soit réduire le carrousel aux 3 soirées écrites. Faire relire la fiche de La Wave et la contradiction « #19 / première édition » de REF Session avant publication, et ne garder que les styles confirmés par la fiche."
+   },
+   {
+    "id": "elias-keita",
+    "nom": "Elias Keita",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne présente que 3 soirées (Dix-Huit, Esterel Arena, Fakear) alors que le carrousel annonce 5 soirées : La Wave Shatta à Cannes (7,99 €, sam 16 à 23h30) et REF Session #19 (12,49 €, ven 22 à 20h) sont absentes du texte, donc le post ne tient pas sa promesse et perd la soirée la moins chère et la seule du vendredi 22.",
+     "La variante « petits-prix » n'est pas tenue : seule La Wave passe sous 10 €, les autres vont de 12,49 € à 15,99 €, et le titre « À noter dans ton agenda » ne dit rien du prix, ce qui rend le format incohérent avec la série 10 € max qui vient de tourner.",
+     "Les prix, horaires, lieux et artistes viennent bien des fiches Shotgun et les comptes vérifiés sont tagués sans demande de retrait, donc la base est saine : le problème est uniquement de cohérence entre visuels, légende et promesse du titre."
+    ],
+    "risque": "Publier en l'état, c'est envoyer un carrousel à 5 soirées dont la légende n'en cite que 3 : les gens qui cherchent la soirée de La Wave ou de REF Session ne la trouvent pas dans le texte, la promesse du titre est trahie, et le post risque de faire moins de partages qu'une vraie sélection petits prix.",
+    "amelioration": "Réécrire la légende avec les 5 soirées tirées des fiches (Sam 16 Le Dix-Huit x Club Vivy x La Treille 17h00 12,99 € avec @ledixhuit_nice ; Sam 16 Edition Esterel Arena 17h00 15,99 € ; Sam 16 La Wave Shatta Séduction #2 Skyfall Cannes 23h30 7,99 € ; Ven 22 REF Session #19 Frigo 16 20h00 12,49 € avec @pandaevents06 @frigo.16 ; Ven 29 Crossover Club Fakear Frigo 16 20h00 14,49 €), vérifier que la couverture et les 5 diapos montrent les mêmes soirées en vraies affiches, et soit remplacer le titre par une promesse de prix exacte (« Sorties à moins de 16 € »), soit ne garder le format petits-prix que si une soirée sous 10 € est mise en avant."
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne couvre que 3 soirées (Le Dix-Huit, Esterel Arena, Crossover Club) alors que le carrousel en annonce 5 : REF Session #19 (ven 22 janv, Frigo 16, 12,49 €) et La Wave - Shatta Séduction #2 (sam 16 janv 23h30, Skyfall Cannes x Kingdom, 7,99 €) disparaissent du texte, donc le post ne tient pas sa promesse et les images ne correspondent pas à la légende.",
+     "La variante « petits-prix » et l'idée d'un agenda à petit budget ne tiennent pas : seule La Wave passe sous 10 €, les autres sont entre 12,49 € et 15,99 €. Or nos posts « 10 € max » sont nos meilleurs résultats récents (326 et 285 de portée), donc on promet un angle qu'on ne livre pas.",
+     "Le test des 15 000 est passable mais le post reste une liste de dates sans accroche : aucune raison de l'enregistrer ou de l'envoyer à quelqu'un en dehors de la phrase « enregistre le post ». Il faut un fil (par exemple le premier week-end de janvier à Nice) pour que ça ressemble à une histoire et pas à un tableur."
+    ],
+    "risque": "Publier en l'état, c'est envoyer un carrousel à 5 soirées dont la légende n'en cite que 3 : les gens qui cherchent la REF Session ou La Wave ne les trouveront pas dans le texte, et ceux qui voient « petits-prix » avec des billets à 15,99 € décrochent et ne partagent pas.",
+    "amelioration": "Compléter la légende avec les 5 lignes (jour, heure, prix, lieu, tag vérifié : @frigo.16 pour REF Session, @ledixhuit_nice pour Le Dix-Huit, @pandaevents06 et @frigo.16 pour Crossover), puis changer la variante en « à prévoir » ou ne garder que les soirées à moins de 10 € si on veut le mot petits-prix ; et ouvrir la légende sur une phrase d'histoire (« Ton premier week-end de janvier est déjà plein à Nice ») avant la liste."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne présente que 3 soirées (Le Dix-Huit, Esterel Arena, Crossover Club) alors que la composition annonce 5 soirées en images : La Wave Shatta Séduction #2 (7,99 €, samedi 23h30) et REF Session #19 (12,49 €, vendredi 20h) sont absentes du texte, donc le carrousel et la légende ne racontent pas la même chose.",
+     "Le format est étiqueté petits-prix, mais le titre « À noter dans ton agenda » ne porte aucune promesse de prix, et la légende n'affiche que 12,99 à 15,99 € sur les trois soirées citées. Le post qui a le mieux tenu (« Les soirées à 10 € max ») vendait justement un prix clair, et ici le bénéfice prix n'est pas visible.",
+     "Les prix et dates des 5 soirées correspondent bien à leurs fiches (samedi 16, vendredi 22, vendredi 29 janvier 2027 : ce sont bien des samedis et vendredis). Les comptes tagués sont ceux de la liste vérifiée, et aucun style n'est inventé dans le texte. Les fiches restent non relues, ce qui ne bloque pas, mais je veux voir la source avant de valider les visuels."
+    ],
+    "risque": "Un carrousel de 5 soirées dont la légende n'en cite que 3 : les abonnés qui enregistrent le post ne retrouvent pas deux des soirées montrées, ce qui fait baisser la confiance et l'enregistrement, et la promesse du titre (petits prix) n'est pas tenue dans le texte.",
+    "amelioration": "Aligner la légende sur les 5 slides en ajoutant REF Session #19 (Ven 22, 20h00, 12,49 €, Frigo 16, @frigo.16 @pandaevents06) et La Wave Shatta Séduction #2 (Sam 16, 23h30, 7,99 €, Skyfall Cannes x Kingdom, sans tag car non vérifié). Puis remplacer le titre par une promesse exacte et vérifiable : « 5 soirées à moins de 16 € en janvier », vrai pour les cinq prix 7,99 / 12,49 / 12,99 / 14,49 / 15,99 €. Vérifier que chaque slide montre l'affiche officielle de sa soirée, et garder la mention des billets sur les pages Shotgun ou DICE."
+   },
+   {
+    "id": "theo-meziane",
+    "nom": "Théo Meziane",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende n'annonce que 3 soirées (Le Dix-Huit, Esterel Arena, Crossover/Fakear) alors que le carrousel en compte 5 : La Wave Shatta Séduction et REF Session #19 n'apparaissent nulle part dans le texte, et le lecteur qui swipe ne retrouve pas dans la légende ce qu'il a vu. C'est une promesse non tenue, et ça se voit immédiatement.",
+     "Le titre « petits-prix » ne tient pas la promesse : les tarifs vont de 12,49 € à 15,99 €, et seule La Wave (7,99 €) est vraiment petite. Nos posts à 10 € max ont fait 326 et 285 de portée avec 1 et 0 enregistrement, donc le petit prix ne suffit pas à faire la différence, mais un titre qui ment sur le prix fait perdre la confiance des gens qui cliquaient pour ça.",
+     "La légende cite DICE comme plateforme de billets alors qu'aucune fiche source ne le mentionne (Shotgun, Resident Advisor, Panda Events, Fnac). C'est une information non sourcée, à retirer ou à vérifier avant publication."
+    ],
+    "risque": "Publier tel quel expose Teufy à un post dont le titre, le carrousel et la légende ne racontent pas la même chose, avec une mention de billetterie non vérifiée : ça abîme la crédibilité du compte face au test des 15 000, et les relecteurs n'ont pas encore validé les fiches (statut pas encore relue).",
+    "amelioration": "Aligner tout le post sur les 5 soirées : ajouter La Wave (Sam 16 janv, 23h30, Skyfall Cannes x Kingdom, 7,99 €) et REF Session #19 (Ven 22 janv, 20h00, Frigo 16, 12,49 €) dans la légende avec leurs tags, retirer DICE, et renommer le titre en quelque chose de vrai comme « Sorties à moins de 16 € » ou « Les dates qu'on surveille » plutôt que « petits-prix ». Idée 2 : mettre le prix en gros sur la couverture pour que le titre se vérifie d'un coup d'œil. Idée 3 : faire une diapo de fin qui récapitule les 5 prix dans un tableau crème et corail, sans alcool ni fausse rareté. Idée 4 : pousser un POV du type « ton samedi à 7,99 € » pour La Wave, le format qui marche chez nous."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne couvre que 3 soirées (Dix-Huit, Esterel Arena, Crossover Club) alors que le carrousel en annonce 5 : la soirée n°3 (La Wave Shatta Séduction, Cannes, 7,99 €) et la soirée n°4 (REF Session #19, Frigo 16, 12,49 €) n'apparaissent nulle part dans le texte. Le post ne tient pas sa promesse et le lecteur ne retrouve pas les dates du carrousel.",
+     "La variante « petits-prix » ne tient pas : les billets vont de 12,49 € à 15,99 €, sans aucune soirée sous 10 €. Nos posts qui ont marché (326 de portée, 4 partages) promettaient un prix plafond réel ; celui-ci promet un tarif bas qu'il ne montre pas, et le titre « À noter dans ton agenda » n'apporte rien au test des 15 000 personnes.",
+     "Les styles sont vides sur toutes les fiches et non confirmés par la source, mais les descriptions parlent de house, techno, électro mélodique et trip-hop. Le texte ne doit reprendre aucun de ces styles tant que la fiche ne les porte pas, et la relecture est toujours en attente."
+    ],
+    "risque": "Publier en l'état expose Teufy à une promesse non tenue (5 soirées annoncées, 3 détaillées, prix bas non démontrés) et à un post qui part en commentaires sur Reddit r/france ou chez les étudiants en repérant l'écart, avec une portée qui retombe comme les posts petits-prix précédents.",
+    "amelioration": "Aligner la légende sur les 5 soirées du carrousel (jour, nom, lieu, heure, prix de chaque fiche, en tagant @ledixhuit_nice, @pandaevents06, @frigo.16), retirer tout style non présent dans le champ styles, et renommer la variante ou le titre en « Les soirées de janvier à Nice et Cannes » avec un prix plafond réel seulement si une soirée sous 10 € existe. Ajouter une vraie affiche officielle par soirée plutôt qu'un nom seul sur une photo d'ambiance."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "La couverture et la DA tiennent la route : crème, corail, vraies affiches et photo de foule chaude. Elle donne envie de sortir et ne fait ni triste ni terne. Le slide Dix-Huit, avec sa date et son prix, est propre et lisible. En revanche, le slide Edition, presque noir et chromé, casse la grille corail et crème.",
+     "La légende ne tient pas ses propres chiffres : elle annonce 3 soirées, le carrousel en montre 5 (dont REF Session du 22 janvier, absente de la légende), et la fiche de La Wave (16 janvier, Cannes, 7,99 €) est dans le JSON sans être présentée. Le carrousel et le texte doivent raconter la même sélection.",
+     "La variante « petits-prix » n'est pas honorée : les trois prix annoncés sont 12,99 €, 15,99 € et 14,49 €, aucun sous 10 €, alors que la version « 10 € max » a fait la meilleure portée de la semaine. Le titre et la catégorie promettent un prix qui n'est pas là."
+    ],
+    "risque": "Publier tel quel, c'est une promesse fausse (« petits-prix » alors que tout est au-dessus de 12 €) et une incohérence entre carrousel et légende : les abonnés qui swipent puis lisent verront un décalage, et le test des 15 000 perd en crédibilité. Les sept images annoncées ne sont pas toutes visibles dans le lot fourni, ce qui rend la vérification impossible.",
+    "amelioration": "Aligner tout sur une seule sélection : soit 3 soirées dans la légende et le carrousel (Dix-Huit, REF Session, Fakear), soit 5 avec REF Session ajoutée à la légende. Renommer la variante en « bons plans dès 12 € » ou retirer le mot petits-prix, garder le tag @ledixhuit_nice, @pandaevents06 et @frigo.16, et remplacer le slide Edition par une affiche plus claire, dans la palette crème et corail."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Incohérence forte : nb_soirees annonce 5 soirées et la composition prévoit 5 diapos, mais la légende n'en liste que 3. La soirée REF Session #19 du 22 janvier (12,49 €, Frigo 16) apparaît sur la couverture sans être citée dans la légende, et le compte @frigo.16 n'est pas relié à elle. Un abonné qui voit la couverture puis lit la légende se sent floué, et le test des 15 000 jeunes ne passe pas sur une promesse mal tenue.",
+     "Le titre de variante « petits-prix » et le label BON PLAN promettent du pas cher, alors que les trois prix annoncés vont de 12,99 € à 15,99 €. Nos posts qui ont marché (« Les soirées à 10 € max », « Sortir pour 10 € max ») tenaient la promesse de prix. Ici, le bandeau promet une chose que la légende ne tient pas. Les chiffres montrent d'ailleurs des portées faibles sur ce type de post (326 et 285, 1 enregistrement au total).",
+     "Visuels : la couverture est chaleureuse, crème et corail, avec de vraies affiches, donc la DA du flux est respectée et elle ne fait pas triste. En revanche les cartes se chevauchent et coupent les noms (« CHA », « Ve », « F »), ce qui nuit à la lisibilité dans la grille. La diapo Edition est très sombre, quasi noire, et contraste avec le reste du flux ; elle ne donne pas envie de sortir comme le fait la couverture. Le visuel Dix-Huit, lui, fait dessin animé et reste peu pro face à Shotgun ou Dice."
+    ],
+    "risque": "Publier tel quel expose à une promesse non tenue (5 soirées annoncées, 3 listées, prix « petits » non cohérents avec 12 à 16 €) et à une couverture qui ne correspond pas au contenu, ce qui fait chuter la confiance et les enregistrements. Les fiches sont aussi encore non relues et les styles ne sont pas confirmés : il faut éviter de reprendre dans la légende ce qui n'est que dans les descriptions (électro, house, trip-hop).",
+    "amelioration": "Aligner tout sur les soirées réellement postées : soit 5 soirées complètes dans la légende (ajouter REF Session #19 le ven 22 janv 20h 12,49 € Frigo 16 avec @frigo.16, et la soirée Shatta seulement si sa fiche passe la relecture), soit un post à 3 ou 4 soirées avec un nombre de diapos égal. Renommer la variante en « à noter » ou « prix libres » plutôt que « petits-prix ». Recadrer la couverture pour que les noms restent lisibles, garder au maximum 3 affiches, et remplacer ou éclaircir la diapo Edition par une image plus lumineuse. Ne rien ajouter de style musical absent de la fiche."
+   }
+  ],
+  "debat": [
+   {
+    "id": "sabrina-giraud",
+    "repond_a": "elias-keita",
+    "argument": "Elias, tu dis que la base est saine, mais la fiche de La Wave n'a ni description, ni heure de fin, ni line-up. On ne peut pas la présenter comme une soirée vérifiée tant qu'elle n'est pas enrichie à la source. Je maintiens le point : soit on la complète, soit elle sort du carrousel.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elias-keita",
+    "repond_a": "sabrina-giraud",
+    "argument": "Sabrina a raison sur La Wave : sans fiche exploitable, elle ne passe pas le test des 15 000. Je retire « base saine » pour cette soirée précisément. Pour REF Session, il faut aussi régler la contradiction « #19 » et « première édition » avant de la remettre dans la légende.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "raphael-amrani",
+    "repond_a": "theo-meziane",
+    "argument": "Théo a raison sur DICE : la mention de billetterie n'apparaît dans aucune des fiches source (Shotgun, Resident Advisor, Panda Events, Fnac). On la retire de la légende, et on ne cite que les plateformes relevées. Un angle « premier week-end de janvier à Nice » peut tenir, mais seulement si le texte raconte les mêmes soirées que le carrousel.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "raphael-amrani",
+    "argument": "Raphaël propose un fil, je suis d'accord sur le principe. Mais un fil ne sauve rien si la légende ne cite que trois soirées sur cinq. Avant de parler d'accroche, je veux voir la source de chaque visuel et la confirmation que les cinq soirées sont bien dans le texte.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "theo-meziane",
+    "repond_a": "zoe-fontaine",
+    "argument": "Zoé a raison : les descriptions parlent de house, techno, électro mélodique ou trip-hop alors que les fiches ont les styles vides et non confirmés. Ces styles ne doivent pas apparaître dans la légende, ni dans les visuels. Je veux une légende qui ne reprend que ce qui est sur la fiche, rien d'autre.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis pointe la diapo Edition presque noire : c'est un vrai problème de grille, et ça rejoint mon point sur le prix. Si la diapo ne donne pas envie et que la légende ne montre pas de prix sous 10 €, on promet un tarif bas sans le démontrer. Il faut recadrer le visuel et revoir l'angle petits prix.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur les cartes qui se chevauchent et coupent les noms : dans la grille, un nom tronqué se lit mal et ça fait amateur face à Shotgun ou Dice. Je valide l'idée de la couverture crème et corail, mais il faut refaire la mise en page des cinq slides avant publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "raphael-amrani",
+    "argument": "Raphaël a raison : nos posts à 10 € max ont les meilleurs résultats, et ce post promet du petit prix sans le tenir, avec des billets de 12,49 € à 15,99 €. Si on garde le format petits-prix, il faut une sélection qui tient la promesse. Sinon on change le label. La couverture reste valable, mais le bandeau doit dire la vérité.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "arthur-amrani",
+    "amira-martin",
+    "laura-santos",
+    "anais-vidal",
+    "nassim-brun",
+    "dylan-barbier"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "pret-2027-01-02-reel-samedi-suite--choix2",
+   "titre": "À noter dans ton agenda",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "À prévoir dès maintenant : les dates qu'on surveille pour les prochaines semaines.\n\n→ Sam 16 janv · Le Dix-Huit x Club Vivy x La Treille · Le Dix-Huit, Nice · 17h00 · 12,99 €\n@ledixhuit_nice\n→ Sam 16 janv · Edition - Esterel Arena · Esterel Arena, Saint-Raphaël · 17h00 · 15,99 €\n→ Ven 29 janv · Crossover Club - Fakear · Frigo 16, Nice · 20h00 · 14,49 €\n@pandaevents06 @frigo.16\n\nEnregistre le post pour t'en souvenir.\n\nBillets sur les pages des soirées (Shotgun, Resident Advisor, Panda Events, Fnac). Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #nightlifecotedazur #teuf nightlife"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 3 (La Wave - Shatta Séduction #2 - Cannes) : présente dans le carrousel (sam 16 janvier 23h30, 7,99 €) mais absente de la légende, alors que la correction demandée au tour précédent était d'aligner texte et visuels. Le post annonce nb_soirees 5 pour 3 soirées dans la légende. ; Soirée 4 (REF Session #19 x Outcast Torino) : présente dans le carrousel (ven 22 janvier 20h00, 12,49 €) mais absente de la légende. Les comptes vérifiés @outcast_torino et @frigo.16 ne sont pas mentionnés pour cette soirée. ; Soirée 3 : la fiche source n'a ni description, ni heure de fin, ni line-up, alors que la correction demandait de la compléter avant présentation. Elle reste présentée sans ces éléments. ; Cohérence du post : la composition annonce 5 soirées et la légende n'en reprend que 3 (soirées 1, 2 et 5). La correction demandée n'est pas appliquée.",
+  "le": "2027-01-02T16:17:36.911Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 3 (La Wave - Shatta Séduction #2 - Cannes) : présente dans le carrousel (sam 16 janvier 23h30, 7,99 €) mais absente de la légende, alors que la correction demandée au tour précédent était d'aligner texte et visuels. Le post annonce nb_soirees 5 pour 3 soirées dans la légende.",
+    "Soirée 4 (REF Session #19 x Outcast Torino) : présente dans le carrousel (ven 22 janvier 20h00, 12,49 €) mais absente de la légende. Les comptes vérifiés @outcast_torino et @frigo.16 ne sont pas mentionnés pour cette soirée.",
+    "Soirée 3 : la fiche source n'a ni description, ni heure de fin, ni line-up, alors que la correction demandait de la compléter avant présentation. Elle reste présentée sans ces éléments.",
+    "Cohérence du post : la composition annonce 5 soirées et la légende n'en reprend que 3 (soirées 1, 2 et 5). La correction demandée n'est pas appliquée."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "Tous les faits écrits dans la légende (jours, heures, lieux, prix, noms des soirées des trois dates citées) correspondent aux fiches sources, et les plateformes citées (Shotgun, Resident Advisor, Panda Events, Fnac) figurent bien dans les fiches. Les comptes tagués sont vérifiés et aucun style n'est inventé. Les écarts de cohérence (carrousel à 5 soirées contre légende à 3, diapo Edition trop sombre, cartes qui se chevauchent, label petits-prix qui ne tient pas la promesse de prix) ne sont pas des faits faux, donc pas un motif de refus, mais ils doivent être corrigés avant publication.",
+   "corrections": [
+    "Aligner la légende sur le carrousel : ajouter REF Session #19 (ven 22 janv., 20h00, Frigo 16, 12,49 €, taguer @outcast_torino et @frigo.16) et La Wave - Shatta Séduction #2 (sam 16 janv., 23h30, Skyfall Cannes x Kingdom, 7,99 €), ou réduire le carrousel aux 3 soirées citées et corriger nb_soirees.",
+    "Clarifier la source de REF Session #19 (titre « #19 » contre description « première édition ») avant de la citer.",
+    "Compléter la fiche de La Wave à la source (description, heure de fin, line-up) ou la retirer du post.",
+    "Revoir le label « petits-prix » et le titre « À noter dans ton agenda » pour qu'ils correspondent aux prix réels (12,49 € à 15,99 €), ou changer de variante.",
+    "Refaire la mise en page des diapos (cartes qui se chevauchent, noms coupés) et remplacer la diapo Edition, presque noire, par un visuel dans la DA crème et corail.",
+    "Conserver les mentions des comptes vérifiés (@ledixhuit_nice, @pandaevents06, @frigo.16) sans les retirer."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne contient aucun fait faux : jours, heures, lieux et prix des trois soirées citées (Le Dix-Huit 16 janv. 17h00 12,99 €, Esterel Arena 16 janv. 17h00 15,99 €, Crossover Club - Fakear 29 janv. 20h00 14,49 €) correspondent aux fiches sources, et les plateformes citées figurent dans les fiches. Les comptes tagués sont vérifiés, aucun style n'est inventé, pas d'emoji, pas d'alcool mis en avant, pas de fausse rareté. Les écarts de cohérence avec le carrousel (5 soirées en visuels contre 3 dans le texte), la diapo Edition trop sombre, les cartes qui se chevauchent et le label petits-prix qui ne tient pas sa promesse de prix relèvent de la mise en forme et de l'angle, pas d'un motif de refus. Ils sont traités dans les corrections, à appliquer avant publication.",
+   "corrections": [
+    "Aligner la légende sur le carrousel : ajouter REF Session #19 (ven 22 janv., 20h00, Frigo 16, 12,49 €, taguer @outcast_torino et @frigo.16) et La Wave - Shatta Séduction #2 (sam 16 janv., 23h30, Skyfall Cannes x Kingdom, 7,99 €), ou réduire le carrousel aux 3 soirées citées et corriger nb_soirees.",
+    "Clarifier la source de REF Session #19 (titre « #19 » contre description « première édition ») avant de la citer.",
+    "Compléter la fiche de La Wave à la source (description, heure de fin, line-up) ou la retirer du post.",
+    "Revoir le label « petits-prix » et le titre « À noter dans ton agenda » pour qu'ils correspondent aux prix réels (12,49 € à 15,99 €), ou changer de variante.",
+    "Refaire la mise en page des diapos (cartes qui se chevauchent, noms coupés) et remplacer la diapo Edition, presque noire, par un visuel dans la DA crème et corail.",
+    "Conserver les mentions des comptes vérifiés (@ledixhuit_nice, @pandaevents06, @frigo.16) sans les retirer."
+   ]
+  },
+  "avis": [
+   {
+    "id": "sabrina-giraud",
+    "nom": "Sabrina Giraud",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne reprend que 3 soirées (Dix-Huit, Edition, Crossover) alors que le carrousel en prévoit 5 : REF Session (ven 22, Frigo 16) et La Wave (sam 16, 23h30, Cannes) sont absentes du texte. Le lecteur ne retrouve pas ce qu'il voit sur les visuels, et la promesse du post n'est pas tenue.",
+     "La fiche de La Wave n'a ni description ni heure de fin ni line-up. Elle ne passe pas le test des 15 000 : on ne peut pas dire ce que c'est, à part un nom et un prix de 7,99 €. Elle doit soit être enrichie à la source, soit sortir du post.",
+     "Sur les résultats récents, la variante petits-prix fait 326 et 285 de portée avec 1 enregistrement et 4 et 1 partages, alors que le post du 30 décembre (incontournables) a fait 1207 de portée, 2 enregistrements et 6 partages. Le prix seul ne fait pas le post : il faut une promesse plus claire et des visuels qui donnent envie."
+    ],
+    "risque": "Publier en l'état, c'est publier un post dont la légende contredit les visuels (3 soirées écrites, 5 soirées montrées) et dont une soirée n'a pas de fiche exploitable. On risque une publication incohérente, des questions en commentaires et une perte de crédibilité auprès du public, sans compter que la fiche de REF Session est contradictoire (« #19 » mais « première édition »).",
+    "amelioration": "Aligner la légende et le carrousel : soit ajouter REF Session (ven 22 janvier, 20h00, Frigo 16, 12,49 €, avec @outcast_torino et @frigo.16 taggés) et La Wave (sam 16 janvier, 23h30, Skyfall Cannes x Kingdom, 7,99 €) dans le texte, soit réduire le carrousel aux 3 soirées écrites. Faire relire la fiche de La Wave et la contradiction « #19 / première édition » de REF Session avant publication, et ne garder que les styles confirmés par la fiche."
+   },
+   {
+    "id": "elias-keita",
+    "nom": "Elias Keita",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne présente que 3 soirées (Dix-Huit, Esterel Arena, Fakear) alors que le carrousel annonce 5 soirées : La Wave Shatta à Cannes (7,99 €, sam 16 à 23h30) et REF Session #19 (12,49 €, ven 22 à 20h) sont absentes du texte, donc le post ne tient pas sa promesse et perd la soirée la moins chère et la seule du vendredi 22.",
+     "La variante « petits-prix » n'est pas tenue : seule La Wave passe sous 10 €, les autres vont de 12,49 € à 15,99 €, et le titre « À noter dans ton agenda » ne dit rien du prix, ce qui rend le format incohérent avec la série 10 € max qui vient de tourner.",
+     "Les prix, horaires, lieux et artistes viennent bien des fiches Shotgun et les comptes vérifiés sont tagués sans demande de retrait, donc la base est saine : le problème est uniquement de cohérence entre visuels, légende et promesse du titre."
+    ],
+    "risque": "Publier en l'état, c'est envoyer un carrousel à 5 soirées dont la légende n'en cite que 3 : les gens qui cherchent la soirée de La Wave ou de REF Session ne la trouvent pas dans le texte, la promesse du titre est trahie, et le post risque de faire moins de partages qu'une vraie sélection petits prix.",
+    "amelioration": "Réécrire la légende avec les 5 soirées tirées des fiches (Sam 16 Le Dix-Huit x Club Vivy x La Treille 17h00 12,99 € avec @ledixhuit_nice ; Sam 16 Edition Esterel Arena 17h00 15,99 € ; Sam 16 La Wave Shatta Séduction #2 Skyfall Cannes 23h30 7,99 € ; Ven 22 REF Session #19 Frigo 16 20h00 12,49 € avec @pandaevents06 @frigo.16 ; Ven 29 Crossover Club Fakear Frigo 16 20h00 14,49 €), vérifier que la couverture et les 5 diapos montrent les mêmes soirées en vraies affiches, et soit remplacer le titre par une promesse de prix exacte (« Sorties à moins de 16 € »), soit ne garder le format petits-prix que si une soirée sous 10 € est mise en avant."
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne couvre que 3 soirées (Le Dix-Huit, Esterel Arena, Crossover Club) alors que le carrousel en annonce 5 : REF Session #19 (ven 22 janv, Frigo 16, 12,49 €) et La Wave - Shatta Séduction #2 (sam 16 janv 23h30, Skyfall Cannes x Kingdom, 7,99 €) disparaissent du texte, donc le post ne tient pas sa promesse et les images ne correspondent pas à la légende.",
+     "La variante « petits-prix » et l'idée d'un agenda à petit budget ne tiennent pas : seule La Wave passe sous 10 €, les autres sont entre 12,49 € et 15,99 €. Or nos posts « 10 € max » sont nos meilleurs résultats récents (326 et 285 de portée), donc on promet un angle qu'on ne livre pas.",
+     "Le test des 15 000 est passable mais le post reste une liste de dates sans accroche : aucune raison de l'enregistrer ou de l'envoyer à quelqu'un en dehors de la phrase « enregistre le post ». Il faut un fil (par exemple le premier week-end de janvier à Nice) pour que ça ressemble à une histoire et pas à un tableur."
+    ],
+    "risque": "Publier en l'état, c'est envoyer un carrousel à 5 soirées dont la légende n'en cite que 3 : les gens qui cherchent la REF Session ou La Wave ne les trouveront pas dans le texte, et ceux qui voient « petits-prix » avec des billets à 15,99 € décrochent et ne partagent pas.",
+    "amelioration": "Compléter la légende avec les 5 lignes (jour, heure, prix, lieu, tag vérifié : @frigo.16 pour REF Session, @ledixhuit_nice pour Le Dix-Huit, @pandaevents06 et @frigo.16 pour Crossover), puis changer la variante en « à prévoir » ou ne garder que les soirées à moins de 10 € si on veut le mot petits-prix ; et ouvrir la légende sur une phrase d'histoire (« Ton premier week-end de janvier est déjà plein à Nice ») avant la liste."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne présente que 3 soirées (Le Dix-Huit, Esterel Arena, Crossover Club) alors que la composition annonce 5 soirées en images : La Wave Shatta Séduction #2 (7,99 €, samedi 23h30) et REF Session #19 (12,49 €, vendredi 20h) sont absentes du texte, donc le carrousel et la légende ne racontent pas la même chose.",
+     "Le format est étiqueté petits-prix, mais le titre « À noter dans ton agenda » ne porte aucune promesse de prix, et la légende n'affiche que 12,99 à 15,99 € sur les trois soirées citées. Le post qui a le mieux tenu (« Les soirées à 10 € max ») vendait justement un prix clair, et ici le bénéfice prix n'est pas visible.",
+     "Les prix et dates des 5 soirées correspondent bien à leurs fiches (samedi 16, vendredi 22, vendredi 29 janvier 2027 : ce sont bien des samedis et vendredis). Les comptes tagués sont ceux de la liste vérifiée, et aucun style n'est inventé dans le texte. Les fiches restent non relues, ce qui ne bloque pas, mais je veux voir la source avant de valider les visuels."
+    ],
+    "risque": "Un carrousel de 5 soirées dont la légende n'en cite que 3 : les abonnés qui enregistrent le post ne retrouvent pas deux des soirées montrées, ce qui fait baisser la confiance et l'enregistrement, et la promesse du titre (petits prix) n'est pas tenue dans le texte.",
+    "amelioration": "Aligner la légende sur les 5 slides en ajoutant REF Session #19 (Ven 22, 20h00, 12,49 €, Frigo 16, @frigo.16 @pandaevents06) et La Wave Shatta Séduction #2 (Sam 16, 23h30, 7,99 €, Skyfall Cannes x Kingdom, sans tag car non vérifié). Puis remplacer le titre par une promesse exacte et vérifiable : « 5 soirées à moins de 16 € en janvier », vrai pour les cinq prix 7,99 / 12,49 / 12,99 / 14,49 / 15,99 €. Vérifier que chaque slide montre l'affiche officielle de sa soirée, et garder la mention des billets sur les pages Shotgun ou DICE."
+   },
+   {
+    "id": "theo-meziane",
+    "nom": "Théo Meziane",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende n'annonce que 3 soirées (Le Dix-Huit, Esterel Arena, Crossover/Fakear) alors que le carrousel en compte 5 : La Wave Shatta Séduction et REF Session #19 n'apparaissent nulle part dans le texte, et le lecteur qui swipe ne retrouve pas dans la légende ce qu'il a vu. C'est une promesse non tenue, et ça se voit immédiatement.",
+     "Le titre « petits-prix » ne tient pas la promesse : les tarifs vont de 12,49 € à 15,99 €, et seule La Wave (7,99 €) est vraiment petite. Nos posts à 10 € max ont fait 326 et 285 de portée avec 1 et 0 enregistrement, donc le petit prix ne suffit pas à faire la différence, mais un titre qui ment sur le prix fait perdre la confiance des gens qui cliquaient pour ça.",
+     "La légende cite DICE comme plateforme de billets alors qu'aucune fiche source ne le mentionne (Shotgun, Resident Advisor, Panda Events, Fnac). C'est une information non sourcée, à retirer ou à vérifier avant publication."
+    ],
+    "risque": "Publier tel quel expose Teufy à un post dont le titre, le carrousel et la légende ne racontent pas la même chose, avec une mention de billetterie non vérifiée : ça abîme la crédibilité du compte face au test des 15 000, et les relecteurs n'ont pas encore validé les fiches (statut pas encore relue).",
+    "amelioration": "Aligner tout le post sur les 5 soirées : ajouter La Wave (Sam 16 janv, 23h30, Skyfall Cannes x Kingdom, 7,99 €) et REF Session #19 (Ven 22 janv, 20h00, Frigo 16, 12,49 €) dans la légende avec leurs tags, retirer DICE, et renommer le titre en quelque chose de vrai comme « Sorties à moins de 16 € » ou « Les dates qu'on surveille » plutôt que « petits-prix ». Idée 2 : mettre le prix en gros sur la couverture pour que le titre se vérifie d'un coup d'œil. Idée 3 : faire une diapo de fin qui récapitule les 5 prix dans un tableau crème et corail, sans alcool ni fausse rareté. Idée 4 : pousser un POV du type « ton samedi à 7,99 € » pour La Wave, le format qui marche chez nous."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne couvre que 3 soirées (Dix-Huit, Esterel Arena, Crossover Club) alors que le carrousel en annonce 5 : la soirée n°3 (La Wave Shatta Séduction, Cannes, 7,99 €) et la soirée n°4 (REF Session #19, Frigo 16, 12,49 €) n'apparaissent nulle part dans le texte. Le post ne tient pas sa promesse et le lecteur ne retrouve pas les dates du carrousel.",
+     "La variante « petits-prix » ne tient pas : les billets vont de 12,49 € à 15,99 €, sans aucune soirée sous 10 €. Nos posts qui ont marché (326 de portée, 4 partages) promettaient un prix plafond réel ; celui-ci promet un tarif bas qu'il ne montre pas, et le titre « À noter dans ton agenda » n'apporte rien au test des 15 000 personnes.",
+     "Les styles sont vides sur toutes les fiches et non confirmés par la source, mais les descriptions parlent de house, techno, électro mélodique et trip-hop. Le texte ne doit reprendre aucun de ces styles tant que la fiche ne les porte pas, et la relecture est toujours en attente."
+    ],
+    "risque": "Publier en l'état expose Teufy à une promesse non tenue (5 soirées annoncées, 3 détaillées, prix bas non démontrés) et à un post qui part en commentaires sur Reddit r/france ou chez les étudiants en repérant l'écart, avec une portée qui retombe comme les posts petits-prix précédents.",
+    "amelioration": "Aligner la légende sur les 5 soirées du carrousel (jour, nom, lieu, heure, prix de chaque fiche, en tagant @ledixhuit_nice, @pandaevents06, @frigo.16), retirer tout style non présent dans le champ styles, et renommer la variante ou le titre en « Les soirées de janvier à Nice et Cannes » avec un prix plafond réel seulement si une soirée sous 10 € existe. Ajouter une vraie affiche officielle par soirée plutôt qu'un nom seul sur une photo d'ambiance."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "La couverture et la DA tiennent la route : crème, corail, vraies affiches et photo de foule chaude. Elle donne envie de sortir et ne fait ni triste ni terne. Le slide Dix-Huit, avec sa date et son prix, est propre et lisible. En revanche, le slide Edition, presque noir et chromé, casse la grille corail et crème.",
+     "La légende ne tient pas ses propres chiffres : elle annonce 3 soirées, le carrousel en montre 5 (dont REF Session du 22 janvier, absente de la légende), et la fiche de La Wave (16 janvier, Cannes, 7,99 €) est dans le JSON sans être présentée. Le carrousel et le texte doivent raconter la même sélection.",
+     "La variante « petits-prix » n'est pas honorée : les trois prix annoncés sont 12,99 €, 15,99 € et 14,49 €, aucun sous 10 €, alors que la version « 10 € max » a fait la meilleure portée de la semaine. Le titre et la catégorie promettent un prix qui n'est pas là."
+    ],
+    "risque": "Publier tel quel, c'est une promesse fausse (« petits-prix » alors que tout est au-dessus de 12 €) et une incohérence entre carrousel et légende : les abonnés qui swipent puis lisent verront un décalage, et le test des 15 000 perd en crédibilité. Les sept images annoncées ne sont pas toutes visibles dans le lot fourni, ce qui rend la vérification impossible.",
+    "amelioration": "Aligner tout sur une seule sélection : soit 3 soirées dans la légende et le carrousel (Dix-Huit, REF Session, Fakear), soit 5 avec REF Session ajoutée à la légende. Renommer la variante en « bons plans dès 12 € » ou retirer le mot petits-prix, garder le tag @ledixhuit_nice, @pandaevents06 et @frigo.16, et remplacer le slide Edition par une affiche plus claire, dans la palette crème et corail."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Incohérence forte : nb_soirees annonce 5 soirées et la composition prévoit 5 diapos, mais la légende n'en liste que 3. La soirée REF Session #19 du 22 janvier (12,49 €, Frigo 16) apparaît sur la couverture sans être citée dans la légende, et le compte @frigo.16 n'est pas relié à elle. Un abonné qui voit la couverture puis lit la légende se sent floué, et le test des 15 000 jeunes ne passe pas sur une promesse mal tenue.",
+     "Le titre de variante « petits-prix » et le label BON PLAN promettent du pas cher, alors que les trois prix annoncés vont de 12,99 € à 15,99 €. Nos posts qui ont marché (« Les soirées à 10 € max », « Sortir pour 10 € max ») tenaient la promesse de prix. Ici, le bandeau promet une chose que la légende ne tient pas. Les chiffres montrent d'ailleurs des portées faibles sur ce type de post (326 et 285, 1 enregistrement au total).",
+     "Visuels : la couverture est chaleureuse, crème et corail, avec de vraies affiches, donc la DA du flux est respectée et elle ne fait pas triste. En revanche les cartes se chevauchent et coupent les noms (« CHA », « Ve », « F »), ce qui nuit à la lisibilité dans la grille. La diapo Edition est très sombre, quasi noire, et contraste avec le reste du flux ; elle ne donne pas envie de sortir comme le fait la couverture. Le visuel Dix-Huit, lui, fait dessin animé et reste peu pro face à Shotgun ou Dice."
+    ],
+    "risque": "Publier tel quel expose à une promesse non tenue (5 soirées annoncées, 3 listées, prix « petits » non cohérents avec 12 à 16 €) et à une couverture qui ne correspond pas au contenu, ce qui fait chuter la confiance et les enregistrements. Les fiches sont aussi encore non relues et les styles ne sont pas confirmés : il faut éviter de reprendre dans la légende ce qui n'est que dans les descriptions (électro, house, trip-hop).",
+    "amelioration": "Aligner tout sur les soirées réellement postées : soit 5 soirées complètes dans la légende (ajouter REF Session #19 le ven 22 janv 20h 12,49 € Frigo 16 avec @frigo.16, et la soirée Shatta seulement si sa fiche passe la relecture), soit un post à 3 ou 4 soirées avec un nombre de diapos égal. Renommer la variante en « à noter » ou « prix libres » plutôt que « petits-prix ». Recadrer la couverture pour que les noms restent lisibles, garder au maximum 3 affiches, et remplacer ou éclaircir la diapo Edition par une image plus lumineuse. Ne rien ajouter de style musical absent de la fiche."
+   }
+  ],
+  "debat": [
+   {
+    "id": "sabrina-giraud",
+    "repond_a": "elias-keita",
+    "argument": "Elias, tu dis que la base est saine, mais la fiche de La Wave n'a ni description, ni heure de fin, ni line-up. On ne peut pas la présenter comme une soirée vérifiée tant qu'elle n'est pas enrichie à la source. Je maintiens le point : soit on la complète, soit elle sort du carrousel.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elias-keita",
+    "repond_a": "sabrina-giraud",
+    "argument": "Sabrina a raison sur La Wave : sans fiche exploitable, elle ne passe pas le test des 15 000. Je retire « base saine » pour cette soirée précisément. Pour REF Session, il faut aussi régler la contradiction « #19 » et « première édition » avant de la remettre dans la légende.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "raphael-amrani",
+    "repond_a": "theo-meziane",
+    "argument": "Théo a raison sur DICE : la mention de billetterie n'apparaît dans aucune des fiches source (Shotgun, Resident Advisor, Panda Events, Fnac). On la retire de la légende, et on ne cite que les plateformes relevées. Un angle « premier week-end de janvier à Nice » peut tenir, mais seulement si le texte raconte les mêmes soirées que le carrousel.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "raphael-amrani",
+    "argument": "Raphaël propose un fil, je suis d'accord sur le principe. Mais un fil ne sauve rien si la légende ne cite que trois soirées sur cinq. Avant de parler d'accroche, je veux voir la source de chaque visuel et la confirmation que les cinq soirées sont bien dans le texte.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "theo-meziane",
+    "repond_a": "zoe-fontaine",
+    "argument": "Zoé a raison : les descriptions parlent de house, techno, électro mélodique ou trip-hop alors que les fiches ont les styles vides et non confirmés. Ces styles ne doivent pas apparaître dans la légende, ni dans les visuels. Je veux une légende qui ne reprend que ce qui est sur la fiche, rien d'autre.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis pointe la diapo Edition presque noire : c'est un vrai problème de grille, et ça rejoint mon point sur le prix. Si la diapo ne donne pas envie et que la légende ne montre pas de prix sous 10 €, on promet un tarif bas sans le démontrer. Il faut recadrer le visuel et revoir l'angle petits prix.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur les cartes qui se chevauchent et coupent les noms : dans la grille, un nom tronqué se lit mal et ça fait amateur face à Shotgun ou Dice. Je valide l'idée de la couverture crème et corail, mais il faut refaire la mise en page des cinq slides avant publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "raphael-amrani",
+    "argument": "Raphaël a raison : nos posts à 10 € max ont les meilleurs résultats, et ce post promet du petit prix sans le tenir, avec des billets de 12,49 € à 15,99 €. Si on garde le format petits-prix, il faut une sélection qui tient la promesse. Sinon on change le label. La couverture reste valable, mais le bandeau doit dire la vérité.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "quentin-dupuis",
+    "heloise-pereira",
+    "laura-kaci",
+    "justine-bertrand",
+    "arthur-guerin",
+    "elsa-giraud"
+   ]
+  }
+ }
+]
