@@ -60,7 +60,9 @@
         "electro",
         "Indie Dance",
         "Pumping Tek",
-        "Tekno"
+        "Tekno",
+        "Techno",
+        "Electro"
       ],
       "description": "Le samedi 2 janvier, L'Antre à Vieux‑Nice propose deux formats : le before démarre à 21 h avec Moussayon Baltaz’art (indie dance, pumping tek) et le after reprend à 5 h avec Lyllian (electro dirty, techno, tribe). Une nuit complète pour les fans de sons underground, sans dress code imposé, dans un lieu mythique du club‑nice. Entrée libre, ambiance garantie jusqu’à 9 h du matin.",
       "public_cible": 0.9,
@@ -86,6 +88,9 @@
       "sources_sites": [
         "Instagram",
         "instagram.com"
+      ],
+      "images_autres": [
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/983041017_17946536424407529_5114991087113732911_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GaMlLpwdD5sQ7kNvwET6B84&_nc_oc=Adp50j4k9JTxYWXjfORVWZTMygZtmEQbiUNSFqyQ8N9yieYVpkU16zFOoIBy5IzUx-4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=nid1UbkCueFBFmokuoqeyg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYB0287qOkRobUKThnY2UEUoPDQYaEiqjArWISJn6Gs7w&oe=6B3EBCDD"
       ]
     },
     {
@@ -101,7 +106,10 @@
       "price": 15,
       "tags": [
         "afro",
-        "hiphop"
+        "hiphop",
+        "Afro",
+        "Vibes",
+        "Showcase"
       ],
       "description": "Le samedi 2 janvier, le X.O Secret Club à La Garde accueille le showcase de SENSEY, animé par Soweto l'Esprit. Le line‑up afro‑vibes promet une soirée de partage et de bonne ambiance, avec préventes à 15 €, porte à 20 €. L’entrée du showcase est gratuite, alors viens avec ton énergie et profite d’une nuit qui démarre l’année en musique.",
       "public_cible": 0.9,
@@ -113,7 +121,16 @@
         "sowetolesprit"
       ],
       "texte_source": "🔥 SOWETO L’ESPRIT PRÉSENTE ! 🔥\n\nLe samedi 2 janvier, préparez-vous à retrouver SENSEY en SHOWCASE ! 🎤\n\nUne soirée sous le signe du son, du partage et de la bonne ambiance. On se retrouve au  X.O Secret Club, à La Garde, pour bien commencer l’année ! ❤️‍🔥\n\n📅 Samedi 2 janvier 🕘 21H00 – 02H00 🎟️ Préventes : 15 € 🚪 Sur place : 20 € 📍 X.O Secret Club – 71 rue Marcelin Berthelot, 83130 La Garde\n\n⚠️ Entrée gratuite (mentionnée sur le flyer pour le showcase).\n\nRamenez votre énergie, on s’occupe du reste ! 🔥\n\n#SowetoLesprit #Sensey #Showcase #LaGarde #Var AfroVibes",
-      "styles_web": true
+      "styles_web": true,
+      "via_veille": true,
+      "offres": [],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ],
+      "images_autres": [
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/982968077_17989859154134913_6237215778552068189_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=TxWhV9SwYZgQ7kNvwGmfYAH&_nc_oc=AdrroFXEHJ0Bow1_NcM8rZ277UrFdo2jyqguRo_UcbYWS83dWue98qwc6B1emYMVl90&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=BbXpCoLKxTFC47VkI7TSJQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQakWkRVB9NOARyEIgH9KVplqlHxNmWs_bo_abP4sMXBYw&oe=6B3EDE63"
+      ]
     },
     {
       "source": "web",
@@ -4804,5 +4821,5 @@
       ]
     }
   ],
-  "maj_instagram": "2027-01-02T13:22:05.722Z"
+  "maj_instagram": "2027-01-02T14:20:34.108Z"
 }

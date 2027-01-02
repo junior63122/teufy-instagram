@@ -17496,5 +17496,38 @@
    "lieu": "GARE CROISETTE"
   },
   "commun": []
- }
+ },
+ "v2|9df7ee31cc1a": {
+  "ok": false,
+  "le": "2027-01-02T14:26:38.645Z",
+  "nom": "L'Antre Saturday Night",
+  "lu": {
+   "titre": "GA WEEK/1",
+   "dates": [
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "artistes": [
+    "MOUSSAYON",
+    "BALTAZ'ART",
+    "LYLLIAN"
+   ],
+   "lieu": "LANTRE_TECHNO"
+  },
+  "commun": []
+ },
+ "v2|f92a429419da": {
+  "ok": false,
+  "vide": true,
+  "le": "2027-01-02T14:26:54.411Z",
+  "nom": "Bertrand Belin \"Watt\"",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "og|https://www.explorenicecotedazur.com/evenement/kemmler/": "https://cdn.iris-etourism.io/media/nice/8016136/a0d6ad5ea1aff648-800x520.webp"
 }

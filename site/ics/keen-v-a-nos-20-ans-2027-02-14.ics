@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:keen-v-a-nos-20-ans-2027-02-14@teufy
+DTSTAMP:20270102T142847Z
+DTSTART:20270214T160000Z
+DTEND:20270214T180000Z
+SUMMARY:Keen'V "À nos 20 ans"
+LOCATION:Palais Nikaïa\, Nice
+DESCRIPTION:Infos : https://www.le-mensuel.com/evenement/%e2%98%85-palais-n
+ ikaia-keenv-a-nos-20-ans/\nVia Teufy @teufy_official
+URL:https://www.le-mensuel.com/evenement/%e2%98%85-palais-nikaia-keenv-a-no
+ s-20-ans/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Keen'V "À nos 20 ans"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Keen'V "À nos 20 ans"
+END:VALARM
+END:VEVENT
+END:VCALENDAR
