@@ -1,15 +1,24 @@
 {
- "le": "2027-01-02T10:21:04.570Z",
- "total": 88,
+ "le": "2027-01-02T11:21:16.347Z",
+ "total": 80,
  "sans_image": [
   {
-   "id": "marc-mastro-trio-en-live-2027-01-02",
-   "nom": "Marc Mastro Trio en live",
-   "jour": "2027-01-02",
-   "lieu": "10 Rue Teisseire",
-   "ville": "Cannes",
+   "id": "afro-love-kizomba-2027-01-05",
+   "nom": "Afro Love Kizomba",
+   "jour": "2027-01-05",
+   "lieu": "Monkeys",
+   "ville": "Saint-Laurent-du-Var",
    "instagram": "",
-   "url": "https://beehiveevents.app/fr/evenements/cannes"
+   "url": "https://www.facebook.com/events/1092831062943178/"
+  },
+  {
+   "id": "soiree-salsa-box-avec-leonel-2027-01-06",
+   "nom": "Soirée Salsa Box avec Leonel",
+   "jour": "2027-01-06",
+   "lieu": "Corsic'Havana",
+   "ville": "Villeneuve-Loubet",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/1678837507202458/"
   },
   {
    "id": "rfm-party-80-les-20-ans-2027-01-07",
@@ -55,15 +64,6 @@
    "ville": "Toulon",
    "instagram": "lebarathymtoulon",
    "url": "https://www.instagram.com/p/DhpXX2Gu0GB/"
-  },
-  {
-   "id": "after-techno-berlinoise-avec-dj-k-net-2027-01-10",
-   "nom": "After techno berlinoise avec DJ K-NET",
-   "jour": "2027-01-10",
-   "lieu": "22 bis rue Benoît Bunico",
-   "ville": "Nice",
-   "instagram": "lantretechno",
-   "url": "https://beehiveevents.app/fr/evenements/nice"
   },
   {
    "id": "la-palestre-goldmen-concert-100-goldman-2027-01-10",
@@ -138,15 +138,6 @@
    "url": "https://www.highclub.fr/events/whats-up-nice/"
   },
   {
-   "id": "dj-k-net-house-techno-after-2027-01-23",
-   "nom": "DJ K-NET - House/Techno After",
-   "jour": "2027-01-23",
-   "lieu": "L'Antre",
-   "ville": "Nice",
-   "instagram": "lantretechno",
-   "url": "https://shotgun.live/events/dj-k-net-house-techno"
-  },
-  {
    "id": "electric-pyramid-2027-01-23",
    "nom": "Electric Pyramid",
    "jour": "2027-01-23",
@@ -154,6 +145,15 @@
    "ville": "Toulon",
    "instagram": "",
    "url": "https://www.ticketmaster.fr/fr/manifestation/electric-pyramid-billet/idmanif/673550"
+  },
+  {
+   "id": "soiree-100-salsa-guest-jacopo-et-linda-2027-01-23",
+   "nom": "Soirée 100% Salsa - guest Jacopo & Linda",
+   "jour": "2027-01-23",
+   "lieu": "Salsa Nice",
+   "ville": "Nice",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/4744085652535800/"
   },
   {
    "id": "good-times-2027-01-23",

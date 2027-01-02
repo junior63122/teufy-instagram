@@ -7,6 +7,33 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "Navire du Vieux Nice - Happy Hour",
+      "start": "2027-01-02T19:00:00.000Z",
+      "venue": "Navire du Vieux Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhqXnOjjm4y/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/982929789_18173007073471955_6975061964153149944_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-FAxUeXHVJsQ7kNvwGIyMmI&_nc_oc=Ado23QGd86wslCXDzyFCNPyIq5MlG816w9Kz05S4FbukkL2UXlgc6-zyZ_BWXsRiaDI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Srb4rQoM_nTnCebLuaRfBg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZHLp3KRku-b8ZCfFIOrT5VclCwlB6e0G1K_0eS7Jw9nw&oe=6B3ECA0B",
+      "price": 0,
+      "tags": [
+        "house",
+        "electro"
+      ],
+      "description": "Le navire du Vieux Nice t’accueille le 2 janvier pour un Happy Hour de 20 h à 22 h. Au programme : cocktails, bonne musique et ambiance chaleureuse dans le cadre unique du Vieux Nice. L’entrée est gratuite, alors viens profiter d’une soirée détendue avant le rush du Nouvel An. Dress code : casual, l’essentiel c’est de s’amuser ! N’oublie pas de suivre le compte Instagram du Trafalbar pour rester au courant des prochains événements.",
+      "public_cible": 0.9,
+      "confiance": 0.85,
+      "buzz": 0.4,
+      "buzz_raison": "Première soirée post‑Nouvel‑An, visibilité locale moyenne, peu d’engagement mais bonne visibilité sur le compte Instagram du Trafalbar.",
+      "accroche": "Happy Hour 20h‑22h à bord du navire du Vieux Nice, ambiance festive et cocktails pour bien commencer 2027 !",
+      "instagram": [
+        "trafalbarnice"
+      ],
+      "texte_source": "Toute l’équipe du Trafalbar vous souhaite une merveilleuse année 2027 !  Nous on ne voit que de bonnes résolutions sur ce post, et vous ? 😉\n\nOn vous souhaite que cette nouvelle année soit bien arrosée, remplie de fête, de rhum, d’amour et de soirées dans le navire le plus fou du Vieux Nice ❤️‍🔥\nEt surtout, qu’elle soit encore plus folle que l’année précédente (si vous y arrivez, car vous avez été incroyables en 2026!!) 🤩\n\nReposez-vous bien après ce jour de l’an de folie, on se retrouve demain à bord du navire !\n\n——\n🍹 Happy Hour 20h - 22h\n📍 3 Rue Barillerie - Vieux Nice\n\nL’abus d’alcool est dangereux pour la santé. A consommer avec modération.\n\n#2027 #trafalbar #rhumerie #newyear #vieuxn",
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "Xceed",
       "name": "Le.crimee Showcase",
       "start": "2027-01-02T22:59:00.000Z",
@@ -4716,5 +4743,5 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2027-01-02T10:14:44.654Z"
+  "maj_instagram": "2027-01-02T11:21:16.347Z"
 }

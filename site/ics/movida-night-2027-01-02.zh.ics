@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:movida-night-2027-01-02@teufy
+DTSTAMP:20270102T112548Z
+DTSTART:20270102T200000Z
+DTEND:20270103T010000Z
+SUMMARY:Movida Night
+LOCATION:41 Quai des États‑Unis\, Nice
+DESCRIPTION:1 月在 Movida Nice 的阵容，每晚都有 DJ 现场表演
+ 。\n详情 : https://www.instagram.com/p/DhqHOffovyd/\nVia Teufy @teufy_o
+ fficial
+URL:https://www.instagram.com/p/DhqHOffovyd/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Movida Night
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Movida Night
+END:VALARM
+END:VEVENT
+END:VCALENDAR

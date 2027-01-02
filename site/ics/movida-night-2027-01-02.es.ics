@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:movida-night-2027-01-02@teufy
+DTSTAMP:20270102T112548Z
+DTSTART:20270102T200000Z
+DTEND:20270103T010000Z
+SUMMARY:Movida Night
+LOCATION:41 Quai des États‑Unis\, Nice
+DESCRIPTION:Line‑up de enero en Movida Nice\, sets de DJ cada noche.\nInf
+ o : https://www.instagram.com/p/DhqHOffovyd/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/DhqHOffovyd/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Movida Night
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Movida Night
+END:VALARM
+END:VEVENT
+END:VCALENDAR
