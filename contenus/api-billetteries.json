@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-02T07:23:36.079Z",
+ "maj": "2027-01-02T14:24:09.053Z",
  "evenements": [
   {
    "source": "eventbrite",
@@ -170,12 +170,29 @@
    "popularite": null,
    "pays": "FR",
    "organisateur": "London Themed Run"
+  },
+  {
+   "source": "eventbrite",
+   "name": "Monaco Grand Prix 2027 Superyacht Experience | The Mälu Club",
+   "start": "2027-06-04T07:00:00.000Z",
+   "end": "2027-06-06T21:00:00.000Z",
+   "venue": "Port Hercule",
+   "city": "Monaco",
+   "address": "Quai Antoine 1er, 98000 Monaco",
+   "url": "https://www.eventbrite.co.uk/e/monaco-grand-prix-2027-superyacht-experience-the-malu-club-tickets-2006599678655",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200682082%2F2449085248761%2F1%2Foriginal.20270101-214058?auto=format%2Ccompress&q=75&sharp=10&s=345c1713ffa8ec9ebd58642b0b10cf41",
+   "price": 379.9,
+   "tags": [],
+   "description": "Watch the Monaco Grand Prix from a private superyacht in Port Hercule. Fri 4 - Sun 6 June 2027. Limited places.",
+   "popularite": null,
+   "pays": "MC",
+   "organisateur": "The Mälu Club"
   }
  ],
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 10
+   "evenements": 11
   },
   {
    "source": "ticketmaster-api",

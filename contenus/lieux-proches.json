@@ -15330,5 +15330,25 @@
    "m": 105
   },
   "taxi": null
+ },
+ "43.31834,6.63927": {
+  "le": "2027-01-02T14:28:09.769Z",
+  "parkings": [],
+  "transports": [
+   {
+    "nom": "Corona",
+    "type": "bus",
+    "m": 142,
+    "lignes": ""
+   },
+   {
+    "nom": "Le Bouillonnet",
+    "type": "bus",
+    "m": 192,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }
