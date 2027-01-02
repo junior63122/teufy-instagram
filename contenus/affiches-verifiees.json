@@ -17529,5 +17529,39 @@
   },
   "commun": []
  },
- "og|https://www.explorenicecotedazur.com/evenement/kemmler/": "https://cdn.iris-etourism.io/media/nice/8016136/a0d6ad5ea1aff648-800x520.webp"
+ "og|https://www.explorenicecotedazur.com/evenement/kemmler/": "https://cdn.iris-etourism.io/media/nice/8016136/a0d6ad5ea1aff648-800x520.webp",
+ "v2|03b9c842282b": {
+  "ok": false,
+  "vide": true,
+  "le": "2027-01-02T15:20:48.123Z",
+  "nom": "André Manoukian \"La Sultane\"",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|f52788d6c1a0": {
+  "ok": true,
+  "le": "2027-01-02T15:20:50.863Z",
+  "nom": "Kemmler - Finalement l'amour Tour",
+  "lu": {
+   "titre": "FINALEMENT L'AMOUR TOUR",
+   "dates": [
+    "2027-02-05"
+   ],
+   "artistes": [
+    "KEMMLER"
+   ],
+   "lieu": "THÉÂTRE LINO VENTURA"
+  },
+  "commun": [
+   "finalement",
+   "amour",
+   "tour",
+   "kemmler"
+  ]
+ }
 }
