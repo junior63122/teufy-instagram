@@ -1,0 +1,239 @@
+[
+ {
+  "post": {
+   "id": "incontournables-techno--choix3",
+   "titre": "Les grosses dates à réserver",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "→ Sam 16 janv · Le Dix-Huit x Club Vivy x La Treille · Le Dix-Huit, Nice · 17h00 · 12,99 €\n@ledixhuit_nice\n→ Sam 16 janv · Edition - Esterel Arena · Esterel Arena, Saint-Raphaël · 17h00 · 15,99 €\n→ Ven 29 janv · Crossover Club - Fakear · Frigo 16, Nice · 20h00 · 14,49 €\n@pandaevents06 @frigo.16\n\nEnregistre le post pour t'en souvenir.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Tu cherches autre chose ? Toutes les soirées sont sur teufyparty.com\n\n#TeufyParty #cotedazurfrance #soireecotedazur #teuf #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 3 (La Wave - Shatta Séduction #2 - Cannes) : absente de la légende alors que le post annonce 5 soirées (nb_soirees = 5, composition_images). Date, heure, lieu et prix (sam 16 janv, 23h30, Skyfall Cannes x Kingdom, 7,99 €) ne sont pas repris, et la correction demandée n'est pas appliquée. ; Soirée 4 (REF Session #19 x Outcast Torino) : absente de la légende alors que le post annonce 5 soirées. Date, heure, lieu et prix (ven 22 janv, 20h00, Frigo 16, 12,49 €) ne sont pas repris, et le tag @outcast_torino demandé n'est pas ajouté. ; Titre « Les grosses dates à réserver » : non tenu par le contenu. Les prix vont de 12,99 € à 15,99 € sur les soirées légendées, et la légende ne présente que 3 soirées sur 5. La promesse du titre (sélection de grosses dates) n'est pas justifiée, ce que demandaient déjà les corrections du tour précédent.",
+  "le": "2027-01-02T10:25:47.857Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 3 (La Wave - Shatta Séduction #2 - Cannes) : absente de la légende alors que le post annonce 5 soirées (nb_soirees = 5, composition_images). Date, heure, lieu et prix (sam 16 janv, 23h30, Skyfall Cannes x Kingdom, 7,99 €) ne sont pas repris, et la correction demandée n'est pas appliquée.",
+    "Soirée 4 (REF Session #19 x Outcast Torino) : absente de la légende alors que le post annonce 5 soirées. Date, heure, lieu et prix (ven 22 janv, 20h00, Frigo 16, 12,49 €) ne sont pas repris, et le tag @outcast_torino demandé n'est pas ajouté.",
+    "Titre « Les grosses dates à réserver » : non tenu par le contenu. Les prix vont de 12,99 € à 15,99 € sur les soirées légendées, et la légende ne présente que 3 soirées sur 5. La promesse du titre (sélection de grosses dates) n'est pas justifiée, ce que demandaient déjà les corrections du tour précédent."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "Aucun fait écrit dans la légende n'est contredit par sa fiche : dates, heures, lieux et prix des trois soirées légendées (Le Dix-Huit 16 janv 17h00 12,99 €, Esterel Arena 16 janv 17h00 15,99 €, Crossover Club Frigo 16 29 janv 20h00 14,49 €) correspondent aux fiches, les comptes tagués sont vérifiés, aucun style absent de la fiche n'apparaît, et il n'y a ni emoji ni alcool mis en avant. Le vérificateur signale des omissions et un titre non tenu, mais ce ne sont pas des faits inventés ; ce sont des corrections obligatoires avant publication, car le post annonce 5 soirées et un titre « grosses dates » que les prix (7,99 € à 15,99 €) ne justifient pas.",
+   "corrections": [
+    "Écrire dans la légende les soirées 3 et 4 avec date, heure, lieu et prix exacts de leur fiche : La Wave - Shatta Séduction #2 - Cannes (sam 16 janv, 23h30, Skyfall Cannes x Kingdom, Cannes, 7,99 €) et REF Session #19 x Outcast Torino (ven 22 janv, 20h00, Frigo 16, Nice, 12,49 €).",
+    "Ajouter le tag @outcast_torino pour la REF Session #19, en le plaçant dans une liste propre avec @ledixhuit_nice, @pandaevents06 et @frigo.16.",
+    "Recadrer le titre « Les grosses dates à réserver » sur ce que le post porte réellement (une sélection de soirées à petits prix, de 7,99 € à 15,99 €), puis aligner l'accroche et la couverture sur ce choix.",
+    "Recadrer les visuels pour que les affiches officielles (Dix-Huit, Edition XXL, REF, Fakear, La Wave) soient entières et lisibles, et remonter la slide Edition, trop sombre, pour respecter la palette crème et corail.",
+    "Vérifier et documenter la dernière apparition de chaque soirée dans les posts avant publication, afin de respecter le délai de 10 jours.",
+    "Faire relire les fiches par les relecteurs (statut actuel : pas encore relues) avant publication."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "Aucun fait de la légende n'est contredit par sa fiche : dates, heures, lieux et prix des trois soirées légendées correspondent aux fiches, les comptes tagués sont vérifiés, aucun style absent de la fiche n'apparaît, et il n'y a ni emoji ni alcool mis en avant. Les défauts relevés (soirées 3 et 4 absentes de la légende, tag @outcast_torino manquant, titre « grosses dates » non tenu par des prix de 7,99 € à 15,99 €, visuels coupés) sont des omissions et des problèmes de rédaction corrigeables, non des faits inventés. Ils deviennent donc des corrections obligatoires avant publication.",
+   "corrections": [
+    "Écrire dans la légende les soirées 3 et 4 avec date, heure, lieu et prix exacts de leur fiche : La Wave - Shatta Séduction #2 - Cannes (samedi 16 janvier, 23h30, Skyfall Cannes x Kingdom, Cannes, 7,99 €) et REF Session #19 x Outcast Torino (vendredi 22 janvier, 20h00, Frigo 16, Nice, 12,49 €).",
+    "Ajouter le tag @outcast_torino pour la REF Session #19, dans une liste propre avec @ledixhuit_nice, @pandaevents06 et @frigo.16.",
+    "Recadrer le titre « Les grosses dates à réserver » sur ce que le post porte réellement (une sélection de soirées à petits prix, de 7,99 € à 15,99 €), puis aligner l'accroche et la couverture sur ce choix.",
+    "Recadrer les visuels pour que les affiches officielles (Dix-Huit, Edition XXL, REF, Fakear, La Wave) soient entières et lisibles, et remonter la slide Edition, trop sombre, pour respecter la palette crème et corail.",
+    "Vérifier et documenter la dernière apparition de chaque soirée dans les posts avant publication, afin de respecter le délai de 10 jours.",
+    "Faire relire les fiches par les relecteurs (statut actuel : pas encore relues) avant publication."
+   ]
+  },
+  "avis": [
+   {
+    "id": "samuel-chaouch",
+    "nom": "Samuel Chaouch",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Les grosses dates à réserver » n'est pas justifié : les cinq soirées sont entre 7,99 € et 15,99 €, aucune n'est présentée comme une grosse date, et la règle impose que le post tienne la promesse de son titre. Sur les résultats récents, « Les soirées à 10 € max » a fait 326 de portée et 4 partages, donc un angle prix clair marche mieux qu'un titre flou.",
+     "La légende ne liste que 3 soirées sur 5 (Dix-Huit, Edition Esterel Arena, Crossover Club). La Wave Shatta Séduction #2 (Skyfall Cannes x Kingdom, sam 16 janv 23h30, 7,99 €) et REF Session #19 x Outcast Torino (Frigo 16, ven 22 janv 20h00, 12,49 €) sont absentes, alors que le carrousel annonce 5 soirées et que les corrections du tour précédent demandaient de les écrire. Le robot n'a pas appliqué les corrections.",
+     "Le tag @outcast_torino manque alors qu'il est dans comptes_instagram_verifies et que la REF Session le concerne. Les visuels ne sont pas vérifiables ici et la date de dernière apparition de chaque soirée n'est pas documentée, donc le délai de 10 jours n'est pas prouvé."
+    ],
+    "risque": "Publier en l'état, c'est un post qui promet de grosses dates et en montre trois sur cinq dans la légende, avec des prix sous-vendus. Les gens qui cherchent La Wave ou la REF Session ne les trouvent pas dans le texte, et un titre non tenu fait chuter l'enregistrement et le partage, sans parler du risque de republication avant 10 jours si une soirée a déjà été postée récemment.",
+    "amelioration": "Renommer le titre en « 5 soirées à prix réduits, de 7,99 € à 15,99 € » et aligner l'accroche. Écrire les 5 soirées dans la légende avec jour, heure, lieu et prix tels que sur les fiches (La Wave samedi 16 janv 23h30 à Skyfall Cannes x Kingdom, 7,99 €; REF Session vendredi 22 janv 20h00 au Frigo 16, 12,49 €). Ajouter @outcast_torino aux tags (@ledixhuit_nice, @pandaevents06, @frigo.16 restent). Vérifier dans l'historique la dernière apparition de chaque soirée avant de valider, et recadrer les affiches officielles entières sans toucher à la palette crème et corail."
+   },
+   {
+    "id": "mehdi-saidi",
+    "nom": "Mehdi Saidi",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Les grosses dates à réserver » ne tient pas la promesse : la variante est petits-prix et les billets vont de 7,99 € à 15,99 €, donc rien ne justifie le mot « grosses ». Les corrections demandées au tour précédent sur ce point ne sont pas appliquées.",
+     "La composition annonce 5 soirées, mais la légende n'en affiche que 3 : La Wave Shatta Séduction #2 (Skyfall Cannes x Kingdom, sam 16 janv 23h30, 7,99 €) et REF Session #19 x Outcast Torino (Frigo 16, ven 22 janv 20h00, 12,49 €) manquent, alors qu'elles figurent dans les fiches et ont été explicitement demandées. Le post ne tient pas sa promesse et ne passe pas le test des 15 000 : un lecteur qui cherche les 5 dates ne les trouve pas.",
+     "@outcast_torino est vérifié mais n'est pas tagué, et le tag @ledixhuit_nice est accroché à la ligne de la première soirée au lieu d'être dans une liste propre. Enfin, aucune preuve que les affiches officielles soient entières, et la fenêtre de 10 jours avant republication n'est pas vérifiée pour des soirées déjà relayées en décembre."
+    ],
+    "risque": "Publier en l'état, c'est annoncer un « grosses dates » que le post ne porte pas, avec 2 soirées sur 5 absentes de la légende : l'écart entre titre, composition et contenu nuit à la crédibilité de @teufy_official et expose à une remontée de bug auprès de Shotgun et des organisateurs tagués, sans compter la republication possible de soirées déjà vues.",
+    "amelioration": "Renommer le post en « Sélection petits prix : 5 soirées à Nice et sur la Côte » (ou garder « petits-prix » et retirer « grosses dates »), ajouter les 2 soirées manquantes avec date, heure, lieu et prix exacts de leurs fiches, taguer @outcast_torino et @frigo.16 dans une ligne dédiée, vérifier les affiches entières en crème et corail, et contrôler la dernière apparition de chaque soirée avant publication."
+   },
+   {
+    "id": "maelys-garcia",
+    "nom": "Maëlys Garcia",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne liste que 3 soirées (Dix-Huit, Esterel Arena, Fakear) alors que le post annonce nb_soirees 5 et des diapos pour 5 soirées : La Wave Shatta Séduction #2 (sam 16 janv 23h30, 7,99 €) et REF Session #19 x Outcast Torino (ven 22 janv 20h00, 12,49 €) ont disparu du texte. C'est la deuxième fois que la correction est demandée, et elle n'est toujours pas faite.",
+     "Le tag @outcast_torino, pourtant vérifié et demandé, est absent de la légende, alors que la REF Session y est pourtant bien présente côté diapos. Le titre « Les grosses dates à réserver » ne tient pas la promesse : les prix vont de 7,99 € à 15,99 €, ce sont des petits prix, pas de grosses dates, et la variante petits-prix de nos derniers posts a fait 326 et 285 de portée avec 1 enregistrement au mieux. Le titre doit être recadré sur une sélection de soirées à petits prix.",
+     "Le reste tient : dates, heures et prix des 3 soirées présentes correspondent aux fiches, aucun emoji, pas d'alcool, pas de fausse rareté, les CTA sont sobres et les comptes vérifiés (@ledixhuit_nice, @pandaevents06, @frigo.16) sont bien tagués. Les styles absents des fiches ne sont pas inventés dans la légende."
+    ],
+    "risque": "Publier tel quel : on annonce 5 soirées et un titre « grosses dates » en diapos, mais la légende n'en couvre que 3, avec un titre qui ment sur les prix. Le public Côte d'Azur de 17 à 30 ans voit une incohérence entre visuel et texte, ça fait amateur face à Shotgun ou DICE, et le post ne passe pas le test des 15 000 personnes.",
+    "amelioration": "Réécrire la légende avec les 5 soirées dans l'ordre des diapos (date, heure, lieu, prix exacts des fiches), ajouter @outcast_torino à côté de @ledixhuit_nice, @pandaevents06 et @frigo.16, renommer le titre en « Sorties à petits prix ce week-end » ou équivalent, aligner l'accroche, et vérifier que les affiches Dix-Huit, Esterel Arena, REF, Fakear et La Wave sont entières et lisibles avant republication."
+   },
+   {
+    "id": "adam-ricci",
+    "nom": "Adam Ricci",
+    "pole": "evenementiel",
+    "poste": "Chef de pôle experts événementiel",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Les grosses dates à réserver » n'est pas justifié : les prix vont de 7,99 € à 15,99 € et aucune soirée n'est présentée comme une grosse date. C'est la correction demandée au tour précédent, toujours absente, et le résultat récent « Les soirées à 10 € max » montre que l'audience répond à une promesse de prix claire.",
+     "La légende n'écrit que 3 soirées sur les 5 annoncées (composition_images et nb_soirees = 5). La Wave Shatta Séduction #2 (sam 16 janv 23h30, Skyfall Cannes x Kingdom, 7,99 €) et REF Session #19 x Outcast Torino (ven 22 janv 20h00, Frigo 16, 12,49 €) sont absentes du texte, alors que les fiches les contiennent. Le post ne tient pas sa promesse de contenu.",
+     "Le tag @outcast_torino manque dans la légende alors que le compte est vérifié et que la REF Session est annoncée par le Frigo 16 ; c'est une correction demandée deux fois. Les autres tags (@ledixhuit_nice, @pandaevents06, @frigo.16) sont corrects."
+    ],
+    "risque": "Publier tel quel expose Teufy à un post dont le titre promet « les grosses dates » avec des soirées à moins de 16 €, qui omet deux soirées pourtant listées dans les slides, et qui a déjà été signalé. La perte de crédibilité auprès des 17-30 ans de la Côte d'Azur, et la lassitude des équipes relectrices sur des corrections répétées, pèsent plus que la portée potentielle. Je ne peux pas vérifier le délai de 10 jours ni la lisibilité des affiches depuis le texte seul.",
+    "amelioration": "Renommer le post en « Sélection à petits prix cette semaine » ou « Sorties à moins de 16 € ». Écrire les 5 soirées dans la légende avec date, heure, lieu et prix exacts des fiches, en ajoutant La Wave Shatta Séduction #2 et REF Session #19 x Outcast Torino, puis tagger @outcast_torino à côté des trois autres comptes. Aligner l'accroche sur ce titre, vérifier que les affiches officielles sont entières sur les slides, et contrôler que chaque soirée n'est pas repassée depuis moins de 10 jours."
+   },
+   {
+    "id": "dounia-esposito",
+    "nom": "Dounia Esposito",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Les grosses dates à réserver » ne tient pas sa promesse : les prix vont de 7,99 € à 15,99 €, ce sont des soirées à petit budget, et la correction demandée au tour précédent n'a pas été appliquée.",
+     "La légende n'affiche que 3 soirées sur les 5 annoncées (nb_soirees = 5) : La Wave Shatta Séduction #2 (Skyfall Cannes x Kingdom, sam 16 janv 23h30, 7,99 €) et REF Session #19 (Frigo 16, ven 22 janv 20h00, 12,49 €) sont absentes, et @outcast_torino n'est pas tagué.",
+     "Les sources sont bien relevées (Shotgun, Panda Events), les comptes vérifiés sont tagués, les styles absents de la fiche n'apparaissent pas dans la légende et il n'y a pas d'emoji ni de fausse rareté ; la base est saine, mais les soirées Edition XXL et La Wave restent des noms peu évocateurs pour le test des 15 000 personnes."
+    ],
+    "risque": "Publier tel quel, c'est un titre qui ment sur le contenu et une liste incomplète : les jeunes de la Côte d'Azur qui cliquent ne retrouvent pas les 5 soirées annoncées, et le format bonplan petits-prix a déjà fait peu de portée et presque aucun enregistrement (326 et 285 de portée, 1 enregistrement). Le délai de 10 jours avant republication n'est pas vérifié.",
+    "amelioration": "Retitrer « 5 soirées à prix réduits, de 7,99 € à 15,99 € » et réécrire la légende avec les 5 lignes complètes (date, heure, lieu, prix exactement comme sur les fiches), en ajoutant La Wave et REF Session, en taguant @outcast_torino en plus des comptes déjà présents, puis vérifier la dernière apparition de chaque soirée avant publication."
+   },
+   {
+    "id": "quentin-rolland",
+    "nom": "Quentin Rolland",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Les grosses dates à réserver » ne tient pas sa promesse : les prix vont de 7,99 € à 15,99 € et rien dans le post ne justifie « grosses ». La règle du directeur exige que le post tienne la promesse de son titre (période, genre, prix).",
+     "La légende ne contient que 3 soirées sur 5 : La Wave Shatta Séduction #2 (Skyfall Cannes x Kingdom, 7,99 €) et REF Session #19 x Outcast Torino (Frigo 16, 12,49 €) sont absentes du texte, alors que la composition annonce 5 soirées et que le tour précédent demandait de les ajouter. Le tag @outcast_torino manque aussi, bien qu'il soit vérifié.",
+     "Les corrections demandées au tour précédent (titre recadré, accroche alignée, 5 soirées écrites, visuels entiers) ne sont pas appliquées. Au test des 15 000, un jeune qui lit « grosses dates » puis voit 7,99 € et une légende incomplète décroche, et le post fait amateur plutôt que pro."
+    ],
+    "risque": "Publier tel quel expose Teufy à une promesse trompeuse (titre qui ne correspond ni aux prix ni aux soirées réellement listées) et à une légende incomplète, ce qui abîme la confiance de l'audience et peut se traduire par des signalements ou une chute des partages. Le robot qui ignore les corrections répétées est aussi un problème de process.",
+    "amelioration": "Renommer le titre en « Sorties à petit prix : 5 dates de 7,99 € à 15,99 € » (ou équivalent factuel), écrire les 5 soirées dans la légende avec date, heure, lieu et prix exacts des fiches, ajouter @outcast_torino sur la REF Session, vérifier que les affiches officielles sont entières et lisibles dans les 7 visuels, et contrôler la date de dernière apparition de chaque soirée avant publication."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne tient pas ses promesses : le JSON annonce 5 soirées et le titre parle de « grosses dates », mais la légende n'en liste que 3 (Dix-Huit, Edition, Fakear). La REF Session #19 (ven 22 janv, 12,49 €) et La Wave Shatta Séduction #2 (sam 16 janv 23h30, 7,99 €) sont absentes, alors que la correction demandée au tour précédent était justement de les écrire. Sur un post de ce type, la sélection doit se lire dans la légende.",
+     "Le titre « Les grosses dates à réserver » ne colle pas à l'offre : des prix de 12,99 à 15,99 € avec des affiches de clubs, ce n'est pas une sélection de grosses dates, c'est une liste de bons plans à petit prix. Le mot « grosses » doit être justifié ou remplacé par quelque chose qui décrit la variante petits-prix. Le tag @outcast_torino manque aussi alors que la REF est annoncée.",
+     "Visuels : la couverture fait un peu terne et boueuse dans sa moitié basse (dégradé brun-gris sur fond flouté), et les affiches sont coupées (« CHA », « CASW », « GIA », « F » illisibles). Les slides Dix-Huit et Edition montrent les affiches en entier et c'est propre, mais la slide Edition, très sombre, fait tache dans une grille qui doit rester crème et corail. Le rendu est correct, pas encore pro au sens Shotgun ou Dice."
+    ],
+    "risque": "Publier en l'état : la couverture et le titre promettent 5 dates, la légende n'en contient que 3, le public (15 000 jeunes de la Côte d'Azur) repère l'incohérence et décroche, en plus d'un risque de reproche sur une promesse non tenue. Les posts précédents ont peu tourné (1 enregistrement, 4 partages max), ce genre d'erreur ne va pas aider.",
+    "amelioration": "Écrire les 5 soirées dans la légende avec date, heure, lieu et prix tels que sur les fiches (dont La Wave 16 janv 23h30 à 7,99 € et REF Session 22 janv 20h00 à 12,49 €), ajouter @outcast_torino, et renommer le titre en « Bons plans à petit prix ce mois-ci » ou équivalent. Recadrer la couverture pour montrer les affiches entières sur fond crème ou corail plus lumineux, et éclaircir le bas de la couverture pour qu'elle donne envie de sortir."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ne présente que 3 soirées sur 5 : La Wave Shatta Séduction #2 (sam 16 janv, 23h30, 7,99 €) et REF Session #19 x Outcast Torino (ven 22 janv, 20h00, 12,49 €) sont absentes du texte, alors que la correction demandée était explicite. @outcast_torino n'est toujours pas tagué, alors que le compte est vérifié et que le tag était demandé. Je ne laisse pas passer ça : on répète une erreur déjà signalée.",
+     "Le titre « Les grosses dates à réserver » ne tient pas la promesse : les prix vont de 7,99 € à 15,99 € et le post est marqué variante « petits-prix ». Les chiffres disent une sélection à petit budget, pas des grosses dates. Le titre doit coller à ce que le post porte réellement, ou le mot « grosses » doit disparaître.",
+     "Visuels : la couverture coupe les affiches (« CHA », « CASW », « GIA », « LA » et « F » du Crossover sont tronqués) alors que la règle veut les affiches entières et lisibles. Le bas de la couverture vire au brun sombre, ce qui s'éloigne de la palette crème et corail de la DA et fait terne dans la grille. Le visuel Edition XXL est très noir, donc lourd à côté du reste. Les quatre dernières diapos ne sont pas fournies, je ne peux pas juger la grille complète."
+    ],
+    "risque": "Publier tel quel avec deux soirées absentes de la légende, un tag manquant et un titre qui promet des « grosses dates » alors que les prix sont bas : on perd la confiance de l'audience et on ignore une demande de correction déjà faite. Une couverture tronquée et sombre réduit aussi l'envie de s'arrêter dans le flux.",
+    "amelioration": "Réécrire la légende avec les 5 soirées, chacune avec date, heure, lieu et prix exacts de la fiche (dont La Wave à 7,99 € et REF Session à 12,49 €), ajouter @outcast_torino à côté de @ledixhuit_nice, @pandaevents06 et @frigo.16, et remplacer le titre par « Sorties à petits prix du 16 au 29 janvier » pour coller à la variante. Recadrer la couverture pour montrer les affiches entières, remonter le crème et le corail dans le bas à la place du brun, et vérifier la date de dernière apparition de chaque soirée avant publication."
+   }
+  ],
+  "debat": [
+   {
+    "id": "samuel-chaouch",
+    "repond_a": "noah-perrin",
+    "argument": "Noah a raison de signaler la slide Edition très sombre et les affiches coupées : la règle de la DA interdit une grille triste ou toute noire. Je retire mon doute sur le visuel et je maintiens le point sur le titre et la légende, car la couverture seule ne rattrape pas une légende qui omet deux soirées. Il faut recadrer les affiches et remonter la slide Edition avant toute publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mehdi-saidi",
+    "repond_a": "samuel-chaouch",
+    "argument": "Samuel a raison sur le délai de 10 jours, qui n'est pas documenté. Mais ce point ne se règle pas dans la légende : il faut une vérification des dernières apparitions de chaque soirée avant de republier. Pour les stories, je demande aussi que le tag @outcast_torino soit placé dans une liste propre, pas accroché à une ligne. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "maelys-garcia",
+    "repond_a": "dounia-esposito",
+    "argument": "Dounia pointe que Edition XXL et La Wave sont des noms peu évocateurs pour le test des 15 000. Je ne peux pas renommer des soirées officielles : on doit garder le nom tel que sur la fiche Shotgun. Par contre, on peut ajouter une phrase d'accroche qui décrit le genre et le lieu, sans inventer de style absent de la fiche. Je maintiens corriger pour le titre et les 2 soirées manquantes.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "adam-ricci",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux mélange deux sujets : les affiches tronquées sont un vrai problème, mais le bas de la couverture qui vire au brun relève du goût, pas d'une règle écrite. Je ne veux pas qu'on corrige la couleur sur un avis esthétique alors que la règle sur les affiches entières est claire. Je maintiens corriger, et je demande qu'on sépare les deux points dans la relecture.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dounia-esposito",
+    "repond_a": "quentin-rolland",
+    "argument": "Quentin a raison sur la promesse trompeuse du titre : « grosses dates » avec des billets à 7,99 € ne tient pas. Je nuance sur « amateur » : ce qui fait décrocher les jeunes, c'est l'écart entre le titre et la liste, pas le ton du post. La correction est donc la même : recadrer le titre, écrire les 5 soirées et ajouter le tag @outcast_torino.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "quentin-rolland",
+    "repond_a": "adam-ricci",
+    "argument": "Adam s'appuie sur le résultat « Les soirées à 10 € max » pour dire que l'audience répond à une promesse de prix. Les chiffres disent autre chose : 326 de portée et 1 enregistrement, et le post suivant à 285 de portée et 1 partage. Un angle prix ne suffit pas à faire tourner le post, il faut une accroche qui donne envie d'enregistrer. Je reste sur corriger, et je demande qu'on teste une accroche sur la vie réelle des soirées, pas seulement sur le prix.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "maelys-garcia",
+    "argument": "Maelys écrit que le reste tient et que les comptes sont bien tagués. Ce n'est vrai que pour le texte : la couverture est terne et boueuse dans sa moitié basse, et les affiches sont coupées, ce qui ne respecte pas la DA crème et corail. Je ne valide pas le reste tant que les visuels ne sont pas reprises. Je maintiens corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "noah-perrin",
+    "argument": "Noah a raison : la slide Edition très sombre fait tache dans la grille, et la règle de la DA demande crème et corail. Je me rallie sur ce point précis. Je maintiens que les affiches tronquées et le titre « grosses dates » doivent être corrigés avant toute publication. Vote corriger.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "samuel-chaouch",
+    "mehdi-saidi",
+    "maelys-garcia",
+    "adam-ricci",
+    "dounia-esposito",
+    "quentin-rolland"
+   ]
+  }
+ }
+]

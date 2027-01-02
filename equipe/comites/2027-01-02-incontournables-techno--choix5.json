@@ -1,0 +1,712 @@
+[
+ {
+  "post": {
+   "id": "incontournables-techno--choix5",
+   "titre": "3 soirées à ne pas rater",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Pas encore de plan pour samedi ? Enregistre ce post. Ton groupe te dira merci.\n- Soirées à Nice et Cannes du 3 au 13 janvier\n\n→ Dim 3 janv · Open Music Night · 10 Rue Teisseire, Cannes\n→ Sam 9 janv · Soirée du 9 Janvier – Frequences Sauvage · Bar Pub le Cirque, Nice · 18h00\nSamedi 9 janvier, ambiance festive. @barpublecirque\n→ Mer 13 janv · Les Plages Comedy Club · Le Dix-Huit, Nice · 20h00\n@ledixhuit_nice\n\nTu sors où du 3 au 13 janvier ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #nicenightlife #var #djset"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Hashtag #djset : le style « DJ set » n'apparaît dans aucune fiche (soirée 1 : styles_sur_la_fiche = musique seulement ; soirées 2 et 3 : aucun style). Un style absent de la fiche ne doit pas apparaître. ; Hashtag #var : Cannes et Nice sont dans les Alpes-Maritimes, pas dans le Var. Le post localise donc les soirées à tort dans le Var, ce qui n'est pas sourcé par les fiches (lieux : 10 Rue Teisseire, Cannes ; Bar Pub le Cirque, Nice ; Le Dix-Huit, Nice).",
+  "le": "2027-01-02T10:25:47.857Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Hashtag #djset : le style « DJ set » n'apparaît dans aucune fiche (soirée 1 : styles_sur_la_fiche = musique seulement ; soirées 2 et 3 : aucun style). Un style absent de la fiche ne doit pas apparaître.",
+    "Hashtag #var : Cannes et Nice sont dans les Alpes-Maritimes, pas dans le Var. Le post localise donc les soirées à tort dans le Var, ce qui n'est pas sourcé par les fiches (lieux : 10 Rue Teisseire, Cannes ; Bar Pub le Cirque, Nice ; Le Dix-Huit, Nice)."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit le hashtag #djset, un style absent de toutes les fiches (la fiche de l'Open Music Night ne mentionne que « musique », les deux autres soirées n'ont aucun style), ce qui enfreint la règle de non-invention des styles. Le hashtag #var localise les soirées dans le Var alors que Cannes et Nice sont dans les Alpes-Maritimes, lieu non sourcé par les fiches. Le visuel de la soirée 2 indique Le Cirque à Hyères alors que la fiche et la légende donnent Bar Pub le Cirque à Nice, et le nom diverge (FRÉQUENCES SAUVAGES sur l'affiche). Enfin, l'illustration de l'Open Music Night n'est pas une vraie affiche ou photo du sujet.",
+   "corrections": [
+    "Retirer le hashtag #djset de la légende, aucun style DJ n'est confirmé par une fiche.",
+    "Retirer le hashtag #var et ne localiser les soirées que par la ville indiquée sur leur fiche (Cannes pour l'Open Music Night, Nice pour les deux autres).",
+    "Ne publier la soirée 2 qu'après confirmation de la ville sur la fiche source et sur l'affiche officielle ; aligner le nom avec l'affiche officielle ou retirer la mention contredite.",
+    "Remplacer l'illustration de l'Open Music Night par une vraie affiche officielle ou une vraie photo du sujet.",
+    "Vérifier par une source lisible la date, l'heure et le lieu des soirées 2 et 3 (relecture en source illisible), et ne pas présenter comme sûrs des éléments non confirmés.",
+    "Ne rien écrire sur le genre de la soirée 3 (Les Plages Comedy Club) tant que la fiche ne le précise pas.",
+    "Assombrir moins la couverture : revenir à la DA crème, corail et vraies affiches du flux."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Motif bloquant : la légende contient le hashtag #djset, un style absent de toutes les fiches (Open Music Night ne porte que « musique », les deux autres soirées n'ont aucun style), ce qui enfreint la règle de non-invention des styles. Le hashtag #var localise à tort les soirées dans le Var alors que Cannes et Nice sont dans les Alpes-Maritimes. La rédaction en chef refuse, et le visuel de la soirée 2 indique Le Cirque à Hyères alors que la fiche et la légende donnent Bar Pub le Cirque à Nice, avec un nom qui diverge de l'affiche. Enfin, l'illustration de l'Open Music Night n'est pas une vraie affiche ni une vraie photo du sujet, ce que la DA du flux exige.",
+   "corrections": [
+    "Retirer le hashtag #djset de la légende : aucun style DJ n'est confirmé par une fiche.",
+    "Retirer le hashtag #var et ne localiser les soirées que par la ville indiquée sur leur fiche (Cannes pour l'Open Music Night, Nice pour les deux autres).",
+    "Ne publier la soirée 2 qu'après confirmation de la ville sur la fiche source et sur l'affiche officielle ; aligner le nom sur l'affiche officielle ou retirer la mention contredite.",
+    "Remplacer l'illustration de l'Open Music Night par une vraie affiche officielle ou une vraie photo du sujet.",
+    "Vérifier par une source lisible la date, l'heure et le lieu des soirées 2 et 3 (relecture en source illisible) et ne pas présenter comme sûrs les éléments non confirmés.",
+    "Ne rien écrire sur le genre de la soirée 3 (Les Plages Comedy Club) tant que la fiche ne le précise pas.",
+    "Éclaircir la couverture pour revenir à la DA crème, corail et vraies affiches du flux.",
+    "Ajouter l'heure et le prix de l'Open Music Night si la fiche source les fournit, sinon ne pas les inventer."
+   ]
+  },
+  "avis": [
+   {
+    "id": "sofiane-blanc",
+    "nom": "Sofiane Blanc",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Deux soirées sur trois (Frequences Sauvage et Les Plages Comedy Club) ont des sources illisibles : ni la date, ni l'heure, ni le lieu n'ont été confirmés par la relecture. Le post ne peut pas passer en l'état sans affiche officielle vérifiée pour chacune, sinon on touche à la règle « aucune information inventée ». Le fait que la relecture ne soit pas un motif de refus ne veut pas dire que c'est publiable tel quel.",
+     "Le test des 15 000 personnes échoue sur le titre de la soirée 2 : « Soirée du 9 Janvier – Frequences Sauvage » est un nom générique qui ne donne envie à personne et ne fait pas pro à côté de Shotgun ou Dice. Et « Les Plages Comedy Club » est un spectacle d'humour, pas une soirée musicale : le post parle de « soirées à ne pas rater » sans dire que l'une est du stand-up, ce qui trompe le lecteur.",
+     "Le hashtag #var est faux : Cannes et Nice sont dans les Alpes-Maritimes, pas dans le Var. Les résultats récents montrent aussi que cette variante commerciale performe mal en enregistrements (0 sur la plupart des posts), sauf quand le sujet est fort comme le Nouvel An. Un post de soirées génériques sans affiche forte ne va pas faire mieux."
+    ],
+    "risque": "Publier une soirée dont la source n'a pas été relue (soirée 2 et soirée 3) avec une affiche qui n'est pas la vraie : si la date, le lieu ou le style ne correspondent pas à la billetterie, on affiche une information fausse sur @teufy_official, et la crédibilité du compte en pâtit sur tout le flux.",
+    "amelioration": "Avant publication : 1) remplacer les visuels des soirées 2 et 3 par les affiches officielles réelles, et faire relire les deux sources à la main (date, heure, lieu) ; 2) remplacer « Soirée du 9 Janvier – Frequences Sauvage » par le nom officiel de la soirée et retirer le mot « club » de l'intitulé du comedy show, en précisant « humour » ; 3) enlever #var et garder #cotedazur #nicenightlife ; 4) garder les tags @barpublecirque et @ledixhuit_nice, déjà vérifiés ; 5) si une des trois soirées ne peut pas être confirmée, la sortir et faire un post à deux soirées plutôt que de bourrer le carrousel."
+   },
+   {
+    "id": "dylan-traore",
+    "nom": "Dylan Traoré",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le hashtag #djset introduit un style (DJ set) absent de la fiche : seule la mention « musique » figure sur la fiche de l'Open Music Night, et aucun style n'est annoncé pour les deux autres soirées. Ça contrevient directement à la règle « un style absent de la fiche ne doit pas apparaître ».",
+     "Les soirées du 9 janvier (Frequences Sauvage) et du 13 janvier (Les Plages Comedy Club) ont une relecture « source_illisible » sur la date, l'heure, le lieu et le prix. Le robot ne les a pas contredites, mais elles ne sont pas confirmées non plus. Le post promet une période, des lieux et des heures précis sur la base de pages que personne n'a pu lire.",
+     "Le post tient sa promesse de titre (3 soirées, période du 3 au 13 janvier) mais reste faible côté envie : l'Open Music Night n'a ni heure ni prix, et aucun visuel officiel n'est décrit pour les trois soirées. Au test des 15 000, ça fait sérieux mais pas désirable, et pour un carrousel « à ne pas rater » c'est un peu court."
+    ],
+    "risque": "Publier des dates, heures et lieux non confirmés sur trois soirées, avec un hashtag de style inventé : si une soirée est annulée ou a changé d'heure, le compte perd sa crédibilité auprès de la cible et la règle d'absence d'information inventée est enfreinte.",
+    "amelioration": "Retirer #djset, remplacer #var par #alpesmaritimes ou un tag neutre, et vérifier à la main (billetterie ou page officielle) la date, l'heure et le lieu des soirées du 9 et du 13 janvier avant publication, en mettant de vraies affiches officielles sur les diapos 2 à 4. Vérifier aussi que l'Open Music Night ou le 9 janvier ne figurent pas dans le post du 31 décembre (« Les premières soirées de 2027 ») pour respecter le délai de 10 jours entre deux passages."
+   },
+   {
+    "id": "laura-kaci",
+    "nom": "Laura Kaci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les hashtags #djset et #var inventent des informations : aucune fiche ne donne de style DJ (la seule indication est \"musique\" pour Open Music Night), et #var ne correspond pas à Nice ni à Cannes. Ça viole la règle d'absence d'information inventée.",
+     "Les soirées 2 et 3 ne passent pas le test des 15 000 : \"Soirée du 9 Janvier – Frequences Sauvage\" ressemble à un nom de bricolage, et \"Les Plages Comedy Club\" est un spectacle d'humour, pas une soirée, avec aucun style confirmé. Les deux relectures sont en source illisible, donc date, lieu et horaire ne sont pas vérifiés.",
+     "Le post promet des soirées \"à ne pas rater\" sans aucun prix ni heure pour la soirée 1, et sans argument concret. Sur le compte, les posts commerciaux de ce type font très peu d'enregistrements (0 sur la plupart), donc le titre doit accrocher par le fond."
+    ],
+    "risque": "Publier tel quel diffuse un style (#djset) et un département (#var) qui ne viennent d'aucune fiche, et présente comme confirmées deux soirées dont la date et le lieu n'ont pas été relus. Si une soirée change ou si un organisateur relève l'erreur, c'est la crédibilité du compte et la règle du directeur qui sont en jeu.",
+    "amelioration": "Retirer #djset et #var, garder #nicenightlife #cotedazur #TeufyParty. Pour la soirée 1, écrire seulement \"musique\" sans heure inventée. Pour les soirées 2 et 3, relancer la relecture ou les remplacer par des soirées dont la fiche est confirmée, et ne rien écrire de style. Ajouter une vraie affiche officielle par soirée, et un angle moins commercial dans le titre, par exemple \"Trois sorties du 3 au 13 janvier, sources vérifiées\"."
+   },
+   {
+    "id": "nassim-marchetti",
+    "nom": "Nassim Marchetti",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ajoute #djset alors qu'aucune des trois fiches ne mentionne un style DJ : Open Music Night n'a que « musique » et le Comedy Club est un spectacle d'humour. C'est un style inventé, ce que la règle du directeur interdit. #var est aussi faux pour des soirées à Nice et Cannes.",
+     "Les soirées 2 (Frequences Sauvage, samedi 9) et 3 (Les Plages Comedy Club, mercredi 13) ont une relecture « source_illisible » : dates, heures, lieux et prix ne sont ni confirmés ni contredits. Le post les présente pourtant comme des faits sûrs, et je ne publie pas ce qu'on ne peut pas vérifier.",
+     "Le titre « 3 soirées à ne pas rater » est une promesse que rien ne soutient (aucun prix, et un titre générique pour la soirée 2). Les posts « commercial » de la semaine tiennent mal leur promesse, et le Test des 15 000 personnes ne sera pas passé par une affiche de soirée sans identité."
+    ],
+    "risque": "Publier un #djset sur un spectacle d'humour et des infos non confirmées exposerait Teufy à une fausse information visible par des milliers de jeunes de la Côte d'Azur, avec un risque de réservations ratées et de crédibilité perdue face au reste de la grille.",
+    "amelioration": "Retirer #djset et #var (garder #cannes #nice #teufyparty), ne pas écrire de style pour les soirées où la fiche n'en donne pas, faire reconfirmer les soirées 2 et 3 par une source lisible (affiche officielle ou page de billetterie) ou les retirer, renommer le titre en quelque chose de vérifiable (« 3 sorties du 3 au 13 janvier »), et garder les tags vérifiés @barpublecirque et @ledixhuit_nice avec une vraie affiche en visuel."
+   },
+   {
+    "id": "arthur-guerin",
+    "nom": "Arthur Guerin",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le hashtag #djset annonce un style absent de toutes les fiches : l'Open Music Night ne porte que 'musique', et les deux autres soirees n'ont aucun style. La regle sur les styles est non negociable, donc ce tag ne passe pas.",
+     "Le hashtag #var est faux : Nice et Cannes sont dans les Alpes-Maritimes, pas dans le Var. Un post qui se trompe de departement fait amateur devant 15 000 jeunes de la Cote d'Azur.",
+     "Les soirees 2 et 3 ont une source illisible (protection anti-robot), donc rien n'est confirme. La relecture dit que ce n'est pas un motif de refus, mais je veux voir l'affiche officielle avant publication. Et la soiree 1 n'a ni heure ni prix : le post ne tient pas le test des 15 000 comme le ferait un Shotgun ou un Dice. Enfin, le format incontournables en commercial fait surtout des portees sous 400, sauf le Nouvel An : le post doit se demarquer, pas juste ajouter des dates."
+    ],
+    "risque": "Publier tel quel, c'est afficher un style (#djset) et un departement (#var) que les fiches ne confirment pas, et presenter comme verifiees des soirees dont la source n'a pas pu etre relue. Un tel post, repris par des comptes vérifiés tagués, peut vite se retourner contre Teufy.",
+    "amelioration": "Retirer #djset, remplacer #var par #alpesmaritimes, ajouter l'heure de l'Open Music Night seulement si la source la donne (sinon la laisser absente). Verifier a la main l'affiche officielle des soirees 2 et 3 avant publication et montrer la vraie affiche en visuel, jamais un nom seul. Remplacer le titre generique 'Soirée du 9 Janvier' par le nom officiel complet de la fiche."
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post tient la règle de base : les trois soirées, leurs dates et lieux viennent de la fiche, les comptes @barpublecirque et @ledixhuit_nice sont vérifiés et correctement tagués, et il n'y a ni faux compte à rebours ni alcool mis en avant.",
+     "La légende ajoute du contenu non sourcé : le hashtag #djset suggère un style (DJ set) qui n'apparaît sur aucune fiche, et #var est faux puisque Cannes est dans les Alpes-Maritimes. La règle sur les styles absents de la fiche est donc enfreinte, et la crédibilité d'une page qui se veut « pro » en pâtit.",
+     "Le test des 15 000 jeunes ne passe pas encore : Open Music Night n'a ni heure ni prix, Soirée du 9 Janvier - Frequences Sauvage est un titre générique sans identité, et deux fiches sur trois sont en source illisible. Un post qui aligne des infos incomplètes ne fait pas « Shotgun ou Dice »."
+    ],
+    "risque": "Publier tel quel expose Teufy à une accusation d'information inventée (style DJ set, mauvais département) sur un compte public, et une soirée dont la source n'a pas pu être relue peut être démentie le jour J, ce qui détruit la confiance de l'audience 17-30 ans.",
+    "amelioration": "Retirer #djset et #var, ne garder que les hashtags issus des fiches et de la ville (#cotedazur #nicenightlife), ajouter l'heure de Open Music Night si la source la donne sinon la présenter sans heure ni promesse, utiliser les vraies affiches officielles sur chaque diapo, et remplacer « Pas encore de plan pour samedi ? » par une formulation exacte (seule la soirée du samedi 9 janvier tombe ce jour-là)."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Incohérence de lieu sur la soirée du 9 janvier : la légende et la diapo annoncent Bar Pub le Cirque à Nice, alors que l'affiche officielle indique Le Cirque, Hyères. Une erreur de ville sur une soirée à réserver est un risque direct pour le public, et on ne peut pas publier avant d'avoir tranché sur la fiche source.",
+     "Les visuels ajoutent des informations absentes de la fiche : les noms Captain Herlock, Daemonkey, P'tit Elfe, Bundii et Plancton apparaissent sur l'affiche alors que le champ artistes est illisible, et le titre « Frequences Sauvage » est mal orthographié (affiche : « Fréquences Sauvages »). Le test des 15 000 personnes n'est pas passé sur la crédibilité de cette diapo.",
+     "La couverture est trop sombre pour la grille : fond brun-bordeaux, bas de page quasi noir, aucune crème ni corail dominant hors titres. Elle ne donne pas envie de sortir comme l'exige la DA du flux. Les vraies affiches et la lumière tiennent la tête, mais le rendu reste lourd. La légende pose aussi le hashtag #var alors que la sélection est Nice et Cannes, ce qui brouille la promesse du post."
+    ],
+    "risque": "Publier une soirée avec une mauvaise ville (Nice au lieu d'Hyères) et des artistes non vérifiés sur la fiche expose Teufy à des plaintes de public, à des signalements de l'organisateur et à une perte de crédibilité auprès des 17-30 ans de la Côte d'Azur.",
+    "amelioration": "Relire la source de la soirée du 9 janvier pour trancher la ville et le lieu, aligner légende et diapo sur la fiche, retirer les noms d'artistes non confirmés de l'affiche ou les remplacer par le titre réel, corriger l'orthographe en « Fréquences Sauvages », retirer #var, et refaire la couverture sur fond crème avec corail et les trois vraies affiches en lumière plutôt que sur fond sombre."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le lieu de la soirée Frequences Sauvage est faux ou incohérent : l'affiche indique Le Cirque à Hyères, alors que la légende et la diapo annoncent Bar Pub le Cirque à Nice, avec le compte @barpublecirque tagué. On publie une adresse contredite par l'affiche officielle, ce qui fait amateur et peut envoyer les gens au mauvais endroit.",
+     "La couverture est sombre, presque noir et rouge terne, alors que la DA du flux demande crème, corail et vraies affiches lumineuses. Dans la grille elle fait plus lourd que festif : elle ne donne pas envie de sortir. Les trois affiches sont bonnes, mais elles sont étouffées par le fond.",
+     "Le hashtag #djset et la mention de la nature de la soirée ne viennent d'aucune fiche (aucun style n'est confirmé pour la soirée du 9), ce qui viole la règle sur les styles inventés. Le nom aussi diverge : Frequences Sauvage dans la légende, FRÉQUENCES SAUVAGES sur l'affiche."
+    ],
+    "risque": "Publier une adresse contredite par l'affiche (Nice au lieu de Hyères) avec un compte tagué, sur une fiche dont la source est illisible : si la mauvaise ville circule, on perd la confiance des abonnés et on expose Teufy à une erreur vérifiable par tous. Le visuel Open Music Night est aussi une illustration générée et non une vraie photo, ce qui affaiblit la crédibilité du format.",
+    "amelioration": "Vérifier la ville avant publication : si c'est bien Hyères, corriger le lieu dans la légende et la diapo et retirer le tag @barpublecirque au profit du compte vérifié du lieu réel ; sinon retirer la soirée. Écrire le nom comme sur l'affiche (FRÉQUENCES SAUVAGES), supprimer #djset, et refaire la couverture en crème et corail avec les trois affiches lumineuses en pleine largeur pour qu'elle donne envie."
+   }
+  ],
+  "debat": [
+   {
+    "id": "sofiane-blanc",
+    "repond_a": "margaux-mendy",
+    "argument": "Je suis d'accord avec Margaux : si l'affiche indique Le Cirque à Hyères et que la légende écrit Bar Pub le Cirque à Nice, on ne sait pas où envoyer le public. Avec @barpublecirque tagué, l'erreur se voit tout de suite. Ce point seul suffit à bloquer la soirée 2 tant que la fiche n'est pas tranchée par une source lisible. Je maintiens corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dylan-traore",
+    "repond_a": "nassim-marchetti",
+    "argument": "Nassim a raison sur le #djset, et je le retire de ma liste de corrections. Mais il affirme que le Comedy Club est un spectacle d'humour : la fiche ne donne aucun style, et « club » fait partie du nom officiel. C'est une déduction, pas une information sourcée. Il faut donc ne rien écrire sur le genre de cette soirée plutôt que de le remplacer par une autre affirmation non vérifiée. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-kaci",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan a raison de dire que les soirées du 9 et du 13 ne sont pas confirmées. Je vais plus loin : sans heure ni prix pour la soirée 1, le post ne peut pas promettre « à ne pas rater » comme titre. Il faut soit enrichir chaque fiche avec une source lisible, soit réduire le post à ce qui est confirmé. Je passe de corriger à corriger, et je demande qu'on retire le hashtag #var avant tout autre test.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-marchetti",
+    "repond_a": "sofiane-blanc",
+    "argument": "Sofiane affirme que le Comedy Club est un spectacle d'humour, pas une soirée musicale. C'est une inférence tirée du nom, qui n'est écrit sur aucune fiche comme un style. Je suis d'accord que le post ne doit pas présenter la soirée comme une soirée musicale, mais il faut le dire sans inventer : la source ne dit pas de quel type de soirée il s'agit. Je garde corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "arthur-guerin",
+    "repond_a": "laura-kaci",
+    "argument": "Laura a raison sur la faiblesse des posts commerciaux du format incontournables, mais le vrai problème est l'absence de point de différence. Si le post se contente d'aligner trois dates, il ne se distingue pas. Je propose de retravailler la couverture avec la vraie affiche de la soirée la plus forte et de retirer #var avant toute republication. Je maintiens corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mia-hamdi",
+    "repond_a": "arthur-guerin",
+    "argument": "Arthur a raison sur #var, qui est faux puisque Nice et Cannes sont dans les Alpes-Maritimes. Je nuance sur la soirée 1 : la fiche dit qu'il n'y a pas d'heure, et il ne faut pas en inventer une pour faire plus pro. Le post doit rester honnête sur ce qui manque. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "mia-hamdi",
+    "argument": "Mia dit que les trois soirées respectent la règle de base, mais l'affiche officielle de la soirée 2 indique Hyères, et la légende écrit Nice. Donc la règle aucune information inventée n'est pas respectée sur ce point, et le nom Frequences Sauvage diverge aussi de l'affiche. Je maintiens corriger et je demande la vraie affiche avec la ville confirmée avant toute republication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "samy-garcia",
+    "argument": "Je suis d'accord avec Samy sur la couverture, qui est trop sombre pour une grille qui doit rester crème et corail. Je précise aussi que le visuel Open Music Night est une illustration générée et non une vraie photo, ce qui viole l'exigence de montrer le sujet en vrai. Il faut une affiche officielle pour chaque soirée. Je maintiens corriger.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "antoine-ouali",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "sofiane-blanc",
+    "dylan-traore",
+    "laura-kaci",
+    "nassim-marchetti",
+    "arthur-guerin",
+    "mia-hamdi"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-techno--choix5",
+   "titre": "3 soirées à ne pas rater",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Pas encore de plan pour dimanche ? Enregistre ce post. Ton groupe te dira merci.\n- Soirée à Cannes, dimanche 3 janvier\n\n→ Dim 3 janv · Open Music Night · 10 Rue Teisseire, Cannes\n\nTu sors où dimanche ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #nicenightlife"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre non tenu : le titre annonce « 3 soirées à ne pas rater » (et nb_soirees = 3), mais la légende ne présente que la soirée 1 (Open Music Night). Les soirées 2 (Soirée du 9 Janvier – Frequences Sauvage) et 3 (Les Plages Comedy Club) n'apparaissent nulle part dans le texte, ce qui contredit la promesse du titre. ; Soirée 1 (Open Music Night) : le hashtag #nicenightlife localise le post à Nice alors que la soirée de la légende et sa fiche sont à Cannes (10 Rue Teisseire, Cannes). La localisation doit correspondre à la ville de la fiche, comme demandé au tour précédent. ; Soirées 2 et 3 : la légende n'en parle pas, alors que le visuel (composition_images) annonce trois soirées. Le post ne tient donc pas ce que ses images montrent, et aucune information de ces deux fiches ne peut être vérifiée dans le texte publié.",
+  "le": "2027-01-02T10:25:47.857Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre non tenu : le titre annonce « 3 soirées à ne pas rater » (et nb_soirees = 3), mais la légende ne présente que la soirée 1 (Open Music Night). Les soirées 2 (Soirée du 9 Janvier – Frequences Sauvage) et 3 (Les Plages Comedy Club) n'apparaissent nulle part dans le texte, ce qui contredit la promesse du titre.",
+    "Soirée 1 (Open Music Night) : le hashtag #nicenightlife localise le post à Nice alors que la soirée de la légende et sa fiche sont à Cannes (10 Rue Teisseire, Cannes). La localisation doit correspondre à la ville de la fiche, comme demandé au tour précédent.",
+    "Soirées 2 et 3 : la légende n'en parle pas, alors que le visuel (composition_images) annonce trois soirées. Le post ne tient donc pas ce que ses images montrent, et aucune information de ces deux fiches ne peut être vérifiée dans le texte publié."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende actuelle ne tient pas la promesse du titre « 3 soirées à ne pas rater » (nb_soirees = 3) : elle ne présente que l'Open Music Night, alors que les visuels annoncent trois soirées. Elle écrit aussi un fait faux : le hashtag #nicenightlife localise le post à Nice, alors que la soirée et sa fiche sont à Cannes (10 Rue Teisseire). Les corrections précédentes sur #djset et #var ont bien été appliquées. Les soirées 2 et 3 n'ont pas à être retirées pour leur source illisible, mais le post doit être cohérent avec son titre et ses visuels.",
+   "corrections": [
+    "Remplacer le hashtag #nicenightlife par un hashtag qui correspond à Cannes (par exemple #cannes) ou le retirer, car la soirée est à Cannes d'après sa fiche.",
+    "Aligner le titre sur le contenu : soit retitrer le post pour une seule soirée confirmée (par exemple « Dimanche à Cannes : l'Open Music Night »), soit ajouter dans la légende les soirées 2 et 3 uniquement après confirmation de leur date, heure, lieu et ville sur une source lisible et sur l'affiche officielle.",
+    "Ne pas reprendre dans la légende la ville, le nom ou l'heure de la soirée 2 tant que l'affiche officielle n'a pas confirmé Nice ou Hyères et le nom exact (Frequences Sauvage ou Fréquences Sauvages).",
+    "Vérifier que les diapos correspondent au nombre de soirées annoncé dans le titre et la légende, et que chaque visuel utilise une vraie affiche officielle ou une vraie photo du sujet."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant : la legende actuelle contient un fait faux, le hashtag #nicenightlife localise le post a Nice alors que la soiree Open Music Night et sa fiche sont a Cannes (10 Rue Teisseire). Le titre « 3 soirees a ne pas rater » (nb_soirees = 3) n'est pas tenu : la legende ne presente que l'Open Music Night alors que les visuels annoncent trois soirees. La redaction en chef a egalement refuse le post. Les corrections sur #djset et #var ont bien ete appliquees, et l'absence de source lisible pour les soirees 2 et 3 n'est pas un motif de refus en soi.",
+   "corrections": [
+    "Remplacer le hashtag #nicenightlife par un hashtag qui correspond a Cannes (par exemple #cannes) ou le retirer, car la soiree est a Cannes d'apres sa fiche.",
+    "Aligner le titre sur le contenu : soit retitrer le post pour une seule soiree confirmee (par exemple « Dimanche a Cannes : l'Open Music Night »), soit ajouter dans la legende les soirees 2 et 3 uniquement apres confirmation de leur date, heure, lieu et ville sur une source lisible et sur l'affiche officielle.",
+    "Ne pas reprendre dans la legende la ville, le nom ou l'heure de la soiree 2 tant que l'affiche officielle n'a pas confirme Nice ou Hyeres et le nom exact (Frequences Sauvage ou Frequences Sauvages).",
+    "Verifier que les diapos correspondent au nombre de soirees annonce dans le titre et la legende, et que chaque visuel utilise une vraie affiche officielle ou une vraie photo du sujet."
+   ]
+  },
+  "avis": [
+   {
+    "id": "sofiane-blanc",
+    "nom": "Sofiane Blanc",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Deux soirées sur trois (Frequences Sauvage et Les Plages Comedy Club) ont des sources illisibles : ni la date, ni l'heure, ni le lieu n'ont été confirmés par la relecture. Le post ne peut pas passer en l'état sans affiche officielle vérifiée pour chacune, sinon on touche à la règle « aucune information inventée ». Le fait que la relecture ne soit pas un motif de refus ne veut pas dire que c'est publiable tel quel.",
+     "Le test des 15 000 personnes échoue sur le titre de la soirée 2 : « Soirée du 9 Janvier – Frequences Sauvage » est un nom générique qui ne donne envie à personne et ne fait pas pro à côté de Shotgun ou Dice. Et « Les Plages Comedy Club » est un spectacle d'humour, pas une soirée musicale : le post parle de « soirées à ne pas rater » sans dire que l'une est du stand-up, ce qui trompe le lecteur.",
+     "Le hashtag #var est faux : Cannes et Nice sont dans les Alpes-Maritimes, pas dans le Var. Les résultats récents montrent aussi que cette variante commerciale performe mal en enregistrements (0 sur la plupart des posts), sauf quand le sujet est fort comme le Nouvel An. Un post de soirées génériques sans affiche forte ne va pas faire mieux."
+    ],
+    "risque": "Publier une soirée dont la source n'a pas été relue (soirée 2 et soirée 3) avec une affiche qui n'est pas la vraie : si la date, le lieu ou le style ne correspondent pas à la billetterie, on affiche une information fausse sur @teufy_official, et la crédibilité du compte en pâtit sur tout le flux.",
+    "amelioration": "Avant publication : 1) remplacer les visuels des soirées 2 et 3 par les affiches officielles réelles, et faire relire les deux sources à la main (date, heure, lieu) ; 2) remplacer « Soirée du 9 Janvier – Frequences Sauvage » par le nom officiel de la soirée et retirer le mot « club » de l'intitulé du comedy show, en précisant « humour » ; 3) enlever #var et garder #cotedazur #nicenightlife ; 4) garder les tags @barpublecirque et @ledixhuit_nice, déjà vérifiés ; 5) si une des trois soirées ne peut pas être confirmée, la sortir et faire un post à deux soirées plutôt que de bourrer le carrousel."
+   },
+   {
+    "id": "dylan-traore",
+    "nom": "Dylan Traoré",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le hashtag #djset introduit un style (DJ set) absent de la fiche : seule la mention « musique » figure sur la fiche de l'Open Music Night, et aucun style n'est annoncé pour les deux autres soirées. Ça contrevient directement à la règle « un style absent de la fiche ne doit pas apparaître ».",
+     "Les soirées du 9 janvier (Frequences Sauvage) et du 13 janvier (Les Plages Comedy Club) ont une relecture « source_illisible » sur la date, l'heure, le lieu et le prix. Le robot ne les a pas contredites, mais elles ne sont pas confirmées non plus. Le post promet une période, des lieux et des heures précis sur la base de pages que personne n'a pu lire.",
+     "Le post tient sa promesse de titre (3 soirées, période du 3 au 13 janvier) mais reste faible côté envie : l'Open Music Night n'a ni heure ni prix, et aucun visuel officiel n'est décrit pour les trois soirées. Au test des 15 000, ça fait sérieux mais pas désirable, et pour un carrousel « à ne pas rater » c'est un peu court."
+    ],
+    "risque": "Publier des dates, heures et lieux non confirmés sur trois soirées, avec un hashtag de style inventé : si une soirée est annulée ou a changé d'heure, le compte perd sa crédibilité auprès de la cible et la règle d'absence d'information inventée est enfreinte.",
+    "amelioration": "Retirer #djset, remplacer #var par #alpesmaritimes ou un tag neutre, et vérifier à la main (billetterie ou page officielle) la date, l'heure et le lieu des soirées du 9 et du 13 janvier avant publication, en mettant de vraies affiches officielles sur les diapos 2 à 4. Vérifier aussi que l'Open Music Night ou le 9 janvier ne figurent pas dans le post du 31 décembre (« Les premières soirées de 2027 ») pour respecter le délai de 10 jours entre deux passages."
+   },
+   {
+    "id": "laura-kaci",
+    "nom": "Laura Kaci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les hashtags #djset et #var inventent des informations : aucune fiche ne donne de style DJ (la seule indication est \"musique\" pour Open Music Night), et #var ne correspond pas à Nice ni à Cannes. Ça viole la règle d'absence d'information inventée.",
+     "Les soirées 2 et 3 ne passent pas le test des 15 000 : \"Soirée du 9 Janvier – Frequences Sauvage\" ressemble à un nom de bricolage, et \"Les Plages Comedy Club\" est un spectacle d'humour, pas une soirée, avec aucun style confirmé. Les deux relectures sont en source illisible, donc date, lieu et horaire ne sont pas vérifiés.",
+     "Le post promet des soirées \"à ne pas rater\" sans aucun prix ni heure pour la soirée 1, et sans argument concret. Sur le compte, les posts commerciaux de ce type font très peu d'enregistrements (0 sur la plupart), donc le titre doit accrocher par le fond."
+    ],
+    "risque": "Publier tel quel diffuse un style (#djset) et un département (#var) qui ne viennent d'aucune fiche, et présente comme confirmées deux soirées dont la date et le lieu n'ont pas été relus. Si une soirée change ou si un organisateur relève l'erreur, c'est la crédibilité du compte et la règle du directeur qui sont en jeu.",
+    "amelioration": "Retirer #djset et #var, garder #nicenightlife #cotedazur #TeufyParty. Pour la soirée 1, écrire seulement \"musique\" sans heure inventée. Pour les soirées 2 et 3, relancer la relecture ou les remplacer par des soirées dont la fiche est confirmée, et ne rien écrire de style. Ajouter une vraie affiche officielle par soirée, et un angle moins commercial dans le titre, par exemple \"Trois sorties du 3 au 13 janvier, sources vérifiées\"."
+   },
+   {
+    "id": "nassim-marchetti",
+    "nom": "Nassim Marchetti",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ajoute #djset alors qu'aucune des trois fiches ne mentionne un style DJ : Open Music Night n'a que « musique » et le Comedy Club est un spectacle d'humour. C'est un style inventé, ce que la règle du directeur interdit. #var est aussi faux pour des soirées à Nice et Cannes.",
+     "Les soirées 2 (Frequences Sauvage, samedi 9) et 3 (Les Plages Comedy Club, mercredi 13) ont une relecture « source_illisible » : dates, heures, lieux et prix ne sont ni confirmés ni contredits. Le post les présente pourtant comme des faits sûrs, et je ne publie pas ce qu'on ne peut pas vérifier.",
+     "Le titre « 3 soirées à ne pas rater » est une promesse que rien ne soutient (aucun prix, et un titre générique pour la soirée 2). Les posts « commercial » de la semaine tiennent mal leur promesse, et le Test des 15 000 personnes ne sera pas passé par une affiche de soirée sans identité."
+    ],
+    "risque": "Publier un #djset sur un spectacle d'humour et des infos non confirmées exposerait Teufy à une fausse information visible par des milliers de jeunes de la Côte d'Azur, avec un risque de réservations ratées et de crédibilité perdue face au reste de la grille.",
+    "amelioration": "Retirer #djset et #var (garder #cannes #nice #teufyparty), ne pas écrire de style pour les soirées où la fiche n'en donne pas, faire reconfirmer les soirées 2 et 3 par une source lisible (affiche officielle ou page de billetterie) ou les retirer, renommer le titre en quelque chose de vérifiable (« 3 sorties du 3 au 13 janvier »), et garder les tags vérifiés @barpublecirque et @ledixhuit_nice avec une vraie affiche en visuel."
+   },
+   {
+    "id": "arthur-guerin",
+    "nom": "Arthur Guerin",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le hashtag #djset annonce un style absent de toutes les fiches : l'Open Music Night ne porte que 'musique', et les deux autres soirees n'ont aucun style. La regle sur les styles est non negociable, donc ce tag ne passe pas.",
+     "Le hashtag #var est faux : Nice et Cannes sont dans les Alpes-Maritimes, pas dans le Var. Un post qui se trompe de departement fait amateur devant 15 000 jeunes de la Cote d'Azur.",
+     "Les soirees 2 et 3 ont une source illisible (protection anti-robot), donc rien n'est confirme. La relecture dit que ce n'est pas un motif de refus, mais je veux voir l'affiche officielle avant publication. Et la soiree 1 n'a ni heure ni prix : le post ne tient pas le test des 15 000 comme le ferait un Shotgun ou un Dice. Enfin, le format incontournables en commercial fait surtout des portees sous 400, sauf le Nouvel An : le post doit se demarquer, pas juste ajouter des dates."
+    ],
+    "risque": "Publier tel quel, c'est afficher un style (#djset) et un departement (#var) que les fiches ne confirment pas, et presenter comme verifiees des soirees dont la source n'a pas pu etre relue. Un tel post, repris par des comptes vérifiés tagués, peut vite se retourner contre Teufy.",
+    "amelioration": "Retirer #djset, remplacer #var par #alpesmaritimes, ajouter l'heure de l'Open Music Night seulement si la source la donne (sinon la laisser absente). Verifier a la main l'affiche officielle des soirees 2 et 3 avant publication et montrer la vraie affiche en visuel, jamais un nom seul. Remplacer le titre generique 'Soirée du 9 Janvier' par le nom officiel complet de la fiche."
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post tient la règle de base : les trois soirées, leurs dates et lieux viennent de la fiche, les comptes @barpublecirque et @ledixhuit_nice sont vérifiés et correctement tagués, et il n'y a ni faux compte à rebours ni alcool mis en avant.",
+     "La légende ajoute du contenu non sourcé : le hashtag #djset suggère un style (DJ set) qui n'apparaît sur aucune fiche, et #var est faux puisque Cannes est dans les Alpes-Maritimes. La règle sur les styles absents de la fiche est donc enfreinte, et la crédibilité d'une page qui se veut « pro » en pâtit.",
+     "Le test des 15 000 jeunes ne passe pas encore : Open Music Night n'a ni heure ni prix, Soirée du 9 Janvier - Frequences Sauvage est un titre générique sans identité, et deux fiches sur trois sont en source illisible. Un post qui aligne des infos incomplètes ne fait pas « Shotgun ou Dice »."
+    ],
+    "risque": "Publier tel quel expose Teufy à une accusation d'information inventée (style DJ set, mauvais département) sur un compte public, et une soirée dont la source n'a pas pu être relue peut être démentie le jour J, ce qui détruit la confiance de l'audience 17-30 ans.",
+    "amelioration": "Retirer #djset et #var, ne garder que les hashtags issus des fiches et de la ville (#cotedazur #nicenightlife), ajouter l'heure de Open Music Night si la source la donne sinon la présenter sans heure ni promesse, utiliser les vraies affiches officielles sur chaque diapo, et remplacer « Pas encore de plan pour samedi ? » par une formulation exacte (seule la soirée du samedi 9 janvier tombe ce jour-là)."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Incohérence de lieu sur la soirée du 9 janvier : la légende et la diapo annoncent Bar Pub le Cirque à Nice, alors que l'affiche officielle indique Le Cirque, Hyères. Une erreur de ville sur une soirée à réserver est un risque direct pour le public, et on ne peut pas publier avant d'avoir tranché sur la fiche source.",
+     "Les visuels ajoutent des informations absentes de la fiche : les noms Captain Herlock, Daemonkey, P'tit Elfe, Bundii et Plancton apparaissent sur l'affiche alors que le champ artistes est illisible, et le titre « Frequences Sauvage » est mal orthographié (affiche : « Fréquences Sauvages »). Le test des 15 000 personnes n'est pas passé sur la crédibilité de cette diapo.",
+     "La couverture est trop sombre pour la grille : fond brun-bordeaux, bas de page quasi noir, aucune crème ni corail dominant hors titres. Elle ne donne pas envie de sortir comme l'exige la DA du flux. Les vraies affiches et la lumière tiennent la tête, mais le rendu reste lourd. La légende pose aussi le hashtag #var alors que la sélection est Nice et Cannes, ce qui brouille la promesse du post."
+    ],
+    "risque": "Publier une soirée avec une mauvaise ville (Nice au lieu d'Hyères) et des artistes non vérifiés sur la fiche expose Teufy à des plaintes de public, à des signalements de l'organisateur et à une perte de crédibilité auprès des 17-30 ans de la Côte d'Azur.",
+    "amelioration": "Relire la source de la soirée du 9 janvier pour trancher la ville et le lieu, aligner légende et diapo sur la fiche, retirer les noms d'artistes non confirmés de l'affiche ou les remplacer par le titre réel, corriger l'orthographe en « Fréquences Sauvages », retirer #var, et refaire la couverture sur fond crème avec corail et les trois vraies affiches en lumière plutôt que sur fond sombre."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le lieu de la soirée Frequences Sauvage est faux ou incohérent : l'affiche indique Le Cirque à Hyères, alors que la légende et la diapo annoncent Bar Pub le Cirque à Nice, avec le compte @barpublecirque tagué. On publie une adresse contredite par l'affiche officielle, ce qui fait amateur et peut envoyer les gens au mauvais endroit.",
+     "La couverture est sombre, presque noir et rouge terne, alors que la DA du flux demande crème, corail et vraies affiches lumineuses. Dans la grille elle fait plus lourd que festif : elle ne donne pas envie de sortir. Les trois affiches sont bonnes, mais elles sont étouffées par le fond.",
+     "Le hashtag #djset et la mention de la nature de la soirée ne viennent d'aucune fiche (aucun style n'est confirmé pour la soirée du 9), ce qui viole la règle sur les styles inventés. Le nom aussi diverge : Frequences Sauvage dans la légende, FRÉQUENCES SAUVAGES sur l'affiche."
+    ],
+    "risque": "Publier une adresse contredite par l'affiche (Nice au lieu de Hyères) avec un compte tagué, sur une fiche dont la source est illisible : si la mauvaise ville circule, on perd la confiance des abonnés et on expose Teufy à une erreur vérifiable par tous. Le visuel Open Music Night est aussi une illustration générée et non une vraie photo, ce qui affaiblit la crédibilité du format.",
+    "amelioration": "Vérifier la ville avant publication : si c'est bien Hyères, corriger le lieu dans la légende et la diapo et retirer le tag @barpublecirque au profit du compte vérifié du lieu réel ; sinon retirer la soirée. Écrire le nom comme sur l'affiche (FRÉQUENCES SAUVAGES), supprimer #djset, et refaire la couverture en crème et corail avec les trois affiches lumineuses en pleine largeur pour qu'elle donne envie."
+   }
+  ],
+  "debat": [
+   {
+    "id": "sofiane-blanc",
+    "repond_a": "margaux-mendy",
+    "argument": "Je suis d'accord avec Margaux : si l'affiche indique Le Cirque à Hyères et que la légende écrit Bar Pub le Cirque à Nice, on ne sait pas où envoyer le public. Avec @barpublecirque tagué, l'erreur se voit tout de suite. Ce point seul suffit à bloquer la soirée 2 tant que la fiche n'est pas tranchée par une source lisible. Je maintiens corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dylan-traore",
+    "repond_a": "nassim-marchetti",
+    "argument": "Nassim a raison sur le #djset, et je le retire de ma liste de corrections. Mais il affirme que le Comedy Club est un spectacle d'humour : la fiche ne donne aucun style, et « club » fait partie du nom officiel. C'est une déduction, pas une information sourcée. Il faut donc ne rien écrire sur le genre de cette soirée plutôt que de le remplacer par une autre affirmation non vérifiée. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-kaci",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan a raison de dire que les soirées du 9 et du 13 ne sont pas confirmées. Je vais plus loin : sans heure ni prix pour la soirée 1, le post ne peut pas promettre « à ne pas rater » comme titre. Il faut soit enrichir chaque fiche avec une source lisible, soit réduire le post à ce qui est confirmé. Je passe de corriger à corriger, et je demande qu'on retire le hashtag #var avant tout autre test.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-marchetti",
+    "repond_a": "sofiane-blanc",
+    "argument": "Sofiane affirme que le Comedy Club est un spectacle d'humour, pas une soirée musicale. C'est une inférence tirée du nom, qui n'est écrit sur aucune fiche comme un style. Je suis d'accord que le post ne doit pas présenter la soirée comme une soirée musicale, mais il faut le dire sans inventer : la source ne dit pas de quel type de soirée il s'agit. Je garde corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "arthur-guerin",
+    "repond_a": "laura-kaci",
+    "argument": "Laura a raison sur la faiblesse des posts commerciaux du format incontournables, mais le vrai problème est l'absence de point de différence. Si le post se contente d'aligner trois dates, il ne se distingue pas. Je propose de retravailler la couverture avec la vraie affiche de la soirée la plus forte et de retirer #var avant toute republication. Je maintiens corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mia-hamdi",
+    "repond_a": "arthur-guerin",
+    "argument": "Arthur a raison sur #var, qui est faux puisque Nice et Cannes sont dans les Alpes-Maritimes. Je nuance sur la soirée 1 : la fiche dit qu'il n'y a pas d'heure, et il ne faut pas en inventer une pour faire plus pro. Le post doit rester honnête sur ce qui manque. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "mia-hamdi",
+    "argument": "Mia dit que les trois soirées respectent la règle de base, mais l'affiche officielle de la soirée 2 indique Hyères, et la légende écrit Nice. Donc la règle aucune information inventée n'est pas respectée sur ce point, et le nom Frequences Sauvage diverge aussi de l'affiche. Je maintiens corriger et je demande la vraie affiche avec la ville confirmée avant toute republication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "samy-garcia",
+    "argument": "Je suis d'accord avec Samy sur la couverture, qui est trop sombre pour une grille qui doit rester crème et corail. Je précise aussi que le visuel Open Music Night est une illustration générée et non une vraie photo, ce qui viole l'exigence de montrer le sujet en vrai. Il faut une affiche officielle pour chaque soirée. Je maintiens corriger.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "sarah-ba",
+    "tom-bertrand",
+    "diego-colombo",
+    "justine-bertrand",
+    "lilou-mercier",
+    "nina-amrani"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-techno--choix5",
+   "titre": "3 soirées à ne pas rater",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Dimanche à Cannes : l'Open Music Night.\nPas encore de plan pour dimanche ? Enregistre ce post. Ton groupe te dira merci. Soirée à Cannes, dimanche 3 janvier. Dim 3 janv · Open Music Night · 10 Rue Teisseire, Cannes.\n\nTu sors où dimanche ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors. L'agenda complet, jour par jour : teufyparty.com #TeufyParty #cotedazur cannes"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre « 3 soirées à ne pas rater » non tenu : la légende ne présente que la soirée 1 (Open Music Night, dimanche 3 janvier, Cannes). Les soirées 2 (Frequences Sauvage, samedi 9 janvier) et 3 (Les Plages Comedy Club, mercredi 13 janvier) ne sont pas mentionnées dans la légende, alors que le titre et la composition (3 soirées) les annoncent. ; Correction demandée au tour précédent non appliquée : le titre n'est pas aligné sur le contenu. Il faut soit retitrer pour la seule soirée confirmée (par exemple « Dimanche à Cannes : l'Open Music Night »), soit ajouter les soirées 2 et 3 avec leurs faits exacts tirés de leurs fiches.",
+  "le": "2027-01-02T10:25:47.857Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre « 3 soirées à ne pas rater » non tenu : la légende ne présente que la soirée 1 (Open Music Night, dimanche 3 janvier, Cannes). Les soirées 2 (Frequences Sauvage, samedi 9 janvier) et 3 (Les Plages Comedy Club, mercredi 13 janvier) ne sont pas mentionnées dans la légende, alors que le titre et la composition (3 soirées) les annoncent.",
+    "Correction demandée au tour précédent non appliquée : le titre n'est pas aligné sur le contenu. Il faut soit retitrer pour la seule soirée confirmée (par exemple « Dimanche à Cannes : l'Open Music Night »), soit ajouter les soirées 2 et 3 avec leurs faits exacts tirés de leurs fiches."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne présente que la soirée 1 (Open Music Night, dimanche 3 janvier, 10 Rue Teisseire, Cannes) et chacun de ses faits correspond à la fiche source. Les hashtags #djset, #var et #nicenightlife ont disparu, et aucun style, prix ou heure non confirmé n'est écrit dans la légende. Le titre « 3 soirées à ne pas rater » ne tient pas la promesse du contenu, mais ce n'est pas un fait inexact écrit dans la légende. Les points restant concernent les visuels et la cohérence du titre, à corriger avant publication.",
+   "corrections": [
+    "Retitrer le post pour une seule soirée confirmée, par exemple « Dimanche à Cannes : l'Open Music Night », ou ajouter les soirées 2 et 3 uniquement après confirmation de leur date, heure, lieu et ville sur une source lisible et une affiche officielle.",
+    "Retirer ou remplacer les diapos des soirées 2 et 3 tant qu'elles ne sont pas confirmées : la ville (Nice ou Hyères) et le nom exact (Frequences Sauvage ou Fréquences Sauvages) sont contradictoires entre la fiche et l'affiche.",
+    "Retirer des visuels les noms d'artistes (Captain Herlock, Daemonkey, P'tit Elfe, Bundii, Plancton) : le champ artistes de la fiche est illisible et ces noms ne sont pas sourcés.",
+    "Remplacer l'illustration générée de l'Open Music Night par la vraie affiche officielle ou une vraie photo du sujet.",
+    "Éclaircir la couverture (crème et corail, vraies affiches) pour respecter la DA de la grille au lieu du fond brun-bordeaux quasi noir.",
+    "Retirer ou justifier l'emploi des tags @ du compte Instagram du lieu de la soirée 2 tant que son lieu n'est pas confirmé ; les comptes vérifiés restent taguables sur la soirée 1."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant : le titre « 3 soirées à ne pas rater » ne tient pas sa promesse. La légende ne présente qu'une soirée, alors que la règle du directeur exige que le post tienne la promesse de son titre. Les visuels de la soirée 2 posent aussi un problème de fait : ils annoncent des artistes (Captain Herlock, Daemonkey, P'tit Elfe, Bundii, Plancton) absents de la fiche, dont le champ artistes est illisible, et la ville Nice contredit l'affiche officielle qui indique Hyères. Le compte @barpublecirque tagué renforce cette erreur. La légende actuelle est exacte pour la soirée 1, mais le post complet ne peut pas partir en l'état. La décision de la rédaction en chef (valide) ne corrige pas ces points bloquants.",
+   "corrections": [
+    "Retitrer le post pour une seule soirée confirmée, par exemple « Dimanche à Cannes : l'Open Music Night », ou ajouter les soirées 2 et 3 uniquement après confirmation de leur date, heure, lieu et ville sur une source lisible et une affiche officielle.",
+    "Retirer les diapos de la soirée 2 tant que la ville (Nice ou Hyères) et le nom exact (Frequences Sauvage ou Fréquences Sauvages) ne sont pas confirmés par l'affiche officielle.",
+    "Retirer des visuels les noms d'artistes (Captain Herlock, Daemonkey, P'tit Elfe, Bundii, Plancton), non sourcés car le champ artistes de la fiche est illisible.",
+    "Remplacer l'illustration générée de l'Open Music Night par la vraie affiche officielle ou une vraie photo du sujet.",
+    "Éclaircir la couverture (crème et corail, vraies affiches) pour respecter la DA de la grille au lieu du fond brun-bordeaux quasi noir.",
+    "Retirer le tag @barpublecirque et toute mention du lieu de la soirée 2 tant que son lieu n'est pas confirmé ; les comptes vérifiés restent taguables sur les soirées confirmées."
+   ]
+  },
+  "avis": [
+   {
+    "id": "sofiane-blanc",
+    "nom": "Sofiane Blanc",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Deux soirées sur trois (Frequences Sauvage et Les Plages Comedy Club) ont des sources illisibles : ni la date, ni l'heure, ni le lieu n'ont été confirmés par la relecture. Le post ne peut pas passer en l'état sans affiche officielle vérifiée pour chacune, sinon on touche à la règle « aucune information inventée ». Le fait que la relecture ne soit pas un motif de refus ne veut pas dire que c'est publiable tel quel.",
+     "Le test des 15 000 personnes échoue sur le titre de la soirée 2 : « Soirée du 9 Janvier – Frequences Sauvage » est un nom générique qui ne donne envie à personne et ne fait pas pro à côté de Shotgun ou Dice. Et « Les Plages Comedy Club » est un spectacle d'humour, pas une soirée musicale : le post parle de « soirées à ne pas rater » sans dire que l'une est du stand-up, ce qui trompe le lecteur.",
+     "Le hashtag #var est faux : Cannes et Nice sont dans les Alpes-Maritimes, pas dans le Var. Les résultats récents montrent aussi que cette variante commerciale performe mal en enregistrements (0 sur la plupart des posts), sauf quand le sujet est fort comme le Nouvel An. Un post de soirées génériques sans affiche forte ne va pas faire mieux."
+    ],
+    "risque": "Publier une soirée dont la source n'a pas été relue (soirée 2 et soirée 3) avec une affiche qui n'est pas la vraie : si la date, le lieu ou le style ne correspondent pas à la billetterie, on affiche une information fausse sur @teufy_official, et la crédibilité du compte en pâtit sur tout le flux.",
+    "amelioration": "Avant publication : 1) remplacer les visuels des soirées 2 et 3 par les affiches officielles réelles, et faire relire les deux sources à la main (date, heure, lieu) ; 2) remplacer « Soirée du 9 Janvier – Frequences Sauvage » par le nom officiel de la soirée et retirer le mot « club » de l'intitulé du comedy show, en précisant « humour » ; 3) enlever #var et garder #cotedazur #nicenightlife ; 4) garder les tags @barpublecirque et @ledixhuit_nice, déjà vérifiés ; 5) si une des trois soirées ne peut pas être confirmée, la sortir et faire un post à deux soirées plutôt que de bourrer le carrousel."
+   },
+   {
+    "id": "dylan-traore",
+    "nom": "Dylan Traoré",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le hashtag #djset introduit un style (DJ set) absent de la fiche : seule la mention « musique » figure sur la fiche de l'Open Music Night, et aucun style n'est annoncé pour les deux autres soirées. Ça contrevient directement à la règle « un style absent de la fiche ne doit pas apparaître ».",
+     "Les soirées du 9 janvier (Frequences Sauvage) et du 13 janvier (Les Plages Comedy Club) ont une relecture « source_illisible » sur la date, l'heure, le lieu et le prix. Le robot ne les a pas contredites, mais elles ne sont pas confirmées non plus. Le post promet une période, des lieux et des heures précis sur la base de pages que personne n'a pu lire.",
+     "Le post tient sa promesse de titre (3 soirées, période du 3 au 13 janvier) mais reste faible côté envie : l'Open Music Night n'a ni heure ni prix, et aucun visuel officiel n'est décrit pour les trois soirées. Au test des 15 000, ça fait sérieux mais pas désirable, et pour un carrousel « à ne pas rater » c'est un peu court."
+    ],
+    "risque": "Publier des dates, heures et lieux non confirmés sur trois soirées, avec un hashtag de style inventé : si une soirée est annulée ou a changé d'heure, le compte perd sa crédibilité auprès de la cible et la règle d'absence d'information inventée est enfreinte.",
+    "amelioration": "Retirer #djset, remplacer #var par #alpesmaritimes ou un tag neutre, et vérifier à la main (billetterie ou page officielle) la date, l'heure et le lieu des soirées du 9 et du 13 janvier avant publication, en mettant de vraies affiches officielles sur les diapos 2 à 4. Vérifier aussi que l'Open Music Night ou le 9 janvier ne figurent pas dans le post du 31 décembre (« Les premières soirées de 2027 ») pour respecter le délai de 10 jours entre deux passages."
+   },
+   {
+    "id": "laura-kaci",
+    "nom": "Laura Kaci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les hashtags #djset et #var inventent des informations : aucune fiche ne donne de style DJ (la seule indication est \"musique\" pour Open Music Night), et #var ne correspond pas à Nice ni à Cannes. Ça viole la règle d'absence d'information inventée.",
+     "Les soirées 2 et 3 ne passent pas le test des 15 000 : \"Soirée du 9 Janvier – Frequences Sauvage\" ressemble à un nom de bricolage, et \"Les Plages Comedy Club\" est un spectacle d'humour, pas une soirée, avec aucun style confirmé. Les deux relectures sont en source illisible, donc date, lieu et horaire ne sont pas vérifiés.",
+     "Le post promet des soirées \"à ne pas rater\" sans aucun prix ni heure pour la soirée 1, et sans argument concret. Sur le compte, les posts commerciaux de ce type font très peu d'enregistrements (0 sur la plupart), donc le titre doit accrocher par le fond."
+    ],
+    "risque": "Publier tel quel diffuse un style (#djset) et un département (#var) qui ne viennent d'aucune fiche, et présente comme confirmées deux soirées dont la date et le lieu n'ont pas été relus. Si une soirée change ou si un organisateur relève l'erreur, c'est la crédibilité du compte et la règle du directeur qui sont en jeu.",
+    "amelioration": "Retirer #djset et #var, garder #nicenightlife #cotedazur #TeufyParty. Pour la soirée 1, écrire seulement \"musique\" sans heure inventée. Pour les soirées 2 et 3, relancer la relecture ou les remplacer par des soirées dont la fiche est confirmée, et ne rien écrire de style. Ajouter une vraie affiche officielle par soirée, et un angle moins commercial dans le titre, par exemple \"Trois sorties du 3 au 13 janvier, sources vérifiées\"."
+   },
+   {
+    "id": "nassim-marchetti",
+    "nom": "Nassim Marchetti",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende ajoute #djset alors qu'aucune des trois fiches ne mentionne un style DJ : Open Music Night n'a que « musique » et le Comedy Club est un spectacle d'humour. C'est un style inventé, ce que la règle du directeur interdit. #var est aussi faux pour des soirées à Nice et Cannes.",
+     "Les soirées 2 (Frequences Sauvage, samedi 9) et 3 (Les Plages Comedy Club, mercredi 13) ont une relecture « source_illisible » : dates, heures, lieux et prix ne sont ni confirmés ni contredits. Le post les présente pourtant comme des faits sûrs, et je ne publie pas ce qu'on ne peut pas vérifier.",
+     "Le titre « 3 soirées à ne pas rater » est une promesse que rien ne soutient (aucun prix, et un titre générique pour la soirée 2). Les posts « commercial » de la semaine tiennent mal leur promesse, et le Test des 15 000 personnes ne sera pas passé par une affiche de soirée sans identité."
+    ],
+    "risque": "Publier un #djset sur un spectacle d'humour et des infos non confirmées exposerait Teufy à une fausse information visible par des milliers de jeunes de la Côte d'Azur, avec un risque de réservations ratées et de crédibilité perdue face au reste de la grille.",
+    "amelioration": "Retirer #djset et #var (garder #cannes #nice #teufyparty), ne pas écrire de style pour les soirées où la fiche n'en donne pas, faire reconfirmer les soirées 2 et 3 par une source lisible (affiche officielle ou page de billetterie) ou les retirer, renommer le titre en quelque chose de vérifiable (« 3 sorties du 3 au 13 janvier »), et garder les tags vérifiés @barpublecirque et @ledixhuit_nice avec une vraie affiche en visuel."
+   },
+   {
+    "id": "arthur-guerin",
+    "nom": "Arthur Guerin",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le hashtag #djset annonce un style absent de toutes les fiches : l'Open Music Night ne porte que 'musique', et les deux autres soirees n'ont aucun style. La regle sur les styles est non negociable, donc ce tag ne passe pas.",
+     "Le hashtag #var est faux : Nice et Cannes sont dans les Alpes-Maritimes, pas dans le Var. Un post qui se trompe de departement fait amateur devant 15 000 jeunes de la Cote d'Azur.",
+     "Les soirees 2 et 3 ont une source illisible (protection anti-robot), donc rien n'est confirme. La relecture dit que ce n'est pas un motif de refus, mais je veux voir l'affiche officielle avant publication. Et la soiree 1 n'a ni heure ni prix : le post ne tient pas le test des 15 000 comme le ferait un Shotgun ou un Dice. Enfin, le format incontournables en commercial fait surtout des portees sous 400, sauf le Nouvel An : le post doit se demarquer, pas juste ajouter des dates."
+    ],
+    "risque": "Publier tel quel, c'est afficher un style (#djset) et un departement (#var) que les fiches ne confirment pas, et presenter comme verifiees des soirees dont la source n'a pas pu etre relue. Un tel post, repris par des comptes vérifiés tagués, peut vite se retourner contre Teufy.",
+    "amelioration": "Retirer #djset, remplacer #var par #alpesmaritimes, ajouter l'heure de l'Open Music Night seulement si la source la donne (sinon la laisser absente). Verifier a la main l'affiche officielle des soirees 2 et 3 avant publication et montrer la vraie affiche en visuel, jamais un nom seul. Remplacer le titre generique 'Soirée du 9 Janvier' par le nom officiel complet de la fiche."
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post tient la règle de base : les trois soirées, leurs dates et lieux viennent de la fiche, les comptes @barpublecirque et @ledixhuit_nice sont vérifiés et correctement tagués, et il n'y a ni faux compte à rebours ni alcool mis en avant.",
+     "La légende ajoute du contenu non sourcé : le hashtag #djset suggère un style (DJ set) qui n'apparaît sur aucune fiche, et #var est faux puisque Cannes est dans les Alpes-Maritimes. La règle sur les styles absents de la fiche est donc enfreinte, et la crédibilité d'une page qui se veut « pro » en pâtit.",
+     "Le test des 15 000 jeunes ne passe pas encore : Open Music Night n'a ni heure ni prix, Soirée du 9 Janvier - Frequences Sauvage est un titre générique sans identité, et deux fiches sur trois sont en source illisible. Un post qui aligne des infos incomplètes ne fait pas « Shotgun ou Dice »."
+    ],
+    "risque": "Publier tel quel expose Teufy à une accusation d'information inventée (style DJ set, mauvais département) sur un compte public, et une soirée dont la source n'a pas pu être relue peut être démentie le jour J, ce qui détruit la confiance de l'audience 17-30 ans.",
+    "amelioration": "Retirer #djset et #var, ne garder que les hashtags issus des fiches et de la ville (#cotedazur #nicenightlife), ajouter l'heure de Open Music Night si la source la donne sinon la présenter sans heure ni promesse, utiliser les vraies affiches officielles sur chaque diapo, et remplacer « Pas encore de plan pour samedi ? » par une formulation exacte (seule la soirée du samedi 9 janvier tombe ce jour-là)."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Incohérence de lieu sur la soirée du 9 janvier : la légende et la diapo annoncent Bar Pub le Cirque à Nice, alors que l'affiche officielle indique Le Cirque, Hyères. Une erreur de ville sur une soirée à réserver est un risque direct pour le public, et on ne peut pas publier avant d'avoir tranché sur la fiche source.",
+     "Les visuels ajoutent des informations absentes de la fiche : les noms Captain Herlock, Daemonkey, P'tit Elfe, Bundii et Plancton apparaissent sur l'affiche alors que le champ artistes est illisible, et le titre « Frequences Sauvage » est mal orthographié (affiche : « Fréquences Sauvages »). Le test des 15 000 personnes n'est pas passé sur la crédibilité de cette diapo.",
+     "La couverture est trop sombre pour la grille : fond brun-bordeaux, bas de page quasi noir, aucune crème ni corail dominant hors titres. Elle ne donne pas envie de sortir comme l'exige la DA du flux. Les vraies affiches et la lumière tiennent la tête, mais le rendu reste lourd. La légende pose aussi le hashtag #var alors que la sélection est Nice et Cannes, ce qui brouille la promesse du post."
+    ],
+    "risque": "Publier une soirée avec une mauvaise ville (Nice au lieu d'Hyères) et des artistes non vérifiés sur la fiche expose Teufy à des plaintes de public, à des signalements de l'organisateur et à une perte de crédibilité auprès des 17-30 ans de la Côte d'Azur.",
+    "amelioration": "Relire la source de la soirée du 9 janvier pour trancher la ville et le lieu, aligner légende et diapo sur la fiche, retirer les noms d'artistes non confirmés de l'affiche ou les remplacer par le titre réel, corriger l'orthographe en « Fréquences Sauvages », retirer #var, et refaire la couverture sur fond crème avec corail et les trois vraies affiches en lumière plutôt que sur fond sombre."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le lieu de la soirée Frequences Sauvage est faux ou incohérent : l'affiche indique Le Cirque à Hyères, alors que la légende et la diapo annoncent Bar Pub le Cirque à Nice, avec le compte @barpublecirque tagué. On publie une adresse contredite par l'affiche officielle, ce qui fait amateur et peut envoyer les gens au mauvais endroit.",
+     "La couverture est sombre, presque noir et rouge terne, alors que la DA du flux demande crème, corail et vraies affiches lumineuses. Dans la grille elle fait plus lourd que festif : elle ne donne pas envie de sortir. Les trois affiches sont bonnes, mais elles sont étouffées par le fond.",
+     "Le hashtag #djset et la mention de la nature de la soirée ne viennent d'aucune fiche (aucun style n'est confirmé pour la soirée du 9), ce qui viole la règle sur les styles inventés. Le nom aussi diverge : Frequences Sauvage dans la légende, FRÉQUENCES SAUVAGES sur l'affiche."
+    ],
+    "risque": "Publier une adresse contredite par l'affiche (Nice au lieu de Hyères) avec un compte tagué, sur une fiche dont la source est illisible : si la mauvaise ville circule, on perd la confiance des abonnés et on expose Teufy à une erreur vérifiable par tous. Le visuel Open Music Night est aussi une illustration générée et non une vraie photo, ce qui affaiblit la crédibilité du format.",
+    "amelioration": "Vérifier la ville avant publication : si c'est bien Hyères, corriger le lieu dans la légende et la diapo et retirer le tag @barpublecirque au profit du compte vérifié du lieu réel ; sinon retirer la soirée. Écrire le nom comme sur l'affiche (FRÉQUENCES SAUVAGES), supprimer #djset, et refaire la couverture en crème et corail avec les trois affiches lumineuses en pleine largeur pour qu'elle donne envie."
+   }
+  ],
+  "debat": [
+   {
+    "id": "sofiane-blanc",
+    "repond_a": "margaux-mendy",
+    "argument": "Je suis d'accord avec Margaux : si l'affiche indique Le Cirque à Hyères et que la légende écrit Bar Pub le Cirque à Nice, on ne sait pas où envoyer le public. Avec @barpublecirque tagué, l'erreur se voit tout de suite. Ce point seul suffit à bloquer la soirée 2 tant que la fiche n'est pas tranchée par une source lisible. Je maintiens corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dylan-traore",
+    "repond_a": "nassim-marchetti",
+    "argument": "Nassim a raison sur le #djset, et je le retire de ma liste de corrections. Mais il affirme que le Comedy Club est un spectacle d'humour : la fiche ne donne aucun style, et « club » fait partie du nom officiel. C'est une déduction, pas une information sourcée. Il faut donc ne rien écrire sur le genre de cette soirée plutôt que de le remplacer par une autre affirmation non vérifiée. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-kaci",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan a raison de dire que les soirées du 9 et du 13 ne sont pas confirmées. Je vais plus loin : sans heure ni prix pour la soirée 1, le post ne peut pas promettre « à ne pas rater » comme titre. Il faut soit enrichir chaque fiche avec une source lisible, soit réduire le post à ce qui est confirmé. Je passe de corriger à corriger, et je demande qu'on retire le hashtag #var avant tout autre test.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-marchetti",
+    "repond_a": "sofiane-blanc",
+    "argument": "Sofiane affirme que le Comedy Club est un spectacle d'humour, pas une soirée musicale. C'est une inférence tirée du nom, qui n'est écrit sur aucune fiche comme un style. Je suis d'accord que le post ne doit pas présenter la soirée comme une soirée musicale, mais il faut le dire sans inventer : la source ne dit pas de quel type de soirée il s'agit. Je garde corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "arthur-guerin",
+    "repond_a": "laura-kaci",
+    "argument": "Laura a raison sur la faiblesse des posts commerciaux du format incontournables, mais le vrai problème est l'absence de point de différence. Si le post se contente d'aligner trois dates, il ne se distingue pas. Je propose de retravailler la couverture avec la vraie affiche de la soirée la plus forte et de retirer #var avant toute republication. Je maintiens corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mia-hamdi",
+    "repond_a": "arthur-guerin",
+    "argument": "Arthur a raison sur #var, qui est faux puisque Nice et Cannes sont dans les Alpes-Maritimes. Je nuance sur la soirée 1 : la fiche dit qu'il n'y a pas d'heure, et il ne faut pas en inventer une pour faire plus pro. Le post doit rester honnête sur ce qui manque. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "mia-hamdi",
+    "argument": "Mia dit que les trois soirées respectent la règle de base, mais l'affiche officielle de la soirée 2 indique Hyères, et la légende écrit Nice. Donc la règle aucune information inventée n'est pas respectée sur ce point, et le nom Frequences Sauvage diverge aussi de l'affiche. Je maintiens corriger et je demande la vraie affiche avec la ville confirmée avant toute republication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "samy-garcia",
+    "argument": "Je suis d'accord avec Samy sur la couverture, qui est trop sombre pour une grille qui doit rester crème et corail. Je précise aussi que le visuel Open Music Night est une illustration générée et non une vraie photo, ce qui viole l'exigence de montrer le sujet en vrai. Il faut une affiche officielle pour chaque soirée. Je maintiens corriger.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "lou-ndiaye",
+    "emma-pereira",
+    "lilou-ba",
+    "enzo-conti",
+    "clara-cohen",
+    "valentin-esposito"
+   ]
+  }
+ }
+]

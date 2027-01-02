@@ -7,6 +7,120 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Xceed",
+      "name": "Le.crimee Showcase",
+      "start": "2027-01-02T22:59:00.000Z",
+      "venue": "High Club",
+      "city": "Nice",
+      "address": "",
+      "url": "https://xceed.me/fr/nice/event/le-crime-tickets-high-club--149020",
+      "image": "https://images.xceed.me/events/banners/le-crime-tickets-high-club-nice-xceed-square-8987.png?w=1920&h=1440&ar=4:3&fm=auto",
+      "price": 20,
+      "tags": [
+        "hip-hop",
+        "urbain",
+        "clubbing",
+        "reggaeton",
+        "Rap",
+        "Trap",
+        "Hip-Hop",
+        "Clubbing",
+        "techno",
+        "house",
+        "electro"
+      ],
+      "description": "Le High Club remet les compteurs à zéro dès le premier samedi de l'année avec la soirée clubbing Le Crime. Les DJs résidents prennent les commandes des deux salles pour diffuser du gros son hip-hop, urbain et reggaeton de 23h59 à 06h00. Le spot incontournable de la Promenade des Anglais pour prolonger l'énergie du réveillon. Préventes disponibles à partir de 20 euros, réservé aux majeurs.",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.75,
+      "buzz_raison": "Premier grand samedi soir de l'année 2027 dans le plus gros club niçois.",
+      "accroche": "La soirée à thème Le Crime pour enflammer le premier gros samedi de 2027 au High Club.",
+      "instagram": [
+        "highclubnice"
+      ],
+      "age_min": 18,
+      "offres": [
+        {
+          "plateforme": "xceed.me",
+          "url": "https://xceed.me/fr/nice/event/le-crime-tickets-high-club--149020",
+          "prix": 20
+        }
+      ],
+      "images_autres": [
+        "https://images.xceed.me/events/banners/le-crime-tickets-high-club-nice-xceed-square-8987.png"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://xceed.me/fr/nice/event/le-crime-tickets-high-club--149020",
+      "lien_verifie": "https://xceed.me/fr/nice/event/le-crime-tickets-high-club--149020",
+      "texte_source": "😲 Samedi 02 janvier au High, le.crimee en showcase 🤩\n\n✔️ Tickets en ligne => lien en bio",
+      "par_le_lieu": true,
+      "sources_sites": [
+        "Xceed",
+        "Instagram (highclubnice)",
+        "instagram.com"
+      ],
+      "via_veille": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram (movida_nice)",
+      "name": "Movida Night",
+      "start": "2027-01-02T20:00:00.000Z",
+      "venue": "41 Quai des États‑Unis",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhqHOffovyd/",
+      "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/985232941_18510868687098793_695012336588965140_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DE1olF9NLmgQ7kNvwE-sePh&_nc_oc=Adovb_74F2S0rJGeCcOdl2lVUo779llGQvp5VdaSslYB8-z12MdaIv_ekXwT41hyFGw&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vndqAw0FD1AgYj8jtVoRmQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYnmZ_19Cy2slBVcp-smknTMKzDL6ZGl3-_2FoJxMyipg&oe=6B3E88AA",
+      "price": null,
+      "tags": [
+        "techno",
+        "house",
+        "electro"
+      ],
+      "description": "Le Movida Nice lance son line‑up de janvier avec des DJ sets chaque soir, de 21 h à 2 h (dimanche dès 16 h). Situé au 41 Quai des États‑Unis, le club propose une programmation éclectique mêlant techno, house et électro, idéale pour les noctambules de 17‑30 ans. Réserve ta table au +33 4 93 80 48 04 ou en DM, et prépare‑toi à danser jusqu’au petit matin.",
+      "public_cible": 0.85,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "Annonce officielle du line‑up avec 11690 abonnés, bonne visibilité.",
+      "accroche": "Line‑up de janvier au Movida Nice, DJ sets chaque soir !",
+      "instagram": [
+        "movida_nice"
+      ],
+      "texte_source": "HAPPY NEW YEAR EVERYONE ✨\nOUR JANUARY LINE-UP IS OUT! \n\nLIVE DJ SET\n• MONDAY TO SATURDAY | 9PM-2AM\n• SUNDAY | 4PM-2AM \n\nRESERVATIONS: +33 4 93 80 48 04 OR VIA DM\n📍41 QUAI DES ÉTATS-UNIS, NICE",
+      "par_le_lieu": true,
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram (barracuda.cannes)",
+      "name": "Barracuda Happy Hour",
+      "start": "2027-01-02T19:00:00.000Z",
+      "venue": "9 Rue du Batéguier - Carré d’Or",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhqZVEOj5iU/",
+      "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/966535063_17969434383250848_6794451188462447986_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0t9d3M7A1mAQ7kNvwH5h_Vk&_nc_oc=Ado6TIFdqdMlhyYUvd3hmx9BkTf_CXr9aGbwJMPruRH_6bA_PW5QeXQcBK5DOsvZ_yU&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-Li-U_oMEC26l8z-4VRWBA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZfnRjickXlJraGJw-WXjkkMrm3u5VlS2mPKY76C43Vtw&oe=6B3EB70F",
+      "price": 0,
+      "tags": [
+        "hip‑hop",
+        "R&B",
+        "afro"
+      ],
+      "description": "Le Barracuda à Cannes te propose un happy hour de 20 h à 22 h le 2 janvier. Profite de cocktails à prix doux, d’une ambiance festive entre hip‑hop, R&B et afro, et d’un décor de navire pour bien commencer l’année. Entrée gratuite, mais l’abus d’alcool est à consommer avec modération.",
+      "public_cible": 0.8,
+      "confiance": 0.7,
+      "buzz": 0.4,
+      "buzz_raison": "Post de petite portée (6 likes) mais première soirée de l'année, ciblant les jeunes.",
+      "accroche": "Happy hour 20h‑22h au Barracuda, ambiance rhum et vibes !",
+      "instagram": [
+        "barracuda.cannes"
+      ],
+      "texte_source": "Matelots, on vous souhaite une merveilleuse année 2027 !!\nNous on ne voit que de bonnes résolutions sur ce post, et vous ? 😉\n\nOn vous souhaite que cette nouvelle année soit bien arrosée, remplie de fête, de rhum, d’amour et de soirées au Barracuda ❤️‍🔥\n\nReposez-vous bien après ce jour de l’an de folie, on se retrouve demain à bord du navire !\n\n——\n🍹 Happy Hour 20h - 22h\n📍 9 Rue du Batéguier - Carré d’Or à Cannes\n\nL’abus d’alcool est dangereux pour la santé. A consommer avec modération.\n\n#2027 #barracuda #rhumerie #rhum #cannes",
+      "par_le_lieu": true,
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "Instagram @honeyclubjuanlespins",
       "name": "SHATTA PARADISE – HONEY CLUB",
       "start": "2027-01-02T22:59:00.000Z",
@@ -1727,51 +1841,6 @@
       "offres_verifiees": [
         "https://www.fnacspectacles.com/event/so-floyd-the-pink-floyd-tribute-palais-nikaia-nice-19607514/"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "Xceed",
-      "name": "LE CRIME TICKETS HIGH CLUB",
-      "start": "2027-01-02T22:59:00.000Z",
-      "venue": "High Club",
-      "city": "Nice",
-      "address": "",
-      "url": "https://xceed.me/fr/nice/event/le-crime-tickets-high-club--149020",
-      "image": "https://images.xceed.me/events/banners/le-crime-tickets-high-club-nice-xceed-square-8987.png?w=1920&h=1440&ar=4:3&fm=auto",
-      "price": 20,
-      "tags": [
-        "hip-hop",
-        "urbain",
-        "clubbing",
-        "reggaeton",
-        "Rap",
-        "Trap",
-        "Hip-Hop",
-        "Clubbing"
-      ],
-      "description": "Le High Club remet les compteurs à zéro dès le premier samedi de l'année avec la soirée clubbing Le Crime. Les DJs résidents prennent les commandes des deux salles pour diffuser du gros son hip-hop, urbain et reggaeton de 23h59 à 06h00. Le spot incontournable de la Promenade des Anglais pour prolonger l'énergie du réveillon. Préventes disponibles à partir de 20 euros, réservé aux majeurs.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.75,
-      "buzz_raison": "Premier grand samedi soir de l'année 2027 dans le plus gros club niçois.",
-      "accroche": "La soirée à thème Le Crime pour enflammer le premier gros samedi de 2027 au High Club.",
-      "instagram": [
-        "highclubnice"
-      ],
-      "age_min": 18,
-      "offres": [
-        {
-          "plateforme": "xceed.me",
-          "url": "https://xceed.me/fr/nice/event/le-crime-tickets-high-club--149020",
-          "prix": 20
-        }
-      ],
-      "images_autres": [
-        "https://images.xceed.me/events/banners/le-crime-tickets-high-club-nice-xceed-square-8987.png"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://xceed.me/fr/nice/event/le-crime-tickets-high-club--149020",
-      "lien_verifie": "https://xceed.me/fr/nice/event/le-crime-tickets-high-club--149020"
     },
     {
       "source": "web",
@@ -4567,34 +4636,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Le Crimee showcase",
-      "start": "2027-01-02T21:00:00.000Z",
-      "venue": "High Club Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DhptEcKNAqN/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "electro",
-        "techno"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Le Crimee en showcase au High Club Nice le 2 janvier",
-      "instagram": [
-        "highclubnice"
-      ],
-      "texte_source": "😲 Samedi 02 janvier au High, le.crimee en showcase 🤩\n\n✔️ Tickets en ligne => lien en bio",
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/reel/DhptEcKNAqN/",
-      "lien_verifie": "https://www.instagram.com/reel/DhptEcKNAqN/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Tout Tourneboulé",
       "start": "2027-01-23T17:00:00.000Z",
       "venue": "Le Dix‑Huit — 18 boulevard Carabacel",
@@ -4675,5 +4716,5 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2027-01-02T10:21:04.570Z"
+  "maj_instagram": "2027-01-02T10:14:44.654Z"
 }

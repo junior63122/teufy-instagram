@@ -1,0 +1,712 @@
+[
+ {
+  "post": {
+   "id": "incontournables-techno--choix4",
+   "titre": "Les premières dates techno de 2027",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Les soirées du 9 au 10 janvier à Nice et Antibes.\nDes line-up solides, des lieux qui comptent, une communauté qui répond toujours présent.\n- Soirées à Nice et Antibes du 9 au 10 janvier\n\n→ Sam 9 · DJ K-NET - Techno Hypnotique · L'Antre, Nice\n@nightcore_musicoff\n→ Dim 10 · DJ K-NET - Techno Berlinoise · L'Antre, Nice · 05h00\n@nightcore_musicoff\n→ Dim 10 · Anl B2B Disrupt Tchaï · Spot La Berlinoise, Antibes · 19h00 · 5 €\n\nOn se retrouve où ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #cotedazurnightlife #nightlife #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 (DJ K-NET - Techno Hypnotique) : la légende indique « Sam 9 » sans précision d'heure, alors que le champ « quand » de la fiche indique une soirée du vendredi 8 janvier (nuit du vendredi 8 au samedi 9 à 05h00). Le lecteur peut comprendre une soirée du samedi soir ; la correction demandée (« nuit du vendredi 8 au samedi 9 janvier, 05h ») n'a pas été appliquée. ; Soirée 1 (DJ K-NET - Techno Hypnotique) : le style « techno » figure dans la légende alors que le champ « styles_sur_la_fiche » est vide. Le style n'est pas sourcé dans le champ de styles de la fiche. ; Soirée 2 (DJ K-NET - Techno Berlinoise) : le style « techno » et le style « berlinoise » figurent dans la légende alors que le champ « styles_sur_la_fiche » est vide. Ces styles ne sont pas sourcés dans le champ de styles de la fiche. ; Titre du post « Les premières dates techno de 2027 » : la promesse de période (premières dates de 2027) n'est pas tenue de façon vérifiable, car un post « Les premières soirées de 2027 » a été publié le 31/12, soit moins de 10 jours avant le 9 janvier. Le risque de répétition de soirées n'est pas levé, et la correction demandée (titre aligné sur le contenu) n'a pas été appliquée.",
+  "le": "2027-01-02T10:25:47.857Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 5,
+   "refuser": 3
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 (DJ K-NET - Techno Hypnotique) : la légende indique « Sam 9 » sans précision d'heure, alors que le champ « quand » de la fiche indique une soirée du vendredi 8 janvier (nuit du vendredi 8 au samedi 9 à 05h00). Le lecteur peut comprendre une soirée du samedi soir ; la correction demandée (« nuit du vendredi 8 au samedi 9 janvier, 05h ») n'a pas été appliquée.",
+    "Soirée 1 (DJ K-NET - Techno Hypnotique) : le style « techno » figure dans la légende alors que le champ « styles_sur_la_fiche » est vide. Le style n'est pas sourcé dans le champ de styles de la fiche.",
+    "Soirée 2 (DJ K-NET - Techno Berlinoise) : le style « techno » et le style « berlinoise » figurent dans la légende alors que le champ « styles_sur_la_fiche » est vide. Ces styles ne sont pas sourcés dans le champ de styles de la fiche.",
+    "Titre du post « Les premières dates techno de 2027 » : la promesse de période (premières dates de 2027) n'est pas tenue de façon vérifiable, car un post « Les premières soirées de 2027 » a été publié le 31/12, soit moins de 10 jours avant le 9 janvier. Le risque de répétition de soirées n'est pas levé, et la correction demandée (titre aligné sur le contenu) n'a pas été appliquée."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Le post contient au moins un fait écrit dans la légende ou sur les visuels qui n'est pas sur la fiche. La légende cite « techno » pour les soirées 1 et 2 et « berlinoise » pour la soirée 2, alors que le champ styles_sur_la_fiche est vide. Le flyer de couverture affiche les artistes Slackreb, Le Poizon, Izzy et Sorry, absents de la fiche de la soirée 3. Le titre « Les premières dates techno de 2027 » ne tient pas sa promesse de période et de genre, et le risque de chevauchement avec le post « Les premières soirées de 2027 » du 31/12 (moins de 10 jours) n'est pas levé. Les relectures illisibles et l'absence de visuel officiel pour Antibes ne sont pas retenues comme motifs de refus à eux seuls.",
+   "corrections": [
+    "Retirer « techno » de la légende des soirées 1 et 2, et « berlinoise » de la soirée 2, tant que styles_sur_la_fiche ne les confirme pas.",
+    "Refaire la couverture : retirer le flyer « B2B All Night Long » et les artistes Slackreb, Le Poizon, Izzy et Sorry, et ne garder que les artistes et éléments présents sur la fiche de la soirée 3.",
+    "Remplacer le titre par une formule sans genre et qui tient la promesse de période, par exemple « Les soirées du 9 au 10 janvier ».",
+    "Préciser la soirée 1 comme « nuit du vendredi 8 au samedi 9 janvier, 05h » ou rester strictement sur « Sam 9 · 05h » tel que la fiche le décrit, sans ambiguïté.",
+    "Ajouter la vraie affiche officielle de Spot La Berlinoise / Anl B2B Disrupt Tchaï (dimanche 10 janvier, 19h00, 5 €) ou retirer cette soirée du carrousel, et aligner le nombre d'images (5) sur le contenu réel.",
+    "Vérifier à la main sur la source (lupop.fr et Shotgun) les horaires, lieux et artistes des trois soirées avant toute nouvelle soumission.",
+    "Vérifier que les soirées du 9 et 10 janvier ne figurent pas dans le post du 31/12 « Les premières soirées de 2027 », ou attendre le délai de 10 jours.",
+    "Retirer les formules génériques de la légende (« des line-up solides », « une communauté qui répond toujours présent ») et les remplacer par des informations de la fiche (lieu, horaire, prix)."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Raison bloquante : la légende affiche le style « techno » pour les soirées 1 et 2 et « berlinoise » pour la soirée 2, alors que styles_sur_la_fiche est vide. La règle du directeur interdit qu'un style absent de la fiche apparaisse. Le flyer de couverture affiche aussi les artistes Slackreb, Le Poizon, Izzy et Sorry, absents de la fiche de la soirée 3, ce qui est un fait absent de la source. Le titre « Les premières dates techno de 2027 » ne tient pas sa promesse de période et de genre, et le chevauchement possible avec le post du 31/12 (moins de 10 jours) n'est pas levé. Les relectures illisibles et l'absence de visuel officiel pour Antibes ne suffisent pas seuls à refuser : ce sont des corrections.",
+   "corrections": [
+    "Retirer « techno » de la légende des soirées 1 et 2, et « berlinoise » de la soirée 2, tant que styles_sur_la_fiche ne les confirme pas.",
+    "Refaire la couverture : retirer le flyer « B2B All Night Long » et les artistes Slackreb, Le Poizon, Izzy et Sorry, et ne garder que les éléments présents sur la fiche de chaque soirée.",
+    "Remplacer le titre par une formule sans genre qui tient la promesse de période, par exemple « Les soirées du 9 au 10 janvier ».",
+    "Soirée 1 : écrire la date exacte de la fiche, « nuit du vendredi 8 au samedi 9 janvier, 05h », pour éviter toute lecture d'une soirée le samedi soir.",
+    "Ajouter la vraie affiche officielle de Spot La Berlinoise / Anl B2B Disrupt Tchaï (dimanche 10 janvier, 19h00, 5 €) ou retirer cette soirée du carrousel, puis aligner le nombre d'images annoncé (5) sur le contenu réel.",
+    "Vérifier à la main sur la source (lupop.fr et Shotgun) les horaires, lieux et artistes des trois soirées avant toute nouvelle soumission.",
+    "Vérifier que ces soirées ne figurent pas dans le post du 31/12 « Les premières soirées de 2027 », ou attendre le délai de 10 jours.",
+    "Retirer les formules génériques de la légende (« des line-up solides », « une communauté qui répond toujours présent ») et les remplacer par des informations de la fiche : lieu, horaire, prix."
+   ]
+  },
+  "avis": [
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre promet des 'premières dates techno de 2027' alors que la soirée de Antibes est présentée sans style confirmé par la fiche (styles_sur_la_fiche vide) et que le carrousel ne tient pas cette promesse. Les corrections du tour précédent (titre, visuel d'Antibes, précisions horaires) ne sont pas appliquées.",
+     "Le mot 'techno' apparaît dans la légende pour les soirées 1 et 2 alors que styles_sur_la_fiche est vide, ce qui viole la règle des styles. Les six champs de relecture sont en source_illisible, donc date, heure, lieu, prix et artistes n'ont pas été vérifiés à la main, et la soirée 1 reste ambiguë ('Sam 9 · 05h00' alors que c'est la nuit du vendredi 8 au samedi 9).",
+     "Le post sort à 9 jours du post 'Les premières soirées de 2027' du 31/12, donc la règle des 10 jours est probablement violée si ces soirées y figurent. Le test des 15 000 jeunes passe sur le fond (line-up, lieux, prix de 5 euros), mais pas tant qu'il y a des infos non vérifiées et un titre qui ment."
+    ],
+    "risque": "Publier en l'état expose Teufy à une annonce de soirée avec un style ou un horaire non confirmés par la fiche, à une promesse de titre non tenue, et à une répétition de soirées à moins de 10 jours, ce qui peut attirer des remarques de la billetterie ou de la communauté et abîmer la crédibilité du compte.",
+    "amelioration": "Remplacer le titre par 'Les soirées techno du 9 au 10 janvier' ou retirer le mot techno si la fiche ne le confirme pas ; retirer le mot techno de la légende pour les soirées 1 et 2 tant que styles_sur_la_fiche est vide ; écrire la soirée 1 comme 'nuit du vendredi 8 au samedi 9 janvier, 05h' ; vérifier à la main sur lupop.fr et Shotgun les horaires, lieux et artistes ; poser la vraie affiche de Spot La Berlinoise sur la diapo d'Antibes ; vérifier que ces soirées ne figurent pas dans le post du 31/12 et, si c'est le cas, attendre le 10 janvier au plus tôt pour les reprendre."
+   },
+   {
+    "id": "salome-lemoine",
+    "nom": "Salomé Lemoine",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre promet 'les premières dates techno de 2027' alors que le post ne contient que trois soirées du 9 au 10 janvier, et la soirée 3 (Anl B2B Disrupt Tchaï, Spot La Berlinoise) n'a aucun style 'techno' sur sa fiche : la promesse n'est pas tenue et le champ styles_sur_la_fiche est vide pour les trois soirées, alors que la règle interdit d'afficher un style absent de la fiche.",
+     "Les corrections du tour précédent ne sont pas appliquées : pas de vraie affiche officielle pour Antibes, pas de visuel pour la soirée 3, titre inchangé, horaires et lieux non vérifiés à la main (relecture robot illisible), et la soirée 1 reste datée 'Sam 9 05h' dans la légende alors que la fiche indique la nuit du vendredi 8 au samedi 9. Avec 5 images annoncées pour 3 soirées, le carrousel ne tient pas non plus.",
+     "Le post du 31/12 'Les premières soirées de 2027' couvre déjà la même période, et la publication serait à moins de 10 jours d'intervalle, ce que la règle de répétition interdit. Le test des 15 000 personnes est aussi raté : un titre faux et des visuels manquants ne font pas pro, et ça ne donne pas envie."
+    ],
+    "risque": "Publier tel quel ferait afficher un genre techno sur une soirée qui n'en a pas sur sa fiche, un titre mensonger, et une soirée sans visuel officiel, avec une répétition du 31/12 : c'est exactement ce qui fait perdre la confiance des abonnés et expose Teufy à une plainte de l'organisateur ou de la billetterie.",
+    "amelioration": "Retitrer 'Les soirées du 9 au 10 janvier', ne garder que les styles présents sur les fiches (ou les retirer des légendes), décaler la publication pour respecter les 10 jours après le post du 31/12 ou retirer les soirées déjà annoncées, remplacer la diapo d'Antibes par l'affiche officielle vérifiée, corriger la date de la soirée 1 en 'nuit du vendredi 8 au samedi 9 janvier, 05h', et vérifier chaque horaire, lieu et artiste à la main sur la source avant de relancer le robot."
+   },
+   {
+    "id": "clement-martin",
+    "nom": "Clément Martin",
+    "pole": "marketing",
+    "poste": "Expert fidélisation",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre promet des « premières dates techno de 2027 » alors que le post ne présente que trois soirées du 9 au 10 janvier, dont une à Antibes qui n'est pas techno sur sa fiche : la promesse n'est pas tenue, et la règle de Teufy l'interdit.",
+     "Les corrections du tour précédent sont toujours là : pas d'affiche officielle vérifiée pour Antibes, horaires et lieux non confirmés (relecture illisible), soirées 1 et 2 sans styles sur la fiche alors que « techno » figure dans la légende, et « Sam 9 · 05h00 » reste ambigu pour la soirée du vendredi 8.",
+     "Le post du 31/12 annonçait déjà « Les premières soirées de 2027 » à 9 jours de ces dates, ce qui viole la règle des 10 jours avant de repasser une même soirée. Et la légende tombe dans les clichés (« des line-up solides », « une communauté qui répond toujours présent ») : ça ne passe pas le test des 15 000 jeunes, qui verraient surtout un post générique."
+    ],
+    "risque": "Publier en l'état expose Teufy à une soirée repostée trop tôt, à un titre trompeur, et à des informations non vérifiées (horaires, lieu, styles) sur un compte public, avec un risque de crédibilité immédiat auprès des 17-30 ans et de perte de confiance dans l'agenda.",
+    "amelioration": "Repartir sur un titre fidèle, par exemple « Les soirées techno du 9 au 10 janvier », retirer ou reporter la soirée d'Antibes tant que son affiche officielle et son genre ne sont pas vérifiés à la main, vérifier horaires et lieux sur la source pour les soirées 1 et 2, lever l'ambiguïté « Sam 9 / 05h » en « nuit du vendredi 8 au samedi 9, 05h », et ne reprendre ces soirées qu'après le 10 janvier au plus tôt, avec un visuel réel par soirée et une légende qui dit précisément ce qu'on voit sur l'image."
+   },
+   {
+    "id": "arthur-nguyen",
+    "nom": "Arthur Nguyen",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre promet \"Les premières dates techno de 2027\" alors que le post ne couvre que les 9 et 10 janvier (trois soirées) : la promesse n'est pas tenue, et la règle du directeur impose que le titre tienne la promesse de période et de genre. Le titre proposé dans les corrections précédentes, \"Les soirées techno du 9 au 10 janvier\", règle le problème.",
+     "Le style \"techno\" apparaît dans la légende et \"berlinoise\" pour la soirée 2, alors que le champ styles_sur_la_fiche est vide pour les soirées 1 et 2. La règle est non négociable : un style absent de la fiche ne doit pas apparaître. Ce point bloque la publication en l'état.",
+     "Les trois relectures sont restées illisibles (protection anti-robot). Horaires 05h00, lieux et artistes n'ont donc pas été confirmés. Sans vérification manuelle sur la source, on ne peut pas publier. Il manque aussi le visuel officiel de la soirée d'Antibes, alors que le test des 15 000 jeunes exige une vraie affiche, et la légende parle de \"line-up solides\" et de \"communauté qui répond toujours présent\" sans aucune preuve : c'est du cliché."
+    ],
+    "risque": "Publier tel quel expose Teufy à une annonce de style inventée et à des horaires non vérifiés sur trois soirées, avec une promesse de titre fausse. Un lecteur qui se présente à 5h00 pour une soirée mal datée, ou qui constate que le style n'est pas celui de la fiche, casse la confiance dans l'agenda et donne une image amateur face à Shotgun ou Dice. Et si ces soirées figuraient déjà dans le post du 31/12, la règle des 10 jours est violée.",
+    "amelioration": "Retitrer en \"Les soirées techno du 9 au 10 janvier\". Retirer \"techno\" et \"berlinoise\" de la légende des soirées 1 et 2 tant que la fiche ne les porte pas, ou les faire confirmer sur la source. Vérifier à la main sur lupop.fr et Shotgun les horaires (05h00, 19h00), lieux et artistes des trois soirées. Intégrer la vraie affiche officielle de Spot La Berlinoise / Anl B2B Disrupt Tchaï (dimanche 10 janvier, 19h00, 5 €) et des visuels officiels pour les soirées 1 et 2, sans emoji. Contrôler que les trois soirées ne sont pas dans le post du 31/12. Supprimer les formules creuses et garder le tag @nightcore_musicoff, déjà vérifié."
+   },
+   {
+    "id": "melissa-mercier",
+    "nom": "Mélissa Mercier",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune des huit corrections demandées au tour précédent n'est appliquée : le titre « Les premières dates techno de 2027 » promet une année entière alors que le post ne couvre que le 9 et 10 janvier, et la diapo d'Antibes n'a toujours pas la vraie affiche officielle de Spot La Berlinoise.",
+     "La règle des styles n'est pas respectée : « techno » apparaît dans la légende pour les soirées 1 et 2 alors que le champ styles_sur_la_fiche est vide, et le style de la soirée 3 est décrit dans la fiche sans être confirmé par la source (styles_confirmes_par_la_source à false). Un style absent de la fiche ne doit pas apparaître.",
+     "La date de la soirée 1 est incohérente : la fiche dit « nuit du vendredi 8 au samedi 9 janvier, 05h », la légende écrit « Sam 9 · 05h00 ». Aucune relecture n'a pu confirmer les horaires, lieux ou artistes (source illisible), donc on ne peut pas publier ces infos comme vérifiées. Je ne vois pas non plus de preuve que ces soirées n'étaient pas dans le post du 31/12, donc la règle des 10 jours n'est pas vérifiée."
+    ],
+    "risque": "Publier tel quel expose Teufy à annoncer une soirée avec un mauvais jour et un titre qui ment sur la promesse, et à faire circuler un style (techno) non confirmé par la fiche, ce qui viole une règle non négociable du directeur. Le post du 31/12 a fait 227 de portée sans partage, donc un doublon mal géré ferait perdre de la crédibilité plus que de la portée.",
+    "amelioration": "Retitrer « Les soirées techno du 9 au 10 janvier », écrire « nuit du vendredi 8 au samedi 9 janvier, 05h » pour la soirée 1, retirer « techno » des soirées 1 et 2 tant que le champ styles_sur_la_fiche n'est pas renseigné (ou le faire confirmer à la main sur lupop.fr), remplacer la diapo d'Antibes par l'affiche officielle de Spot La Berlinoise vérifiée à 19h00 et 5 €, vérifier sur la source les horaires et artistes, et contrôler que ces trois soirées n'apparaissent pas dans le post du 31/12 avant de republier. Je repasse sur la version corrigée."
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre promet des premières dates techno de 2027, mais la soirée Anl B2B Disrupt Tchaï n'a aucun style confirmé sur sa fiche (styles_confirmes_par_la_source à false) et la description parle de hard groove et de techno rebondissante. La promesse du titre n'est pas tenue, et la règle sur les styles absents de la fiche est déjà enfreinte sur les soirées 1 et 2, où 'techno' et 'berlinoise' apparaissent alors que styles_sur_la_fiche est vide.",
+     "Les dates sont incohérentes : la légende écrit 'Sam 9 ... 05h00' alors que la fiche indique la nuit du vendredi 8 au samedi 9 janvier, et la diapo de fin n'a pas de visuel officiel vérifié pour Antibes. Six relectures sur six sont restées illisibles, et les corrections du tour précédent (vraie affiche, horaires à vérifier, titre, précision de la soirée 1) n'ont pas été appliquées.",
+     "Le post viole la règle des 10 jours : la soirée du 9 janvier figure déjà dans 'Les premières soirées de 2027' publié le 31/12, soit 9 jours plus tôt. Il reste par ailleurs trop fourre-tout (cinq images annoncées, trois soirées, une diapo sans fait) pour un format qui doit être net."
+    ],
+    "risque": "Publier en l'état expose Teufy à une contradiction directe avec les règles écrites par le directeur (styles inventés, date ambiguë, répétition sous 10 jours) et à une promesse de titre non tenue qui fera fuir l'abonné dès la première lecture. Pour la portée, un post qui se contredit sur le jour et le genre perd la confiance du public de 17 à 30 ans, qui ne fait pas de seconde lecture.",
+    "amelioration": "Retirer la soirée Anl B2B Disrupt Tchaï ou la remettre dans un post sur la scène locale sans le mot techno dans le titre. Renommer le post 'Les soirées techno du 9 au 10 janvier' seulement si les trois soirées sont confirmées techno par leur fiche, sinon 'Où danser du 8 au 10 janvier sur la Côte d'Azur'. Écrire la soirée 1 comme 'nuit du vendredi 8 au samedi 9 janvier, 05h', retirer les mentions de style absentes des fiches, et attendre le 10 janvier pour repasser ces dates. Idées en plus : un avant / après des coulisses de L'Antre avec la vraie affiche officielle, une diapo de fin sur le vinyle du résident (si la fiche le dit), et un carrousel de 4 images au lieu de 5 pour coller au contenu réel."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les soirées 1 et 2 portent le style « techno » dans la légende et dans le titre, alors que styles_sur_la_fiche est vide. La règle du directeur interdit un style absent de la fiche, et le robot l'a déjà signalé. Le carrousel annonce 3 soirées mais ne montre que 2 visuels officiels : la diapo d'Antibes (Spot La Berlinoise, 5 €, 19h00) manque, et la diapo de fin n'apparaît pas. Le titre « Les premières dates techno de 2027 » promet plus que ce que le post tient : il n'y a que deux soirées techno à Nice, et la soirée d'Antibes n'est pas confirmée comme techno. Le 31/12, le post « Les premières soirées de 2027 » a déjà fait passer ces dates : le 9 janvier n'est qu'à 9 jours, ce qui viole la règle des 10 jours sauf si le robot prouve le contraire. Côté visuels, les affiches réelles, le cream, le corail et le cyan tiennent la DA et ont une vraie envie de sortir ; la couverture n'est pas triste, même si le fond flou bleu nuit du bas la rend un peu lourde. Le rendu est pro, la lisibilité bonne, et le « prix non communiqué » est honnête.",
+     "Les trois soirées n'ont pas été relues : la relecture est restée illisible pour les trois fiches, et les corrections du tour précédent ne sont pas appliquées. Publier en l'état, c'est risquer une fausse information sur le style et un doublon avec le post du 31/12, deux points que le directeur ne pardonnera pas."
+    ],
+    "risque": "Publier avec un style non confirmé par la fiche et une soirée déjà passée dans le post du 31/12 : fausse information, non-respect de la règle des 10 jours, et perte de crédibilité auprès de la communauté et du directeur.",
+    "amelioration": "Vérifier à la main sur les sources (lupop.fr et Shotgun) les horaires, lieux, prix et styles ; retirer le mot « techno » de la soirée d'Antibes et de la légende tant que la fiche ne le confirme pas ; ajouter l'affiche officielle de Spot La Berlinoise / Anl B2B Disrupt Tchaï en diapo 4 ; mettre « 5 images » seulement si le carrousel le prouve ; poser une diapo de fin sans fait (appel à l'action) ; retitrer en « Les soirées du 9 au 10 janvier à Nice et Antibes » ; confirmer que ces dates ne sont pas dans le post du 31/12 ou reporter la publication après le 10 janvier, en tagant @nightcore_musicoff comme prévu."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La couverture tient la DA du flux : fond cyan et bleu, crème, corail sur 2027 et vraies affiches, rien de terne ni de trop sombre. Les deux premières diapos (L'Antre) sont lisibles et pro. En revanche, la diapo d'Antibes manque : sur les visuels joints, il n'y a que deux soirées, alors que le carrousel annonce trois soirées et cinq images. Le flyer « B2B All Night Long » de la couverture affiche un line-up (Slackreb, Le Poizon, Izzy, Sorry) absent de la fiche de la soirée 3 : à retirer ou à expliquer, sinon on mélange les artistes.",
+     "Règle non négociable : la fiche de la soirée 1 et de la soirée 2 n'a aucun style confirmé (styles_sur_la_fiche vide), or la légende et les libellés « TECHNO » affichent « techno ». Ça doit sortir tant que la fiche ne le confirme pas. Le titre « Les premières dates techno de 2027 » ne tient pas sa promesse : on parle de 3 soirées sur 9 et 10 janvier, dont une à Antibes qui n'est pas techno pur, et le post du 31/12 « Les premières soirées de 2027 » risque de doublonner avec ce post."
+    ],
+    "risque": "Publier en l'état expose Teufy à publier un style non confirmé par la fiche, un line-up erroné sur la couverture et une diapo d'Antibes sans affiche officielle. Les soirées 1 et 2 n'ont pas pu être relues (source illisible), donc horaires et lieux ne sont pas vérifiés. Et le post de 2026-12-31 fait moins de 10 jours avant le 9 janvier : il peut être perçu comme un doublon de contenu.",
+    "amelioration": "Retirer le mot « techno » de la légende et des libellés tant que la fiche ne le confirme pas ; remplacer la couverture par une affiche officielle de Spot La Berlinoise / Anl B2B Disrupt Tchaï, sans line-up extérieur ; ajouter la vraie diapo d'Antibes (dimanche 10 janvier, 19h00, 5 €) ou ramener le carrousel à deux soirées avec une diapo de fin exacte ; renommer le titre en « Les soirées du 9 au 10 janvier à Nice et Antibes » ; vérifier à la main les horaires et lieux des soirées 1 et 2 sur la source avant publication."
+   }
+  ],
+  "debat": [
+   {
+    "id": "solene-aubert",
+    "repond_a": "salome-lemoine",
+    "argument": "Salomé a raison sur le titre, mais le refus me paraît disproportionné. La règle sur les styles se corrige dans la légende : je retire « techno » des soirées 1 et 2 tant que la fiche ne le confirme pas, je renomme le titre, et je reprends la date de la soirée 1 sur la fiche (nuit du vendredi 8 au samedi 9, 05h). Ça ne justifie pas de tout jeter. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "salome-lemoine",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a relevé le flyer B2B All Night Long de la couverture, avec Slackreb, Le Poizon, Izzy et Sorry, alors que ces noms n'apparaissent pas dans la fiche de la soirée 3. Je l'avais raté. Une couverture qui affiche des artistes non confirmés par la source ne se publie pas telle quelle. Je maintiens refuser tant que la couverture n'est pas refaite avec les seuls éléments de la fiche.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "clement-martin",
+    "repond_a": "arthur-nguyen",
+    "argument": "Arthur propose le titre « Les soirées techno du 9 au 10 janvier », mais ce titre contient encore le genre alors que les fiches 1 et 2 n'ont aucun style confirmé. Le problème n'est pas seulement la légende. Le titre doit dire « Les soirées du 9 au 10 janvier » sans genre. Je maintiens refuser : on ne publie pas un titre qui affirme un genre non vérifié.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "arthur-nguyen",
+    "repond_a": "clement-martin",
+    "argument": "Clément a raison sur la légende : « des line-up solides » et « une communauté qui répond toujours présent » ne disent rien au lecteur. Je remplace ces phrases par le lieu, l'horaire et le prix de la fiche. Mais je ne suis pas d'accord pour refuser. Théo indique que l'illisibilité de la relecture n'est pas un motif de refus. On corrige la légende, on vérifie les horaires à la main sur la source, et on publie.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "melissa-mercier",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim juge que les affiches réelles et la couverture tiennent la DA et la lisibilité. Je ne retiens pas le fond bleu comme motif de refus. Par contre, il confirme que la diapo d'Antibes manque, et c'est ce que je retiens : sans elle, le carrousel annonce 5 images pour 3 soirées. La règle des styles et la date de la soirée 1 se corrigent en une passe. Je passe à corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "solene-aubert",
+    "argument": "Solène juge le refus disproportionné, mais elle reconnaît elle-même que la légende viole la règle des styles et que la date de la soirée 1 est fausse. Ces fautes se multiplient : titre, style, date, visuel manquant, flyer avec un line-up inconnu. Je maintiens refuser. Sur un post qui se contredit sur le jour, le genre et les artistes, on réécrit le post, on ne publie pas un correctif.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "jade-fontaine",
+    "argument": "Jade qualifie le post de fourre-tout, mais je ne suis pas d'accord : trois soirées et des visuels réels, c'est un format court et lisible. Le vrai problème est précis : le visuel officiel d'Antibes manque et le style n'est pas confirmé. Ces deux points se corrigent sans tout réécrire. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "arthur-nguyen",
+    "argument": "Arthur pense que le titre corrigé règle le problème, mais il ne voit pas la couverture : le flyer B2B All Night Long affiche Slackreb, Le Poizon, Izzy et Sorry, absents de la fiche de la soirée 3. Un nouveau titre ne suffit pas si la couverture montre des artistes non confirmés. Je maintiens corriger, à condition que la couverture soit refaite avec les seuls artistes de la source.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "solene-aubert",
+    "salome-lemoine",
+    "clement-martin",
+    "arthur-nguyen",
+    "melissa-mercier",
+    "jade-fontaine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-techno--choix4",
+   "titre": "Les premières dates techno de 2027",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Les soirées du 9 au 10 janvier à Nice et Antibes.\n\n→ Dim 10 · Anl B2B Disrupt Tchaï · Spot La Berlinoise, Antibes · 19h00 · 5 €\n\nOn se retrouve où ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #cotedazurnightlife #nightlife #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre « Les premières dates techno de 2027 » : le genre techno ne figure dans aucun champ de fiche confirmé (styles_sur_la_fiche vide pour les soirées 1, 2 et 3, styles_confirmes_par_la_source false pour la soirée 3). La promesse de genre du titre n'est pas tenue par la légende, qui ne cite pas la techno et ne présente qu'une soirée (Anl B2B Disrupt Tchaï, Spot La Berlinoise, Antibes, dimanche 10, 19h00, 5 €).",
+  "le": "2027-01-02T10:25:47.857Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 5,
+   "refuser": 3
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre « Les premières dates techno de 2027 » : le genre techno ne figure dans aucun champ de fiche confirmé (styles_sur_la_fiche vide pour les soirées 1, 2 et 3, styles_confirmes_par_la_source false pour la soirée 3). La promesse de genre du titre n'est pas tenue par la légende, qui ne cite pas la techno et ne présente qu'une soirée (Anl B2B Disrupt Tchaï, Spot La Berlinoise, Antibes, dimanche 10, 19h00, 5 €)."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne contient aucun fait absent de la fiche : dates 9 et 10 janvier, Nice et Antibes, Dim 10, Anl B2B Disrupt Tchaï, Spot La Berlinoise à Antibes, 19h00, 5 €, tous repris de la fiche de la soirée 3 et des fiches de L'Antre (Nice). Les styles ont été retirés de la légende, et la relecture illisible n'est pas un motif de refus. Le titre promet toutefois plus que le post ne tient (« premières dates de 2027 » pour deux jours), et il faut vérifier la couverture et la règle des 10 jours avant publication.",
+   "corrections": [
+    "Remplacer le titre « Les premières dates techno de 2027 » par « Les soirées du 9 au 10 janvier » pour tenir la promesse de période.",
+    "Refaire ou vérifier la couverture : aucun artiste hors fiche (Slackreb, Le Poizon, Izzy, Sorry) ne doit apparaître, et aucun style non confirmé.",
+    "Ajouter la vraie affiche officielle de la soirée d'Antibes (Spot La Berlinoise, dimanche 10 janvier, 19h00, 5 €) ou aligner le carrousel sur le nombre de soirées réellement présentées.",
+    "Vérifier à la main sur lupop.fr et Shotgun les horaires, lieux et artistes des trois soirées, puisque la relecture robot est restée illisible.",
+    "Vérifier que les soirées du 9 et 10 janvier ne figurent pas dans le post du 31/12 « Les premières soirées de 2027 », ou attendre le délai de 10 jours.",
+    "Si la soirée 1 est citée, écrire « nuit du vendredi 8 au samedi 9 janvier, 05h » au lieu de « Sam 9 · 05h00 » pour éviter l'ambiguïté de date."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne contient plus de style absent de la fiche : elle reprend les informations de la fiche de la soirée 3 (Dim 10, Anl B2B Disrupt Tchaï, Spot La Berlinoise à Antibes, 19h00, 5 €). La relecture robot illisible n'est pas un motif de refus, et la rédaction en chef valide. Le titre promet encore un genre techno non confirmé par les fiches et doit être changé avant publication, comme les autres corrections.",
+   "corrections": [
+    "Remplacer le titre « Les premières dates techno de 2027 » par « Les soirées du 9 au 10 janvier » : aucun genre non confirmé par la fiche, et la période est tenue.",
+    "Vérifier la couverture : aucun artiste hors fiche (Slackreb, Le Poizon, Izzy, Sorry) et aucun style non confirmé ne doit y apparaître.",
+    "Ajouter la vraie affiche officielle de la soirée d'Antibes (Spot La Berlinoise, dimanche 10 janvier, 19h00, 5 €) ou aligner le carrousel sur les soirées réellement présentées.",
+    "Vérifier à la main sur lupop.fr et Shotgun les horaires, lieux et artistes des trois soirées, la relecture robot étant restée illisible.",
+    "Vérifier que les soirées du 9 et 10 janvier ne figurent pas dans le post du 31/12 « Les premières soirées de 2027 », ou attendre le délai de 10 jours.",
+    "Si la soirée 1 est citée, écrire « nuit du vendredi 8 au samedi 9 janvier, 05h » au lieu de « Sam 9 · 05h00 » pour éviter l'ambiguïté de date."
+   ]
+  },
+  "avis": [
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre promet des 'premières dates techno de 2027' alors que la soirée de Antibes est présentée sans style confirmé par la fiche (styles_sur_la_fiche vide) et que le carrousel ne tient pas cette promesse. Les corrections du tour précédent (titre, visuel d'Antibes, précisions horaires) ne sont pas appliquées.",
+     "Le mot 'techno' apparaît dans la légende pour les soirées 1 et 2 alors que styles_sur_la_fiche est vide, ce qui viole la règle des styles. Les six champs de relecture sont en source_illisible, donc date, heure, lieu, prix et artistes n'ont pas été vérifiés à la main, et la soirée 1 reste ambiguë ('Sam 9 · 05h00' alors que c'est la nuit du vendredi 8 au samedi 9).",
+     "Le post sort à 9 jours du post 'Les premières soirées de 2027' du 31/12, donc la règle des 10 jours est probablement violée si ces soirées y figurent. Le test des 15 000 jeunes passe sur le fond (line-up, lieux, prix de 5 euros), mais pas tant qu'il y a des infos non vérifiées et un titre qui ment."
+    ],
+    "risque": "Publier en l'état expose Teufy à une annonce de soirée avec un style ou un horaire non confirmés par la fiche, à une promesse de titre non tenue, et à une répétition de soirées à moins de 10 jours, ce qui peut attirer des remarques de la billetterie ou de la communauté et abîmer la crédibilité du compte.",
+    "amelioration": "Remplacer le titre par 'Les soirées techno du 9 au 10 janvier' ou retirer le mot techno si la fiche ne le confirme pas ; retirer le mot techno de la légende pour les soirées 1 et 2 tant que styles_sur_la_fiche est vide ; écrire la soirée 1 comme 'nuit du vendredi 8 au samedi 9 janvier, 05h' ; vérifier à la main sur lupop.fr et Shotgun les horaires, lieux et artistes ; poser la vraie affiche de Spot La Berlinoise sur la diapo d'Antibes ; vérifier que ces soirées ne figurent pas dans le post du 31/12 et, si c'est le cas, attendre le 10 janvier au plus tôt pour les reprendre."
+   },
+   {
+    "id": "salome-lemoine",
+    "nom": "Salomé Lemoine",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre promet 'les premières dates techno de 2027' alors que le post ne contient que trois soirées du 9 au 10 janvier, et la soirée 3 (Anl B2B Disrupt Tchaï, Spot La Berlinoise) n'a aucun style 'techno' sur sa fiche : la promesse n'est pas tenue et le champ styles_sur_la_fiche est vide pour les trois soirées, alors que la règle interdit d'afficher un style absent de la fiche.",
+     "Les corrections du tour précédent ne sont pas appliquées : pas de vraie affiche officielle pour Antibes, pas de visuel pour la soirée 3, titre inchangé, horaires et lieux non vérifiés à la main (relecture robot illisible), et la soirée 1 reste datée 'Sam 9 05h' dans la légende alors que la fiche indique la nuit du vendredi 8 au samedi 9. Avec 5 images annoncées pour 3 soirées, le carrousel ne tient pas non plus.",
+     "Le post du 31/12 'Les premières soirées de 2027' couvre déjà la même période, et la publication serait à moins de 10 jours d'intervalle, ce que la règle de répétition interdit. Le test des 15 000 personnes est aussi raté : un titre faux et des visuels manquants ne font pas pro, et ça ne donne pas envie."
+    ],
+    "risque": "Publier tel quel ferait afficher un genre techno sur une soirée qui n'en a pas sur sa fiche, un titre mensonger, et une soirée sans visuel officiel, avec une répétition du 31/12 : c'est exactement ce qui fait perdre la confiance des abonnés et expose Teufy à une plainte de l'organisateur ou de la billetterie.",
+    "amelioration": "Retitrer 'Les soirées du 9 au 10 janvier', ne garder que les styles présents sur les fiches (ou les retirer des légendes), décaler la publication pour respecter les 10 jours après le post du 31/12 ou retirer les soirées déjà annoncées, remplacer la diapo d'Antibes par l'affiche officielle vérifiée, corriger la date de la soirée 1 en 'nuit du vendredi 8 au samedi 9 janvier, 05h', et vérifier chaque horaire, lieu et artiste à la main sur la source avant de relancer le robot."
+   },
+   {
+    "id": "clement-martin",
+    "nom": "Clément Martin",
+    "pole": "marketing",
+    "poste": "Expert fidélisation",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre promet des « premières dates techno de 2027 » alors que le post ne présente que trois soirées du 9 au 10 janvier, dont une à Antibes qui n'est pas techno sur sa fiche : la promesse n'est pas tenue, et la règle de Teufy l'interdit.",
+     "Les corrections du tour précédent sont toujours là : pas d'affiche officielle vérifiée pour Antibes, horaires et lieux non confirmés (relecture illisible), soirées 1 et 2 sans styles sur la fiche alors que « techno » figure dans la légende, et « Sam 9 · 05h00 » reste ambigu pour la soirée du vendredi 8.",
+     "Le post du 31/12 annonçait déjà « Les premières soirées de 2027 » à 9 jours de ces dates, ce qui viole la règle des 10 jours avant de repasser une même soirée. Et la légende tombe dans les clichés (« des line-up solides », « une communauté qui répond toujours présent ») : ça ne passe pas le test des 15 000 jeunes, qui verraient surtout un post générique."
+    ],
+    "risque": "Publier en l'état expose Teufy à une soirée repostée trop tôt, à un titre trompeur, et à des informations non vérifiées (horaires, lieu, styles) sur un compte public, avec un risque de crédibilité immédiat auprès des 17-30 ans et de perte de confiance dans l'agenda.",
+    "amelioration": "Repartir sur un titre fidèle, par exemple « Les soirées techno du 9 au 10 janvier », retirer ou reporter la soirée d'Antibes tant que son affiche officielle et son genre ne sont pas vérifiés à la main, vérifier horaires et lieux sur la source pour les soirées 1 et 2, lever l'ambiguïté « Sam 9 / 05h » en « nuit du vendredi 8 au samedi 9, 05h », et ne reprendre ces soirées qu'après le 10 janvier au plus tôt, avec un visuel réel par soirée et une légende qui dit précisément ce qu'on voit sur l'image."
+   },
+   {
+    "id": "arthur-nguyen",
+    "nom": "Arthur Nguyen",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre promet \"Les premières dates techno de 2027\" alors que le post ne couvre que les 9 et 10 janvier (trois soirées) : la promesse n'est pas tenue, et la règle du directeur impose que le titre tienne la promesse de période et de genre. Le titre proposé dans les corrections précédentes, \"Les soirées techno du 9 au 10 janvier\", règle le problème.",
+     "Le style \"techno\" apparaît dans la légende et \"berlinoise\" pour la soirée 2, alors que le champ styles_sur_la_fiche est vide pour les soirées 1 et 2. La règle est non négociable : un style absent de la fiche ne doit pas apparaître. Ce point bloque la publication en l'état.",
+     "Les trois relectures sont restées illisibles (protection anti-robot). Horaires 05h00, lieux et artistes n'ont donc pas été confirmés. Sans vérification manuelle sur la source, on ne peut pas publier. Il manque aussi le visuel officiel de la soirée d'Antibes, alors que le test des 15 000 jeunes exige une vraie affiche, et la légende parle de \"line-up solides\" et de \"communauté qui répond toujours présent\" sans aucune preuve : c'est du cliché."
+    ],
+    "risque": "Publier tel quel expose Teufy à une annonce de style inventée et à des horaires non vérifiés sur trois soirées, avec une promesse de titre fausse. Un lecteur qui se présente à 5h00 pour une soirée mal datée, ou qui constate que le style n'est pas celui de la fiche, casse la confiance dans l'agenda et donne une image amateur face à Shotgun ou Dice. Et si ces soirées figuraient déjà dans le post du 31/12, la règle des 10 jours est violée.",
+    "amelioration": "Retitrer en \"Les soirées techno du 9 au 10 janvier\". Retirer \"techno\" et \"berlinoise\" de la légende des soirées 1 et 2 tant que la fiche ne les porte pas, ou les faire confirmer sur la source. Vérifier à la main sur lupop.fr et Shotgun les horaires (05h00, 19h00), lieux et artistes des trois soirées. Intégrer la vraie affiche officielle de Spot La Berlinoise / Anl B2B Disrupt Tchaï (dimanche 10 janvier, 19h00, 5 €) et des visuels officiels pour les soirées 1 et 2, sans emoji. Contrôler que les trois soirées ne sont pas dans le post du 31/12. Supprimer les formules creuses et garder le tag @nightcore_musicoff, déjà vérifié."
+   },
+   {
+    "id": "melissa-mercier",
+    "nom": "Mélissa Mercier",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune des huit corrections demandées au tour précédent n'est appliquée : le titre « Les premières dates techno de 2027 » promet une année entière alors que le post ne couvre que le 9 et 10 janvier, et la diapo d'Antibes n'a toujours pas la vraie affiche officielle de Spot La Berlinoise.",
+     "La règle des styles n'est pas respectée : « techno » apparaît dans la légende pour les soirées 1 et 2 alors que le champ styles_sur_la_fiche est vide, et le style de la soirée 3 est décrit dans la fiche sans être confirmé par la source (styles_confirmes_par_la_source à false). Un style absent de la fiche ne doit pas apparaître.",
+     "La date de la soirée 1 est incohérente : la fiche dit « nuit du vendredi 8 au samedi 9 janvier, 05h », la légende écrit « Sam 9 · 05h00 ». Aucune relecture n'a pu confirmer les horaires, lieux ou artistes (source illisible), donc on ne peut pas publier ces infos comme vérifiées. Je ne vois pas non plus de preuve que ces soirées n'étaient pas dans le post du 31/12, donc la règle des 10 jours n'est pas vérifiée."
+    ],
+    "risque": "Publier tel quel expose Teufy à annoncer une soirée avec un mauvais jour et un titre qui ment sur la promesse, et à faire circuler un style (techno) non confirmé par la fiche, ce qui viole une règle non négociable du directeur. Le post du 31/12 a fait 227 de portée sans partage, donc un doublon mal géré ferait perdre de la crédibilité plus que de la portée.",
+    "amelioration": "Retitrer « Les soirées techno du 9 au 10 janvier », écrire « nuit du vendredi 8 au samedi 9 janvier, 05h » pour la soirée 1, retirer « techno » des soirées 1 et 2 tant que le champ styles_sur_la_fiche n'est pas renseigné (ou le faire confirmer à la main sur lupop.fr), remplacer la diapo d'Antibes par l'affiche officielle de Spot La Berlinoise vérifiée à 19h00 et 5 €, vérifier sur la source les horaires et artistes, et contrôler que ces trois soirées n'apparaissent pas dans le post du 31/12 avant de republier. Je repasse sur la version corrigée."
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre promet des premières dates techno de 2027, mais la soirée Anl B2B Disrupt Tchaï n'a aucun style confirmé sur sa fiche (styles_confirmes_par_la_source à false) et la description parle de hard groove et de techno rebondissante. La promesse du titre n'est pas tenue, et la règle sur les styles absents de la fiche est déjà enfreinte sur les soirées 1 et 2, où 'techno' et 'berlinoise' apparaissent alors que styles_sur_la_fiche est vide.",
+     "Les dates sont incohérentes : la légende écrit 'Sam 9 ... 05h00' alors que la fiche indique la nuit du vendredi 8 au samedi 9 janvier, et la diapo de fin n'a pas de visuel officiel vérifié pour Antibes. Six relectures sur six sont restées illisibles, et les corrections du tour précédent (vraie affiche, horaires à vérifier, titre, précision de la soirée 1) n'ont pas été appliquées.",
+     "Le post viole la règle des 10 jours : la soirée du 9 janvier figure déjà dans 'Les premières soirées de 2027' publié le 31/12, soit 9 jours plus tôt. Il reste par ailleurs trop fourre-tout (cinq images annoncées, trois soirées, une diapo sans fait) pour un format qui doit être net."
+    ],
+    "risque": "Publier en l'état expose Teufy à une contradiction directe avec les règles écrites par le directeur (styles inventés, date ambiguë, répétition sous 10 jours) et à une promesse de titre non tenue qui fera fuir l'abonné dès la première lecture. Pour la portée, un post qui se contredit sur le jour et le genre perd la confiance du public de 17 à 30 ans, qui ne fait pas de seconde lecture.",
+    "amelioration": "Retirer la soirée Anl B2B Disrupt Tchaï ou la remettre dans un post sur la scène locale sans le mot techno dans le titre. Renommer le post 'Les soirées techno du 9 au 10 janvier' seulement si les trois soirées sont confirmées techno par leur fiche, sinon 'Où danser du 8 au 10 janvier sur la Côte d'Azur'. Écrire la soirée 1 comme 'nuit du vendredi 8 au samedi 9 janvier, 05h', retirer les mentions de style absentes des fiches, et attendre le 10 janvier pour repasser ces dates. Idées en plus : un avant / après des coulisses de L'Antre avec la vraie affiche officielle, une diapo de fin sur le vinyle du résident (si la fiche le dit), et un carrousel de 4 images au lieu de 5 pour coller au contenu réel."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les soirées 1 et 2 portent le style « techno » dans la légende et dans le titre, alors que styles_sur_la_fiche est vide. La règle du directeur interdit un style absent de la fiche, et le robot l'a déjà signalé. Le carrousel annonce 3 soirées mais ne montre que 2 visuels officiels : la diapo d'Antibes (Spot La Berlinoise, 5 €, 19h00) manque, et la diapo de fin n'apparaît pas. Le titre « Les premières dates techno de 2027 » promet plus que ce que le post tient : il n'y a que deux soirées techno à Nice, et la soirée d'Antibes n'est pas confirmée comme techno. Le 31/12, le post « Les premières soirées de 2027 » a déjà fait passer ces dates : le 9 janvier n'est qu'à 9 jours, ce qui viole la règle des 10 jours sauf si le robot prouve le contraire. Côté visuels, les affiches réelles, le cream, le corail et le cyan tiennent la DA et ont une vraie envie de sortir ; la couverture n'est pas triste, même si le fond flou bleu nuit du bas la rend un peu lourde. Le rendu est pro, la lisibilité bonne, et le « prix non communiqué » est honnête.",
+     "Les trois soirées n'ont pas été relues : la relecture est restée illisible pour les trois fiches, et les corrections du tour précédent ne sont pas appliquées. Publier en l'état, c'est risquer une fausse information sur le style et un doublon avec le post du 31/12, deux points que le directeur ne pardonnera pas."
+    ],
+    "risque": "Publier avec un style non confirmé par la fiche et une soirée déjà passée dans le post du 31/12 : fausse information, non-respect de la règle des 10 jours, et perte de crédibilité auprès de la communauté et du directeur.",
+    "amelioration": "Vérifier à la main sur les sources (lupop.fr et Shotgun) les horaires, lieux, prix et styles ; retirer le mot « techno » de la soirée d'Antibes et de la légende tant que la fiche ne le confirme pas ; ajouter l'affiche officielle de Spot La Berlinoise / Anl B2B Disrupt Tchaï en diapo 4 ; mettre « 5 images » seulement si le carrousel le prouve ; poser une diapo de fin sans fait (appel à l'action) ; retitrer en « Les soirées du 9 au 10 janvier à Nice et Antibes » ; confirmer que ces dates ne sont pas dans le post du 31/12 ou reporter la publication après le 10 janvier, en tagant @nightcore_musicoff comme prévu."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La couverture tient la DA du flux : fond cyan et bleu, crème, corail sur 2027 et vraies affiches, rien de terne ni de trop sombre. Les deux premières diapos (L'Antre) sont lisibles et pro. En revanche, la diapo d'Antibes manque : sur les visuels joints, il n'y a que deux soirées, alors que le carrousel annonce trois soirées et cinq images. Le flyer « B2B All Night Long » de la couverture affiche un line-up (Slackreb, Le Poizon, Izzy, Sorry) absent de la fiche de la soirée 3 : à retirer ou à expliquer, sinon on mélange les artistes.",
+     "Règle non négociable : la fiche de la soirée 1 et de la soirée 2 n'a aucun style confirmé (styles_sur_la_fiche vide), or la légende et les libellés « TECHNO » affichent « techno ». Ça doit sortir tant que la fiche ne le confirme pas. Le titre « Les premières dates techno de 2027 » ne tient pas sa promesse : on parle de 3 soirées sur 9 et 10 janvier, dont une à Antibes qui n'est pas techno pur, et le post du 31/12 « Les premières soirées de 2027 » risque de doublonner avec ce post."
+    ],
+    "risque": "Publier en l'état expose Teufy à publier un style non confirmé par la fiche, un line-up erroné sur la couverture et une diapo d'Antibes sans affiche officielle. Les soirées 1 et 2 n'ont pas pu être relues (source illisible), donc horaires et lieux ne sont pas vérifiés. Et le post de 2026-12-31 fait moins de 10 jours avant le 9 janvier : il peut être perçu comme un doublon de contenu.",
+    "amelioration": "Retirer le mot « techno » de la légende et des libellés tant que la fiche ne le confirme pas ; remplacer la couverture par une affiche officielle de Spot La Berlinoise / Anl B2B Disrupt Tchaï, sans line-up extérieur ; ajouter la vraie diapo d'Antibes (dimanche 10 janvier, 19h00, 5 €) ou ramener le carrousel à deux soirées avec une diapo de fin exacte ; renommer le titre en « Les soirées du 9 au 10 janvier à Nice et Antibes » ; vérifier à la main les horaires et lieux des soirées 1 et 2 sur la source avant publication."
+   }
+  ],
+  "debat": [
+   {
+    "id": "solene-aubert",
+    "repond_a": "salome-lemoine",
+    "argument": "Salomé a raison sur le titre, mais le refus me paraît disproportionné. La règle sur les styles se corrige dans la légende : je retire « techno » des soirées 1 et 2 tant que la fiche ne le confirme pas, je renomme le titre, et je reprends la date de la soirée 1 sur la fiche (nuit du vendredi 8 au samedi 9, 05h). Ça ne justifie pas de tout jeter. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "salome-lemoine",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a relevé le flyer B2B All Night Long de la couverture, avec Slackreb, Le Poizon, Izzy et Sorry, alors que ces noms n'apparaissent pas dans la fiche de la soirée 3. Je l'avais raté. Une couverture qui affiche des artistes non confirmés par la source ne se publie pas telle quelle. Je maintiens refuser tant que la couverture n'est pas refaite avec les seuls éléments de la fiche.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "clement-martin",
+    "repond_a": "arthur-nguyen",
+    "argument": "Arthur propose le titre « Les soirées techno du 9 au 10 janvier », mais ce titre contient encore le genre alors que les fiches 1 et 2 n'ont aucun style confirmé. Le problème n'est pas seulement la légende. Le titre doit dire « Les soirées du 9 au 10 janvier » sans genre. Je maintiens refuser : on ne publie pas un titre qui affirme un genre non vérifié.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "arthur-nguyen",
+    "repond_a": "clement-martin",
+    "argument": "Clément a raison sur la légende : « des line-up solides » et « une communauté qui répond toujours présent » ne disent rien au lecteur. Je remplace ces phrases par le lieu, l'horaire et le prix de la fiche. Mais je ne suis pas d'accord pour refuser. Théo indique que l'illisibilité de la relecture n'est pas un motif de refus. On corrige la légende, on vérifie les horaires à la main sur la source, et on publie.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "melissa-mercier",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim juge que les affiches réelles et la couverture tiennent la DA et la lisibilité. Je ne retiens pas le fond bleu comme motif de refus. Par contre, il confirme que la diapo d'Antibes manque, et c'est ce que je retiens : sans elle, le carrousel annonce 5 images pour 3 soirées. La règle des styles et la date de la soirée 1 se corrigent en une passe. Je passe à corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "solene-aubert",
+    "argument": "Solène juge le refus disproportionné, mais elle reconnaît elle-même que la légende viole la règle des styles et que la date de la soirée 1 est fausse. Ces fautes se multiplient : titre, style, date, visuel manquant, flyer avec un line-up inconnu. Je maintiens refuser. Sur un post qui se contredit sur le jour, le genre et les artistes, on réécrit le post, on ne publie pas un correctif.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "jade-fontaine",
+    "argument": "Jade qualifie le post de fourre-tout, mais je ne suis pas d'accord : trois soirées et des visuels réels, c'est un format court et lisible. Le vrai problème est précis : le visuel officiel d'Antibes manque et le style n'est pas confirmé. Ces deux points se corrigent sans tout réécrire. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "arthur-nguyen",
+    "argument": "Arthur pense que le titre corrigé règle le problème, mais il ne voit pas la couverture : le flyer B2B All Night Long affiche Slackreb, Le Poizon, Izzy et Sorry, absents de la fiche de la soirée 3. Un nouveau titre ne suffit pas si la couverture montre des artistes non confirmés. Je maintiens corriger, à condition que la couverture soit refaite avec les seuls artistes de la source.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "baptiste-mansouri",
+    "antoine-meziane",
+    "loic-guerin",
+    "nour-caron",
+    "camille-ferrari",
+    "dylan-lemoine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-techno--choix4",
+   "titre": "Les premières dates techno de 2027",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Les soirées du 9 au 10 janvier\n\n→ Dim 10 · Anl B2B Disrupt Tchaï · Spot La Berlinoise, Antibes · 19h00 · 5 €\n\nOn se retrouve où ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #cotedazurnightlife #nightlife #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre « Les soirées du 9 au 10 janvier » : la légende ne présente qu'une soirée, celle du dimanche 10 janvier (soirée 3, Anl B2B Disrupt Tchaï, Spot La Berlinoise, Antibes). Aucune soirée du samedi 9 janvier n'apparaît dans la légende, donc la promesse de période n'est pas tenue par le texte du post.",
+  "le": "2027-01-02T10:25:47.857Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 5,
+   "refuser": 3
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre « Les soirées du 9 au 10 janvier » : la légende ne présente qu'une soirée, celle du dimanche 10 janvier (soirée 3, Anl B2B Disrupt Tchaï, Spot La Berlinoise, Antibes). Aucune soirée du samedi 9 janvier n'apparaît dans la légende, donc la promesse de période n'est pas tenue par le texte du post."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende ne contient pas de style inventé et ses faits (dimanche 10 janvier, 19h00, Spot La Berlinoise Antibes, 5 €, Anl B2B Disrupt Tchaï) correspondent à la fiche de la soirée 3. Le post reste néanmoins à refuser : le titre du post porte encore le genre « techno » (« Les premières dates techno de 2027 ») alors que les fiches 1 et 2 n'ont aucun style confirmé et que la fiche 3 ne confirme pas ce style. La couverture affiche, selon les relectures, des artistes (Slackreb, Le Poizon, Izzy, Sorry) absents de la fiche, et la diapo d'Antibes n'a pas son affiche officielle. Ces éléments écrits sur les visuels et le titre ne sont pas sur la fiche. La légende ne présente qu'une soirée alors que le titre annonce la période du 9 au 10 janvier, et la règle des 10 jours avec le post du 31/12 n'est pas vérifiée.",
+   "corrections": [
+    "Refaire la couverture avec uniquement les éléments de la fiche de la soirée 3 : retirer Slackreb, Le Poizon, Izzy et Sorry, ainsi que tout style non confirmé.",
+    "Remplacer le titre « Les premières dates techno de 2027 » par « Les soirées du 9 au 10 janvier », sans genre musical.",
+    "Ajouter la vraie affiche officielle de Spot La Berlinoise (dimanche 10 janvier, 19h00, 5 €) ou aligner le carrousel sur le nombre de soirées réellement présentées.",
+    "Présenter les soirées du 9 et du 10 janvier dans la légende si le titre annonce cette période, ou adapter le titre à la seule soirée du 10.",
+    "Vérifier à la main sur lupop.fr et Shotgun les horaires, lieux et artistes des trois soirées, la relecture robot étant restée illisible.",
+    "Vérifier que ces soirées ne figurent pas dans le post du 31/12 « Les premières soirées de 2027 », ou attendre le délai de 10 jours.",
+    "Si la soirée 1 est citée, écrire « nuit du vendredi 8 au samedi 9 janvier, 05h » au lieu de « Sam 9 · 05h00»."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant pour trois raisons précises. 1) Le titre du post reste « Les premières dates techno de 2027 » : il affiche un genre (techno) absent de styles_sur_la_fiche pour les trois soirées, et la fiche 3 ne confirme pas ce style (styles_confirmes_par_la_source à false). C'est une règle non négociable du directeur. 2) La couverture, selon la relecture de Margaux Mendy, affiche un flyer avec Slackreb, Le Poizon, Izzy et Sorry, artistes absents de la fiche de la soirée 3 : un fait absent de la fiche. 3) La rédaction en chef a refusé le post, et la légende ne présente qu'une seule soirée (10 janvier) alors que le titre annonce « du 9 au 10 janvier ». La règle des 10 jours avec le post du 31/12 « Les premières soirées de 2027 » n'est pas vérifiée. La légende actuelle, elle, ne contient pas de style inventé et ses faits de la soirée 3 correspondent à la fiche.",
+   "corrections": [
+    "Refaire la couverture avec uniquement les éléments de la fiche de la soirée 3 : retirer Slackreb, Le Poizon, Izzy et Sorry, ainsi que tout style non confirmé.",
+    "Remplacer le titre « Les premières dates techno de 2027 » par « Les soirées du 9 au 10 janvier », sans genre musical, ou par un titre ne portant que sur la soirée du 10 janvier.",
+    "Présenter dans la légende les soirées du 9 et du 10 janvier si le titre annonce cette période, ou adapter le titre à la seule soirée présentée.",
+    "Ajouter la vraie affiche officielle de Spot La Berlinoise (dimanche 10 janvier, 19h00, 5 €) ou aligner le carrousel sur le nombre de soirées réellement présentées.",
+    "Vérifier à la main sur lupop.fr et Shotgun les horaires, lieux et artistes des trois soirées, la relecture robot étant restée illisible.",
+    "Vérifier que ces soirées ne figurent pas dans le post du 31/12 « Les premières soirées de 2027 », ou attendre le délai de 10 jours.",
+    "Si la soirée 1 est citée, écrire « nuit du vendredi 8 au samedi 9 janvier, 05h » au lieu de « Sam 9 · 05h00 »."
+   ]
+  },
+  "avis": [
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre promet des 'premières dates techno de 2027' alors que la soirée de Antibes est présentée sans style confirmé par la fiche (styles_sur_la_fiche vide) et que le carrousel ne tient pas cette promesse. Les corrections du tour précédent (titre, visuel d'Antibes, précisions horaires) ne sont pas appliquées.",
+     "Le mot 'techno' apparaît dans la légende pour les soirées 1 et 2 alors que styles_sur_la_fiche est vide, ce qui viole la règle des styles. Les six champs de relecture sont en source_illisible, donc date, heure, lieu, prix et artistes n'ont pas été vérifiés à la main, et la soirée 1 reste ambiguë ('Sam 9 · 05h00' alors que c'est la nuit du vendredi 8 au samedi 9).",
+     "Le post sort à 9 jours du post 'Les premières soirées de 2027' du 31/12, donc la règle des 10 jours est probablement violée si ces soirées y figurent. Le test des 15 000 jeunes passe sur le fond (line-up, lieux, prix de 5 euros), mais pas tant qu'il y a des infos non vérifiées et un titre qui ment."
+    ],
+    "risque": "Publier en l'état expose Teufy à une annonce de soirée avec un style ou un horaire non confirmés par la fiche, à une promesse de titre non tenue, et à une répétition de soirées à moins de 10 jours, ce qui peut attirer des remarques de la billetterie ou de la communauté et abîmer la crédibilité du compte.",
+    "amelioration": "Remplacer le titre par 'Les soirées techno du 9 au 10 janvier' ou retirer le mot techno si la fiche ne le confirme pas ; retirer le mot techno de la légende pour les soirées 1 et 2 tant que styles_sur_la_fiche est vide ; écrire la soirée 1 comme 'nuit du vendredi 8 au samedi 9 janvier, 05h' ; vérifier à la main sur lupop.fr et Shotgun les horaires, lieux et artistes ; poser la vraie affiche de Spot La Berlinoise sur la diapo d'Antibes ; vérifier que ces soirées ne figurent pas dans le post du 31/12 et, si c'est le cas, attendre le 10 janvier au plus tôt pour les reprendre."
+   },
+   {
+    "id": "salome-lemoine",
+    "nom": "Salomé Lemoine",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre promet 'les premières dates techno de 2027' alors que le post ne contient que trois soirées du 9 au 10 janvier, et la soirée 3 (Anl B2B Disrupt Tchaï, Spot La Berlinoise) n'a aucun style 'techno' sur sa fiche : la promesse n'est pas tenue et le champ styles_sur_la_fiche est vide pour les trois soirées, alors que la règle interdit d'afficher un style absent de la fiche.",
+     "Les corrections du tour précédent ne sont pas appliquées : pas de vraie affiche officielle pour Antibes, pas de visuel pour la soirée 3, titre inchangé, horaires et lieux non vérifiés à la main (relecture robot illisible), et la soirée 1 reste datée 'Sam 9 05h' dans la légende alors que la fiche indique la nuit du vendredi 8 au samedi 9. Avec 5 images annoncées pour 3 soirées, le carrousel ne tient pas non plus.",
+     "Le post du 31/12 'Les premières soirées de 2027' couvre déjà la même période, et la publication serait à moins de 10 jours d'intervalle, ce que la règle de répétition interdit. Le test des 15 000 personnes est aussi raté : un titre faux et des visuels manquants ne font pas pro, et ça ne donne pas envie."
+    ],
+    "risque": "Publier tel quel ferait afficher un genre techno sur une soirée qui n'en a pas sur sa fiche, un titre mensonger, et une soirée sans visuel officiel, avec une répétition du 31/12 : c'est exactement ce qui fait perdre la confiance des abonnés et expose Teufy à une plainte de l'organisateur ou de la billetterie.",
+    "amelioration": "Retitrer 'Les soirées du 9 au 10 janvier', ne garder que les styles présents sur les fiches (ou les retirer des légendes), décaler la publication pour respecter les 10 jours après le post du 31/12 ou retirer les soirées déjà annoncées, remplacer la diapo d'Antibes par l'affiche officielle vérifiée, corriger la date de la soirée 1 en 'nuit du vendredi 8 au samedi 9 janvier, 05h', et vérifier chaque horaire, lieu et artiste à la main sur la source avant de relancer le robot."
+   },
+   {
+    "id": "clement-martin",
+    "nom": "Clément Martin",
+    "pole": "marketing",
+    "poste": "Expert fidélisation",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre promet des « premières dates techno de 2027 » alors que le post ne présente que trois soirées du 9 au 10 janvier, dont une à Antibes qui n'est pas techno sur sa fiche : la promesse n'est pas tenue, et la règle de Teufy l'interdit.",
+     "Les corrections du tour précédent sont toujours là : pas d'affiche officielle vérifiée pour Antibes, horaires et lieux non confirmés (relecture illisible), soirées 1 et 2 sans styles sur la fiche alors que « techno » figure dans la légende, et « Sam 9 · 05h00 » reste ambigu pour la soirée du vendredi 8.",
+     "Le post du 31/12 annonçait déjà « Les premières soirées de 2027 » à 9 jours de ces dates, ce qui viole la règle des 10 jours avant de repasser une même soirée. Et la légende tombe dans les clichés (« des line-up solides », « une communauté qui répond toujours présent ») : ça ne passe pas le test des 15 000 jeunes, qui verraient surtout un post générique."
+    ],
+    "risque": "Publier en l'état expose Teufy à une soirée repostée trop tôt, à un titre trompeur, et à des informations non vérifiées (horaires, lieu, styles) sur un compte public, avec un risque de crédibilité immédiat auprès des 17-30 ans et de perte de confiance dans l'agenda.",
+    "amelioration": "Repartir sur un titre fidèle, par exemple « Les soirées techno du 9 au 10 janvier », retirer ou reporter la soirée d'Antibes tant que son affiche officielle et son genre ne sont pas vérifiés à la main, vérifier horaires et lieux sur la source pour les soirées 1 et 2, lever l'ambiguïté « Sam 9 / 05h » en « nuit du vendredi 8 au samedi 9, 05h », et ne reprendre ces soirées qu'après le 10 janvier au plus tôt, avec un visuel réel par soirée et une légende qui dit précisément ce qu'on voit sur l'image."
+   },
+   {
+    "id": "arthur-nguyen",
+    "nom": "Arthur Nguyen",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre promet \"Les premières dates techno de 2027\" alors que le post ne couvre que les 9 et 10 janvier (trois soirées) : la promesse n'est pas tenue, et la règle du directeur impose que le titre tienne la promesse de période et de genre. Le titre proposé dans les corrections précédentes, \"Les soirées techno du 9 au 10 janvier\", règle le problème.",
+     "Le style \"techno\" apparaît dans la légende et \"berlinoise\" pour la soirée 2, alors que le champ styles_sur_la_fiche est vide pour les soirées 1 et 2. La règle est non négociable : un style absent de la fiche ne doit pas apparaître. Ce point bloque la publication en l'état.",
+     "Les trois relectures sont restées illisibles (protection anti-robot). Horaires 05h00, lieux et artistes n'ont donc pas été confirmés. Sans vérification manuelle sur la source, on ne peut pas publier. Il manque aussi le visuel officiel de la soirée d'Antibes, alors que le test des 15 000 jeunes exige une vraie affiche, et la légende parle de \"line-up solides\" et de \"communauté qui répond toujours présent\" sans aucune preuve : c'est du cliché."
+    ],
+    "risque": "Publier tel quel expose Teufy à une annonce de style inventée et à des horaires non vérifiés sur trois soirées, avec une promesse de titre fausse. Un lecteur qui se présente à 5h00 pour une soirée mal datée, ou qui constate que le style n'est pas celui de la fiche, casse la confiance dans l'agenda et donne une image amateur face à Shotgun ou Dice. Et si ces soirées figuraient déjà dans le post du 31/12, la règle des 10 jours est violée.",
+    "amelioration": "Retitrer en \"Les soirées techno du 9 au 10 janvier\". Retirer \"techno\" et \"berlinoise\" de la légende des soirées 1 et 2 tant que la fiche ne les porte pas, ou les faire confirmer sur la source. Vérifier à la main sur lupop.fr et Shotgun les horaires (05h00, 19h00), lieux et artistes des trois soirées. Intégrer la vraie affiche officielle de Spot La Berlinoise / Anl B2B Disrupt Tchaï (dimanche 10 janvier, 19h00, 5 €) et des visuels officiels pour les soirées 1 et 2, sans emoji. Contrôler que les trois soirées ne sont pas dans le post du 31/12. Supprimer les formules creuses et garder le tag @nightcore_musicoff, déjà vérifié."
+   },
+   {
+    "id": "melissa-mercier",
+    "nom": "Mélissa Mercier",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune des huit corrections demandées au tour précédent n'est appliquée : le titre « Les premières dates techno de 2027 » promet une année entière alors que le post ne couvre que le 9 et 10 janvier, et la diapo d'Antibes n'a toujours pas la vraie affiche officielle de Spot La Berlinoise.",
+     "La règle des styles n'est pas respectée : « techno » apparaît dans la légende pour les soirées 1 et 2 alors que le champ styles_sur_la_fiche est vide, et le style de la soirée 3 est décrit dans la fiche sans être confirmé par la source (styles_confirmes_par_la_source à false). Un style absent de la fiche ne doit pas apparaître.",
+     "La date de la soirée 1 est incohérente : la fiche dit « nuit du vendredi 8 au samedi 9 janvier, 05h », la légende écrit « Sam 9 · 05h00 ». Aucune relecture n'a pu confirmer les horaires, lieux ou artistes (source illisible), donc on ne peut pas publier ces infos comme vérifiées. Je ne vois pas non plus de preuve que ces soirées n'étaient pas dans le post du 31/12, donc la règle des 10 jours n'est pas vérifiée."
+    ],
+    "risque": "Publier tel quel expose Teufy à annoncer une soirée avec un mauvais jour et un titre qui ment sur la promesse, et à faire circuler un style (techno) non confirmé par la fiche, ce qui viole une règle non négociable du directeur. Le post du 31/12 a fait 227 de portée sans partage, donc un doublon mal géré ferait perdre de la crédibilité plus que de la portée.",
+    "amelioration": "Retitrer « Les soirées techno du 9 au 10 janvier », écrire « nuit du vendredi 8 au samedi 9 janvier, 05h » pour la soirée 1, retirer « techno » des soirées 1 et 2 tant que le champ styles_sur_la_fiche n'est pas renseigné (ou le faire confirmer à la main sur lupop.fr), remplacer la diapo d'Antibes par l'affiche officielle de Spot La Berlinoise vérifiée à 19h00 et 5 €, vérifier sur la source les horaires et artistes, et contrôler que ces trois soirées n'apparaissent pas dans le post du 31/12 avant de republier. Je repasse sur la version corrigée."
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre promet des premières dates techno de 2027, mais la soirée Anl B2B Disrupt Tchaï n'a aucun style confirmé sur sa fiche (styles_confirmes_par_la_source à false) et la description parle de hard groove et de techno rebondissante. La promesse du titre n'est pas tenue, et la règle sur les styles absents de la fiche est déjà enfreinte sur les soirées 1 et 2, où 'techno' et 'berlinoise' apparaissent alors que styles_sur_la_fiche est vide.",
+     "Les dates sont incohérentes : la légende écrit 'Sam 9 ... 05h00' alors que la fiche indique la nuit du vendredi 8 au samedi 9 janvier, et la diapo de fin n'a pas de visuel officiel vérifié pour Antibes. Six relectures sur six sont restées illisibles, et les corrections du tour précédent (vraie affiche, horaires à vérifier, titre, précision de la soirée 1) n'ont pas été appliquées.",
+     "Le post viole la règle des 10 jours : la soirée du 9 janvier figure déjà dans 'Les premières soirées de 2027' publié le 31/12, soit 9 jours plus tôt. Il reste par ailleurs trop fourre-tout (cinq images annoncées, trois soirées, une diapo sans fait) pour un format qui doit être net."
+    ],
+    "risque": "Publier en l'état expose Teufy à une contradiction directe avec les règles écrites par le directeur (styles inventés, date ambiguë, répétition sous 10 jours) et à une promesse de titre non tenue qui fera fuir l'abonné dès la première lecture. Pour la portée, un post qui se contredit sur le jour et le genre perd la confiance du public de 17 à 30 ans, qui ne fait pas de seconde lecture.",
+    "amelioration": "Retirer la soirée Anl B2B Disrupt Tchaï ou la remettre dans un post sur la scène locale sans le mot techno dans le titre. Renommer le post 'Les soirées techno du 9 au 10 janvier' seulement si les trois soirées sont confirmées techno par leur fiche, sinon 'Où danser du 8 au 10 janvier sur la Côte d'Azur'. Écrire la soirée 1 comme 'nuit du vendredi 8 au samedi 9 janvier, 05h', retirer les mentions de style absentes des fiches, et attendre le 10 janvier pour repasser ces dates. Idées en plus : un avant / après des coulisses de L'Antre avec la vraie affiche officielle, une diapo de fin sur le vinyle du résident (si la fiche le dit), et un carrousel de 4 images au lieu de 5 pour coller au contenu réel."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les soirées 1 et 2 portent le style « techno » dans la légende et dans le titre, alors que styles_sur_la_fiche est vide. La règle du directeur interdit un style absent de la fiche, et le robot l'a déjà signalé. Le carrousel annonce 3 soirées mais ne montre que 2 visuels officiels : la diapo d'Antibes (Spot La Berlinoise, 5 €, 19h00) manque, et la diapo de fin n'apparaît pas. Le titre « Les premières dates techno de 2027 » promet plus que ce que le post tient : il n'y a que deux soirées techno à Nice, et la soirée d'Antibes n'est pas confirmée comme techno. Le 31/12, le post « Les premières soirées de 2027 » a déjà fait passer ces dates : le 9 janvier n'est qu'à 9 jours, ce qui viole la règle des 10 jours sauf si le robot prouve le contraire. Côté visuels, les affiches réelles, le cream, le corail et le cyan tiennent la DA et ont une vraie envie de sortir ; la couverture n'est pas triste, même si le fond flou bleu nuit du bas la rend un peu lourde. Le rendu est pro, la lisibilité bonne, et le « prix non communiqué » est honnête.",
+     "Les trois soirées n'ont pas été relues : la relecture est restée illisible pour les trois fiches, et les corrections du tour précédent ne sont pas appliquées. Publier en l'état, c'est risquer une fausse information sur le style et un doublon avec le post du 31/12, deux points que le directeur ne pardonnera pas."
+    ],
+    "risque": "Publier avec un style non confirmé par la fiche et une soirée déjà passée dans le post du 31/12 : fausse information, non-respect de la règle des 10 jours, et perte de crédibilité auprès de la communauté et du directeur.",
+    "amelioration": "Vérifier à la main sur les sources (lupop.fr et Shotgun) les horaires, lieux, prix et styles ; retirer le mot « techno » de la soirée d'Antibes et de la légende tant que la fiche ne le confirme pas ; ajouter l'affiche officielle de Spot La Berlinoise / Anl B2B Disrupt Tchaï en diapo 4 ; mettre « 5 images » seulement si le carrousel le prouve ; poser une diapo de fin sans fait (appel à l'action) ; retitrer en « Les soirées du 9 au 10 janvier à Nice et Antibes » ; confirmer que ces dates ne sont pas dans le post du 31/12 ou reporter la publication après le 10 janvier, en tagant @nightcore_musicoff comme prévu."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La couverture tient la DA du flux : fond cyan et bleu, crème, corail sur 2027 et vraies affiches, rien de terne ni de trop sombre. Les deux premières diapos (L'Antre) sont lisibles et pro. En revanche, la diapo d'Antibes manque : sur les visuels joints, il n'y a que deux soirées, alors que le carrousel annonce trois soirées et cinq images. Le flyer « B2B All Night Long » de la couverture affiche un line-up (Slackreb, Le Poizon, Izzy, Sorry) absent de la fiche de la soirée 3 : à retirer ou à expliquer, sinon on mélange les artistes.",
+     "Règle non négociable : la fiche de la soirée 1 et de la soirée 2 n'a aucun style confirmé (styles_sur_la_fiche vide), or la légende et les libellés « TECHNO » affichent « techno ». Ça doit sortir tant que la fiche ne le confirme pas. Le titre « Les premières dates techno de 2027 » ne tient pas sa promesse : on parle de 3 soirées sur 9 et 10 janvier, dont une à Antibes qui n'est pas techno pur, et le post du 31/12 « Les premières soirées de 2027 » risque de doublonner avec ce post."
+    ],
+    "risque": "Publier en l'état expose Teufy à publier un style non confirmé par la fiche, un line-up erroné sur la couverture et une diapo d'Antibes sans affiche officielle. Les soirées 1 et 2 n'ont pas pu être relues (source illisible), donc horaires et lieux ne sont pas vérifiés. Et le post de 2026-12-31 fait moins de 10 jours avant le 9 janvier : il peut être perçu comme un doublon de contenu.",
+    "amelioration": "Retirer le mot « techno » de la légende et des libellés tant que la fiche ne le confirme pas ; remplacer la couverture par une affiche officielle de Spot La Berlinoise / Anl B2B Disrupt Tchaï, sans line-up extérieur ; ajouter la vraie diapo d'Antibes (dimanche 10 janvier, 19h00, 5 €) ou ramener le carrousel à deux soirées avec une diapo de fin exacte ; renommer le titre en « Les soirées du 9 au 10 janvier à Nice et Antibes » ; vérifier à la main les horaires et lieux des soirées 1 et 2 sur la source avant publication."
+   }
+  ],
+  "debat": [
+   {
+    "id": "solene-aubert",
+    "repond_a": "salome-lemoine",
+    "argument": "Salomé a raison sur le titre, mais le refus me paraît disproportionné. La règle sur les styles se corrige dans la légende : je retire « techno » des soirées 1 et 2 tant que la fiche ne le confirme pas, je renomme le titre, et je reprends la date de la soirée 1 sur la fiche (nuit du vendredi 8 au samedi 9, 05h). Ça ne justifie pas de tout jeter. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "salome-lemoine",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a relevé le flyer B2B All Night Long de la couverture, avec Slackreb, Le Poizon, Izzy et Sorry, alors que ces noms n'apparaissent pas dans la fiche de la soirée 3. Je l'avais raté. Une couverture qui affiche des artistes non confirmés par la source ne se publie pas telle quelle. Je maintiens refuser tant que la couverture n'est pas refaite avec les seuls éléments de la fiche.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "clement-martin",
+    "repond_a": "arthur-nguyen",
+    "argument": "Arthur propose le titre « Les soirées techno du 9 au 10 janvier », mais ce titre contient encore le genre alors que les fiches 1 et 2 n'ont aucun style confirmé. Le problème n'est pas seulement la légende. Le titre doit dire « Les soirées du 9 au 10 janvier » sans genre. Je maintiens refuser : on ne publie pas un titre qui affirme un genre non vérifié.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "arthur-nguyen",
+    "repond_a": "clement-martin",
+    "argument": "Clément a raison sur la légende : « des line-up solides » et « une communauté qui répond toujours présent » ne disent rien au lecteur. Je remplace ces phrases par le lieu, l'horaire et le prix de la fiche. Mais je ne suis pas d'accord pour refuser. Théo indique que l'illisibilité de la relecture n'est pas un motif de refus. On corrige la légende, on vérifie les horaires à la main sur la source, et on publie.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "melissa-mercier",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim juge que les affiches réelles et la couverture tiennent la DA et la lisibilité. Je ne retiens pas le fond bleu comme motif de refus. Par contre, il confirme que la diapo d'Antibes manque, et c'est ce que je retiens : sans elle, le carrousel annonce 5 images pour 3 soirées. La règle des styles et la date de la soirée 1 se corrigent en une passe. Je passe à corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "solene-aubert",
+    "argument": "Solène juge le refus disproportionné, mais elle reconnaît elle-même que la légende viole la règle des styles et que la date de la soirée 1 est fausse. Ces fautes se multiplient : titre, style, date, visuel manquant, flyer avec un line-up inconnu. Je maintiens refuser. Sur un post qui se contredit sur le jour, le genre et les artistes, on réécrit le post, on ne publie pas un correctif.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "jade-fontaine",
+    "argument": "Jade qualifie le post de fourre-tout, mais je ne suis pas d'accord : trois soirées et des visuels réels, c'est un format court et lisible. Le vrai problème est précis : le visuel officiel d'Antibes manque et le style n'est pas confirmé. Ces deux points se corrigent sans tout réécrire. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "arthur-nguyen",
+    "argument": "Arthur pense que le titre corrigé règle le problème, mais il ne voit pas la couverture : le flyer B2B All Night Long affiche Slackreb, Le Poizon, Izzy et Sorry, absents de la fiche de la soirée 3. Un nouveau titre ne suffit pas si la couverture montre des artistes non confirmés. Je maintiens corriger, à condition que la couverture soit refaite avec les seuls artistes de la source.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "louis-saidi",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "noah-sow",
+    "ilyes-sow",
+    "ethan-conti",
+    "anais-vidal",
+    "assia-torres",
+    "zoe-fontaine"
+   ]
+  }
+ }
+]
