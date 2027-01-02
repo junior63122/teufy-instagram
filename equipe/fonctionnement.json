@@ -595,5 +595,53 @@
   "priorite": "haute",
   "statut": "refuse",
   "critique": "Non retenu tel quel. Trop technique et trop centré sur l'UTC. Je ne suis pas développeur, je gère l'image de marque. Déplacer la réunion à 07:00 UTC, c'est 08:00 ou 09:00 heure locale, c'est très tôt pour une équipe marketing qui doit être fraîche pour valider la DA et le ton. De plus, 'réduire les retards à moins de 15 min' n'est pas une garantie de qualité. Je préfère une fenêtre de validation humaine plus large qu'un algorithme parfait mais rigide."
+ },
+ {
+  "id": "fonct-anais-vidal-2027-01-02",
+  "auteur": "anais-vidal",
+  "nom": "Anaïs Vidal",
+  "poste": "Ancien organisateur de soirées",
+  "sujet": "Synchronisation du comité avec le planning du robot",
+  "constat": "Le comité se réunit à 6 h d'avance (comite_avance_h = 6) alors que le robot publie entre 09:00 et 23:00 UTC. Les publications montrent un retard moyen de 36 min, avec plusieurs posts dépassant les 10 min (ex. 2026‑12‑24 retard de 209 min). Le délai de 6 h n'est pas suffisant pour valider les posts avant leurs créneaux prévus, d'où des retards récurrents et des échecs de publication.",
+  "proposition": "Avancer l'heure de réunion du comité à 9 h avant la première publication prévue (comite_avance_h = 9) et instaurer une validation finale 30 minutes avant l'heure prévue du post. Ainsi le comité aura le temps de valider, corriger et autoriser le post avant le passage du robot, réduisant les retards et évitant les publications manquées.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Retenu. Augmenter à 9h avant la première publication est une amélioration, mais la proposition manque de précision sur la gestion des retards extrêmes. Bon point de départ."
+ },
+ {
+  "id": "fonct-raphael-benali-2027-01-02",
+  "auteur": "raphael-benali",
+  "nom": "Raphaël Benali",
+  "poste": "Data analyst",
+  "sujet": "Timing de la validation du comité",
+  "constat": "Le comité se réunit en moyenne à 6 h d'avance (comite_avance_h = 6), alors que le robot publie dès 9 h (passages_du_robot = 7 9-22). Cette décale crée un retard moyen de 36 min, avec des pics comme le 24 / 12 (retard de 209 min) et des échecs de publication (ex. 2026‑12‑15, 2026‑12‑27, 2026‑12‑28).",
+  "proposition": "Avancer l'heure de réunion du comité à 2 h d'avance et automatiser un rappel de validation 30 min avant le créneau de publication prévu, afin que le post soit approuvé avant le passage du robot.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu. Proposition réaliste, réduction de délai à 2h et rappel automatisé sont pratiques et faciles à implémenter. Cela répond directement au problème de retard sans trop de complexité."
+ },
+ {
+  "id": "fonct-elias-rolland-2027-01-02",
+  "auteur": "elias-rolland",
+  "nom": "Elias Rolland",
+  "poste": "Rédacteur",
+  "sujet": "Timing de la validation du comité",
+  "constat": "Le comité se réunit en moyenne à 6 h d'avance (comite_avance_h = 6) alors que les publications sont prévues à 17 h. Les retards moyens sont de 36 min, avec plusieurs posts dépassant les 2 h (ex. 20 h 28 le 24/12, retard de 209 min). Le processus actuel ne laisse pas assez de marge pour la validation, entraînant des publications en retard ou non publiées.",
+  "proposition": "Avancer l'heure de réunion du comité à 12 h (midi) afin de disposer d'au moins 5 h pour la validation, la correction et la mise en ligne. Mettre en place un rappel automatisé 30 min avant l'échéance prévue pour vérifier que le post a bien été validé.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu. Avancer à midi donne plus de marge, mais risque de surcharge pour les membres du comité. La solution est solide mais nécessite un suivi plus strict pour éviter la fatigue."
+ },
+ {
+  "id": "fonct-sarah-benali-2027-01-02",
+  "auteur": "sarah-benali",
+  "nom": "Sarah Benali",
+  "poste": "Développeuse sources",
+  "sujet": "Retard du comité d'approbation",
+  "constat": "Le comité doit approuver un post avant l'heure prévue, mais les réunions ne se tiennent que 6h avant la publication et la préparation maximale est de 35min. Cela entraîne un retard moyen de 36min, avec des échecs récurrents (ex. 2026‑12‑24 retard de 209min).",
+  "proposition": "Définir un processus de pré‑validation automatisé : le robot génère le draft 2h avant la publication, le comité valide via un workflow GitHub PR. Si aucune approbation dans les 30min, le post passe en mode “auto‑publish” avec un avertissement. Ainsi, le temps d’attente est réduit et les retards diminués.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu. Le workflow GitHub PR est trop lourd pour un processus de validation de posts rapides et pourrait introduire des délais supplémentaires. La solution est trop complexe pour le gain minimal."
  }
 ]

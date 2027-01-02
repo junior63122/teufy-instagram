@@ -103,5 +103,16 @@
    "Questions en attente, relecture des soirées et nouvelles sources"
   ],
   "tenue_le": "2027-01-01T09:26:08.286Z"
+ },
+ {
+  "id": "reunion-2027-01-03",
+  "le": "2027-01-03T18:12:13.122Z",
+  "cree_le": "2027-01-02T18:12:13.122Z",
+  "convoque_par": "Direction marketing (comité)",
+  "motif": "suivi de 2 point(s) de fonctionnement urgents",
+  "ordre_du_jour": [
+   "Timing de la validation du comité : Avancer l'heure de réunion du comité à 2 h d'avance et automatiser un rappel de validation 30 min avant le créneau de publication prévu, afin que le post soit approuvé avant le passage du robot.",
+   "Timing de la validation du comité : Avancer l'heure de réunion du comité à 12 h (midi) afin de disposer d'au moins 5 h pour la validation, la correction et la mise en ligne. Mettre en place un rappel automatisé 30 min avant l'échéance prévue pour vérifier que le post a bien été validé."
+  ]
  }
 ]

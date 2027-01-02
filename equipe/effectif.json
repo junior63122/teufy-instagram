@@ -3487,10 +3487,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2027-01-02",
+     "quoi": "revue du fonctionnement : point refuse"
+    }
+   ],
    "dernier_comite": "2027-01-02T16:17:36.911Z",
    "comites": 34,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_fonctionnement": "2027-01-02"
   },
   {
    "id": "paul-leroy",
@@ -6024,18 +6030,22 @@
     "Brut"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
    "historique": [
     {
      "le": "2026-12-18",
      "quoi": "revue du fonctionnement : point refuse"
+    },
+    {
+     "le": "2027-01-02",
+     "quoi": "revue du fonctionnement : point retenu"
     }
    ],
    "dernier_comite": "2027-01-02T16:17:36.911Z",
    "comites": 8,
    "semaines_80": 0,
-   "derniere_revue_fonctionnement": "2026-12-18"
+   "derniere_revue_fonctionnement": "2027-01-02"
   },
   {
    "id": "kevin-romano",
@@ -6711,7 +6721,7 @@
     "Social Insider"
    ],
    "statut": "actif",
-   "score": 56,
+   "score": 59,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -6731,9 +6741,13 @@
      "type": "site-retenu",
      "texte": "site/app.js : Renseigner le secret d'accès GoatCounter manquant pour débloquer immédiatement la remontée des métriques essentielles (pages vues, provenance et clics Billets) afin de mesurer les performances réelles du site et suivre les avant / après. Retenu en priorité absolue. Sans cette clé GoatCounter, on pilote à l'aveugle sans voir le trafic réel ni les clics billetterie de nos campagnes. C'est le prérequis marketing n°1 pour mesurer l'impact de nos actions.",
      "points": 3
+    },
+    {
+     "le": "2027-01-02",
+     "quoi": "revue du fonctionnement : point retenu"
     }
    ],
-   "derniere_revue_fonctionnement": "2026-12-21",
+   "derniere_revue_fonctionnement": "2027-01-02",
    "dernier_comite": "2027-01-02T16:17:36.911Z",
    "comites": 13,
    "semaines_80": 0,
@@ -7301,10 +7315,14 @@
      "type": "prime-source",
      "texte": "source https://beehiveevents.app/fr/evenements/nice/musique-concerts : 13 soirée(s) publiée(s) sur le site",
      "points": 3
+    },
+    {
+     "le": "2027-01-02",
+     "quoi": "revue du fonctionnement : point refuse"
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
-   "derniere_revue_fonctionnement": "2026-12-19",
+   "derniere_revue_fonctionnement": "2027-01-02",
    "primes_sources": {
     "https://beehiveevents.app/fr/evenements/nice/musique-concerts": "2026-12-31"
    }
