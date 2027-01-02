@@ -1,14 +1,22 @@
 {
-  "jour": "2027-01-01",
+  "jour": "2027-01-02",
   "plan": [
     {
-      "type": "coeur",
+      "type": "soirees",
       "cles": [
-        "c-Back To 2000 At Oma - By Made"
+        "Back To 2000 At Oma - By Made",
+        "SHATTA PARADISE – HONEY CLUB",
+        "Cannes New Year Party"
       ],
       "frames": [
         {
-          "image": "2027-01-01-coeur.jpg"
+          "image": "2027-01-02-soirees-0.jpg"
+        },
+        {
+          "image": "2027-01-02-soirees-1.jpg"
+        },
+        {
+          "image": "2027-01-02-soirees-2.jpg"
         }
       ]
     }
