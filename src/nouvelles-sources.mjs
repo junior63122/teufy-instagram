@@ -237,7 +237,8 @@ export async function evenementsDeSource(c, { lireHtml = (u) => fetchHtml(u, 2),
   const bruts = c.lieu ? soireesDuLieu(pages, c.lieu, now) : pages.flatMap((p) => extractEvents(p.html, { source: 'source-auto', baseUrl: p.url }).map((e) => ({ ...e, url: e.url || p.url })));
   const vus = new Set(), evenements = [];
   for (const e0 of bruts) {
-    const e = { ...e0 }; for (const k of ['name', 'venue', 'city', 'address', 'description', 'organisateur']) if (typeof e[k] === 'string') e[k] = decoderEntites(e[k]);
+    let e = { ...e0 }; for (const k of ['name', 'venue', 'city', 'address', 'description', 'organisateur']) if (typeof e[k] === 'string') e[k] = decoderEntites(e[k]);
+    e = lieuDuTitre(e);
     // Contrôle terrain du 23/12/2026 : salsa06 et Beehive donnent une date seule, lue « minuit UTC » (1 h à Paris) ; le site
     // affichait « 01h00 (nuit du 23 au 24) », une heure inventée sur la mauvaise nuit. Date seule = ce jour-là, heure inconnue.
     if (/T00:00:00(?:\.000)?Z$/.test(e.start || '')) { e.start = dateParis(String(e.start).slice(0, 10), { dateSeule: 'minuit' }).toISOString(); e.heure_inconnue = true; delete e.end; }
@@ -361,6 +362,20 @@ export function rechercheGratuite() {
   return async (q) => (await import('./llm.mjs')).tavily(q, { max: 8, secondaire: true });
 }
 
+// Contrôle terrain du 02/01/2027 (le-mensuel.com : « ★ Palais Nikaia : Keen'V "À nos 20 ans" », lieu affiché « Nice ») : l'agenda
+// écrit la salle en tête du titre (« ★ La Palestre : Garou », « ★ TDG : Bertrand Belin ») et ne donne que la ville comme lieu. Quand
+// le lieu relevé est vide ou n'est que la ville, la salle écrite dans le titre devient le lieu et le titre garde le spectacle seul.
+// Rien n'est deviné : sans l'étoile et ce préfixe, le lieu reste la ville. L'étoile seule (« coup de cœur » de l'agenda) est retirée du titre.
+export function lieuDuTitre(e = {}) {
+  if (typeof e?.name !== 'string') return e;
+  const nu = e.name.replace(/^\s*[★☆*]\s*/, '');
+  // seulement derrière l'étoile de l'agenda (« Concert : X » ou « Jazz : Y » sans étoile ne sont pas des salles)
+  const m = nu !== e.name && nu.match(/^([^:«"“]{2,40}?)\s*:\s*(\S.{2,})$/);
+  const memeVille = !e.venue || sansAccent(String(e.venue)).trim() === sansAccent(String(e.city || '')).trim();
+  if (m && memeVille && !/^\d|https?$/i.test(m[1].trim()) && sansAccent(m[1]).trim() !== sansAccent(String(e.city || '')).trim()) return { ...e, name: m[2].trim(), venue: m[1].trim() };
+  return nu === e.name ? e : { ...e, name: nu };
+}
+
 /**
  * Lecture des sources actives par la collecte (collectEvents) : relevé gardé 12 h (contenus/sources-auto-releve.json),
  * 2 minutes et 30 sources au plus (les plus utiles d’abord), mêmes filtres que les autres sources (zone, « pas une soirée Teufy », saison).
@@ -371,7 +386,7 @@ export async function lireSourcesAuto({ root = ROOT, now = new Date(), lireHtml 
   // Veille du 14/12/2026 : un relevé gardé d'avant la correction (« Agenda Cote d&#039;Azur (06) ») est nettoyé à la lecture.
   const propre = (e) => { if (typeof e?.organisateur !== 'string') return e; const { organisateur, ...x } = e; const o = nomOrganisateurSource(decoderEntites(organisateur)); return o ? { ...x, organisateur: o } : x; };
   // Comité, 21/12/2026 (« spectacles-sans-genre ») : le relevé gardé d'avant la règle est filtré à la lecture.
-  const avenir = (l) => (l || []).filter((e) => Date.parse(e.start) > now.getTime() - 6 * 3600e3 && ditSoireeOuConcert(e) && !(e.url && pasUneSource(e.url))).map(propre); // 30/12 : sites écartés (mentions légales)
+  const avenir = (l) => (l || []).filter((e) => Date.parse(e.start) > now.getTime() - 6 * 3600e3 && ditSoireeOuConcert(e) && !(e.url && pasUneSource(e.url))).map(propre).map(lieuDuTitre); // terrain 02/01/2027 : relevé gardé d'avant la règle // 30/12 : sites écartés (mentions légales)
   if (cache.maj && now.getTime() - Date.parse(cache.maj) < heures * 3600e3) return avenir(cache.evenements);
   // 30/12/2026 : plus de sources actives grâce à la découverte élargie ; les plus utiles d'abord (soirées publiées, puis soirées lues).
   const actives = (lire(path.join(root, 'contenus', 'sources-auto.json'), {}).sources || []).filter((s) => s.statut === 'active' && !pasUneSource(s.url)).sort((a, b) => (b.soirees_publiees || 0) - (a.soirees_publiees || 0) || (b.soirees || 0) - (a.soirees || 0)).slice(0, max);

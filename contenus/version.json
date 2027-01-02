@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.13.06",
+   "date": "2027-01-02",
+   "titre": "Horaires et prix plus justes",
+   "public": [
+    "Les boulangeries et snacks qui ouvrent au petit matin affichent maintenant l'heure d'ouverture la nuit, au lieu de « Fermé ».",
+    "Le comparateur de prix ne montre plus que de vraies billetteries, et le bandeau du Nouvel an s'arrête après le 1er janvier."
+   ],
+   "notes": "Contrôle terrain du 02/01/2027 (audits/terrain-2027-01-02.md) : statutLieu (site/app.js) « Ouvre à 2h » le soir et la nuit quand la plage du lendemain commence avant 6 h (restant du 30/12, Au P'tit Creux d'Azur) ; SITE_INFO_SEULE exclu des offres du comparateur (le-mensuel.com chez Keen'V) et offres JSON-LD identiques fusionnées (offresLd) ; saison nouvel-an jusqu'au 01-01 (bandeau vers une page vide le 02/01) ; lieuDuTitre (src/nouvelles-sources.mjs) : « ★ Palais Nikaia : Keen'V » → lieu Palais Nikaia. Tests tests/terrain-0201.test.mjs."
+  },
+  {
    "numero": "2.13.05",
    "date": "2026-12-31",
    "titre": "Styles dans le menu mobile",

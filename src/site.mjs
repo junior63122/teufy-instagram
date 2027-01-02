@@ -1444,7 +1444,9 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
     // Panel tour 16 (concurrents : « Infos » vers allevents.in et infoconcert.com) : jamais un agrégateur concurrent comme lien de la
     // soirée ; le lien vérifié (publication de l'organisateur, page du lieu) ou une vraie billetterie à la place, sinon rien.
     const url = lienSansAgregateur(url0, [e.lien_verifie, ...(e.offres || []).map((o) => o?.url)]);
-    const offres = uneOffreParBilletterie(offresPropres((e.offres || []).filter((o) => /^https:\/\//i.test(o.url || '') && !PAS_BILLETTERIE.test(nomDomaine(o.url)) && offreDeConfiance(o, e) && !PAGE_GENERALE.test(o.url) && !AGREGATEUR.test(o.url)) /* https seulement (revue de sécurité du 27/11/2026) */).sort((a, b) => (a.prix ?? 1e9) - (b.prix ?? 1e9))); // jamais un réseau social
+    // Contrôle terrain du 02/01/2027 (Keen'V au Zénith de Toulon : « Comparer 3 prix » dont le-mensuel.com, un agenda qui ne vend
+    // rien) : un site d'information (SITE_INFO_SEULE) n'est jamais une ligne du comparateur de prix.
+    const offres = uneOffreParBilletterie(offresPropres((e.offres || []).filter((o) => /^https:\/\//i.test(o.url || '') && !PAS_BILLETTERIE.test(nomDomaine(o.url)) && !SITE_INFO_SEULE.test(nomDomaine(o.url)) && offreDeConfiance(o, e) && !PAGE_GENERALE.test(o.url) && !AGREGATEUR.test(o.url)) /* https seulement (revue de sécurité du 27/11/2026) */).sort((a, b) => (a.prix ?? 1e9) - (b.prix ?? 1e9))); // jamais un réseau social
     return {
       // Adresse sans « France » collé par la fusion de deux sources (« …, 06000 Nice, France Nice », 23/11/2026).
       id, zone, nom: e.name, debut: e.start, jour: cle(e.start), lieu: e.venue || '', adresse: typeof e.address === 'string' && RE_VOIE.test(e.address) ? e.address.trim().slice(0, 160) : '', ville: e.city || '', adresse: String(e.address || '').replace(/,?\s*France\b/gi, '').replace(/\s{2,}/g, ' ').trim(), filtreVille: ville,
@@ -3190,7 +3192,9 @@ export function offresLd(s = {}) {
     return { '@type': 'Offer', ...(o.prix != null ? { price: o.prix, priceCurrency: 'EUR' } : {}), ...(DISPO_OFFRE[dispo] ? { availability: DISPO_OFFRE[dispo] } : {}) /* panel tour 8 : seulement si la billetterie l'a donnée */,
       ...(url ? { url } : {}), ...(s.venteDebut && (!o.url || o.url === billet) ? { validFrom: s.venteDebut } : {}) };
   }).filter(Boolean);
-  return offers.length ? { offers } : {};
+  // Contrôle terrain du 02/01/2027 : trois offres identiques (même lien, même prix) quand les autres lignes n'étaient pas des billetteries.
+  const vues = new Set(); const uniques = offers.filter((o) => { const k = `${o.url || ''}|${o.price ?? ''}`; if (vues.has(k)) return false; vues.add(k); return true; });
+  return uniques.length ? { offers: uniques } : {};
 }
 // Search Console (24/12/2026 : « url manquant dans organizer ») : compte Instagram de l'organisateur, sinon sa propre billetterie
 // (relevée avec son compte), sinon, quand l'organisateur est le lieu lui-même, le site ou le compte du lieu. Rien d'autre.
@@ -5215,13 +5219,15 @@ const jourParis = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Pa
 const SAISONS = [
   { cle: 'halloween', debut: '10-01', fin: '11-01', emoji: '🎃', slug: 'halloween', nom: { fr: 'Halloween', en: 'Halloween', it: 'Halloween', es: 'Halloween', zh: '万圣节', ar: 'الهالوين' } },
   { cle: 'noel', debut: '12-01', fin: '12-26', emoji: '🎄', slug: 'noel', nom: { fr: 'Noël', en: 'Christmas', it: 'Natale', es: 'Navidad', zh: '圣诞节', ar: 'عيد الميلاد' } },
-  { cle: 'nouvel-an', debut: '12-15', fin: '01-02', emoji: '🥂', slug: 'nouvel-an', nom: { fr: 'Nouvel an', en: "New Year's Eve", it: 'Capodanno', es: 'Nochevieja', zh: '跨年', ar: 'رأس السنة' } },
+  // Contrôle terrain du 02/01/2027 : le 02/01, le bandeau « Nouvel an · Toutes les soirées » menait à une page vide (réveillon passé).
+  // Fin le lendemain de la fête, comme Halloween (11-01) et Noël (12-26).
+  { cle: 'nouvel-an', debut: '12-15', fin: '01-01', emoji: '🥂', slug: 'nouvel-an', nom: { fr: 'Nouvel an', en: "New Year's Eve", it: 'Capodanno', es: 'Nochevieja', zh: '跨年', ar: 'رأس السنة' } },
   { cle: 'saint-valentin', debut: '02-01', fin: '02-15', emoji: '❤️', slug: 'saint-valentin', nom: { fr: 'Saint-Valentin', en: "Valentine's Day", it: 'San Valentino', es: 'San Valentín', zh: '情人节', ar: 'عيد الحب' } },
   { cle: 'fete-musique', debut: '06-01', fin: '06-22', emoji: '🎶', slug: 'fete-de-la-musique', nom: { fr: 'Fête de la musique', en: 'Fête de la Musique', it: 'Festa della musica', es: 'Fiesta de la música', zh: '音乐节', ar: 'عيد الموسيقى' } },
 ];
 const dansPeriode = (mmjj, debut, fin) => (debut <= fin ? mmjj >= debut && mmjj <= fin : mmjj >= debut || mmjj <= fin);
 // Temps fort en cours (le plus précis d'abord : Nouvel an prime sur Noël après le 26).
-const saisonActive = (now = Date.now()) => { const mmjj = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', month: '2-digit', day: '2-digit' }).format(now).replace('/', '-'); return [...SAISONS].reverse().find((x) => dansPeriode(mmjj, x.debut, x.fin)) || null; };
+export const saisonActive = (now = Date.now()) => { const mmjj = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', month: '2-digit', day: '2-digit' }).format(now).replace('/', '-'); return [...SAISONS].reverse().find((x) => dansPeriode(mmjj, x.debut, x.fin)) || null; };
 // 30/11/2026 (audit SEO) : la page Nouvel an n'était reliée nulle part avant le 15/12, alors qu'on cherche son réveillon dès
 // novembre. Les temps forts qui commencent dans les 30 jours sont aussi dans le menu et le pied de page (en plus du temps fort en cours).
 export function saisonsAVenir(now = Date.now(), active = saisonActive(now), jours = 30) {

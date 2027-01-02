@@ -479,6 +479,8 @@ function statutLieu({ plages = null, saison = null, soir = null } = {}, { jour, 
     const vrai = jour === 7 ? 1 : jour + 1, m2 = min - 1440, p2 = plages.find((x) => x.j.includes(vrai));
     if (p2) { const [de2, a2] = bornes(p2); if (m2 >= de2 && m2 < a2) r = { cls: 'ouvert', cle: 'ouvertJusqua', h: p2.a, fin: a2 + 1440 }; }
   }
+  // terrain 02/01/2027 : fermé le soir mais ouvre avant 6 h (boulangerie à 4 h) : « Ouvre à 4h »
+  if (r.cle[0] == 'f' && min >= 1200) { const q = plages.find((x) => x.j.includes(jour % 7 + 1)), d = q && enMinutes(q.de); if (d <= 360 && d + 1440 > min) r = { cls: 'bientot', cle: 'ouvreAJour', h: q.de }; }
   // Entre 6 h et la fin d'une nuit qui a commencé la veille (after jusqu'à 7 h) : encore ouvert.
   if (plages && dansSaison !== false && r.cls !== 'ouvert' && min < 1440) {
     const veille = jour === 1 ? 7 : jour - 1, p0 = plages.find((x) => x.j.includes(veille) && bornes(x)[1] > 1440 + min && bornes(x)[0] <= 1440 + min);
@@ -712,8 +714,7 @@ const accordArabe = (txt, n) => (/نتيجة/.test(txt) ? (n === 2 ? txt.replace
 // 6 langues (« résultat(s) », « result(s) », « resultado(s) », « risultato/i » ; l'arabe garde son accord).
 // Panel tour 18 : les textes au pluriel passent au singulier pour 1.
 const SINGULIERS = [[/\brésultats\b/, 'résultat'], [/\bresults\b/, 'result'], [/\brisultati\b/, 'risultato'], [/\bresultados\b/, 'resultado']];
-// Contrôle terrain du 09/12/2026 : nombre de soirées accordé selon les règles de chaque langue
-// (Intl.PluralRules) : « 0 soirée » en français, « حفلتان » (2) et « 5 حفلات » (3 à 10) en arabe. un : « 1 soirée », plusieurs : « {n} soirées ».
+// Terrain 09/12/2026 : accord selon Intl.PluralRules (« 0 soirée », « حفلتان », « 5 حفلات »).
 function accordSoirees(n, un, plusieurs, L = 'fr') {
   if (n === 1) return un;
   let r = 'other'; try { r = new Intl.PluralRules(L).select(n); } catch {}
@@ -777,7 +778,7 @@ const MOTS_LATINS = {
   'مطعم ليلي': 'manger tard', 'مطاعم ليلية': 'manger tard', 'المطاعم الليلية': 'manger tard',
   'في': '', 'إلى': '', 'ليلي': '', 'ليلية': '', 'الليلي': '', 'الليلية': '', '安全': 'securite', 'آمن': 'securite', 'آمنة': 'securite', 'أمان': 'securite', 'خطير': 'dangereux',
   '孩子': 'enfants', '儿童': 'enfants', '小孩': 'enfants', '家庭': 'famille', 'أطفال': 'enfants', 'الأطفال': 'enfants', 'عائلة': 'famille', 'عائلي': 'famille',
-  // Panel tour 30 : pages pro et Teufy (« 联系 », « اتصال » → contact ; « Teufy 是什么 », « ما هو Teufy » → qui est Teufy ; partenaire).
+  // Panel tour 30 : pages pro et Teufy (contact, qui est Teufy, partenaire).
   '轮椅': 'wheelchair', '无障碍': 'accessibility', 'كرسي متحرك': 'wheelchair', 'ذوي الإعاقة': 'handicap', '年龄': 'age', '最低年龄': 'age', 'العمر': 'age', 'عمر': 'age', 'السن': 'age', '着装': 'dress code', 'لباس': 'tenue', 'اللباس': 'tenue',
   '联系方式': 'contact', '联系': 'contact', 'اتصال': 'contact', 'اتصل': 'contact', 'تواصل': 'contact', '是什么': 'what is', 'ما هو': 'what is', 'ما هي': 'what is', '合作伙伴': 'partenaire', '合作': 'partenaire', 'شريك': 'partenaire', 'شراكة': 'partenaire', '优惠码': 'code promo', 'خصم': 'discount',
   '约会': 'date', 'موعد': 'date', 'مواعيد': 'date', '爵士': 'jazz', 'جاز': 'jazz', '圣诞节': 'noel', '圣诞': 'noel', 'عيد الميلاد': 'noel', '同志': 'gay', 'مثليين': 'gay',
@@ -1651,8 +1652,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // fautes = false : sans tolérance aux fautes (contrôle terrain du 09/12/2026 : quand des soirées contiennent le mot exact, on ne
   // garde qu'elles ; « antre » donnait « Les Copains d'Abord », « danser entre potes »).
   const trouveTexte = (texte, q, fautes = true) => { const m = motsRecherche(motsUtiles(q)), longs = m.filter((x) => !court(x)); return m.length > 0 && (longs.length ? longs : m).every((x) => contient(texte || '', x, fautes)); };
-  // Panel tour 30 (curieux : « 圣诞节 尼斯 », « عيد الميلاد نيس » → « aucun « noel » ») : « noel » trouve aussi Christmas, X-Mas, Natale,
-  // Navidad et le mot de Noël écrit en chinois ou en arabe (cartes traduites), comme la page de Noël.
+  // Panel tour 30 : « noel » trouve aussi Christmas, X-Mas, Natale, Navidad, 圣诞节, عيد الميلاد (comme la page de Noël).
   const contient = (texte, m, fautes = true) => { if (m === 'teufynoel' || (m === 'noel' && motNoel(texte))) return true; if (m && RE_LGBT.test(m)) return motLgbtEntier(texte, m); if (!m || debutMot(texte, m)) return true; const t = texte.replace(/[^a-z0-9]+/g, ''), mc = m.replace(/[^a-z0-9]+/g, '');
     // 23/11/2026 : « % », « ( », « 中文 » ne correspondent plus à tout (mot sans lettre ni chiffre = aucune correspondance).
     if (!mc) return false;
@@ -2751,8 +2751,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
         // Panel tour 24 (curieux : « what to do with kids in Nice » : la phrase honnête était dans la liste, sous 33 soirées, à 5 700 px) :
         // juste après « Compris », sinon juste avant la liste, jamais dedans.
         { const cp = qs('.compris'), au = byId('aucune');
-          // Panel tour 27 (curieux : « museum » : « Activities → » avant « No party for “museum” yet… » ; « is Teufy a scam? » : bonne réponse
-          // suivie de « No party for “is Teufy a scam?” yet ») : la phrase d'abord, puis le bouton ; une réponse dédiée remplace « Aucune soirée ».
+          // Panel tour 27 : la phrase d'abord, puis le bouton ; une réponse dédiée remplace « Aucune soirée ».
           if (au && !visibles && h?.info) au.hidden = true;
           if (au && !au.hidden && au.parentElement === liste.parentElement) au.after(b); else if (cp && !cp.hidden && cp.parentElement === liste.parentElement) cp.after(b); else liste.before(b); }
         const fl = DE.dir === 'rtl' ? '←' : '→';
