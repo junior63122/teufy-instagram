@@ -4,7 +4,7 @@
 // Les médias doivent être accessibles par une URL publique (ici GitHub Pages).
 import { existsSync, readFileSync } from 'node:fs';
 
-// 24/11/2026 : v21.0 retirée le 21/01/2027 ; v26.0 = dernière version (29/07/2026). Aucune métrique supprimée depuis v22
+// 24/11/2026 : v21.0 retirée le 21/01/2027 (repli passé en v25.0 le 02/01/2027) ; v26.0 = dernière version (29/07/2026). Aucune métrique supprimée depuis v22
 // (impressions, plays, clips_replays_count, ig_reels_aggregated_all_plays_count) n'est demandée ici. Réglable par IG_API_VERSION.
 export const VERSION = process.env.IG_API_VERSION || 'v26.0';
 const HOST = process.env.IG_API_HOST || 'graph.facebook.com';
@@ -26,15 +26,17 @@ const BUDGET_DECOUVERTE = Number(process.env.IG_BUDGET_DECOUVERTE || 20);
 export function quotaInstagram() { return { limite: LIMITE_ATTEINTE, decouvertes: DECOUVERTES, budget: BUDGET_DECOUVERTE }; }
 
 // Filet de la migration (24/11/2026) : si Meta refuse la version demandée (version inconnue ou non autorisée pour l'app), on
-// repasse à v21.0, valable jusqu'au 21/01/2027, pour la suite du passage, et on le signale dans le journal.
+// repasse à une version plus ancienne encore ouverte pour la suite du passage, et on le signale dans le journal.
+// 02/01/2027 : repli v21.0 (fermée le 21/01/2027) remplacé par v25.0, valable jusqu'au 29/07/2028 (calendrier Meta).
+export const REPLI = { version: 'v25.0', fin: '2028-07-29' };
 let VERSION_ACTIVE = VERSION;
 const REFUS_VERSION = /unsupported .*version|unknown version|version .*(not|n't) (supported|available)|invalid api version/i;
 async function call(method, pathname, params, ig) {
   try { return await appel(method, pathname, params, ig); }
   catch (err) {
-    if (VERSION_ACTIVE === 'v21.0' || !REFUS_VERSION.test(err.message) || Date.now() > Date.parse('2027-01-21')) throw err;
-    console.error(`::warning::API Instagram ${VERSION_ACTIVE} refusée (${err.message.slice(0, 120)}) : repli sur v21.0 pour ce passage.`);
-    VERSION_ACTIVE = 'v21.0';
+    if (VERSION_ACTIVE === REPLI.version || !REFUS_VERSION.test(err.message) || Date.now() > Date.parse(REPLI.fin)) throw err;
+    console.error(`::warning::API Instagram ${VERSION_ACTIVE} refusée (${err.message.slice(0, 120)}) : repli sur ${REPLI.version} pour ce passage.`);
+    VERSION_ACTIVE = REPLI.version;
     return appel(method, pathname, params, ig);
   }
 }
