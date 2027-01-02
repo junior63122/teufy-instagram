@@ -17312,11 +17312,69 @@
   },
   "commun": []
  },
+ "v2|f7dc06b61f2d": {
+  "ok": true,
+  "le": "2027-01-02T09:18:13.471Z",
+  "nom": "Acidpach",
+  "lu": {
+   "titre": "MULTI PRIZME",
+   "dates": [
+    "2027-02-13"
+   ],
+   "artistes": [
+    "ACIDPACH"
+   ],
+   "lieu": "LE 109"
+  },
+  "commun": [
+   "acidpach"
+  ]
+ },
  "v2|42cc3a629c42": {
   "ok": false,
   "vide": true,
-  "le": "2027-01-02T09:17:28.085Z",
+  "le": "2027-01-02T09:18:17.594Z",
   "nom": "Vincent Niclo",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|9c685e68a9e9": {
+  "ok": true,
+  "le": "2027-01-02T09:18:32.240Z",
+  "nom": "GUINGUETTE HOT CLUB",
+  "lu": {
+   "titre": "Guinguette Hot Club",
+   "dates": [],
+   "artistes": [],
+   "lieu": "ZENITH DE TOULON"
+  },
+  "commun": [
+   "guinguette"
+  ]
+ },
+ "v2|e7f3232403af": {
+  "ok": false,
+  "vide": true,
+  "le": "2027-01-02T09:18:57.723Z",
+  "nom": "★ Palais Nikaia : Keen'V \"À nos 20 ans\"",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|28d1c360f430": {
+  "ok": false,
+  "vide": true,
+  "le": "2027-01-02T09:19:22.898Z",
+  "nom": "Rex Electronic Festival – New Year’s Eve 2027",
   "lu": {
    "titre": "",
    "dates": [],
