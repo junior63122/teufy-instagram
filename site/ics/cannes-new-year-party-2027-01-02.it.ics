@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cannes-new-year-party-2027-01-02@teufy
+DTSTAMP:20270102T132638Z
+DTSTART:20270102T210000Z
+DTEND:20270103T020000Z
+SUMMARY:Cannes New Year Party
+LOCATION:Gare Croisette\, Cannes
+DESCRIPTION:Capodanno a Cannes: serata gratuita sulla Croisette con samba\,
+  pagode e un'atmosfera brasiliana.\nInfo : https://www.instagram.com/p/Dhs
+ GXW-JVwA/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/DhsGXW-JVwA/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : Cannes New Year Party
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : Cannes New Year Party
+END:VALARM
+END:VEVENT
+END:VCALENDAR
