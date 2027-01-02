@@ -113,16 +113,42 @@
    "traite_le": "2027-01-01T09:25:38.537Z",
    "statut": "sans_reponse",
    "categorie": "autre"
+  },
+  "instagram:aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDUxMzU1OTkyMDQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM3MDIwOTE2MDA4Mzk4NTozMzE4Mzk5OTQwMjEwNDcwMzcyNjk1MTY3NzQ4NTM4MzY4MAZDZD": {
+   "reseau": "instagram",
+   "type": "message",
+   "id": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDUxMzU1OTkyMDQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM3MDIwOTE2MDA4Mzk4NTozMzE4Mzk5OTQwMjEwNDcwMzcyNjk1MTY3NzQ4NTM4MzY4MAZDZD",
+   "auteur": "villaminuit",
+   "texte": "Bonjour l’équipe Teufy,\n\nNous lançons Villa Minuit, un nouveau concept de soirées éphémères dans des villas privées et des propriétés confidentielles du Var.\n\nUne programmation musicale soignée, des lieux singuliers et une adresse différente à chaque édition.\n\nVotre positionnement sur l’univers des sorties et des soirées de la Côte d’Azur nous semble particulièrement complémentaire du nôtre.\n\nNous serions ravis d’échanger avec vous autour de notre programmation 2027 et d’envisager une future collaboration.\n\nAu plaisir de vous faire découvrir Villa Minuit.\n\nLaurent\nVilla Minuit",
+   "recu_le": "2027-01-02T16:43:32+0000",
+   "expediteur": "1148172394925334",
+   "conversation": "aWdfZAG06MTpJR01lc3NhZA2VUaHJlYWQ6MTc4NDE0NTEzNTU5OTIwNDA6MzQwMjgyMzY2ODQxNzEwMzAxMjQ0MjU5MzcwMjA5MTYwMDgzOTg1",
+   "traite_le": "2027-01-02T17:12:31.125Z",
+   "statut": "au_directeur",
+   "categorie": "plainte",
+   "raison": "sujet sensible (partenariat) : jamais de réponse automatique"
   }
  },
- "directeur": [],
- "dernier_passage": "2027-01-02T16:24:46.974Z",
+ "directeur": [
+  {
+   "cle": "instagram:aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDUxMzU1OTkyMDQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM3MDIwOTE2MDA4Mzk4NTozMzE4Mzk5OTQwMjEwNDcwMzcyNjk1MTY3NzQ4NTM4MzY4MAZDZD",
+   "reseau": "instagram",
+   "type": "message",
+   "auteur": "villaminuit",
+   "texte": "Bonjour l’équipe Teufy,\n\nNous lançons Villa Minuit, un nouveau concept de soirées éphémères dans des villas privées et des propriétés confidentielles du Var.\n\nUne programmation musicale soignée, des lieux singuliers et une adresse différente à chaque édition.\n\nVotre positionnement sur l’univers des sorties et des soirées de la Côte d’Azur nous semble particulièrement complémentaire du nôtre.\n\nNous serions ravis d’échanger avec vous autour de notre programmation 2027 et d’envisager une future collaboration.\n\nAu plaisir de vous faire découvrir Villa Minuit.\n\nLaurent\nVilla Minuit",
+   "post": null,
+   "recu_le": "2027-01-02T16:43:32+0000",
+   "raison": "sujet sensible (partenariat) : jamais de réponse automatique",
+   "le": "2027-01-02T17:12:31.125Z"
+  }
+ ],
+ "dernier_passage": "2027-01-02T17:12:31.125Z",
  "bilan": {
-  "lus": 7,
-  "nouveaux": 0,
+  "lus": 8,
+  "nouveaux": 1,
   "repondu": 0,
   "masque": 0,
-  "au_directeur": 0,
+  "au_directeur": 1,
   "comite": 0,
   "corrige": 0,
   "en_attente": 0
