@@ -7,6 +7,35 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "WELCOME 2027 – HONEY CLUB",
+      "start": "2027-01-01T22:59:00.000Z",
+      "venue": "Honey Club",
+      "city": "Juan-les-Pins",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhplbbQgNG_/",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/970806689_18115948697255127_8807390027372604588_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OdcQM62DmYcQ7kNvwGfaMFq&_nc_oc=AdrfPmddGZOBhQeM6qWhXNyQv7Dxfk4aGB1SMBPHcbtEFdduzKXjq5L48cSvNjG9-NI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=MSkJpUDVwUC1mQ0SI2GwWg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbeX4HM21bTL4pGdyewzxVHMHEYYNCfQbl54D9XPvFuRQ&oe=6B3E9086",
+      "price": 0,
+      "tags": [
+        "house",
+        "techno"
+      ],
+      "description": "Le Honey Club te donne rendez‑vous le 1er janvier pour lancer 2027 en beauté. Gianni, le DJ résident, prend les platines dès minuit et fait vibrer le dancefloor jusqu’à 5 h du matin. Entrée gratuite pour les filles avant 00h30, réservations de tables et bouteilles en DM. Lieu branché sur l’avenue Georges Gallice, ambiance house/techno, parfait pour commencer l’année en mode fête.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "Première soirée de l'année, DJ résident connu, entrée gratuite pour les filles, forte visibilité Instagram.",
+      "accroche": "Première soirée de 2027 au Honey Club avec le resident DJ Gianni, entrée gratuite pour les filles avant 00h30.",
+      "instagram": [
+        "honeyclubjuanlespins"
+      ],
+      "texte_source": "🍯 WELCOME 2027 – HONEY CLUB 💜\n\nNouvelle année, mêmes bonnes habitudes ! 😈\n\nÀ peine remis du réveillon ? On remet ça dès le vendredi 1er janvier pour la première soirée de 2027 au Honey Club !\nNotre DJ résident GIANNI prend le contrôle des platines pour commencer l’année comme il se doit. 🔥\n\nLes bonnes résolutions peuvent attendre, le dancefloor beaucoup moins. 👀\n💋 ENTRÉE GRATUITE POUR LES FILLES AVANT 00H30\n\n📅 Vendredi 1er janvier 2027\n⏰ 00h – 05h\n📍 Honey Club – 5 avenue Georges Gallice, Juan-les-Pins\n🍾 Réservations tables, bouteilles & VIP en DM.\n🎟️ Réserve ta place dès maintenant !",
+      "heure_inconnue": true,
+      "_jour_corrige": "la source écrit « vendredi 1er janvier », « vendredi 1er janvier », la fiche dit jeudi 31/12",
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "Instagram @honeyclubjuanlespins",
       "name": "SHATTA PARADISE – HONEY CLUB",
       "start": "2027-01-02T22:59:00.000Z",
@@ -4647,5 +4676,6 @@
       "url_verifiee": "https://www.instagram.com/p/Dhm0igCRvyR/",
       "lien_verifie": "https://www.instagram.com/p/Dhm0igCRvyR/"
     }
-  ]
+  ],
+  "maj_instagram": "2027-01-02T09:16:06.828Z"
 }

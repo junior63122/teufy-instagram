@@ -64,7 +64,9 @@
       "#nouvelan2027",
       "#tekno",
       "#fête",
-      "#djset"
+      "#djset",
+      "#soireeetudiante",
+      "#var"
     ],
     "techno": [
       "#techno",
@@ -475,6 +477,16 @@
         "titre": "Il a juré « janvier sobre en sorties ». On est le 2.",
         "sous": "Tague-le",
         "ajout": "2027-01-01"
+      },
+      {
+        "titre": "Janvier sur la Prom' : le reste de la France est jaloux",
+        "sous": "Envoie-le à ton pote de Paris",
+        "ajout": "2027-01-02"
+      },
+      {
+        "titre": "Il a juré « je sors plus ». Il demande le dress code.",
+        "sous": "Tague-le",
+        "ajout": "2027-01-02"
       }
     ],
     "techno": [
@@ -723,6 +735,11 @@
         "titre": "Partiels lundi. Premier rang samedi.",
         "sous": "Tague ton binôme",
         "ajout": "2027-01-01"
+      },
+      {
+        "titre": "Ses résolutions 2027 ? Trois line-ups et un binôme.",
+        "sous": "Tague ton binôme",
+        "ajout": "2027-01-02"
       }
     ],
     "petits-prix": [
@@ -947,6 +964,11 @@
         "titre": "Janvier : 0 € sur le compte, 100 % d'envie",
         "sous": "Petits prix · Côte d'Azur",
         "ajout": "2027-01-01"
+      },
+      {
+        "titre": "Janvier, 0 € sur le compte. Le before est chez qui ?",
+        "sous": "Petits prix · Côte d'Azur",
+        "ajout": "2027-01-02"
       }
     ]
   },
@@ -1044,7 +1066,9 @@
       "Janvier, une seule question dans le groupe : on ressort quand ? Enregistre ce post. Ton groupe te dira merci.",
       "La Côte est à nous en janvier. Enregistre, envoie au groupe, le week-end est réglé.",
       "Janvier, le groupe pose une seule question : on ressort quand ? Enregistre ce post, la réponse est dedans. Envoie-le à celui qui a juré « plus jamais » le 1er.",
-      "Brioche des rois le midi, dancefloor le soir. Les soirées du week-end de Nice à Monaco. Celui qui a la fève choisit, tague-le."
+      "Brioche des rois le midi, dancefloor le soir. Les soirées du week-end de Nice à Monaco. Celui qui a la fève choisit, tague-le.",
+      "Tout le monde pose la même question ce week-end : qui craque en premier ? Les sorties qu'on valide de Nice à Monaco. Enregistre ce post, ton groupe te dira merci.",
+      "Partiels ou pas, le groupe veut sa soirée. On a fait le tri de Nice à Monaco. Envoie-le à celui qui révise « un peu » samedi."
     ],
     "techno": [
       "Les caissons tremblent déjà. Ce week-end, la scène underground du 06 ne fait aucun compromis sur les BPM.",
@@ -1125,11 +1149,13 @@
       "Pas juste un mois calme. Des nuits entières. Les dates qui tapent en janvier sur la Côte.",
       "Janvier dehors. Les kicks dedans. Les dates techno de la Côte, à garder sous le coude.",
       "Janvier froid, kicks chauds. Les dates qui tapent de Nice à Toulon. Enregistre, envoie à ton binôme.",
-      "Les révisions attendront dimanche. Les dates techno du week-end sur la Côte, à envoyer à ton binôme de premier rang."
+      "Les révisions attendront dimanche. Les dates techno du week-end sur la Côte, à envoyer à ton binôme de premier rang.",
+      "Pas de résolution. Juste des nuits entières. Les dates qui tapent en janvier sur la Côte, à envoyer à ton binôme.",
+      "La ville a rangé les guirlandes. Les warehouses, rien rangé du tout. Les dates techno de janvier de Nice à Toulon. Enregistre, et écris juste ton camp en com."
     ]
   },
-  "objectif_semaine": 42,
-  "derniere_analyse": "2027-01-01T09:12:51.063Z",
+  "objectif_semaine": 40,
+  "derniere_analyse": "2027-01-02T09:13:29.914Z",
   "concurrents": {
     "_note": "Comptes concurrents ou similaires (guides de sorties, médias nightlife). Le bot regarde chaque jour ce qui marche chez eux (formats, accroches, hashtags, heures). Un nom inexistant est simplement ignoré.",
     "liste": [
@@ -1158,22 +1184,28 @@
   },
   "formats_a_tester": [
     {
-      "format": "Image unique façon mème, une phrase locale forte sur fond de photo de nuit de la Côte.",
-      "pourquoi": "Chez les autres comptes, l'image unique fait 139 de score moyen contre 22 pour le carrousel et 17 pour le reel.",
-      "source": "Tendances autres comptes (141 images analysées) et Partiful https://www.instagram.com/p/Dhnoj48JSiD/",
-      "ajout": "2027-01-01"
+      "format": "Image texte seule en hommage au pote type (« à celui qui danse jusqu'au dernier morceau »)",
+      "pourquoi": "Une phrase, un pote à taguer : le partage en message privé est immédiat. Adapter avec la Prom', la Croisette, le Rocher.",
+      "source": "https://www.instagram.com/p/DhijOviq4Va/ (dicefm)",
+      "ajout": "2027-01-02"
     },
     {
-      "format": "Post question ouverte : « Le DJ que tu veux voir sur la Côte en 2027 ? » avec réponse en un nom en com.",
-      "pourquoi": "Ça fait commenter la famille techno sans effort et nourrit les prochains posts.",
-      "source": "DICE « Who do you want to see live in 2027? » https://www.instagram.com/p/DhWZLKYsj_f/",
-      "ajout": "2027-01-01"
+      "format": "Punchline sarcastique courte façon marque (« t'es sur la liste des lâcheurs de janvier ? »)",
+      "pourquoi": "Ton complice et décalé qui fait commenter sans expliquer quoi que ce soit.",
+      "source": "https://www.instagram.com/p/DhQ3Gz7wkWx/ (ryanair)",
+      "ajout": "2027-01-02"
     },
     {
-      "format": "Reel situation « moi qui avais dit… » de 7 à 12 s, texte lisible sans le son, fin « tague-le ».",
-      "pourquoi": "C'est le reel le mieux noté du compte (40) avec 3 enregistrements, contre 14 à 24 pour les reels génériques.",
-      "source": "Chiffres du compte : reel du 19/12 « Moi qui avais dit je sors pas »",
-      "ajout": "2027-01-01"
+      "format": "Carrousel mème « Les types de fêtards à Nice » (une image par type, tague celui qui te ressemble)",
+      "pourquoi": "Chaque image est un prétexte pour taguer un pote différent. Format signalé en hausse dans la veille, exemple non vérifié.",
+      "source": "Veille de la semaine (carrousels « Les types de… »)",
+      "ajout": "2027-01-02"
+    },
+    {
+      "format": "Reel d'essai auprès des non-abonnés : même concept, deux accroches différentes",
+      "pourquoi": "Nos reels ont une portée correcte (700 à 1 250) mais peu de partages : tester l'accroche avant de publier sur le fil.",
+      "source": "Fonction reels d'essai Instagram + chiffres des reels du samedi",
+      "ajout": "2027-01-02"
     }
   ],
   "inspirations_internationales": {

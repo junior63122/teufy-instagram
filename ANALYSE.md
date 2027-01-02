@@ -1,41 +1,48 @@
-## Analyse de la semaine du 2027-01-01
+## Analyse de la semaine du 2027-01-02
 
-Décembre a été porté par le Nouvel An et la techno. Les meilleurs posts sont des carrousels utiles et partageables : « La techno en décembre » (1402 de portée, 34 partages), « Les soirées du Nouvel An » (9 enregistrements, 14 partages) et « 8 sorties qu'on valide » (9 partages). Les reels touchent plus de monde (700 à 1250 de portée) mais sont peu partagés, sauf quand ils racontent une situation vécue (« Moi qui avais dit je sors pas » : 40/100). Deux erreurs à ne plus refaire : le reel avec « lien en bio » (14/100) et les listes froides type date, lieu, prix (8/100). On a une quarantaine de posts notés, mais chaque option n'a que 2 à 5 essais : on garde ce qui marche (16 h UTC, suivre:tgkzd2, #soireecotedazur, #hardtechno) et on teste des formats variés pour janvier. Aucune annonce officielle Instagram ces 14 derniers jours, les règles restent identiques.
+Fin d'année contrastée : moyenne des notes autour de 40 sur les 14 derniers jours, au-dessus de l'objectif de 33, avec deux posts à 100 (« 8 sorties qu'on valide » le 29/12 et le Bal des Fous) et des chutes brutales dès que la légende redevient générique (« la Côte d'Azur ne dort pas » : 12, un seul événement listé le 25/12 : 8). Ce qui marche, ce sont les partages en message privé : une question que tout le groupe se pose (« on le passe où ? ») ou une promesse utile (« enregistre ce post ») déclenche partages et enregistrements, pas les likes. Le reel du 26/12 avec « lien en bio » a fait 14 et enfreint nos règles : à bannir définitivement. La veille annonce beaucoup de nouveautés Instagram, mais ses sources sont des pages thématiques ou des blogs, pas des annonces officielles vérifiables : on ne change aucune règle. Janvier (partiels, galette, compte à zéro, « je sors plus ») est un terrain idéal pour des situations vraies à taguer : c'est là qu'on met l'effort cette semaine.
 
-**Objectif des prochains posts : 42/100**
+**Objectif des prochains posts : 40/100**
 
 ### Nouveautés Instagram / Meta
-- Rien de nouveau cette semaine.
+- 🟡 non officiel · 2026-12-19 · **Limite de 5 hashtags par post et label obligatoire pour les contenus générés par IA** : La limite de 5 hashtags est déjà appliquée chez nous depuis décembre 2025. Le label IA : si un visuel est généré ou retouché par IA, l'étiqueter par prudence. Source non officielle (page thématique), à confirmer. ([source](https://www.instagram.com/popular/2027-new-instagram-features))
+- 🟡 non officiel · 2026-12-20 · **Modification d'une story pendant 15 min sans perte de vues** : Utile pour corriger une heure ou un lieu sur une story de soirée. À vérifier dans l'appli avant de compter dessus. ([source](https://www.instagram.com/popular/instagram%27s-new-features-announced?hl=en))
+- 🟡 non officiel · 2026-12-22 · **Reels d'essai montrés d'abord aux non-abonnés** : La fonction existe déjà : l'utiliser pour tester deux accroches d'un même concept de reel auprès de gens qui ne nous suivent pas, puis garder la gagnante. ([source](https://www.instagram.com/popular/2027-new-instagram-features))
+- 🟡 non officiel · 2026-12-24 · **Carrousels jusqu'à 20 images avec texte par image** : Nos carrousels de sorties restent plus courts (6 à 8 soirées ont le mieux marché). Pas de changement de format nécessaire. ([source](https://www.instagram.com/p/DgsEWu_G9Gf))
+- 🟡 non officiel · 2026-12-28 · **Les partages en message privé pèseraient 4 fois plus que les likes** : Le chiffre exact n'est pas vérifiable, mais nos données vont dans le même sens : nos posts à 100 ont 9 à 34 partages avec très peu de likes. On garde chaque légende orientée « envoie-le à… ». ([source](https://www.instagram.com/popular/instagram-music-algorithm-updates))
+- 🟡 non officiel · 2026-12-30 · **Outil de protection contre les copies de reels et carrousels** : Source tierce. Rappel utile quand même : jamais de repost brut, chaque visuel recomposé, comme le prévoit déjà notre règle d'originalité. ([source](https://www.socialpilot.co/instagram-marketing/how-instagram-algorithm-works))
 
 ### Pourquoi certains posts marchent mieux
-- **Les posts qui répondent à une question que tout le groupe se pose à ce moment précis se partagent le plus.** (Intro « on le passe où ? » (u8plyn) : moyenne 81/100, 14 partages et 9 enregistrements le 16/12. « 8 sorties qu'on valide » : 9 partages.) → En janvier, ouvrir chaque incontournable par LA question du moment (on ressort quand, partiels, galette) puis une liste courte à enregistrer.
-- **La techno est la niche qui partage le plus quand l'accroche est une phrase identitaire courte.** (« Pas juste des soirées. Des nuits entières. » : 34 partages, note 100. titre-techno:1r3r9v3 à 68 de moyenne, #hardtechno à 90.) → Garder une accroche techno de 6 mots max, #hardtechno systématique, et un post techno dès le premier week-end de janvier.
-- **Les listes sèches et les posts à réserver ne donnent rien.** (« Où sortir ce week-end » du 25/12 (date, lieu, prix) : 8/100. type bonplan-a-reserver : effet -39 sur 4 posts, aucun partage.) → Arrêter le format « à réserver ». Toujours une situation ou une tension avant les infos pratiques.
-- **Les reels ont de la portée mais trop peu de partages : il manque la situation où l'on tague quelqu'un.** (Reels samedi : 704 à 1251 de portée mais 0 à 2 partages. Le mieux noté (40) raconte « moi qui avais dit je sors pas ». Celui avec « lien en bio » : 14.) → Chaque reel = une situation vécue + un « tague-le » final. Jamais de mention du site ou de l'app dans le reel.
-- **Le créneau 16 h UTC reste le plus fiable, et l'appel à suivre tgkzd2 surperforme.** (creneau:16 : 49 de moyenne sur 16 posts, contre 33 pour 17 h et 29 pour 15 h. suivre:tgkzd2 : 60 contre 27 à 37 pour les autres.) → Publier les carrousels à 16 h, garder 17 h pour les reels, et conserver suivre:tgkzd2 partout.
+- **La question que tout le groupe se pose bat la phrase d'ambiance.** (« Le 31, tout le monde pose la même question : on le passe où ? » : notes 100 (14 partages, 8 enregistrements) et 52 (6 partages). « Ce week-end, la Côte d'Azur ne dort pas. » le 31/12 : note 12, 0 partage sur 227 de portée.) → Chaque intro commence par une question ou une tension vraie du groupe (ressortir, partiels, compte à zéro). Plus aucune intro d'ambiance générique type « la nuit s'allume ».
+- **Les carrousels multi-soirées avec promesse utile se partagent, les posts mono-événement non.** (« 8 sorties qu'on valide » + « Enregistre ce post. Ton groupe te dira merci. » : note 100, 9 partages, 4 commentaires. « Où sortir ce week-end » avec une seule soirée en accroche (25/12) : note 8, 0 partage.) → Garder 6 à 8 soirées par carrousel, annoncer le nombre dans le titre, et ne jamais ouvrir la légende sur un événement unique.
+- **La techno tient la meilleure performance du compte quand la phrase est courte et identitaire.** (« Pas juste des soirées. Des nuits entières. » (04/12) : 1 402 de portée, 34 partages, 10 enregistrements. #hardtechno : moyenne 90 sur 3 posts. Le titre techno 1r3r9v3 : moyenne 68.) → Un incontournable techno par semaine en janvier avec une phrase d'ouverture de moins de 8 mots, #hardtechno systématique, et relancer la question techno 1ey3mre (moyenne 69).
+- **Certains réglages plombent la note de façon répétée.** (question-commercial 1yehf49 : moyenne 17 sur 4 posts. Couverture centrée : 7 contre 48 pour le bas. seuil-qualite 0,6 : 13 et 0,55 : 33 contre 51 pour 0,7. #soirée : 11 à 15, #vieuxnice : 22, #nice : 25.) → Abandonner 1yehf49, garder la couverture en bas, fixer le seuil qualité à 0,7, remplacer #soirée, #nice et #vieuxnice par #teuf (84), #soireecotedazur (65) et #nightlifecotedazur (65).
+- **Les reels du samedi touchent large mais ne convertissent que quand la situation est personnelle, et se font tuer par une mention promotionnelle.** (« Moi qui avais dit je sors pas » : 971 de portée, 16 likes, 3 enregistrements, note 40. Reel du 26/12 avec « teufyparty.com (lien en bio) » : 699 de portée, 0 partage, note 14.) → Reels du samedi à la 1re personne, sans aucune mention de site ni d'appli, et fin sur « tague celui qui… ».
 
 ### Formats et manières de poster à tester
-- **Image unique façon mème, une phrase locale forte sur fond de photo de nuit de la Côte.** : Chez les autres comptes, l'image unique fait 139 de score moyen contre 22 pour le carrousel et 17 pour le reel. ([source](Tendances autres comptes (141 images analysées) et Partiful https://www.instagram.com/p/Dhnoj48JSiD/))
-- **Post question ouverte : « Le DJ que tu veux voir sur la Côte en 2027 ? » avec réponse en un nom en com.** : Ça fait commenter la famille techno sans effort et nourrit les prochains posts. ([source](DICE « Who do you want to see live in 2027? » https://www.instagram.com/p/DhWZLKYsj_f/))
-- **Reel situation « moi qui avais dit… » de 7 à 12 s, texte lisible sans le son, fin « tague-le ».** : C'est le reel le mieux noté du compte (40) avec 3 enregistrements, contre 14 à 24 pour les reels génériques. ([source](Chiffres du compte : reel du 19/12 « Moi qui avais dit je sors pas »))
+- **Image texte seule en hommage au pote type (« à celui qui danse jusqu'au dernier morceau »)** : Une phrase, un pote à taguer : le partage en message privé est immédiat. Adapter avec la Prom', la Croisette, le Rocher. ([source](https://www.instagram.com/p/DhijOviq4Va/ (dicefm)))
+- **Punchline sarcastique courte façon marque (« t'es sur la liste des lâcheurs de janvier ? »)** : Ton complice et décalé qui fait commenter sans expliquer quoi que ce soit. ([source](https://www.instagram.com/p/DhQ3Gz7wkWx/ (ryanair)))
+- **Carrousel mème « Les types de fêtards à Nice » (une image par type, tague celui qui te ressemble)** : Chaque image est un prétexte pour taguer un pote différent. Format signalé en hausse dans la veille, exemple non vérifié. ([source](Veille de la semaine (carrousels « Les types de… »)))
+- **Reel d'essai auprès des non-abonnés : même concept, deux accroches différentes** : Nos reels ont une portée correcte (700 à 1 250) mais peu de partages : tester l'accroche avant de publier sur le fil. ([source](Fonction reels d'essai Instagram + chiffres des reels du samedi))
 
 ### Concepts de reels inventés cette semaine (à valider)
-- **Le contrat du groupe 2027** (autre, inspiré de Partiful « Send this to your loved ones » https://www.instagram.com/p/DhizEA8G_1Q/) : « Le contrat du groupe 2027. Signe ou quitte. » → Chaque article vise un pote précis du groupe. On l'envoie pour « faire signer » : partage en message privé quasi obligatoire.
-- **Partiels lundi, le groupe sort samedi** (POV, inspiré de Partiful « It ain't half bad » https://www.instagram.com/p/DhghTntB7YV/) : « POV : partiel lundi, le groupe dit « juste samedi » » → Situation vécue par tous les étudiants de Nice en janvier, chronologie qui fait sourire à chaque plan, tag évident.
-- **Le vent de la Prom' juge ta tenue** (personnage, inspiré de Partiful « If you're a Capricorn it's okay to ask for help » https://www.instagram.com/p/Dhnoj48JSiD/) : « Le vent de la Prom' a vu ta tenue. Il a un avis. » → Un personnage local qui parle comme un pote moqueur, une situation que tout fêtard de la Côte connaît en hiver.
+- **Les soldes de janvier des excuses du groupe** (autre, inspiré de https://www.instagram.com/p/DhQ3Gz7wkWx/ (ryanair)) : « Soldes de janvier : le groupe brade ses excuses » → Calé sur l'actualité des soldes, chaque plan est une excuse que tout le monde a entendue : on se reconnaît, on tague, et on commente la sienne.
+- **Documentaire : le dernier sur le dancefloor** (personnage, inspiré de https://www.instagram.com/p/DhijOviq4Va/ (dicefm)) : « Espèce rare observée à 5 h sur la Côte » → Le décalage voix de documentaire et dancefloor fait rire dès la 1re seconde, et tout groupe a ce pote : le tag est obligatoire.
+- **La météo de ta nuit sur la Côte** (personnage, inspiré de https://www.instagram.com/p/DhQ3Gz7wkWx/ (ryanair)) : « Météo de ce samedi soir sur la Côte d'Azur » → Format reconnaissable en 1 seconde, une ville par plan : chacun cherche la sienne et défend sa ville en commentaire.
 
 ### Ce que le bot a changé
-- accroche weekend : « Le 6 janvier, celui qui a la fève choisit la boîte »
-- accroche weekend : « Il a juré « janvier sobre en sorties ». On est le 2. »
-- accroche techno : « Partiels lundi. Premier rang samedi. »
-- accroche petits-prix : « Janvier : 0 € sur le compte, 100 % d'envie »
-- intro commercial : « Janvier, le groupe pose une seule question : on ressort quand ? Enregistre ce post, la réponse est dedans. Envoie-le à celui qui a juré « plus jamais » le 1er. »
-- intro commercial : « Brioche des rois le midi, dancefloor le soir. Les soirées du week-end de Nice à Monaco. Celui qui a la fève choisit, tague-le. »
-- intro techno : « Janvier froid, kicks chauds. Les dates qui tapent de Nice à Toulon. Enregistre, envoie à ton binôme. »
-- intro techno : « Les révisions attendront dimanche. Les dates techno du week-end sur la Côte, à envoyer à ton binôme de premier rang. »
-- hashtag #djset
-- débat « Galette de la Côte : tu es team frangipane ou team brioche des rois ? »
-- débat « Premier samedi de 2027 : before chez quelqu'un ou direct en soirée ? »
-- concept de reel « Le contrat du groupe 2027 » (autre, inspiré de Partiful « Send this to your loved ones » https://www.instagram.com/p/DhizEA8G_1Q/)
-- concept de reel « Partiels lundi, le groupe sort samedi » (POV, inspiré de Partiful « It ain't half bad » https://www.instagram.com/p/DhghTntB7YV/)
-- concept de reel « Le vent de la Prom' juge ta tenue » (personnage, inspiré de Partiful « If you're a Capricorn it's okay to ask for help » https://www.instagram.com/p/Dhnoj48JSiD/)
+- accroche weekend : « Janvier sur la Prom' : le reste de la France est jaloux »
+- accroche weekend : « Il a juré « je sors plus ». Il demande le dress code. »
+- accroche techno : « Ses résolutions 2027 ? Trois line-ups et un binôme. »
+- accroche petits-prix : « Janvier, 0 € sur le compte. Le before est chez qui ? »
+- intro commercial : « Tout le monde pose la même question ce week-end : qui craque en premier ? Les sorties qu'on valide de Nice à Monaco. Enregistre ce post, ton groupe te dira merci. »
+- intro commercial : « Partiels ou pas, le groupe veut sa soirée. On a fait le tri de Nice à Monaco. Envoie-le à celui qui révise « un peu » samedi. »
+- intro techno : « Pas de résolution. Juste des nuits entières. Les dates qui tapent en janvier sur la Côte, à envoyer à ton binôme. »
+- intro techno : « La ville a rangé les guirlandes. Les warehouses, rien rangé du tout. Les dates techno de janvier de Nice à Toulon. Enregistre, et écris juste ton camp en com. »
+- hashtag #soireeetudiante
+- hashtag #var
+- débat « Janvier sur la Côte : tu défends quoi ? »
+- débat « Fin des partiels : tu sors quand ? »
+- concept de reel « Les soldes de janvier des excuses du groupe » (autre, inspiré de https://www.instagram.com/p/DhQ3Gz7wkWx/ (ryanair))
+- concept de reel « Documentaire : le dernier sur le dancefloor » (personnage, inspiré de https://www.instagram.com/p/DhijOviq4Va/ (dicefm))
+- concept de reel « La météo de ta nuit sur la Côte » (personnage, inspiré de https://www.instagram.com/p/DhQ3Gz7wkWx/ (ryanair))

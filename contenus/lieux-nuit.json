@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T21:18:15.136Z",
+ "maj": "2027-01-02T09:16:06.828Z",
  "lieux": [
   {
    "nom": "Jimmy’z",
@@ -2220,6 +2220,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -2227,6 +2232,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -5135,6 +5141,11 @@
      "nom": "Morrison's Irish Pub & Morrison's Lounge",
      "ville": "Cannes",
      "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
+    },
+    {
+     "nom": "Morrison's Irish Pub & Morrison's Lounge",
+     "ville": "Cannes",
+     "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
     }
    ],
    "noms": [
@@ -5142,6 +5153,7 @@
     "Morrison's Irish Pub & Morrison's Lounge"
    ],
    "alias": [
+    "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
@@ -5440,6 +5452,11 @@
    "slug": "le-pam-pam-antibes",
    "score": 0,
    "fusion": [
+    {
+     "nom": "Le Pam Pam",
+     "ville": "Juan-les-Pins",
+     "slug": "le-pam-pam-juan-les-pins"
+    },
     {
      "nom": "Le Pam Pam",
      "ville": "Juan-les-Pins",
@@ -6722,6 +6739,11 @@
      "nom": "O'Sullivans By The Beach",
      "ville": "Mandelieu-la-Napoule",
      "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
+    },
+    {
+     "nom": "O'Sullivans By The Beach",
+     "ville": "Mandelieu-la-Napoule",
+     "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
     }
    ],
    "noms": [
@@ -6729,6 +6751,7 @@
     "O'Sullivans By The Beach"
    ],
    "alias": [
+    "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
@@ -8105,6 +8128,11 @@
      "nom": "Jimmy’z",
      "ville": "Monaco",
      "slug": "jimmy-z-monaco"
+    },
+    {
+     "nom": "Jimmy’z",
+     "ville": "Monaco",
+     "slug": "jimmy-z-monaco"
     }
    ],
    "noms": [
@@ -8112,6 +8140,7 @@
     "Jimmy’z"
    ],
    "alias": [
+    "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
@@ -9798,6 +9827,11 @@
      "nom": "Hôtel La Reine Jane – Rooftop",
      "ville": "Hyères",
      "slug": "hotel-la-reine-jane-rooftop-hyeres"
+    },
+    {
+     "nom": "Hôtel La Reine Jane – Rooftop",
+     "ville": "Hyères",
+     "slug": "hotel-la-reine-jane-rooftop-hyeres"
     }
    ],
    "noms": [
@@ -9992,9 +10026,120 @@
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
+    "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres"
    ],
    "photo": "site/lieux/site-916eb82132c8-176.webp"
+  },
+  {
+   "nom": "Maze Club",
+   "type": "club",
+   "ville": "Nice",
+   "adresse": "12, rue Chauvain, 06000 Nice",
+   "instagram": "",
+   "site": "https://www.mazeclubnice.com",
+   "description": "Décor cosy et coloré, musique lounge et soirées à thème, ambiance chic.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "instagram_non_verifie": "mazeclubnice",
+   "insta": null,
+   "slug": "maze-club-nice",
+   "score": 0
+  },
+  {
+   "nom": "Opera",
+   "type": "club",
+   "ville": "Nice",
+   "adresse": "Rue de la Préfecture (Vieux-Nice), 06300 Nice",
+   "instagram": "",
+   "site": "https://www.opera-nice.com",
+   "description": "Boîte de nuit du Vieux-Nice (Opera Club) avec DJ et soirées à thème.",
+   "typeOsm": "nightclub",
+   "horairesOsm": {
+    "horaires": "lun–dim 23h30–5h",
+    "source": "https://www.openstreetmap.org/node/11245149713"
+   },
+   "lat": 43.6969528,
+   "lng": 7.2729935,
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "instagram_non_verifie": "opera_nice",
+   "details": {
+    "le": "2027-01-02T09:22:21.548Z",
+    "styles": "",
+    "dress_code": "Tenue habillée : chaussures de ville, chemise ; baskets refusées (entrée très sélective)",
+    "horaires": "lun–dim 23h30–5h",
+    "prix_verre": "",
+    "entree": "",
+    "age_min": "",
+    "sources": [
+     "https://www.openstreetmap.org/node/11245149713"
+    ],
+    "relu": "verification 2026-11-13",
+    "osm": true
+   },
+   "insta": null,
+   "slug": "opera-nice",
+   "score": 0
+  },
+  {
+   "nom": "Le Feeling",
+   "type": "club",
+   "ville": "Nice",
+   "adresse": "14 Rue Pertinax, 06000 Nice",
+   "instagram": "",
+   "site": "https://www.discotheque-lefeeling.com",
+   "description": "Grande boîte avec pistes de danse, soirées hip‑hop, karaoké.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "instagram_non_verifie": "leverfeelings",
+   "insta": null,
+   "slug": "le-feeling-nice",
+   "score": 0
+  },
+  {
+   "nom": "Le Kosma",
+   "type": "club",
+   "ville": "Nice",
+   "adresse": "8 rue Sacha Guitry, 06000 Nice",
+   "instagram": "kosma.liveclub",
+   "site": "https://www.kosmaclub.com",
+   "description": "Piano bar cosy, musique live et DJ le week‑end.",
+   "partenaire": true,
+   "photo": "site/partenaires/003-176.webp",
+   "typeEquipe": true,
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "details": {
+    "le": "2026-11-13T17:38:33.455Z",
+    "styles": "Musique live · DJ · Techno · Années 80",
+    "dress_code": "",
+    "horaires": "mer–sam 23h–5h",
+    "prix_verre": "pinte à partir de 7,60 €",
+    "entree": "",
+    "age_min": "",
+    "sources": [
+     "https://www.instagram.com/kosma.liveclub/",
+     "https://cotedazurfrance.fr/offres/kosma-nice-fr-3040721/",
+     "https://cotedazurfrance.com/offers/kosma-nice-en-3040721",
+     "https://www.privateaser.com/lieu/46561-kosma-live-club",
+     "https://www.groupon.fr/biz/nice/le-kosma",
+     "https://www.schlouk-map.com/fr/places/kosma",
+     "https://www.inyourpocket.com/nice/kosma-live-club_162502v"
+    ],
+    "relu": "verification 2026-11-13"
+   },
+   "insta": null,
+   "slug": "le-kosma-nice",
+   "score": 0
   }
  ],
  "insta": {
