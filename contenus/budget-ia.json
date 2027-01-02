@@ -14,10 +14,10 @@
  "euros_jour": 1.25,
  "euros_mois": 1.56,
  "requetes_jour": {
-  "groq": 108
+  "groq": 109
  },
  "jetons_jour": {
-  "groq": 238097
+  "groq": 238495
  },
  "euros_ia": {
   "anthropic": {
