@@ -1,0 +1,551 @@
+{
+  "id": "pret-2027-01-02-reel-samedi-suite",
+  "type": "bonplan",
+  "variante": "petits-prix",
+  "date": "2027-01-02",
+  "images": [
+    "carrousel-00.jpg",
+    "carrousel-01.jpg",
+    "carrousel-02.jpg",
+    "carrousel-03.jpg",
+    "carrousel-04.jpg",
+    "carrousel-05.jpg",
+    "carrousel-06.jpg"
+  ],
+  "legende": "→ Sam 16 janv · Le Dix-Huit x Club Vivy x La Treille · Le Dix-Huit, Nice · 17h00 · 12,99 €\n@ledixhuit_nice\n→ Sam 16 janv · Edition - Esterel Arena · Esterel Arena, Saint-Raphaël · 17h00 · 15,99 €\n→ Ven 29 janv · Crossover Club - Fakear · Frigo 16, Nice · 20h00 · 14,49 €\n@pandaevents06 @frigo.16\n\nEnregistre le post pour t'en souvenir.\n\nBillets sur les pages des soirées (Shotgun, DICE, organisateurs). Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #nightlifecotedazur #teuf #nightlife",
+  "titre": "À noter dans ton agenda",
+  "soirees": [
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Le Dix-Huit x Club Vivy x La Treille",
+      "start": "2027-01-16T16:00:00.000Z",
+      "venue": "Le Dix‑Huit",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille",
+      "image": "evenements/auto/d1a072015cbf.jpg",
+      "price": 12.99,
+      "tags": [
+        "house",
+        "deep house",
+        "electro house",
+        "House",
+        "Deep House",
+        "Électro House",
+        "electro",
+        "microhouse",
+        "Electro House"
+      ],
+      "description": "Le 16 janvier 2027, le club Vivy s’associe à La Treille et au bar Le Dix Huit pour une soirée de folie à Nice. Le line‑up comprend Charonne 75, Caswell Vera, lakozooo et gianluuucca, promettant un mix de sons électro et house. L’événement démarre à 17 h et se prolonge jusqu’à 23 h30, avec food toute la soirée et un parking à deux minutes à pied. Les billets sont en vente sur Shotgun via le lien en bio. Ambiance détendue, public jeune, dress‑code libre.",
+      "public_cible": 0.85,
+      "confiance": 0.95,
+      "buzz": 0.75,
+      "buzz_raison": "Format day party et vins vivants apprécié de la jeune scène créative niçoise.",
+      "accroche": "Day party conviviale entre vins vivants et micro-clubbing au boulevard Carabacel.",
+      "instagram": [
+        "ledixhuit.nice",
+        "ledixhuit_nice",
+        "club_vivy"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille",
+          "prix": 10.99
+        }
+      ],
+      "via_veille": true,
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille",
+      "lien_verifie": "https://www.instagram.com/reel/Dg-e89fgnXi/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "sources_sites": [
+        "Shotgun",
+        "instagram.com",
+        "Instagram"
+      ],
+      "offres_verifiees": [
+        "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille"
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/1C578CD6-C684-48D7-893D-C5DB5CA29900_aiiwlh.png"
+      ],
+      "_cite_shotgun": true,
+      "_lieu_source": "Le Dix-Huit",
+      "_tags_retires": [
+        "hip‑hop"
+      ],
+      "end": "2027-01-16T22:30:00.000Z",
+      "_fin_du_texte": true,
+      "contact_lieu": {
+        "instagram": "ledixhuit_nice"
+      },
+      "enrichi": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Edition - Esterel Arena",
+      "start": "2027-01-16T16:00:00.000Z",
+      "venue": "Esterel Arena",
+      "city": "Saint-Raphaël",
+      "address": "",
+      "url": "https://shotgun.live/fr/events/xxl-edition-esterel-arena",
+      "image": "evenements/auto/d7e1d219a139.jpg",
+      "price": 15.99,
+      "tags": [
+        "hard techno",
+        "acid techno",
+        "hardcore",
+        "frenchcore",
+        "gabber",
+        "frapcore",
+        "Hard Techno",
+        "Acid Techno",
+        "Hardcore",
+        "Frenchcore",
+        "Gabber",
+        "Frapcore",
+        "Uptempo"
+      ],
+      "description": "Le collectif Les Copains d'Abord investit la gigantesque Esterel Arena pour une session hard music indoor monumentale. Pendant plus de 7 heures de son, danse devant Von Bikräv, Doruksen et son hit viral ACXD, mais aussi NIVK, Rekkt, Rabteu, Binary Squad et Heartreaver. Sur place, profite de stands, de food trucks, d'un balcon VIP et de bars à tarifs associatifs. Les festivités démarrent dès 17h00 pour se terminer à 00h30.",
+      "public_cible": 0.96,
+      "confiance": 0.99,
+      "buzz": 0.95,
+      "buzz_raison": "Plus gros rassemblement indoor hard music en arène de l'Est-Var avec Von Bikräv et Doruksen.",
+      "accroche": "L'arène géante de Saint-Raphaël vibre avec Von Bikräv et Doruksen.",
+      "instagram": [
+        "lescopainsdabord_music",
+        "vonbikrav",
+        "lescopainsdabord_collective"
+      ],
+      "offres": [],
+      "sources_sites": [
+        "Shotgun.live",
+        "Shotgun"
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/production/artworks/XXl_Horizontal_V8.2_ll3hal.png"
+      ],
+      "styles_web": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://shotgun.live/fr/events/xxl-edition-esterel-arena",
+      "lien_verifie": "https://shotgun.live/fr/events/xxl-edition-esterel-arena",
+      "_prix_cites": [
+        15.99
+      ],
+      "_lien_retire": [
+        "offres"
+      ],
+      "enrichi": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun.live",
+      "name": "La Wave - Shatta Séduction #2 - Cannes",
+      "start": "2027-01-16T22:30:00.000Z",
+      "venue": "Skyfall Cannes x Kingdom",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://shotgun.live/fr/events/la-wave-shatta-seduction-2-cannes",
+      "image": "evenements/auto/2f5e6e440712.jpg",
+      "price": 7.99,
+      "tags": [
+        "Shatta",
+        "Zouk",
+        "Dancehall",
+        "Bouyon",
+        "shatta",
+        "dancehall",
+        "bouyon",
+        "afrobeat",
+        "rap",
+        "Afrobeat",
+        "afro",
+        "zouk"
+      ],
+      "description": "",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.75,
+      "buzz_raison": "Concept viral très attendu et apprécié par le public étudiant et amateur de danses afro-caribéennes.",
+      "accroche": "La tournée virale shatta et bouyon revient faire trembler Cannes.",
+      "instagram": [
+        "bolon_events",
+        "lawave_events",
+        "bolonevents"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/la-wave-shatta-seduction-2-cannes",
+          "prix": 7.99
+        }
+      ],
+      "sources_sites": [
+        "Shotgun.live",
+        "Shotgun"
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/WAVE_CANNES_16_JANV_COUV_q8xaeb.png"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/fr/events/la-wave-shatta-seduction-2-cannes",
+      "lien_verifie": "https://shotgun.live/events/la-wave-shatta-seduction-2-cannes",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.live/fr/events/la-wave-shatta-seduction-2-cannes"
+      ],
+      "_prix_cites": [
+        7.99
+      ],
+      "_cite_shotgun": true,
+      "_description_retiree": "accents perdus",
+      "enrichi": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun / Resident Advisor / Panda Events",
+      "name": "REF Session #19 x Outcast Torino",
+      "start": "2027-01-22T19:00:00.000Z",
+      "venue": "Frigo 16",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/fr/events/ref-session-19-outcast-torino-frigo-16",
+      "image": "evenements/auto/65c9419267bf.jpg",
+      "price": 12.49,
+      "tags": [
+        "Electro",
+        "Minimal Techno",
+        "UK Garage",
+        "House",
+        "Deep Techno",
+        "house",
+        "minimal techno",
+        "electro",
+        "uk garage",
+        "microhouse",
+        "électro",
+        "minimal",
+        "tech house",
+        "Deep Tech",
+        "UK garage",
+        "Minimal",
+        "techno"
+      ],
+      "description": "Le 22 janvier, le Frigo 16 de Nice accueille la première édition de la REF SESSION #19, un B2B entre Alexia Glensy et Alex Dima. Les deux DJs, résidents de collectifs underground, livrent un set mêlant house 90 s, techno progressive et touches électro, pour une nuit qui promet d’être immersive. L’événement démarre à 20 h et se prolonge jusqu’à l’aube, avec food & drinks sur place.",
+      "public_cible": 0.95,
+      "confiance": 0.98,
+      "buzz": 0.85,
+      "buzz_raison": "Lieu culte des musiques actuelles niçois accueillant un collectif italien réputé.",
+      "accroche": "Le collectif italien Outcast Torino débarque au Frigo 16.",
+      "instagram": [
+        "outcast_torino",
+        "pandaevents06",
+        "frigo.16"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/ref-session-19-outcast-torino-frigo-16",
+          "prix": 10
+        },
+        {
+          "plateforme": "ra.co",
+          "url": "https://ra.co/events/2056230",
+          "prix": 10
+        },
+        {
+          "plateforme": "panda-events.com",
+          "url": "https://www.panda-events.com/evenement/outcast-torino/",
+          "prix": 10
+        },
+        {
+          "plateforme": "le109.nice.fr",
+          "url": "https://le109.nice.fr/programmation/outcast-torino",
+          "prix": 10
+        }
+      ],
+      "sources_sites": [
+        "Shotgun.live",
+        "shotgun.live",
+        "Shotgun",
+        "Ville de Nice / Le 109",
+        "Panda Events",
+        "InfoConcert & Shotgun",
+        "Resident Advisor",
+        null
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/dev/artworks/REFxOUTCAST-session19_cover_00099_00099_tjbzir.png",
+        "https://www.panda-events.com/wp-content/uploads/2026/10/REFxOUTCAST-session19_post_00098_00098-768x1024.png",
+        "https://le109.nice.fr/files/2026-10/capture-d-e-cran-2026-10-12-a-10.09.09.png",
+        "https://assets.shotgun.live/image/upload/production/artworks/REF26-AGENDA-sessions-cover-facebook_k4167b",
+        "https://assets.shotgun.live/image/upload/c_limit,w_1920,fl_lossy,f_webp,q_auto:good/dev/artworks/REFxOUTCAST-session19_cover_00099_00099_tjbzir.png",
+        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/dev/artworks/REFxOUTCAST-session19_cover_00099_00099_tjbzir.png",
+        "https://images.ra.co/61cd7bfcde35681e5f1b7a4ed066293727edfa20.jpg",
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/REF26-AGENDA-sessions-cover-facebook_k4167b",
+        "https://assets.shotgun.live/image/upload/production/artworks/FRIGO16-SAISON_sept-dec_2026-cover-3000x1000_qi4spw",
+        "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/946875550_18361339987301888_7964852820573807957_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X_",
+        "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/946091468_18360691102301888_6337990823259625373_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kq2ptBt3r1wQ7kNvwHE7sAJ&_nc_oc=Adpa8l9oQo-k1g2AtbteonUfKA2ZbY26I7Q8chhGXoxBS9djZUm-1B3vIKlUNr_DLB0&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=SJoTcaUsJ1va3QaDCMLPTA&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQUF5mcO5DTx7IoIAImcUReYWHLOJCZ8bcqMLSuvfe6Nbw&oe=6B1CE2A8",
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/946875550_18361339987301888_7964852820573807957_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HUlXWBy3i6oQ7kNvwHOrgnb&_nc_oc=AdoO1ZRF7HkvAgFNvzxpSwK7rgaAMj47IBMGZiRKku7E3EntqRLQ7O2FXtwD7ZsBoec&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_7fq-oNcviTd1NoLS78TqQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA",
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/960486026_18362574532301888_3091531275856067325_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9MXovGEZUYEQ7kNvwFtDV84&_nc_oc=Ado3dGY2g57CJ19y3d9dOwmssuoBAE75gz-1zFAs5gD87Hl2Jw6_O-SoCrTVBHIcsT8&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=tpC4alVNAH5NZ5yacy1Nzw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUVNH2yKrYuySkpgeSwjbeHnjYxanuyGsQ9fGZBK0Utrg&oe=6B287A8D",
+        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/950729015_18362811724301888_7198541926517243587_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GUtCBai9NSMQ7kNvwGj-WQf&_nc_oc=AdoXF3krwcztpJJWP99AwDXIpg3XozUpzHSBaBQLNnNW-L2CXswOKQHCiyv-9b-wNoc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=iI7SA6nUPvsh24r1DPxyhg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXiWhjhRTfVel6Xmb3czWDRy5HlaVbKa2qN5QOznv3Lzw&oe=6B29D158",
+        "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/966320295_18363041953301888_4830068411584232162_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=AApgC_-kGOYQ7kNvwE304Ti&_nc_oc=AdoMW5mff4Wf-Ri7NnI7f_vpTNE39o20k0WZqIm8OyoT1Um0Puod8-kfJjxeFku6tvA&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=likRhQLeCX9XwwRKKK6IMw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWt1nRQ8b1pfsbRGFiOM4gku-frks2MYF2RjBQWrKEM6Q&oe=6B2B2FB1"
+      ],
+      "via_veille": true,
+      "lien_verifie": "https://www.instagram.com/p/DgqBg2FDWR0/",
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/fr/events/ref-session-19-outcast-torino-frigo-16",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://ra.co/events/2034988",
+        "https://shotgun.live/events/ref-session-outcastorino-frigo16",
+        "https://shotgun.live/events/ref-session-19-outcast-torino-frigo-16",
+        "https://ra.co/events/2056230"
+      ],
+      "end": "2027-01-23T03:00:00.000Z",
+      "affiche_du_lieu": true,
+      "organisateur": "Panda Events",
+      "sources": [
+        "le109",
+        "panda-events"
+      ],
+      "_lieu_source": "Frigo 16 – Le 109",
+      "_titre_source": "REF Session #19 x Outcast Torino @ Frigo 16",
+      "contact_lieu": {
+        "instagram": "frigo.16"
+      },
+      "enrichi": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun / Panda Events / Fnac Spectacles",
+      "name": "Crossover Club - Fakear",
+      "start": "2027-01-29T19:00:00.000Z",
+      "venue": "Frigo 16",
+      "city": "Nice",
+      "address": "Frigo 16, Le 109 89 route de Turin, 06300 Nice",
+      "url": "https://shotgun.live/fr/events/crossover-club-fakear-frigo-16",
+      "image": "evenements/auto/941e0ab0c122.jpg",
+      "price": 14.49,
+      "tags": [
+        "Electronica",
+        "Trip Hop",
+        "Electro",
+        "Melodic House",
+        "électro",
+        "trip-hop",
+        "melodic house",
+        "electronica",
+        "future bass",
+        "downtempo",
+        "electro",
+        "chillwave",
+        "house",
+        "deep house",
+        "trip hop",
+        "melodic electro",
+        "melodic"
+      ],
+      "description": "Le Festival Crossover investit le Frigo 16 au 109 pour une formule club avec Fakear en tête d'affiche. Producteur majeur de la scène électro mélodique et trip-hop française, l'artiste vient offrir un set immersif taillé pour la halle niçoise. Le rendez-vous est fixé le vendredi 29 janvier de 20h à 1h du matin avec bar et food sur place.",
+      "public_cible": 0.98,
+      "confiance": 0.98,
+      "buzz": 0.95,
+      "buzz_raison": "Artiste électronique français de renommée mondiale dans une salle de 400 places.",
+      "accroche": "Fakear en live intimiste au Frigo 16 avec l'équipe du Crossover Festival.",
+      "instagram": [
+        "festivalcrossover",
+        "pandaevents06",
+        "frigo.16"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/crossover-club-fakear-frigo-16",
+          "prix": 14.49
+        },
+        {
+          "plateforme": "infoconcert.com",
+          "url": "https://www.infoconcert.com/concert/fakear-nice-2027-01-29.html",
+          "prix": 20.5
+        },
+        {
+          "plateforme": "concerts.paris",
+          "url": "https://concerts.paris/hubs/salle-nice-frigo-16",
+          "prix": 15
+        }
+      ],
+      "sources_sites": [
+        "Shotgun.live",
+        "shotgun.live",
+        "Shotgun",
+        "Panda Events",
+        "InfoConcert",
+        null
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/FRIGO16-SAISON_sept-dec_2026-cover-3000x1000_qi4spw",
+        "https://www.panda-events.com/wp-content/uploads/2026/11/COCLUB27_Mockup_Fakear_1080x1440.jpg",
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/COCLUB27_Billetterie_Fakear_1920x1080_-_stg_esouh0.jpg",
+        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/COCLUB27_Billetterie_Fakear_1920x1080_-_stg_esouh0.jpg"
+      ],
+      "styles_web": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://shotgun.live/fr/events/crossover-club-fakear-frigo-16",
+      "lien_verifie": "https://shotgun.live/fr/events/crossover-club-fakear-frigo-16",
+      "offres_verifiees": [
+        "https://shotgun.live/events/crossover-club-fakear-frigo16",
+        "https://concerts.paris/hubs/salle-nice-frigo-16",
+        "https://shotgun.live/events/crossover-club-fakear-frigo-16",
+        "https://www.infoconcert.com/concert/fakear-nice-2027-01-29.html",
+        "https://www.panda-events.com/agenda/"
+      ],
+      "affiche_du_lieu": true,
+      "organisateur": "Panda Events",
+      "_prix_cites": [
+        19.49
+      ],
+      "_lieu_source": "Frigo 16 – Le 109",
+      "_lien_retire": [
+        "offres"
+      ],
+      "_titre_source": "Crossover Club - Fakear @ Frigo 16",
+      "_tags_retires": [
+        "rap",
+        "hip-hop"
+      ],
+      "end": "2027-01-30T00:00:00.000Z",
+      "_fin_du_texte": true,
+      "contact_lieu": {
+        "instagram": "frigo.16"
+      },
+      "enrichi": true
+    }
+  ],
+  "tags": [
+    [],
+    [
+      "ledixhuit_nice"
+    ],
+    [],
+    [],
+    [
+      "outcast_torino",
+      "pandaevents06",
+      "frigo.16"
+    ],
+    [
+      "pandaevents06",
+      "frigo.16"
+    ]
+  ],
+  "collabs": [
+    "outcast_torino",
+    "pandaevents06",
+    "frigo.16"
+  ],
+  "heure_utc": 16,
+  "photo": "vraies/foule-1",
+  "ia": false,
+  "mise": "cadre",
+  "choix": {
+    "creneau": "16",
+    "seuil-qualite": 0.65,
+    "titre-bonplan": "tswolk",
+    "suivre": "tgkzd2",
+    "intro-a-reserver": "1qgexpf",
+    "fin-a-reserver": "oe16ef",
+    "site": "992dqy",
+    "hashtags-local": [
+      "#cotedazur",
+      "#nightlifecotedazur"
+    ],
+    "hashtags-general": [
+      "#teuf",
+      "#nightlife"
+    ]
+  },
+  "features": [
+    "genre:commercial",
+    "source:web",
+    "lieu:le-dix-huit",
+    "ville:nice",
+    "prix:moyen",
+    "horaire:jour",
+    "genre:techno",
+    "source:web",
+    "lieu:esterel-arena",
+    "ville:saint-raphael",
+    "prix:moyen",
+    "horaire:jour",
+    "genre:commercial",
+    "source:web",
+    "style:shatta",
+    "lieu:skyfall-cannes-x-kingdom",
+    "ville:cannes",
+    "prix:petit",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:web",
+    "lieu:frigo-16",
+    "ville:nice",
+    "prix:moyen",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:web",
+    "lieu:frigo-16",
+    "ville:nice",
+    "prix:moyen",
+    "horaire:nuit"
+  ],
+  "nb_images": 7,
+  "story": "story.jpg",
+  "a_tester": [],
+  "comite": {
+    "decision": "valide",
+    "motif": "Les faits écrits dans la légende (dates, heures, prix, lieux) correspondent aux fiches sources, et aucun style n'est annoncé. Les points relevés par le comité (légende incomplète par rapport au carrousel, titre petits-prix, couverture et diapo Edition à refaire) relèvent de la cohérence et de la mise en forme, pas d'un fait faux ni d'une règle enfreinte : ils sont repris dans les corrections à appliquer avant publication.",
+    "votes": {
+      "publier": 0,
+      "corriger": 8,
+      "refuser": 0
+    },
+    "le": "2027-01-02T16:21:46.811Z",
+    "choix": [
+      {
+        "id": "choix3",
+        "titre": "À noter dans ton agenda",
+        "decision": "valide",
+        "voix": 0.5
+      },
+      {
+        "id": "choix4",
+        "titre": "Résolution 2027 : sortir chaque samedi",
+        "decision": "refuse",
+        "voix": 0.25
+      }
+    ]
+  },
+  "faits_verifies_sans_ia": [
+    "ligne sans fiche retirée : « → Sam 16 janv · La Wave - Shatta Séduction n°2 - Cannes (Shatta) · Skyfall Canne »",
+    "ligne sans fiche retirée : « → Ven 22 janv · REF Session n°19 x Outcast Torino · Frigo 16, Nice · 20h00 · 12, »"
+  ],
+  "corrections_appliquees": [
+    "Aligner la légende sur le carrousel : ajouter REF Session #19 (ven 22 janv., 20h00, Frigo 16, 12,49 €, taguer @outcast_torino et @frigo.16) et La Wave - Shatta Séduction #2 (sam 16 janv., 23h30, Skyfall Cannes x Kingdom, 7,99 €), ou réduire le carrousel aux 3 soirées citées et corriger nb_soirees.",
+    "Clarifier la source de REF Session #19 (titre « #19 » contre description « première édition ») avant de la citer.",
+    "Compléter la fiche de La Wave à la source (description, heure de fin, line-up) ou la retirer du post.",
+    "Revoir le label « petits-prix » et le titre « À noter dans ton agenda » pour qu'ils correspondent aux prix réels (12,49 € à 15,99 €), ou changer de variante.",
+    "Refaire la mise en page des diapos (cartes qui se chevauchent, noms coupés) et remplacer la diapo Edition, presque noire, par un visuel dans la DA crème et corail.",
+    "Conserver les mentions des comptes vérifiés (@ledixhuit_nice, @pandaevents06, @frigo.16) sans les retirer.",
+    "Soirée 3 (La Wave - Shatta Séduction #2 - Cannes) : présente dans le carrousel (sam 16 janvier 23h30, 7,99 €) mais absente de la légende, alors que la correction demandée au tour précédent était d'aligner texte et visuels. Le post annonce nb_soirees 5 pour 3 soirées dans la légende.",
+    "Soirée 4 (REF Session #19 x Outcast Torino) : présente dans le carrousel (ven 22 janvier 20h00, 12,49 €) mais absente de la légende. Les comptes vérifiés @outcast_torino et @frigo.16 ne sont pas mentionnés pour cette soirée."
+  ],
+  "corrige_de": "pret-2027-01-02-reel-samedi-suite--choix2",
+  "prepare_le": "2027-01-02T16:24:20.455Z"
+}
