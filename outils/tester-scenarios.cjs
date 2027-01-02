@@ -22,7 +22,11 @@ const B = process.env.BASE || 'http://localhost:8765/';
       return p.evaluate(() => [...document.querySelectorAll('.liste .carte')].filter((c) => c.offsetParent || (!c.hidden && c.classList.contains('plus-loin'))).map((c) => c.dataset.id)); };
     const we = await ids('en/', 'this weekend'), te = await ids('en/', 'techno'), both = await ids('en/', 'this weekend techno'), fr = await ids('', 'ce week-end techno');
     const attendu = we.filter((x) => te.includes(x));
-    ok('EN « this weekend techno » comprend (week-end ET techno, comme en français)', we.length > 0 && both.length === attendu.length && both.every((x) => attendu.includes(x)) && fr.length === both.length,
+    // 02/01/2027 (contrôle terrain) : aucune soirée techno ce week-end : le site le dit (« Rien d'exact… », autre phrase que pour
+    // « techno » seul) et propose les soirées techno les plus proches, aucune du week-end. Vérifié en anglais et en français.
+    const phrase = async (url, q) => { await p.goto(B + url, { waitUntil: 'networkidle' }); await p.locator('.filtres .recherche input, .hero-recherche input').first().fill(q); await p.waitForTimeout(900); return p.evaluate(() => document.querySelector('.compris:not([hidden]) p')?.textContent.trim() || ''); };
+    const honnete = !attendu.length && both.length > 0 && both.every((x) => !we.includes(x)) && (await phrase('en/', 'this weekend techno')) !== (await phrase('en/', 'techno')) && (await phrase('', 'ce week-end techno')) !== (await phrase('', 'techno'));
+    ok('EN « this weekend techno » comprend (week-end ET techno, comme en français)', we.length > 0 && (honnete || (both.length === attendu.length && both.every((x) => attendu.includes(x)))) && fr.length === both.length,
       `${both.length} résultat(s), attendu ${attendu.length} (week-end ${we.length}, techno ${te.length}, français ${fr.length})`); }
   // 02/12/2026 (contrôle terrain) : « nisse » (2 fautes) donnait 0 résultat ; la ville la plus proche est maintenant comprise.
   await p.goto(B, { waitUntil: 'networkidle' }); await p.locator('.filtres .recherche input, .hero-recherche input').first().fill('nisse'); await p.waitForTimeout(900);

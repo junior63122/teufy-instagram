@@ -2204,7 +2204,10 @@ export const stylesEcritsFr = (s = {}) => {
   MOTS_STYLE ||= motsStyleApp();
   const { titre, sous } = titreFiche(s, 'fr'), ph = s.accroche || ((s.description || '').match(/^[^.!?]{12,140}[.!?]/)?.[0] || '');
   const t = ` ${sansAccent([s.genres ? genresCarte(s.genres) : '', titre, sous, ph, lieuEtVille(s)].join(' ')).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()} `;
-  return Object.entries(MOTS_STYLE).filter(([, ms]) => ms.some((m) => t.includes(` ${m} `))).map(([v]) => v).join(' ');
+  // Terrain 02/01/2027 (AG-03, Arkitek : 26 soirées « live » en français, 27 dans les autres langues) : même exception qu'app.js
+  // (styleEcrit) : « percussions live », « sax live »… ne font pas un concert.
+  const tl = t.replace(/ (percussions?|sax|saxophone|violon|batterie) live /g, ' ');
+  return Object.entries(MOTS_STYLE).filter(([v, ms]) => ms.some((m) => (v === 'live' ? tl : t).includes(` ${m} `))).map(([v]) => v).join(' ');
 };
 function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compacte = false, enListe = false }) {
   const s = sansProgramme(s0);
@@ -3382,7 +3385,9 @@ const HASH_HP = createHash('sha256').update(SCRIPT_HP).digest('base64');
 // montrait encore les soirées du soir déjà finies ; app.js cachait le bloc « Ce soir » après le premier affichage et l'agenda remontait) :
 // les soirées finies ou d'une autre nuit sont cachées avant le premier affichage, celles déjà commencées passent dans « En ce moment »,
 // et le bloc se cache s'il ne reste rien. Même règle que app.js (fin publiée, sinon début + 6 h ; nuit de Paris 6 h avant).
-export const SCRIPT_CS = "(function(){try{var s=document.getElementById('ce-soir');if(!s||s.hidden)return;var n=Date.now(),F=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris'}),a=F.format(new Date(n-216e5)),L=s.querySelector('[data-groupe=live] .rangee'),c=s.querySelectorAll('.carte'),g,i,d,f,v=0;for(i=0;i<c.length;i++){d=Date.parse(c[i].getAttribute('data-debut'));f=Date.parse(c[i].getAttribute('data-fin')||'');if(!(f>0))f=d+216e5;if(n>f||F.format(new Date(d-216e5))!==a)c[i].hidden=true;else if(d<=n&&L&&!L.contains(c[i]))L.appendChild(c[i])}g=s.querySelectorAll('.groupe-soir');for(i=0;i<g.length;i++){d=g[i].querySelector('.carte:not([hidden])');g[i].hidden=!d;if(d)v++}if(!v)s.hidden=true}catch(e){}})()";
+// Contrôle terrain du 02/01/2027 (T30-07, CLS 0,33 sur téléphone à 6 h) : la journée de la veille, placée au-dessus du bloc, est
+// cachée aussi quand toutes ses soirées sont finies (même règle qu'app.js : fin publiée, sinon début + 6 h).
+export const SCRIPT_CS = "(function(){try{var s=document.getElementById('ce-soir');if(!s||s.hidden)return;var n=Date.now(),F=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris'}),a=F.format(new Date(n-216e5)),L=s.querySelector('[data-groupe=live] .rangee'),c=s.querySelectorAll('.carte'),g,i,d,f,v=0;for(i=0;i<c.length;i++){d=Date.parse(c[i].getAttribute('data-debut'));f=Date.parse(c[i].getAttribute('data-fin')||'');if(!(f>0))f=d+216e5;if(n>f||F.format(new Date(d-216e5))!==a)c[i].hidden=true;else if(d<=n&&L&&!L.contains(c[i]))L.appendChild(c[i])}g=s.querySelectorAll('.groupe-soir');for(i=0;i<g.length;i++){d=g[i].querySelector('.carte:not([hidden])');g[i].hidden=!d;if(d)v++}if(!v)s.hidden=true;var J=document.querySelectorAll('.liste .jour'),e,k;for(i=0;i<J.length;i++){e=J[i].querySelectorAll('.carte');for(k=0;k<e.length;k++){d=Date.parse(e[k].getAttribute('data-debut'));f=Date.parse(e[k].getAttribute('data-fin')||'');if(!(f>0))f=d+216e5;if(!(n>f))break}if(e.length&&k==e.length)J[i].hidden=true}}catch(e){}})()";
 const HASH_CS = createHash('sha256').update(SCRIPT_CS).digest('base64');
 // 09/12/2026 (panel tour 11 : sur téléphone, le bloc « Ouverts ce soir » repoussait les soirées d'un écran) : il est placé
 // après les n premières cartes (avant la journée suivante si la n-ième finit une journée), sinon à la fin de la liste.

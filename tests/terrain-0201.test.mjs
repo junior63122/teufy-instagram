@@ -64,3 +64,30 @@ test('terrain 02/01 (restant du 30/12, Au P’tit Creux d’Azur) : fermé le so
   // hors saison : jamais « ouvre à »
   assert.notEqual(A.statutLieu({ plages: creux.plages, saison: { de: '04-01', a: '10-31' } }, { jour: 3, min: 1410, mmjj: '01-06' }).cls, 'bientot');
 });
+
+test("terrain 02/01 (T30-07, CLS 0,33 à 6 h) : la journée finie au-dessus du bloc « Ce soir » est cachée avant le premier affichage", async () => {
+  const { SCRIPT_CS } = await import('../src/site.mjs');
+  const h = 3600e3, n = Date.now(), iso = (ms) => new Date(ms).toISOString();
+  const carte = (debut, fin = '') => ({ hidden: false, getAttribute: (k) => (k === 'data-fin' ? fin : debut) });
+  const jour = (cartes) => ({ hidden: false, querySelectorAll: () => cartes });
+  const finie = jour([carte(iso(n - 9 * h)), carte(iso(n - 3 * h), iso(n - 60e3))]);
+  const enCours = jour([carte(iso(n - 9 * h)), carte(iso(n - h), iso(n + h))]);
+  const vide = jour([]);
+  const section = { hidden: false, querySelector: () => null, querySelectorAll: (q) => (q === '.carte' ? [carte(iso(n + h))] : []) };
+  globalThis.document = { getElementById: (id) => (id === 'ce-soir' ? section : null), querySelectorAll: (q) => (q === '.liste .jour' ? [finie, enCours, vide] : []) };
+  try { new Function(SCRIPT_CS)(); } finally { delete globalThis.document; }
+  assert.equal(finie.hidden, true);
+  assert.equal(enCours.hidden, false);
+  assert.equal(vide.hidden, false);
+});
+
+test("terrain 02/01 (AG-03, Arkitek) : « percussions live » ne range pas la soirée dans « live » sur les pages traduites non plus", async () => {
+  const { stylesEcritsFr } = await import('../src/site.mjs');
+  const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8'), site = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
+  const exc = "/ (percussions?|sax|saxophone|violon|batterie) live /g";
+  assert.ok(app.includes(exc) && site.includes(exc), 'même exception dans app.js (styleEcrit) et src/site.mjs (stylesEcritsFr)');
+  const ark = { nom: 'Arkitek - Raw Techno After', genres: ['techno'], accroche: 'Set hybride avec boucles et percussions live.', lieu: "L'Antre", ville: 'Nice' };
+  assert.doesNotMatch(stylesEcritsFr(ark), /\blive\b/);
+  assert.match(stylesEcritsFr(ark), /techno/);
+  assert.match(stylesEcritsFr({ nom: 'Concert live au Quartier du Poulpe', genres: [], ville: 'Nice' }), /\blive\b/);
+});

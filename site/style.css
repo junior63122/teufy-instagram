@@ -2974,12 +2974,12 @@ p.retour{display:block;text-align:center;background:none;border:0;padding-inline
 @media(forced-colors:active){.fiche-billet .fb-date{gap:6px}.fiche-billet .fb-num{line-height:1.05}}
 @media(max-width:759px){#rac-res,.compris,#aucune,.liste,#reponse-res,#autres-res{scroll-margin-top:calc(var(--barre) - 66px)}#reponse-res{scroll-margin-top:calc(var(--barre) - 66px)!important}}
 
-/* 12/12/2026, contrôle terrain lot C (détail : tests/terrain-2026-12-12-lot-c.test.mjs, outils/tester-scenarios.cjs) */
+/* 12/12/2026, terrain lot C ; 02/01/2027 : accroche française (dir=ltr) en arabe */
 .affiche:has(>.vtypo):has(>.statut)>.vtypo{padding-top:calc(82px + 1.25rem)}
 .affiche:has(>.vtypo):has(>.statut)>.vtypo>.vt-haut{flex-shrink:0}
 .hero.sans-photo .hero-deco::after{content:"";position:absolute;inset:0;background:var(--nuit);opacity:.4}
 .av-mode b{flex:none;width:1.875rem;height:1.875rem;line-height:1}
-@media(min-width:760px){*:not(.lieu-etroit)>.grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)>.infos>.accroche{padding-inline-end:44px}}
+@media(min-width:760px){*:not(.lieu-etroit)>.grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)>.infos>.accroche{padding-inline:var(--pa,0) var(--pb,44px)}[dir=rtl] [dir=ltr]{--pa:44px;--pb:0}}
 :is(.filtre-villes,.villes-lieux,.filtre-types,.jc-rubriques,.jc-villes,.gestes,.rapides .groupe.rapide){scroll-padding-inline:16px}
 .hero:has(~#ce-soir[hidden]) .pastille-live{display:none}
 /* zones tactiles de 44 px (téléphone) ; contexte distinct : hors de la feuille critique */

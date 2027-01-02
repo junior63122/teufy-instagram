@@ -66,7 +66,8 @@ test('6. Clavier : une rangée qui défile montre la puce qui reçoit le focus, 
 });
 
 test('7. Liste ordinateur à affiche texte : l\'accroche garde la marge du cœur', () => {
-  assert.match(css, />\.infos>\.accroche\{padding-inline-end:44px\}/);
+  // 02/01/2027 : même marge de 44 px côté cœur, aussi pour une accroche française (dir=ltr) dans une page en arabe (cœur à gauche).
+  assert.match(css, />\.infos>\.accroche\{padding-inline:var\(--pa,0\) var\(--pb,44px\)\}\[dir=rtl\] \[dir=ltr\]\{--pa:44px;--pb:0\}/);
 });
 
 test('8. CLS de /soirees-techno/ : « Ce soir » écrit dès la page avec la même nuit que le navigateur (after de 5 h compris)', async () => {
