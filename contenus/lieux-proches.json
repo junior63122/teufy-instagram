@@ -15276,5 +15276,59 @@
    "nom": "",
    "m": 324
   }
+ },
+ "43.69499,7.27712": {
+  "le": "2027-01-02T11:45:17.851Z",
+  "parkings": [
+   {
+    "nom": "Palais de Justice",
+    "type": "underground",
+    "payant": true,
+    "m": 294
+   },
+   {
+    "nom": "Parking Corvésy",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 446
+   },
+   {
+    "nom": "Parking Sulzer",
+    "type": "underground",
+    "payant": true,
+    "m": 509
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Cours Saleya",
+    "type": "bus",
+    "m": 77,
+    "lignes": "98"
+   },
+   {
+    "nom": "Château / Tour Bellanda",
+    "type": "bus",
+    "m": 201,
+    "lignes": "98"
+   },
+   {
+    "nom": "Cathédrale - Vieille Ville",
+    "type": "tram",
+    "m": 386,
+    "lignes": ""
+   },
+   {
+    "nom": "Opéra - Vieille Ville",
+    "type": "tram",
+    "m": 419,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "",
+   "m": 105
+  },
+  "taxi": null
  }
 }
