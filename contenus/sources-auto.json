@@ -1275,7 +1275,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
+   "teste_le": "2027-01-02T12:21:13.383Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4539,7 +4539,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
+   "teste_le": "2027-01-02T12:21:13.383Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -5532,16 +5532,11 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
-   "soirees": 9,
-   "raison": "9 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-02T12:21:13.383Z",
+   "soirees": 8,
+   "raison": "8 soirée(s) future(s) dans la zone",
    "statut": "active",
    "exemples": [
-    {
-     "nom": "MAAT CLUB NEW YEAR'S EVE AFTER CELEBRATION",
-     "debut": "2027-01-01T22:59:00.000Z",
-     "lieu": "Maat Club, Nice"
-    },
     {
      "nom": "MOUSSAYON BALTAZART - Indie Dance / Pumping Tek / Tekno",
      "debut": "2027-01-02T20:00:00.000Z",
@@ -5561,9 +5556,14 @@
      "nom": "DJ K-NET - Techno Berlinoise",
      "debut": "2027-01-10T04:00:00.000Z",
      "lieu": "L'Antre, Nice"
+    },
+    {
+     "nom": "DJ K-NET - Techno",
+     "debut": "2027-01-16T04:00:00.000Z",
+     "lieu": "L'Antre, Nice"
     }
    ],
-   "soirees_publiees": 9,
+   "soirees_publiees": 6,
    "activee_le": "2026-12-22",
    "pages": [
     "https://lupop.fr/sortir/departement/alpes-maritimes/techno"
@@ -5952,16 +5952,11 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
-   "soirees": 9,
-   "raison": "9 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-02T12:21:13.383Z",
+   "soirees": 8,
+   "raison": "8 soirée(s) future(s) dans la zone",
    "statut": "active",
    "exemples": [
-    {
-     "nom": "MAAT CLUB NEW YEAR'S EVE AFTER CELEBRATION",
-     "debut": "2027-01-01T22:59:00.000Z",
-     "lieu": "Maat Club, Nice"
-    },
     {
      "nom": "MOUSSAYON BALTAZART - Indie Dance / Pumping Tek / Tekno",
      "debut": "2027-01-02T20:00:00.000Z",
@@ -5981,9 +5976,14 @@
      "nom": "DJ K-NET - Techno Berlinoise",
      "debut": "2027-01-10T04:00:00.000Z",
      "lieu": "L'Antre, Nice"
+    },
+    {
+     "nom": "DJ K-NET - Techno",
+     "debut": "2027-01-16T04:00:00.000Z",
+     "lieu": "L'Antre, Nice"
     }
    ],
-   "soirees_publiees": 9,
+   "soirees_publiees": 6,
    "activee_le": "2026-12-23"
   },
   {
@@ -6022,9 +6022,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
-   "soirees": 9,
-   "raison": "9 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-02T12:21:13.383Z",
+   "soirees": 8,
+   "raison": "8 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
@@ -6033,17 +6033,12 @@
    "statut": "active",
    "exemples": [
     {
-     "nom": "Club Francis Key",
-     "debut": "2027-01-02T22:59:00.000Z",
-     "lieu": "10 avenue Princesse Grace, Monaco"
-    },
-    {
      "nom": "Concert : Los Liiiicos",
      "debut": "2027-01-02T22:59:00.000Z",
      "lieu": "Port Hercule – quai Albert Ier, Monaco"
     },
     {
-     "nom": "Saturday Night Fever avec DJ Kenzo",
+     "nom": "ANNULÉ - Saturday Night Fever avec DJ Kenzo",
      "debut": "2027-01-02T22:59:00.000Z",
      "lieu": "16 Rue de l'Abbaye, Nice"
     },
@@ -6054,11 +6049,16 @@
     },
     {
      "nom": "Dernière soirée avant fermeture",
-     "debut": "2027-01-02T23:00:00.000Z",
+     "debut": "2027-01-03T22:59:00.000Z",
      "lieu": "16 rue Benoit Bunico, Vieux Nice"
+    },
+    {
+     "nom": "ANNULÉ - Ladies Night",
+     "debut": "2027-01-05T22:59:00.000Z",
+     "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice"
     }
    ],
-   "soirees_publiees": 9,
+   "soirees_publiees": 3,
    "activee_le": "2026-12-23"
   },
   {
@@ -6072,11 +6072,11 @@
     "nom": "Clara Delorme",
     "poste": "Chef de pôle ingénieurs sources"
    },
-   "vides": 2,
-   "teste_le": "2027-01-01T13:45:39.027Z",
+   "vides": 3,
+   "teste_le": "2027-01-02T12:21:13.383Z",
    "soirees": 0,
-   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
-   "statut": "active",
+   "raison": "3 passages de suite sans soirée (aucune soirée future dans notre zone (1 page(s) lue(s)))",
+   "statut": "a_retester",
    "exemples": [],
    "soirees_publiees": 0,
    "activee_le": "2026-12-23",
@@ -6096,16 +6096,11 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
-   "soirees": 4,
-   "raison": "4 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-02T12:21:13.383Z",
+   "soirees": 3,
+   "raison": "3 soirée(s) future(s) dans la zone",
    "statut": "active",
    "exemples": [
-    {
-     "nom": "Soirée Latino avec Fito & Latin Xperience",
-     "debut": "2027-01-01T22:59:00.000Z",
-     "lieu": "Corsic'Havana, Villeneuve-Loubet"
-    },
     {
      "nom": "Afro Love Kizomba",
      "debut": "2027-01-05T22:59:00.000Z",
@@ -6818,7 +6813,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
+   "teste_le": "2027-01-02T12:21:13.383Z",
    "soirees": 10,
    "raison": "10 soirée(s) future(s) dans la zone",
    "pages": [
@@ -6891,7 +6886,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
+   "teste_le": "2027-01-02T12:21:13.383Z",
    "soirees": 9,
    "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
@@ -6962,7 +6957,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
+   "teste_le": "2027-01-02T12:21:13.383Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7034,7 +7029,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
+   "teste_le": "2027-01-02T12:21:13.383Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7104,7 +7099,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
+   "teste_le": "2027-01-02T12:21:13.383Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7171,7 +7166,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
+   "teste_le": "2027-01-02T12:21:13.383Z",
    "soirees": 12,
    "raison": "12 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7243,7 +7238,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
+   "teste_le": "2027-01-02T12:21:13.383Z",
    "soirees": 7,
    "raison": "7 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7315,7 +7310,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
+   "teste_le": "2027-01-02T12:21:13.383Z",
    "soirees": 8,
    "raison": "8 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7386,7 +7381,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
+   "teste_le": "2027-01-02T12:21:13.383Z",
    "soirees": 9,
    "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
@@ -7502,7 +7497,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
+   "teste_le": "2027-01-02T12:21:13.383Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -7513,7 +7508,7 @@
      "lieu": "L'Antre, Nice"
     }
    ],
-   "soirees_publiees": 1,
+   "soirees_publiees": 0,
    "activee_le": "2026-12-30"
   },
   {
@@ -7647,9 +7642,9 @@
     "poste": "Chef de pôle ingénieurs sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
-   "soirees": 9,
-   "raison": "9 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-02T12:21:13.383Z",
+   "soirees": 8,
+   "raison": "8 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau"
@@ -7657,17 +7652,12 @@
    "statut": "active",
    "exemples": [
     {
-     "nom": "Club Francis Key",
-     "debut": "2027-01-02T22:59:00.000Z",
-     "lieu": "10 avenue Princesse Grace, Monaco"
-    },
-    {
      "nom": "Concert : Los Liiiicos",
      "debut": "2027-01-02T22:59:00.000Z",
      "lieu": "Port Hercule – quai Albert Ier, Monaco"
     },
     {
-     "nom": "Saturday Night Fever avec DJ Kenzo",
+     "nom": "ANNULÉ - Saturday Night Fever avec DJ Kenzo",
      "debut": "2027-01-02T22:59:00.000Z",
      "lieu": "16 Rue de l'Abbaye, Nice"
     },
@@ -7678,11 +7668,16 @@
     },
     {
      "nom": "Dernière soirée avant fermeture",
-     "debut": "2027-01-02T23:00:00.000Z",
+     "debut": "2027-01-03T22:59:00.000Z",
      "lieu": "16 rue Benoit Bunico, Vieux Nice"
+    },
+    {
+     "nom": "ANNULÉ - Ladies Night",
+     "debut": "2027-01-05T22:59:00.000Z",
+     "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice"
     }
    ],
-   "soirees_publiees": 9,
+   "soirees_publiees": 3,
    "activee_le": "2026-12-31"
   },
   {
@@ -7719,9 +7714,9 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
-   "soirees": 10,
-   "raison": "10 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-02T12:21:13.383Z",
+   "soirees": 9,
+   "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
@@ -7745,17 +7740,17 @@
      "lieu": "22 bis rue Benoît Bunico, Nice"
     },
     {
-     "nom": "Club Francis Key",
-     "debut": "2027-01-02T22:59:00.000Z",
-     "lieu": "10 avenue Princesse Grace, Monaco"
-    },
-    {
-     "nom": "Saturday Night Fever avec DJ Kenzo",
+     "nom": "ANNULÉ - Saturday Night Fever avec DJ Kenzo",
      "debut": "2027-01-02T22:59:00.000Z",
      "lieu": "16 Rue de l'Abbaye, Nice"
+    },
+    {
+     "nom": "Dernière soirée avant fermeture",
+     "debut": "2027-01-03T22:59:00.000Z",
+     "lieu": "16 rue Benoit Bunico, Vieux Nice"
     }
    ],
-   "soirees_publiees": 10,
+   "soirees_publiees": 4,
    "activee_le": "2026-12-31"
   },
   {
@@ -7769,9 +7764,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
-   "soirees": 12,
-   "raison": "12 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-02T12:21:13.383Z",
+   "soirees": 11,
+   "raison": "11 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
@@ -7795,17 +7790,17 @@
      "lieu": "Auditorium, Saint-Paul-de-Vence"
     },
     {
-     "nom": "Club Francis Key",
-     "debut": "2027-01-02T22:59:00.000Z",
-     "lieu": "10 avenue Princesse Grace, Monaco"
-    },
-    {
      "nom": "Concert : Los Liiiicos",
      "debut": "2027-01-02T22:59:00.000Z",
      "lieu": "Port Hercule – quai Albert Ier, Monaco"
+    },
+    {
+     "nom": "ANNULÉ - Saturday Night Fever avec DJ Kenzo",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "16 Rue de l'Abbaye, Nice"
     }
    ],
-   "soirees_publiees": 12,
+   "soirees_publiees": 3,
    "activee_le": "2026-12-31"
   },
   {
@@ -7837,9 +7832,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
-   "soirees": 10,
-   "raison": "10 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-02T12:21:13.383Z",
+   "soirees": 9,
+   "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
@@ -7853,17 +7848,12 @@
      "lieu": "Salle Espélidou – Route des Moulins de Paillas, Gassin"
     },
     {
-     "nom": "Club Francis Key",
-     "debut": "2027-01-02T22:59:00.000Z",
-     "lieu": "10 avenue Princesse Grace, Monaco"
-    },
-    {
      "nom": "Concert : Los Liiiicos",
      "debut": "2027-01-02T22:59:00.000Z",
      "lieu": "Port Hercule – quai Albert Ier, Monaco"
     },
     {
-     "nom": "Saturday Night Fever avec DJ Kenzo",
+     "nom": "ANNULÉ - Saturday Night Fever avec DJ Kenzo",
      "debut": "2027-01-02T22:59:00.000Z",
      "lieu": "16 Rue de l'Abbaye, Nice"
     },
@@ -7871,9 +7861,14 @@
      "nom": "Showcase de LE CRIME au High",
      "debut": "2027-01-02T22:59:00.000Z",
      "lieu": "45 Promenade des Anglais 06200 Nice, Nice"
+    },
+    {
+     "nom": "Dernière soirée avant fermeture",
+     "debut": "2027-01-03T22:59:00.000Z",
+     "lieu": "16 rue Benoit Bunico, Vieux Nice"
     }
    ],
-   "soirees_publiees": 10,
+   "soirees_publiees": 3,
    "activee_le": "2026-12-31"
   },
   {
@@ -7944,9 +7939,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2027-01-01T13:45:39.027Z",
-   "soirees": 12,
-   "raison": "12 soirée(s) future(s) dans la zone",
+   "teste_le": "2027-01-02T12:21:13.383Z",
+   "soirees": 11,
+   "raison": "11 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
@@ -7955,33 +7950,127 @@
    "statut": "active",
    "exemples": [
     {
-     "nom": "Club Francis Key",
-     "debut": "2027-01-01T22:59:00.000Z",
-     "lieu": "10 avenue Princesse Grace, Monaco"
-    },
-    {
-     "nom": "Saturday Night Fever avec DJ Kenzo",
+     "nom": "ANNULÉ - Saturday Night Fever avec DJ Kenzo",
      "debut": "2027-01-02T22:59:00.000Z",
      "lieu": "16 Rue de l'Abbaye, Nice"
     },
     {
      "nom": "Dernière soirée avant fermeture",
-     "debut": "2027-01-02T23:00:00.000Z",
+     "debut": "2027-01-03T22:59:00.000Z",
      "lieu": "16 rue Benoit Bunico, Vieux Nice"
     },
     {
-     "nom": "Ladies Night",
+     "nom": "ANNULÉ - Ladies Night",
      "debut": "2027-01-05T22:59:00.000Z",
      "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice"
     },
     {
-     "nom": "Throwback Wednesdays - Live set DJ Kenzo",
+     "nom": "ANNULÉ - Throwback Wednesdays - Live set DJ Kenzo",
      "debut": "2027-01-06T22:59:00.000Z",
+     "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice"
+    },
+    {
+     "nom": "DJ K-NET (résident) - Techno Hypnotique - AFTER",
+     "debut": "2027-01-09T22:59:00.000Z",
+     "lieu": "22 bis rue Benoît Bunico, Vieux-Nice"
+    }
+   ],
+   "soirees_publiees": 5,
+   "activee_le": "2027-01-01"
+  },
+  {
+   "url": "https://beehiveevents.app/fr/evenements/nice/concert",
+   "nom": "Concerts",
+   "type": "page-voisine",
+   "trouvee_le": "2027-01-02",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2027-01-02T12:21:13.383Z",
+   "soirees": 8,
+   "raison": "8 soirée(s) future(s) dans la zone",
+   "pages": [
+    "https://beehiveevents.app/fr/events",
+    "https://beehiveevents.app/fr/evenements/pau",
+    "https://beehiveevents.app/fr/evenements/nice"
+   ],
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "Concert : Los Liiiicos",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "Port Hercule – quai Albert Ier, Monaco"
+    },
+    {
+     "nom": "Showcase de LE CRIME au High",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "45 Promenade des Anglais 06200 Nice, Nice"
+    },
+    {
+     "nom": "ANNULÉ - Saturday Night Fever avec DJ Kenzo",
+     "debut": "2027-01-02T22:59:00.000Z",
+     "lieu": "16 Rue de l'Abbaye, Nice"
+    },
+    {
+     "nom": "Dernière soirée avant fermeture",
+     "debut": "2027-01-03T22:59:00.000Z",
+     "lieu": "16 rue Benoit Bunico, Vieux Nice"
+    },
+    {
+     "nom": "ANNULÉ - Ladies Night",
+     "debut": "2027-01-05T22:59:00.000Z",
      "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice"
     }
    ],
-   "soirees_publiees": 11,
-   "activee_le": "2027-01-01"
+   "soirees_publiees": 3,
+   "activee_le": "2027-01-02"
+  },
+  {
+   "url": "https://casinoterrazur.com/animations",
+   "nom": "Infos &amp; billets",
+   "type": "lien-billetterie",
+   "trouvee_le": "2027-01-02",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2027-01-02T12:21:13.383Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://casinoterrazur.com/animations"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://lupop.fr/sortir/nice/chanson-francaise",
+   "nom": "Les concerts de chanson française à Nice en décembre 2026",
+   "type": "page-voisine",
+   "trouvee_le": "2027-01-02",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2027-01-02T12:21:13.383Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://lupop.fr/sortir/nice/chanson-francaise",
+    "https://lupop.fr/sortir/departement/vendee/spectacles",
+    "https://lupop.fr/sortir/departement/haute-savoie/spectacles"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -8422,17 +8511,30 @@
    "pistes_trouvees": 0,
    "requetes": 0,
    "exclues_mentions": 0
+  },
+  {
+   "le": "2027-01-02T12:21:13.383Z",
+   "testes": 25,
+   "nouvelles": 3,
+   "activees": 1,
+   "rejetees": 2,
+   "a_retester": 1,
+   "soirees_en_plus": 164,
+   "sites_explores": 6,
+   "pistes_trouvees": 1,
+   "requetes": 0,
+   "exclues_mentions": 0
   }
  ],
- "tour": 340,
+ "tour": 343,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2027-01-01T13:45:39.027Z",
+ "maj": "2027-01-02T12:21:13.383Z",
  "resume": {
   "actives": 22,
-  "rejetees": 309,
-  "a_retester": 10,
-  "candidats_restants": 34,
-  "pistes_en_attente": 34,
+  "rejetees": 311,
+  "a_retester": 11,
+  "candidats_restants": 31,
+  "pistes_en_attente": 32,
   "recherches_restantes": 231,
   "exclues_mentions": 0,
   "ingenieurs": [
@@ -8445,20 +8547,6 @@
   ]
  },
  "pistes": [
-  {
-   "url": "https://beehiveevents.app/fr/evenements/nice/concert",
-   "nom": "Concerts",
-   "type": "page-voisine",
-   "depuis": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "trouvee_le": "2026-12-30"
-  },
-  {
-   "url": "https://casinoterrazur.com/animations",
-   "nom": "Infos &amp; billets",
-   "type": "lien-billetterie",
-   "depuis": "https://www.le-mensuel.com/agenda/cagnes-sur-mer/",
-   "trouvee_le": "2026-12-30"
-  },
   {
    "url": "https://feverup.com/m/701163",
    "nom": "Infos &amp; billets",
@@ -8600,13 +8688,6 @@
    "trouvee_le": "2026-12-30"
   },
   {
-   "url": "https://lupop.fr/sortir/nice/chanson-francaise",
-   "nom": "Les concerts de chanson française à Nice en décembre 2026",
-   "type": "page-voisine",
-   "depuis": "https://lupop.fr/sortir/nice",
-   "trouvee_le": "2026-12-30"
-  },
-  {
    "url": "https://lupop.fr/sortir/nice/rap",
    "nom": "Les concerts de rap à Nice en décembre 2026",
    "type": "page-voisine",
@@ -8682,6 +8763,13 @@
    "type": "lien-billetterie",
    "depuis": "https://www.le-mensuel.com/agenda/hyeres",
    "trouvee_le": "2027-01-01"
+  },
+  {
+   "url": "https://www.weezevent.com/widget_multi.php",
+   "nom": "Billetterie Weezevent",
+   "type": "lien-billetterie",
+   "depuis": "https://casinoterrazur.com/animations",
+   "trouvee_le": "2027-01-02"
   }
  ],
  "recherches": {
@@ -8689,5 +8777,5 @@
   "soirée techno Cannes": "2027-01-01",
   "soirée techno Antibes": "2027-01-01"
  },
- "curseur_liens": 36
+ "curseur_liens": 42
 }

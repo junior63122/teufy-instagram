@@ -1,5 +1,5 @@
 {
- "le": "2027-01-01T13:41:35.798Z",
+ "le": "2027-01-02T12:16:20.369Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -154,17 +154,17 @@
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 24,
+   "soirees": 26,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 19,
+   "soirees": 13,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 16,
+   "soirees": 17,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
@@ -174,22 +174,22 @@
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 14,
+   "soirees": 16,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
    "http": 200,
-   "soirees": 17,
+   "soirees": 19,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/saint-tropez/parties": {
    "http": 200,
-   "soirees": 9,
+   "soirees": 13,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 15,
+   "soirees": 16,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
@@ -256,38 +256,36 @@
   }
  },
  "sites_clubs": {
-  "maj": "2027-01-01T10:19:56.869Z",
-  "lus": 42,
+  "maj": "2027-01-02T11:21:28.461Z",
+  "lus": 41,
   "avec_soirees": 0,
-  "total": 52
+  "total": 56
  },
  "donnees": {
-  "semaine": 36,
-  "sans_heure": 11,
-  "sans_prix": 17,
-  "sans_affiche": 15,
-  "sans_billetterie": 1,
+  "semaine": 34,
+  "sans_heure": 6,
+  "sans_prix": 15,
+  "sans_affiche": 13,
+  "sans_billetterie": 2,
   "par_ville": {
-   "Juan-les-Pins": 2,
-   "Toulon": 6,
-   "Cannes": 2,
-   "Nice": 20,
-   "Fréjus": 2,
+   "Nice": 23,
+   "Cannes": 3,
+   "Juan-les-Pins": 1,
+   "Toulon": 4,
+   "Fréjus": 1,
    "Paris": 1,
-   "Mandelieu-la-Napoule": 1,
-   "Bandol": 1,
-   "Montpellier": 1
+   "Bandol": 1
   }
  },
  "images": {
-  "total": 92,
-  "sans_image": 28,
-  "dans_7_jours": 3
+  "total": 77,
+  "sans_image": 23,
+  "dans_7_jours": 2
  },
  "sites_lieux": {
-  "verifies": 276,
-  "morts": 21,
-  "ajoutes": 0
+  "verifies": 279,
+  "morts": 23,
+  "ajoutes": 2
  },
  "alertes": [
   {
@@ -296,19 +294,27 @@
   },
   {
    "sujet": "Soirées",
-   "detail": "seulement 36 soirée(s) dans les 7 prochains jours : sources à renforcer."
+   "detail": "seulement 34 soirée(s) dans les 7 prochains jours : sources à renforcer."
   },
   {
    "sujet": "Images",
-   "detail": "3 soirée(s) des 7 prochains jours sans affiche ni photo : DAY ONE - Maison Albar - Le Victoria (Maison Albar – Le Victoria, 2027-01-01) ; Marc Mastro Trio en live (10 Rue Teisseire, 2027-01-02) ; RFM PARTY 80 - LES 20 ANS ! (Zénith de Toulon, 2027-01-07)"
+   "detail": "2 soirée(s) des 7 prochains jours sans affiche ni photo : RFM PARTY 80 - LES 20 ANS ! (Zénith de Toulon, 2027-01-07) ; Care Yourself (High Club, 2027-01-08)"
+  },
+  {
+   "sujet": "Lieux",
+   "detail": "2 site(s) de lieu mort(s) ajouté(s) à liens-morts.json : https://www.mazeclubnice.com, https://www.opera-nice.com, https://www.nikkibeach.com/sttropez/, https://shapkobar.fr/, https://le-truc-de-nice.business.site/, https://www.lattraitmousse.com/, https://cave-les-vendanges.business.site/, http://www.brooklyn83.fr, https://monaco.trinitybar.com/en/irish-bar, https://vikings-bar.com/, https://monaco.trinitybar.com/en/cocktail-club, https://lomegaclub.business.site/, https://bedonuts-antibes.com/, https://barathym.net, https://youtube.com/@djmvofficiel, https://women-driver.fr/, https://go.glideapps.com/play/aiyeBqvQeRdO5p9S2CR3/dl/de6ccd, http://les"
+  },
+  {
+   "sujet": "Nouvelles sources",
+   "detail": "1 source(s) automatique(s) sans soirée depuis 3 passages : https://lupop.fr/sortir/departement/alpes-maritimes/clubbing"
   },
   {
    "sujet": "Relecture",
-   "detail": "6 soirée(s) contredite(s) par leur source (date ou lieu : retirées ; prix, heure ou style : champ retiré) : Soirée du Réveillon avec Repas & DJ KLN'S au Studio 87 (2026-12-31) ; RÉVEILLON 2027 – Dîner Royal & Soirée Orientale (2026-12-31) ; NEW YEAR'S EVE 2026 – Twiga Monte Carlo (2027-01-01) ; NEW YEAR FAST PASS HIGH CLUB (2026-12-31) ; CELESTE — New Year’s Eve · Monaco (2026-12-31) ; Club Francis Key (2026-12-30)"
+   "detail": "5 soirée(s) contredite(s) par leur source (date ou lieu : retirées ; prix, heure ou style : champ retiré) : Soirée du Réveillon avec Repas & DJ KLN'S au Studio 87 (2026-12-31) ; RÉVEILLON 2027 – Dîner Royal & Soirée Orientale (2026-12-31) ; NEW YEAR'S EVE 2026 – Twiga Monte Carlo (2027-01-01) ; NEW YEAR FAST PASS HIGH CLUB (2026-12-31) ; CELESTE — New Year’s Eve · Monaco (2026-12-31)"
   }
  ],
  "nouvelles_sources": {
-  "maj": "2027-01-01T13:45:39.027Z",
+  "maj": "2027-01-02T12:21:13.383Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
@@ -330,39 +336,31 @@
     "url": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
     "nom": "Les meilleures soirées techno de décembre 2026 dans les Alpes-Maritimes",
     "type": "recherche-web",
-    "soirees": 9,
-    "soirees_publiees": 9,
+    "soirees": 8,
+    "soirees_publiees": 6,
     "trouvee_par": "Kylian Brémond"
    },
    {
     "url": "https://lupop.fr/sortir/nice/techno",
     "nom": "Les meilleures soirées techno à Nice en décembre 2026",
     "type": "recherche-web",
-    "soirees": 9,
-    "soirees_publiees": 9,
+    "soirees": 8,
+    "soirees_publiees": 6,
     "trouvee_par": "Kylian Brémond"
    },
    {
     "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
     "nom": "Que faire à Nice en décembre 2026 ? | BeeHive",
     "type": "recherche-web",
-    "soirees": 9,
-    "soirees_publiees": 9,
+    "soirees": 8,
+    "soirees_publiees": 3,
     "trouvee_par": "Bilal Haddouche"
-   },
-   {
-    "url": "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing",
-    "nom": "Les meilleures soirées en club de décembre 2026 dans les Alpes-Maritimes",
-    "type": "recherche-web",
-    "soirees": 0,
-    "soirees_publiees": 0,
-    "trouvee_par": "Clara Delorme"
    },
    {
     "url": "https://www.salsa06.com",
     "nom": "Salsa 06 | Soirées Salsa Bachata Kizomba sur la Côte d'Azur (06)",
     "type": "recherche-web",
-    "soirees": 4,
+    "soirees": 3,
     "soirees_publiees": 0,
     "trouvee_par": "Hugo Mercadier"
    },
@@ -443,54 +441,62 @@
     "nom": "Nice",
     "type": "page-voisine",
     "soirees": 1,
-    "soirees_publiees": 1,
+    "soirees_publiees": 0,
     "trouvee_par": "Bilal Haddouche"
    },
    {
     "url": "https://beehiveevents.app/fr/evenements/nice",
     "nom": "Nice",
     "type": "page-voisine",
-    "soirees": 9,
-    "soirees_publiees": 9,
+    "soirees": 8,
+    "soirees_publiees": 3,
     "trouvee_par": "Clara Delorme"
    },
    {
     "url": "https://beehiveevents.app/fr/evenements/nice/musique-concerts",
     "nom": "Musique &amp; concerts",
     "type": "page-voisine",
-    "soirees": 10,
-    "soirees_publiees": 10,
+    "soirees": 9,
+    "soirees_publiees": 4,
     "trouvee_par": "Sarah Benali"
    },
    {
     "url": "https://beehiveevents.app/fr/evenements/cannes",
     "nom": "Cannes",
     "type": "page-voisine",
-    "soirees": 12,
-    "soirees_publiees": 12,
+    "soirees": 11,
+    "soirees_publiees": 3,
     "trouvee_par": "Kylian Brémond"
    },
    {
     "url": "https://beehiveevents.app/fr/evenements/saint-tropez",
     "nom": "Saint-Tropez",
     "type": "page-voisine",
-    "soirees": 10,
-    "soirees_publiees": 10,
+    "soirees": 9,
+    "soirees_publiees": 3,
     "trouvee_par": "Bilal Haddouche"
    },
    {
     "url": "https://beehiveevents.app/fr/evenements/nice/soiree",
     "nom": "Soirées",
     "type": "page-voisine",
-    "soirees": 12,
-    "soirees_publiees": 11,
+    "soirees": 11,
+    "soirees_publiees": 5,
     "trouvee_par": "Kylian Brémond"
+   },
+   {
+    "url": "https://beehiveevents.app/fr/evenements/nice/concert",
+    "nom": "Concerts",
+    "type": "page-voisine",
+    "soirees": 8,
+    "soirees_publiees": 3,
+    "trouvee_par": "Léna Garnier"
    }
   ],
-  "rejetees": 309,
-  "a_retester": 10,
-  "candidats_restants": 34,
-  "pistes_en_attente": 34,
+  "rejetees": 311,
+  "a_retester": 11,
+  "candidats_restants": 31,
+  "pistes_en_attente": 32,
   "recherches_restantes": 231,
   "exclues_mentions": 0,
   "ingenieurs": [
@@ -502,40 +508,40 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2027-01-01T13:45:39.027Z",
+   "le": "2027-01-02T12:21:13.383Z",
    "testes": 25,
-   "nouvelles": 1,
+   "nouvelles": 3,
    "activees": 1,
-   "rejetees": 0,
-   "a_retester": 3,
-   "soirees_en_plus": 165,
+   "rejetees": 2,
+   "a_retester": 1,
+   "soirees_en_plus": 164,
    "sites_explores": 6,
-   "pistes_trouvees": 0,
+   "pistes_trouvees": 1,
    "requetes": 0,
    "exclues_mentions": 0
   }
  },
  "relecture": {
-  "maj": "2027-01-01T13:47:02.559Z",
-  "soirees_a_venir": 67,
-  "relues_ce_passage": 29,
+  "maj": "2027-01-02T12:22:14.039Z",
+  "soirees_a_venir": 50,
+  "relues_ce_passage": 16,
   "soirees": {
-   "source_illisible": 159,
-   "confirmee": 40,
+   "source_illisible": 161,
+   "confirmee": 39,
    "non_confirmee": 2,
-   "contredite": 5,
+   "contredite": 4,
    "corrigee": 1
   },
   "actus": {
-   "source_illisible": 101,
+   "source_illisible": 102,
    "non_confirmee": 3,
    "confirmee": 1
   },
   "manquants": {
+   "prix": 27,
+   "billetterie": 26,
    "affiche": 23,
-   "billetterie": 30,
-   "prix": 42,
-   "heure": 23
+   "heure": 9
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -601,154 +607,31 @@
      ]
     },
     "par": "Mélissa Ferrand (Relectrice)"
-   },
-   {
-    "nom": "Club Francis Key",
-    "jour": "2026-12-30",
-    "statut": "contredite",
-    "details": {
-     "date": {
-      "notre": "2026-12-30",
-      "source": "2026-12-28"
-     }
-    },
-    "par": "Inès Carpentier (Relectrice (cheffe de la relecture))"
    }
   ],
   "infos_manquantes": [
-   {
-    "nom": "Brunch festif",
-    "jour": "2027-01-01",
-    "lieu": "Mama Claus, Nice",
-    "manque": [
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Tantrüm Riviera X Playa Chica — New Year's Day",
-    "jour": "2027-01-01",
-    "lieu": "Playa Chica, Mandelieu-la-Napoule",
-    "manque": [
-     "prix"
-    ]
-   },
-   {
-    "nom": "Barathym – Ouverture 2027",
-    "jour": "2027-01-01",
-    "lieu": "Le Barathym, Toulon",
-    "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "New Year’s Eve 2026/2027 – Kosma Club",
-    "jour": "2027-01-01",
-    "lieu": "Le Kosma, Nice",
-    "manque": [
-     "heure",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Keen V",
-    "jour": "2027-01-01",
-    "lieu": "Zénith de Toulon, Toulon",
-    "manque": [
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Rooftop New Year",
-    "jour": "2027-01-01",
-    "lieu": "Victoria Maison Albar, Nice",
-    "manque": [
-     "prix"
-    ]
-   },
-   {
-    "nom": "MÊME PAS CAP !",
-    "jour": "2027-01-01",
-    "lieu": "CALYPSO, Fréjus",
-    "manque": [
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Mama Shelter DJ Set",
-    "jour": "2027-01-01",
-    "lieu": "Mama Shelter Nice, Nice",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "WELCOME 2027",
-    "jour": "2027-01-01",
-    "lieu": "Honey Club, Juan-les-Pins",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Soirée Latino avec Fito & Latin Xperience",
-    "jour": "2027-01-01",
-    "lieu": "Corsic'Havana, Villeneuve-Loubet",
-    "manque": [
-     "heure",
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Maat Club New Year's Eve After Celebration",
-    "jour": "2027-01-01",
-    "lieu": "MAAT Club, Nice",
-    "manque": [
-     "heure"
-    ]
-   },
-   {
-    "nom": "REF Festival 2027",
-    "jour": "2027-01-01",
-    "lieu": "Théâtre de Verdure (Parc Phoenix), Nice",
-    "manque": [
-     "heure",
-     "prix",
-     "affiche"
-    ]
-   },
-   {
-    "nom": "BOKA Club Showcase – Wilson + DJ Badberone",
-    "jour": "2027-01-01",
-    "lieu": "Boka Club, Toulon",
-    "manque": [
-     "heure",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Girls Night Bringue",
-    "jour": "2027-01-01",
-    "lieu": "Bringue, Nice",
-    "manque": [
-     "heure",
-     "prix",
-     "billetterie"
-    ]
-   },
    {
     "nom": "Soirées DJ du Village de Noël de Bandol",
     "jour": "2027-01-02",
     "lieu": "Quai Charles de Gaulle, Bandol",
     "manque": [
      "prix"
+    ]
+   },
+   {
+    "nom": "Navire du Vieux Nice",
+    "jour": "2027-01-02",
+    "lieu": "Navire du Vieux Nice, Nice",
+    "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Barracuda Happy Hour",
+    "jour": "2027-01-02",
+    "lieu": "Carré d’Or, Cannes",
+    "manque": [
+     "billetterie"
     ]
    },
    {
@@ -771,11 +654,21 @@
     ]
    },
    {
-    "nom": "MOUSSAYON BALTAZART - Indie Dance / Pumping Tek / Tekno",
+    "nom": "Movida Night",
+    "jour": "2027-01-02",
+    "lieu": "41 Quai des États‑Unis, Nice",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Moussayon Baltaz’Art",
     "jour": "2027-01-02",
     "lieu": "L'Antre, Nice",
     "manque": [
-     "prix"
+     "prix",
+     "affiche"
     ]
    },
    {
@@ -784,7 +677,6 @@
     "lieu": "CALYPSO, Fréjus",
     "manque": [
      "prix",
-     "affiche",
      "billetterie"
     ]
    },
@@ -793,16 +685,15 @@
     "jour": "2027-01-02",
     "lieu": "Le Barathym, Toulon",
     "manque": [
+     "prix",
      "billetterie"
     ]
    },
    {
-    "nom": "Le Crimee showcase",
+    "nom": "Soirée gratuite à la gare Croisette",
     "jour": "2027-01-02",
-    "lieu": "High Club, Nice",
+    "lieu": "Gare Croisette, Cannes",
     "manque": [
-     "prix",
-     "affiche",
      "billetterie"
     ]
    },
@@ -823,42 +714,6 @@
     ]
    },
    {
-    "nom": "Marc Mastro Trio en live",
-    "jour": "2027-01-02",
-    "lieu": "10 Rue Teisseire, Cannes",
-    "manque": [
-     "heure",
-     "prix"
-    ]
-   },
-   {
-    "nom": "Club Francis Key",
-    "jour": "2027-01-02",
-    "lieu": "10 avenue Princesse Grace, Monaco",
-    "manque": [
-     "heure",
-     "prix"
-    ]
-   },
-   {
-    "nom": "Concert : Los Liiiicos",
-    "jour": "2027-01-02",
-    "lieu": "Port Hercule – quai Albert Ier, Monaco",
-    "manque": [
-     "heure",
-     "prix"
-    ]
-   },
-   {
-    "nom": "Saturday Night Fever avec DJ Kenzo",
-    "jour": "2027-01-02",
-    "lieu": "16 Rue de l'Abbaye, Nice",
-    "manque": [
-     "heure",
-     "prix"
-    ]
-   },
-   {
     "nom": "SHATTA PARADISE",
     "jour": "2027-01-02",
     "lieu": "Honey Club, Juan-les-Pins",
@@ -869,39 +724,22 @@
     ]
    },
    {
-    "nom": "Dernière soirée avant fermeture",
+    "nom": "After LYLLIAN",
     "jour": "2027-01-02",
-    "lieu": "16 rue Benoit Bunico, Vieux Nice",
+    "lieu": "L'Antre, Nice",
     "manque": [
-     "heure",
-     "prix"
-    ]
-   },
-   {
-    "nom": "DJ Dixon Hill",
-    "jour": "2027-01-02",
-    "lieu": "15 Rue des Frères Pradignac, Cannes",
-    "manque": [
-     "heure",
      "prix",
+     "affiche",
      "billetterie"
     ]
    },
    {
-    "nom": "LYLLIAN - Electro Dirty / Techno / Tribe",
-    "jour": "2027-01-02",
-    "lieu": "L'Antre, Nice",
-    "manque": [
-     "prix"
-    ]
-   },
-   {
-    "nom": "Open Music Night",
+    "nom": "Brunch festif",
     "jour": "2027-01-03",
-    "lieu": "10 Rue Teisseire, Cannes",
+    "lieu": "Mama Claus, Nice",
     "manque": [
-     "heure",
-     "prix"
+     "affiche",
+     "billetterie"
     ]
    },
    {
@@ -934,15 +772,6 @@
     ]
    },
    {
-    "nom": "Ladies Night",
-    "jour": "2027-01-05",
-    "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice",
-    "manque": [
-     "heure",
-     "prix"
-    ]
-   },
-   {
     "nom": "Afro Love Kizomba",
     "jour": "2027-01-05",
     "lieu": "Monkeys, Saint-Laurent-du-Var",
@@ -964,20 +793,178 @@
     ]
    },
    {
-    "nom": "Throwback Wednesdays - Live set DJ Kenzo",
-    "jour": "2027-01-06",
-    "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice",
-    "manque": [
-     "heure",
-     "prix"
-    ]
-   },
-   {
     "nom": "Soirée Salsa Box avec Leonel",
     "jour": "2027-01-06",
     "lieu": "Corsic'Havana, Villeneuve-Loubet",
     "manque": [
      "heure",
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "RFM PARTY 80 - LES 20 ANS !",
+    "jour": "2027-01-07",
+    "lieu": "Zénith de Toulon, Toulon",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Ritual of Bass Vol. 5",
+    "jour": "2027-01-08",
+    "lieu": "Spot underground Côte d'Azur, Nice",
+    "manque": [
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Mama Shelter DJ Set",
+    "jour": "2027-01-08",
+    "lieu": "Mama Shelter Nice, Nice",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Ritual of Bass vol 5 – Lounjah set",
+    "jour": "2027-01-08",
+    "lieu": "Nice, Nice",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "DJ Lucky (Cactus Jack DJ)",
+    "jour": "2027-01-08",
+    "lieu": "OMA, Nice",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Care Yourself",
+    "jour": "2027-01-08",
+    "lieu": "High Club, Nice",
+    "manque": [
+     "heure"
+    ]
+   },
+   {
+    "nom": "DJ K‑NET – After techno hypnotique",
+    "jour": "2027-01-08",
+    "lieu": "L'Antre, Nice",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Soirée du 9 Janvier – Frequences Sauvage",
+    "jour": "2027-01-09",
+    "lieu": "Bar Pub le Cirque, Nice",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "West Park Band",
+    "jour": "2027-01-09",
+    "lieu": "Théâtre de La Tour, Nice",
+    "manque": [
+     "prix"
+    ]
+   },
+   {
+    "nom": "Luz Casal \"Me voy a permitir\"",
+    "jour": "2027-01-09",
+    "lieu": "Cannes, Cannes",
+    "manque": [
+     "prix"
+    ]
+   },
+   {
+    "nom": "SUGAR MAMA",
+    "jour": "2027-01-09",
+    "lieu": "L'Antre, Nice",
+    "manque": [
+     "prix",
+     "affiche"
+    ]
+   },
+   {
+    "nom": "French Rap",
+    "jour": "2027-01-09",
+    "lieu": "High Club, Nice",
+    "manque": [
+     "heure",
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "NALO PALIA – DJ SET",
+    "jour": "2027-01-09",
+    "lieu": "Le Barathym, Toulon",
+    "manque": [
+     "heure",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "DJ K‑NET – After techno berlinoise",
+    "jour": "2027-01-09",
+    "lieu": "L'Antre, Nice",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "★ La Palestre : \"Goldmen – Concert 100% Goldman\"",
+    "jour": "2027-01-10",
+    "lieu": "Le Cannet, Le Cannet",
+    "manque": [
+     "prix"
+    ]
+   },
+   {
+    "nom": "Les Plages Comedy Club",
+    "jour": "2027-01-13",
+    "lieu": "Le Dix‑Huit, Nice",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Thursday Live Sessions : The Spitfires",
+    "jour": "2027-01-14",
+    "lieu": "Espace Indigo – Grimaldi Forum Monaco, Monaco",
+    "manque": [
+     "prix"
+    ]
+   },
+   {
+    "nom": "Protection auditive – Earcare × AGI‑SON",
+    "jour": "2027-01-14",
+    "lieu": "Frigo 16, Nice",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Beer Pong League",
+    "jour": "2027-01-14",
+    "lieu": "Le Barathym, Toulon",
+    "manque": [
      "prix",
      "affiche",
      "billetterie"
