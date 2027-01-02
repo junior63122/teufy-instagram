@@ -17179,5 +17179,82 @@
    "tour",
    "kemmler"
   ]
+ },
+ "v2|c27768467536": {
+  "ok": true,
+  "le": "2027-01-02T07:25:41.056Z",
+  "nom": "ARKITEK – Anniversaire hybrid DJ set (after)",
+  "lu": {
+   "titre": "SPECIAL B-DAY HYBRID DJ SET TECHNO RAW & HARDGROOVE",
+   "dates": [
+    "2027-01-17"
+   ],
+   "artistes": [
+    "ARKITEK"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "hybrid",
+   "arkitek"
+  ]
+ },
+ "v2|e8e5f427d3aa": {
+  "ok": false,
+  "vide": true,
+  "le": "2027-01-02T07:26:08.861Z",
+  "nom": "Cynthia Abraham + Minino Garay \"Bandol Jazz Club\"",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|1711cd8b393a": {
+  "ok": true,
+  "le": "2027-01-02T07:26:09.532Z",
+  "nom": "\"Canneseries\"",
+  "lu": {
+   "titre": "CANNESERIES",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": [
+   "canneseries"
+  ]
+ },
+ "v2|ff464d2a0ab2": {
+  "ok": false,
+  "vide": true,
+  "le": "2027-01-02T07:26:29.086Z",
+  "nom": "★ La Palestre : Garou \"Solo\"",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|424d650dea30": {
+  "ok": true,
+  "le": "2027-01-02T07:26:55.726Z",
+  "nom": "Keen'V \"À nos 20 ans\"",
+  "lu": {
+   "titre": "À NOS 20 ANS TOUR 2027",
+   "dates": [
+    "2027-02-13"
+   ],
+   "artistes": [
+    "KEEN'V"
+   ],
+   "lieu": "ZÉNITH"
+  },
+  "commun": [
+   "keen"
+  ]
  }
 }
