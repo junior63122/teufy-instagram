@@ -40,7 +40,7 @@ jobs:
           node-version: 22
       - name: Relevé précédent (cache)
         if: steps.actif.outputs.actif == 'oui'
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: out/france/releve.json
           key: france-releve-${{ github.run_id }}
@@ -57,7 +57,7 @@ jobs:
           cat out/france/bilan.json 2>/dev/null | head -c 3000 || true
       - name: Garder le relevé (cache)
         if: always() && steps.actif.outputs.actif == 'oui' && hashFiles('out/france/releve.json') != ''
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: out/france/releve.json
           key: france-releve-${{ github.run_id }}

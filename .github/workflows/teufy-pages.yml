@@ -88,7 +88,7 @@ jobs:
         id: france
         if: steps.france_actif.outputs.actif == 'oui'
         continue-on-error: true
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: out/france/releve.json
           key: france-releve-${{ github.run_id }}
